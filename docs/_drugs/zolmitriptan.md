@@ -119,8 +119,14 @@ The prediction rests on proximity to the approved migraine indication, with no c
 - Clinical or observational data on triptan safety and efficacy specifically in migraine with brainstem aura
 - A vascular risk and contraindication assessment for this population
 - Package insert warnings and contraindications from the DOH-FDA Philippines
-- Confirmation of a currently valid product registration in the Philippines
+- Confirmation of the product's registration status with the DOH-FDA Philippines (not included in the PNF data)
 - Detailed mechanism of action data from DrugBank
+
+<!-- review:begin ph-lic-20261201s-zolmitriptan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of a currently valid product registration in the Philippines" Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+
+<!-- review:end ph-lic-20261201s-zolmitriptan-1 -->
 
 <!-- review:begin log -->
 
@@ -132,6 +138,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "and the only Philippines registration has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-20 | "Detailed mechanism of action data was not available in the structured drug record, so this description comes from the published reviews" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Zolmiptriptan (zolmitriptan) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a734b368-6008-441c-ab44-5634e46be9a4) |
+| 2026-12-01 | “confirmation of a currently valid product registration” → confirmation of the registration status with DOH-FDA | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 
 <!-- review:end log -->
 

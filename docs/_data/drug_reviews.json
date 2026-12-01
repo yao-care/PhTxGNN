@@ -15310,9 +15310,9 @@
    "file": "quetiapine.md",
    "action": "correct",
    "claim": "Quetiapine is marketed in the Philippines. One registration is on record, and it is valid (1 valid registration of 1).",
-   "replacement": "Quetiapine is marketed in the Philippines.",
-   "note": "Removed: the number or status of PNF entries stated here did not match the PNF data (the Philippine National Formulary as of 2026-11-06). The Quick Overview and the PNF entry table under Philippines Market Information show the current number of PNF entries.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）",
+   "replacement": "",
+   "note": "Removed: the number or status of PNF entries stated here did not match the PNF data (the Philippine National Formulary as of 2026-11-06). The Quick Overview and the PNF entry table under Philippines Market Information show the current number of PNF entries. Updated 2026-12-01: fixed status statement removed; the current PNF entries are in the Quick Overview and the table under Philippines Market Information.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）；2026-12-01 寫死狀態句改寫：the record's remaining replacement is only a market-status claim; the program table directly above shows the PNF entry",
    "sources": [
     {
      "title": "Philippine National Formulary (DOH)",
@@ -15320,9 +15320,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Removed: \"One registration is on record, and it is valid (1 valid registration of 1)\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：5c753ecd（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "ph-lic-20261106-quetiapine-2",
@@ -15345,8 +15345,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：5c753ecd（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 PNF 品項數改成不寫數字（更正的事實內容不變）"
+    },
+    {
+     "id": "ph-lic-20261106-quetiapine-2",
+     "drug": "quetiapine",
+     "file": "quetiapine.md",
+     "action": "correct",
+     "claim": "Quetiapine is marketed in the Philippines. One registration is on record, and it is valid (1 valid registration of 1).",
+     "replacement": "Quetiapine is marketed in the Philippines.",
+     "note": "Removed: the number or status of PNF entries stated here did not match the PNF data (the Philippine National Formulary as of 2026-11-06). The Quick Overview and the PNF entry table under Philippines Market Information show the current number of PNF entries.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：count）",
+     "sources": [
+      {
+       "title": "Philippine National Formulary (DOH)",
+       "url": "https://pnf.doh.gov.ph/",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Removed: \"One registration is on record, and it is valid (1 valid registration of 1)\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：5c753ecd（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "<!-- licenses:end -->"
   },
   {
    "id": "ph-lic-20261106-quetiapine-3",
@@ -27865,6 +27888,186 @@
    ],
    "checked": "2026-11-20",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ph-lic-20261201s-albendazole-1",
+   "drug": "albendazole",
+   "file": "albendazole.md",
+   "action": "correct",
+   "claim": "Albendazole is an anthelmintic (anti-worm) medicine that is marketed in the Philippines.",
+   "replacement": "Albendazole is an anthelmintic (anti-worm) medicine.",
+   "summary": "“…that is marketed in the Philippines” → market status statement removed",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "hard-coded market status (PNF data are formulary listings, not marketing data); pharmacology kept",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-dipyridamole-1",
+   "drug": "dipyridamole",
+   "file": "dipyridamole.md",
+   "action": "correct",
+   "claim": "Dipyridamole is an antiplatelet medicine that is marketed in the Philippines.",
+   "replacement": "Dipyridamole is an antiplatelet medicine.",
+   "summary": "“…that is marketed in the Philippines” → market status statement removed",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "hard-coded market status; pharmacology kept",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-medroxyprogesterone_acetate-1",
+   "drug": "medroxyprogesterone_acetate",
+   "file": "medroxyprogesterone_acetate.md",
+   "action": "correct",
+   "claim": "Medroxyprogesterone acetate (MPA) is a synthetic progestin that is already marketed in the Philippines.",
+   "replacement": "Medroxyprogesterone acetate (MPA) is a synthetic progestin.",
+   "summary": "“…already marketed in the Philippines” → market status statement removed",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "hard-coded market status; pharmacology kept",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-mefenamic_acid-1",
+   "drug": "mefenamic_acid",
+   "file": "mefenamic_acid.md",
+   "action": "correct",
+   "claim": "Small, decades-old double-blind trials in migraine support the prediction, and the drug is marketed locally.",
+   "replacement": "Small, decades-old double-blind trials in migraine support the prediction.",
+   "summary": "“…and the drug is marketed locally” → status premise removed",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "decision rationale: only the market-status premise removed; decision unchanged",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-mercaptopurine-1",
+   "drug": "mercaptopurine",
+   "file": "mercaptopurine.md",
+   "action": "correct",
+   "claim": "Mercaptopurine is an oral purine antimetabolite chemotherapy drug that is marketed in the Philippines.",
+   "replacement": "Mercaptopurine is an oral purine antimetabolite chemotherapy drug.",
+   "summary": "“…that is marketed in the Philippines” → market status statement removed",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "hard-coded market status; pharmacology kept",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-montelukast-1",
+   "drug": "montelukast",
+   "file": "montelukast.md",
+   "action": "correct",
+   "claim": "The TxGNN score is very high (0.9995), and montelukast is marketed in the Philippines.",
+   "replacement": "The TxGNN score is very high (0.9995).",
+   "summary": "“…and montelukast is marketed in the Philippines” → status premise removed",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "decision rationale: only the market-status premise removed; score and decision kept",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-zolmitriptan-1",
+   "drug": "zolmitriptan",
+   "file": "zolmitriptan.md",
+   "action": "correct",
+   "claim": "- Confirmation of a currently valid product registration in the Philippines",
+   "replacement": "- Confirmation of the product's registration status with the DOH-FDA Philippines (not included in the PNF data)",
+   "summary": "“confirmation of a currently valid product registration” → confirmation of the registration status with DOH-FDA",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "to-do item: status premise ('currently valid') removed, the confirmation step kept",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-morphine-1",
+   "drug": "morphine",
+   "file": "morphine.md",
+   "action": "correct",
+   "claim": "Morphine is an opioid analgesic that is on the Philippine market.",
+   "replacement": "Morphine is an opioid analgesic.",
+   "summary": "“…that is on the Philippine market” → market status statement removed",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "single PNF entry; hard-coded market status",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ph-lic-20261201s-docetaxel-1",
+   "drug": "docetaxel",
+   "file": "docetaxel.md",
+   "action": "correct",
+   "claim": "- Package insert warnings and contraindications for the locally marketed product",
+   "replacement": "- Package insert warnings and contraindications from the DOH-FDA Philippines",
+   "summary": "“…for the locally marketed product” → from the DOH-FDA Philippines",
+   "note": "Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries.",
+   "finding": "single PNF entry; to-do item premised on a marketed local product; step kept",
+   "sources": [
+    {
+     "title": "Philippine National Formulary (DOH)",
+     "url": "https://pnf.doh.gov.ph/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

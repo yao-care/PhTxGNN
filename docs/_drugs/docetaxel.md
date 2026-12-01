@@ -127,20 +127,27 @@ Package insert warnings and contraindications were not available. Please refer t
 Several completed Phase 2 trials and published Phase II reports directly study docetaxel-containing regimens in Ewing sarcoma, which supports the prediction. However, most data are combination regimens with modest response rates, and docetaxel's own contribution is unclear. Two of the trials were withdrawn with no patients enrolled.
 
 **To proceed, the following is needed:**
-- Package insert warnings and contraindications for the locally marketed product
+- Package insert warnings and contraindications from the DOH-FDA Philippines
 - Mechanism-of-action data
 - Evidence separating docetaxel's effect from its combination partners (for example, a comparison against gemcitabine alone)
 - A monitoring plan for myelosuppression and drug interactions, especially with strong CYP3A inhibitors such as clarithromycin
+
+<!-- review:begin ph-lic-20261201s-docetaxel-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Package insert warnings and contraindications for the locally marketed product" Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+
+<!-- review:end ph-lic-20261201s-docetaxel-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
+| 2026-12-01 | “…for the locally marketed product” → from the DOH-FDA Philippines | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 
 <!-- review:end log -->
 

@@ -121,7 +121,13 @@ The local package insert warnings and contraindications were not available for t
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN score is very high (0.9995), and montelukast is marketed in the Philippines. However, most supporting studies address bronchiolitis, not bronchitis. Direct evidence is limited to a few small studies in eosinophilic and recurrent obstructive bronchitis, and the local package insert safety data are missing.
+The TxGNN score is very high (0.9995). However, most supporting studies address bronchiolitis, not bronchitis. Direct evidence is limited to a few small studies in eosinophilic and recurrent obstructive bronchitis, and the local package insert safety data are missing.
+
+<!-- review:begin ph-lic-20261201s-montelukast-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN score is very high (0.9995), and montelukast is marketed in the Philippines." Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+
+<!-- review:end ph-lic-20261201s-montelukast-1 -->
 
 **To proceed, the following is needed:**
 - The Philippine package insert warnings and contraindications.
@@ -140,6 +146,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "Clarification of registration status, since the only registration is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "with a valid registration in the Philippines" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for montelukast are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
+| 2026-12-01 | “…and montelukast is marketed in the Philippines” → status premise removed | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 
 <!-- review:end log -->
 

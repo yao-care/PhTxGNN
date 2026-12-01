@@ -106,8 +106,8 @@
     "i": "Ewing sarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“…for the locally marketed product” → from the DOH-FDA Philippines",
     "x": 0
    },
    {
@@ -161,8 +161,8 @@
     "i": "headache disorder",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only Philippines registration is cancelled, and the package insert data are missing\"",
+    "r": 3,
+    "rs": "“…and the drug is marketed locally” → status premise removed",
     "x": 0
    },
    {
@@ -348,8 +348,8 @@
     "i": "breast fibrocystic disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“…already marketed in the Philippines” → market status statement removed",
     "x": 0
    },
    {
@@ -359,8 +359,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only Philippine registration is cancelled, and label safety data are unavailable\"",
+    "r": 3,
+    "rs": "“…that is marketed in the Philippines” → market status statement removed",
     "x": 0
    },
    {
@@ -392,8 +392,8 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"with a valid registration in the Philippines\"",
+    "r": 4,
+    "rs": "“…and montelukast is marketed in the Philippines” → status premise removed",
     "x": 0
    },
    {
@@ -1062,8 +1062,8 @@
     "i": "coenurosis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The Philippine record shows one valid licence for the single-ingredient product\"",
+    "r": 3,
+    "rs": "“…that is marketed in the Philippines” → market status statement removed",
     "x": 0
    },
    {
@@ -1832,8 +1832,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The Philippines has one valid single-ingredient licence for dipyridamole\"",
+    "r": 3,
+    "rs": "“…that is marketed in the Philippines” → market status statement removed",
     "x": 0
    },
    {
@@ -2855,8 +2855,8 @@
     "i": "myofascial pain syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"Confirmation of the Philippines regulatory pathway, since the only registration is cancelled\"",
+    "r": 3,
+    "rs": "“…that is on the Philippine market” → market status statement removed",
     "x": 0
    },
    {
@@ -3164,7 +3164,7 @@
     "lt": 1,
     "lv": 1,
     "r": 4,
-    "rs": "Removed: \"Quetiapine is marketed in the Philippines, with 1 valid registration of 1 on record\"",
+    "rs": "Removed: \"One registration is on record, and it is valid (1 valid registration of 1)\"",
     "x": 0
    },
    {
@@ -3702,8 +3702,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"and the only Philippines registration has been cancelled\"",
+    "r": 3,
+    "rs": "“confirmation of a currently valid product registration” → confirmation of the registration status with…",
     "x": 0
    },
    {

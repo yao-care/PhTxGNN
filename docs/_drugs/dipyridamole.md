@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Dipyridamole is an antiplatelet medicine that is marketed in the Philippines. The TxGNN model predicts it may be useful for **sick sinus syndrome 2, autosomal dominant**, but the data compiled for this report contain **no clinical trials and no publications** on this disease. The prediction rests on the model score alone, and a plausible mechanism is lacking.
+Dipyridamole is an antiplatelet medicine. The TxGNN model predicts it may be useful for **sick sinus syndrome 2, autosomal dominant**, but the data compiled for this report contain **no clinical trials and no publications** on this disease. The prediction rests on the model score alone, and a plausible mechanism is lacking.
+
+<!-- review:begin ph-lic-20261201s-dipyridamole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dipyridamole is an antiplatelet medicine that is marketed in the Philippines." Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+
+<!-- review:end ph-lic-20261201s-dipyridamole-1 -->
 
 ## Quick Overview
 
@@ -114,6 +120,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "The Philippines has one valid single-ingredient licence for dipyridamole" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dipyridamole prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=226099e2-70bb-4b9b-bb52-c20fbca2aec5) |
+| 2026-12-01 | “…that is marketed in the Philippines” → market status statement removed | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 
 <!-- review:end log -->
 

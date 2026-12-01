@@ -38,9 +38,15 @@ Evidence Level: **L3** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Medroxyprogesterone acetate (MPA) is a synthetic progestin that is already marketed in the Philippines.
+Medroxyprogesterone acetate (MPA) is a synthetic progestin.
 The TxGNN model predicts it may be useful for **breast fibrocystic disease**.
 No clinical trials are registered for this use, but **9 publications** were retrieved, including 2 older small clinical reports that studied MPA directly in this condition.
+
+<!-- review:begin ph-lic-20261201s-medroxyprogesterone_acetate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Medroxyprogesterone acetate (MPA) is a synthetic progestin that is already marketed in the Philippines." Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+
+<!-- review:end ph-lic-20261201s-medroxyprogesterone_acetate-1 -->
 
 ## Quick Overview
 
@@ -120,11 +126,12 @@ The only direct evidence for this use is two small, old, probably uncontrolled r
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049) |
+| 2026-12-01 | “…already marketed in the Philippines” → market status statement removed | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 
 <!-- review:end log -->
 

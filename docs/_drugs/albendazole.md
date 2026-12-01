@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Albendazole is an anthelmintic (anti-worm) medicine that is marketed in the Philippines.
+Albendazole is an anthelmintic (anti-worm) medicine.
 The TxGNN model predicts it may be effective for **coenurosis**, a rare larval tapeworm disease, with a score of **0.9983**.
 The data compiled for this report include **9 clinical trials** and **20 publications**, but **none studies coenurosis directly**. The evidence comes from a related larval tapeworm disease, neurocysticercosis.
+
+<!-- review:begin ph-lic-20261201s-albendazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Albendazole is an anthelmintic (anti-worm) medicine that is marketed in the Philippines." Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+
+<!-- review:end ph-lic-20261201s-albendazole-1 -->
 
 ## Quick Overview
 
@@ -146,6 +152,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "The Philippine record shows one valid licence for the single-ingredient product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
+| 2026-12-01 | “…that is marketed in the Philippines” → market status statement removed | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 
 <!-- review:end log -->
 

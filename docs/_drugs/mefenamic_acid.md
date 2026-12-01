@@ -117,7 +117,13 @@ Source: Philippine National Formulary (PNF) Essential Medicines List, 8th Editio
 **Decision: Hold**
 
 **Rationale:**
-Small, decades-old double-blind trials in migraine support the prediction, and the drug is marketed locally. However, the evidence covers only one headache type, no registered trials exist, and the package insert safety information is missing. Long-term or frequent use also carries gastrointestinal, renal and medication-overuse risks.
+Small, decades-old double-blind trials in migraine support the prediction. However, the evidence covers only one headache type, no registered trials exist, and the package insert safety information is missing. Long-term or frequent use also carries gastrointestinal, renal and medication-overuse risks.
+
+<!-- review:begin ph-lic-20261201s-mefenamic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Small, decades-old double-blind trials in migraine support the prediction, and the drug is marketed locally." Removed a fixed statement about the product's market or registration status (review 2026-12-01): it would change with the regulator data, and the PNF data used by this site are formulary listings, not FDA Philippines registrations. The Quick Overview and the PNF entry table under Philippines Market Information show the current PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+
+<!-- review:end ph-lic-20261201s-mefenamic_acid-1 -->
 
 **To proceed, the following is needed:**
 - Obtain and review the Philippine package insert warnings and contraindications.
@@ -136,6 +142,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only Philippines registration is cancelled, and the package insert data are missing" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mefenamic acid prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f) |
+| 2026-12-01 | “…and the drug is marketed locally” → status premise removed | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 
 <!-- review:end log -->
 

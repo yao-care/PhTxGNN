@@ -104,11 +104,9 @@ Source: Philippine National Formulary (PNF) Essential Medicines List, 8th Editio
 
 <!-- licenses:end -->
 
-Quetiapine is marketed in the Philippines.
-
 <!-- review:begin ph-lic-20261106-quetiapine-2 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Quetiapine is marketed in the Philippines. One registration is on record, and it is valid (1 valid registration of 1)." Removed: the number or status of PNF entries stated here did not match the PNF data (the Philippine National Formulary as of 2026-11-06). The Quick Overview and the PNF entry table under Philippines Market Information show the current number of PNF entries. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
+> **Review correction (2026-12-01)**: Originally stated: "Quetiapine is marketed in the Philippines. One registration is on record, and it is valid (1 valid registration of 1)." Removed: the number or status of PNF entries stated here did not match the PNF data (the Philippine National Formulary as of 2026-11-06). The Quick Overview and the PNF entry table under Philippines Market Information show the current number of PNF entries. Updated 2026-12-01: fixed status statement removed; the current PNF entries are in the Quick Overview and the table under Philippines Market Information. Source: [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/).
 
 <!-- review:end ph-lic-20261106-quetiapine-2 -->
 
@@ -158,7 +156,7 @@ Below is the review log for this page: statements checked against official Phili
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Clarification of the regulatory pathway, since the only Philippine registration is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
-| 2026-11-24 | Removed: "One registration is on record, and it is valid (1 valid registration of 1)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | Removed: "One registration is on record, and it is valid (1 valid registration of 1)" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Quetiapine is marketed in the Philippines, with 1 valid registration of 1 on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
 
