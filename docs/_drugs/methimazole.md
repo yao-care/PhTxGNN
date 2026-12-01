@@ -8,7 +8,7 @@ nav_order: 170
 last_modified_date: 2026-03-11
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-11-06
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -26,5 +26,5 @@ evidence_level: N/A
 | Number of PNF Entries | 1 |
 | Drug Name | METHIMAZOLE |
 | DrugBank ID | [DB00763](https://go.drugbank.com/drugs/DB00763) |
-| PNF Status | Listed in Philippine National Formulary |
+| PNF Status | Listed in the Philippine National Formulary (PNF entries: 1) – FDA Philippines registration status is not included in this data |
 | DL Predictions (≥0.7) | 16 |
