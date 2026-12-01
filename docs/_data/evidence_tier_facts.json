@@ -194,7 +194,7 @@
     "i": "hypertensive disorder",
     "lt": 3,
     "lv": 3,
-    "r": 4,
+    "r": 5,
     "rs": "Removed: \"although the drug is marketed in the Philippines with all three licenses valid\"",
     "x": 0
    },
@@ -304,7 +304,7 @@
     "i": "seborrheic keratosis",
     "lt": 2,
     "lv": 2,
-    "r": 3,
+    "r": 4,
     "rs": "Removed: \"Clarification of the regulatory pathway given the cancelled registration, and confirmation of an…",
     "x": 0
    },
@@ -700,7 +700,7 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 6,
     "lv": 6,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"for licence PNF-0475\"",
     "x": 0
    },
@@ -756,7 +756,7 @@
   "with_current": 269,
   "none_current": 0,
   "without_data": 2,
-  "with_reviews": 267,
+  "with_reviews": 268,
   "rows": [
    {
     "t": "Isoniazid",
@@ -776,8 +776,8 @@
     "i": "zinc, elevated plasma",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -2778,7 +2778,7 @@
     "i": "hypertrichosis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"Confirmation of the current market and supply status, since the only registration is cancelled\"",
     "x": 0
    },

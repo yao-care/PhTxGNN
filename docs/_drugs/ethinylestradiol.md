@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Ethinylestradiol: predicted new indication zinc, elevated plasma (evidence level L5). In the Philippines: 4 PNF entries"
 ---
 
@@ -54,7 +54,7 @@ Ethinylestradiol is a synthetic estrogen. The TxGNN model predicts it may be rel
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Ethinylestradiol is a synthetic estrogen, and estrogen status is known to influence circulating trace-element levels. For example, oral contraceptives have been reported to change serum zinc and copper.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for norgestimate and ethinyl estradiol (a combination product containing ethinylestradiol): "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), label version 2026-10-12; accessed 2026-12-01.) Ethinylestradiol is a synthetic estrogen, and estrogen status is known to influence circulating trace-element levels. For example, oral contraceptives have been reported to change serum zinc and copper.
 
 This is a plausible indirect physiological association, not a validated therapeutic mechanism. Elevated plasma zinc is a laboratory finding, often related to excess zinc intake, rather than a disease usually treated with a drug. The direction of any effect (lowering or raising zinc) and its clinical relevance are therefore unclear. The missing mechanism data further limits assessment.
 
@@ -104,6 +104,19 @@ The prediction rests only on a high model score, with no trials or publications 
 - Mechanism of action data
 - Package insert warnings and contraindications from the Philippine regulator
 - Review of the interactions above, especially with antidiabetic agents and corticosteroids
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.
