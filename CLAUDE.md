@@ -567,3 +567,12 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 `scripts/sync_license_tables.py` 的 `add_section` 在安全性段之前（沒有就結論、查核紀錄、免責聲明段之前）補「## Philippines Market Information」與程式表；noindex 頁、證據包沒有紀錄的頁不補。
 gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式表列卻沒有市場段落」（本站 license_adapter 沒有 sync_tables／PAGE_NOTE，每週排程不重排程式表，不用放行）。
 2026-11-24 全量量測 12 頁（ampicillin、atorvastatin、azathioprine、cetirizine、docetaxel、epirubicin、folic_acid、formoterol、interferon_alfa、itraconazole、ketoconazole、selegiline），補上；正文沒有跟新表矛盾的句子，沒有新查核紀錄。gate 的 _own 原本把號碼格裡的括號當說明拿掉，認不得 PNF 品項名「Interferon Alfa 2B (human)」，一併修。checker 前後都是 0、gate exit 0。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `ph-lic-20261201s-*` 9 筆、既有紀錄同 id 重發約 1 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
