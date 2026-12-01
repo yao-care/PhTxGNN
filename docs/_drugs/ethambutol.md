@@ -56,7 +56,7 @@ but there are **0 clinical trials** and only **1 publication** (a case series on
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, ethambutol is an anti-mycobacterial agent used as part of multi-drug tuberculosis regimens, and its efficacy in pulmonary tuberculosis is established.
+ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, ethambutol is an anti-mycobacterial agent used as part of multi-drug tuberculosis regimens, and its efficacy in pulmonary tuberculosis is established.
 
 The only linked publication is a case series of 41 patients with laryngeal tuberculosis, in which the epiglottis was one of the affected sites. This points to tuberculous involvement of the upper airway, not to epiglottitis in general. Typical epiglottitis is bacterial (for example, *Haemophilus influenzae* type b), and there is no plausible mechanism by which ethambutol would act against it. The very high TxGNN score most likely reflects the network proximity of TB-related laryngeal disease and is not a validated signal. At best, the prediction applies to tuberculous epiglottic involvement, which is the approved anti-TB use at a different site rather than true repurposing.
 
@@ -120,12 +120,13 @@ There are no clinical trials, the only supporting literature is a single case se
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "A review of the current registration status, since the only registration is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "In addition, ethambutol is currently marketed in the Philippines, with 1 valid licence of 1" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
 
 <!-- review:end log -->
 

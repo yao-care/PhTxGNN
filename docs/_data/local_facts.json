@@ -21,12 +21,12 @@
   "items_current": 411
  },
  "reviews": {
-  "records": 789,
-  "pages": 336,
-  "public_pages_with_records": 334,
+  "records": 802,
+  "pages": 338,
+  "public_pages_with_records": 336,
   "by_action": {
    "correct": 481,
-   "mechanism": 308
+   "mechanism": 321
   }
  },
  "fhir": {
@@ -94,7 +94,7 @@
    "l": "L5",
    "lt": 3,
    "lv": 3,
-   "r": 2,
+   "r": 3,
    "i": "epiglottitis"
   },
   {

@@ -56,7 +56,7 @@ There are currently **no clinical trials** and **no publications** that study th
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Colistin belongs to the polymyxin class, which disrupts the outer membrane of Gram-negative bacteria. This is a direct antibacterial action.
+ChEMBL (EMBL-EBI) records the mechanism of action of colistin as: Cell outer membrane inhibitor ([ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482), CC BY-SA 3.0; accessed 2026-12-01.) Colistin belongs to the polymyxin class, which disrupts the outer membrane of Gram-negative bacteria. This is a direct antibacterial action.
 
 Postinfectious vasculitis is an immune-mediated inflammatory condition that follows an infection rather than an active bacterial infection itself. No established link connects colistin's antibacterial mechanism to this immune process. The model's high score therefore should not be read as mechanistic support. In addition, colistin's known kidney and nerve toxicity argues against its use in this setting.
 
@@ -111,11 +111,12 @@ The prediction has no supporting clinical trials or literature, and no plausible
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The local data lists one licence for colistin as a single-ingredient product. dosage form and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482) |
 
 <!-- review:end log -->
 

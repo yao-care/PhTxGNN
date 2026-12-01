@@ -56,7 +56,7 @@ The prediction is based on the model's output alone.
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, capreomycin is a cyclic peptide, aminoglycoside-like antibiotic that inhibits bacterial protein synthesis. Its efficacy in tuberculosis is established, but no mechanistic link to gout has been identified.
+ChEMBL (EMBL-EBI) records the mechanism of action of capreomycin as: 70S ribosome inhibitor ([ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, capreomycin is a cyclic peptide, aminoglycoside-like antibiotic that inhibits bacterial protein synthesis. Its efficacy in tuberculosis is established, but no mechanistic link to gout has been identified.
 
 Gout is driven by urate crystal-induced inflammation. Capreomycin has no known activity on urate metabolism or the NLRP3 inflammasome pathway. The high score (0.9991) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -123,12 +123,13 @@ The gout prediction rests only on a model score, with no clinical trials, no lit
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "and its only Philippines registration has been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "given the cancelled registration" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,7 @@ but the evidence is weak: there are **no clinical trials** and only **case repor
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general knowledge, streptomycin is a bactericidal aminoglycoside that inhibits the bacterial 30S ribosomal subunit.
+ChEMBL (EMBL-EBI) records the mechanism of action of streptomycin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0; accessed 2026-12-01.) Based on general knowledge, streptomycin is a bactericidal aminoglycoside that inhibits the bacterial 30S ribosomal subunit.
 
 Streptomycin is active against *Francisella tularensis* and *Brucella*, both of which can cause eye disease (oculoglandular syndrome, keratoconjunctivitis). This gives a plausible link to bacterial conjunctivitis. However, the supporting literature consists of case reports and reviews describing ocular involvement in tularemia and brucellosis. These extend the existing tularemia and brucellosis indications and are not evidence for conjunctivitis in general.
 
@@ -132,11 +132,12 @@ The prediction is supported only by case reports, reviews and laboratory studies
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Safer topical alternatives already exist, systemic streptomycin carries ototoxicity and nephrotoxicity risks, and the only Philippines regis" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
 
 <!-- review:end log -->
 

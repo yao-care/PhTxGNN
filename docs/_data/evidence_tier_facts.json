@@ -689,7 +689,7 @@
     "i": "conjunctivitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"Safer topical alternatives already exist, systemic streptomycin carries ototoxicity and…",
     "x": 0
    },
@@ -756,7 +756,7 @@
   "with_current": 269,
   "none_current": 0,
   "without_data": 2,
-  "with_reviews": 268,
+  "with_reviews": 270,
   "rows": [
    {
     "t": "Isoniazid",
@@ -798,7 +798,7 @@
     "i": "epiglottitis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"In addition, ethambutol is currently marketed in the Philippines, with 1 valid licence of 1\"",
     "x": 0
    },
@@ -1260,8 +1260,8 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -1359,7 +1359,7 @@
     "i": "gout",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"given the cancelled registration\"",
     "x": 0
    },
@@ -1656,7 +1656,7 @@
     "i": "postinfectious vasculitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The local data lists one licence for colistin as a single-ingredient product. dosage form and\"",
     "x": 0
    },
@@ -1700,7 +1700,7 @@
     "i": "hepatitis B virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The only Philippines registration is cancelled\"",
     "x": 0
    },
@@ -1799,7 +1799,7 @@
     "i": "syndromic lymphedema",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"One single-ingredient registration is recorded locally (PNF-0143, Diethylcarbamazine). dosage form\"",
     "x": 0
    },
@@ -2338,7 +2338,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The local licence record for this drug (PNF-0247, Indacaterol, single-ingredient) carries no…",
     "x": 0
    },
@@ -2580,8 +2580,8 @@
     "i": "gastroduodenitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -3075,7 +3075,7 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The only registration in the Philippines is cancelled\"",
     "x": 0
    },
@@ -3119,7 +3119,7 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The only Philippines registration has also been cancelled\"",
     "x": 0
    },
@@ -3372,7 +3372,7 @@
     "i": "disease of uterine broad ligament",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"The Philippines registration is cancelled, so the drug is not currently available\"",
     "x": 0
    },
@@ -3504,7 +3504,7 @@
     "i": "trichotillomania",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "Removed: \"Clarification of the cancelled registration status and whether any product is available locally\"",
     "x": 0
    },

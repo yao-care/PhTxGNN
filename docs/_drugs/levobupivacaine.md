@@ -55,7 +55,7 @@ The TxGNN model predicts it may be relevant to **gastroduodenitis**, but **no cl
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, levobupivacaine is a long-acting amide local anesthetic that blocks voltage-gated sodium channels, and it is used mainly for infiltration, nerve block and epidural anesthesia.
+ChEMBL (EMBL-EBI) records the mechanism of action of levobupivacaine as: Sodium channel protein type IV alpha subunit blocker ([ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, levobupivacaine is a long-acting amide local anesthetic that blocks voltage-gated sodium channels, and it is used mainly for infiltration, nerve block and epidural anesthesia.
 
 A plausible but unverified link would be local suppression of visceral pain signaling or neurogenic inflammation in the gastroduodenal mucosa. This is speculative: no study in the compiled data tests the drug in gastroduodenitis. Systemic or oral delivery would also raise concerns about cardiotoxicity and central nervous system toxicity. Route compatibility has not been assessed.
 
@@ -98,6 +98,19 @@ The only support is a high model score (0.9909). There are no clinical trials or
 - Any preclinical or clinical studies of the drug in gastroduodenitis
 - Package insert warnings and contraindications from the Philippines FDA
 - Assessment of route and formulation compatibility, including systemic safety (cardiac and CNS toxicity)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

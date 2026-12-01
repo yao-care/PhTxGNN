@@ -58,7 +58,7 @@ Piperacillin is a beta-lactam antibiotic that inhibits bacterial cell wall synth
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Piperacillin is a beta-lactam antibiotic, which acts by inhibiting bacterial cell wall synthesis, and it is used against bacterial infections.
+ChEMBL (EMBL-EBI) records the mechanism of action of piperacillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; accessed 2026-12-01.) Piperacillin is a beta-lactam antibiotic, which acts by inhibiting bacterial cell wall synthesis, and it is used against bacterial infections.
 
 A plausible mechanistic link to rheumatoid arthritis could not be identified. Rheumatoid arthritis is an autoimmune disease, and piperacillin has no known immunomodulatory activity relevant to it. The retrieved publications describe piperacillin or related antibiotics being used for infections in RA patients (for example septic shock, prosthetic joint infection and pericarditis), or describe adverse events of other RA drugs such as methotrexate pancytopenia. These reflect antibiotic use in people who happen to have RA, not treatment of RA.
 
@@ -143,11 +143,12 @@ The prediction rests only on a model score. There are no clinical trials, no lit
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only Philippines registration has also been cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

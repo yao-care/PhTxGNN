@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **Rasmussen subacute encephalit
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Biperiden is generally known as a central muscarinic anticholinergic agent. One speculative link is that modulating cholinergic signalling might affect a focal, inflammatory epileptic encephalopathy.
+ChEMBL (EMBL-EBI) records the mechanism of action of biperiden as: Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; accessed 2026-12-01.) Biperiden is generally known as a central muscarinic anticholinergic agent. One speculative link is that modulating cholinergic signalling might affect a focal, inflammatory epileptic encephalopathy.
 
 This link is weak. Rasmussen encephalitis is an immune-mediated disease driven by T-cell cytotoxicity, and biperiden has no known immunomodulatory action. The high score (0.9994) is a model-derived prediction only and should not be read as evidence of benefit.
 
@@ -97,6 +97,19 @@ The prediction is supported only by a model score. There are no trials or public
 - Detailed mechanism of action data
 - Package insert warnings and contraindications from the Philippines regulator
 - A safety review for the target population, given the many interacting drugs
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

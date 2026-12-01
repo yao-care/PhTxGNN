@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **hepatitis B virus infection**
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not currently available. Based on known information, daclatasvir is a direct-acting antiviral that targets the HCV NS5A protein, and its efficacy in hepatitis C is well established.
+ChEMBL (EMBL-EBI) records the mechanism of action of daclatasvir as: Nonstructural protein 5A inhibitor ([ChEMBL CHEMBL2303621 (daclatasvir dihydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2303621), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, daclatasvir is a direct-acting antiviral that targets the HCV NS5A protein, and its efficacy in hepatitis C is well established.
 
 HCV and HBV are both hepatotropic viruses, which may partly explain the high TxGNN score: the score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. However, the data show **no established anti-HBV mechanism** for daclatasvir. HCV is an RNA virus and HBV is a DNA virus that replicates through reverse transcription, and the NS5A target has no known counterpart in HBV.
 
@@ -149,11 +149,12 @@ Please refer to the package insert for further safety information.
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only Philippines registration is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2303621 (daclatasvir dihydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2303621) |
 
 <!-- review:end log -->
 

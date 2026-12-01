@@ -59,7 +59,7 @@ The TxGNN model's top-ranked predictions are unusual non-infectious conditions w
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. From general pharmacology, spectinomycin is an aminocyclitol antibiotic that inhibits bacterial protein synthesis by binding the 30S ribosomal subunit. Its efficacy in gonorrhea is well established.
+ChEMBL (EMBL-EBI) records the mechanism of action of spectinomycin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571), CC BY-SA 3.0; accessed 2026-12-01.) From general pharmacology, spectinomycin is an aminocyclitol antibiotic that inhibits bacterial protein synthesis by binding the 30S ribosomal subunit. Its efficacy in gonorrhea is well established.
 
 For **urethral disease**, the prediction is reasonable mainly because gonococcal urethritis is an infection of the urethra. This is largely a restatement of the original indication rather than true repurposing. A recent 2025 retrospective report of four cases suggests intramuscular spectinomycin may help in difficult-to-treat *Mycoplasma genitalium* urethritis. That would be a genuinely new use, but the evidence is very small.
 
@@ -145,12 +145,13 @@ For other safety information, such as warnings and contraindications, please ref
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only registration is cancelled, so the drug is not currently authorized in the Philippines" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "The Philippines registration is cancelled, so the drug is not currently available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571) |
 
 <!-- review:end log -->
 

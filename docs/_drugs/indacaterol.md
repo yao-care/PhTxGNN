@@ -55,7 +55,7 @@ The TxGNN model predicts it may be relevant for **nephrogenic syndrome of inappr
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this report. Indacaterol belongs to the long-acting beta2-adrenergic agonist class, which acts through cAMP signalling.
+ChEMBL (EMBL-EBI) records the mechanism of action of indacaterol as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; accessed 2026-12-01.) Indacaterol belongs to the long-acting beta2-adrenergic agonist class, which acts through cAMP signalling.
 
 Nephrogenic syndrome of inappropriate antidiuresis is caused by gain-of-function variants in the vasopressin V2 receptor gene (AVPR2), which also works through cAMP signalling. A link to beta2-adrenergic agonism through this shared pathway is conceivable, but it is speculative. No data support it, and a beta2-agonist could just as plausibly not influence this condition. The high score is a computational prediction only.
 
@@ -109,11 +109,12 @@ The prediction has no supporting trials or publications, so it is a model output
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The local licence record for this drug (PNF-xxxx, Indacaterol, single-ingredient) carries no recorded dosage form or approved indication tex" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

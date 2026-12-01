@@ -60,7 +60,7 @@ The score is purely computational and the evidence level is L5.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Pancuronium is generally known as a non-depolarizing neuromuscular blocker. It antagonizes nicotinic acetylcholine receptors at the motor end plate and has vagolytic activity.
+ChEMBL (EMBL-EBI) records the mechanism of action of pancuronium as: Muscle-type nicotinic acetylcholine receptor antagonist ([ChEMBL CHEMBL1200757 (pancuronium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200757), CC BY-SA 3.0; accessed 2026-12-01.) Pancuronium is generally known as a non-depolarizing neuromuscular blocker. It antagonizes nicotinic acetylcholine receptors at the motor end plate and has vagolytic activity.
 
 For cauda equina syndrome, the relationship is hard to justify. It is a compressive neurological emergency that requires surgical decompression. Blocking neuromuscular transmission has no plausible therapeutic effect on it. The high TxGNN score (rank 654) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -141,11 +141,12 @@ The prediction rests only on the TxGNN network score. There are no clinical tria
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only registration in the Philippines is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200757 (pancuronium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200757) |
 
 <!-- review:end log -->
 
