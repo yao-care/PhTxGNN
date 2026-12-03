@@ -1,0 +1,130 @@
+---
+layout: default
+title: "high blood (hypertension) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about high blood (hypertension). 11 articles, 5 related drugs."
+permalink: /news/hypertension/
+last_modified_at: 2026-12-03
+---
+
+# high blood (hypertension) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about high blood (hypertension)?">
+<strong>high blood (hypertension)</strong> currently has <strong>11 news articles</strong> and 5 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “high blood” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/atenolol/' | relative_url }}">Atenolol</a></li>
+<li><a href="{{ '/drugs/bisoprolol/' | relative_url }}">Bisoprolol</a></li>
+<li><a href="{{ '/drugs/nicardipine/' | relative_url }}">Nicardipine</a></li>
+<li><a href="{{ '/drugs/travoprost/' | relative_url }}">Travoprost</a></li>
+<li><a href="{{ '/drugs/valsartan/' | relative_url }}">Valsartan</a></li>
+</ul>
+</div>
+
+## Related News (11)
+
+### [Elevated blood pressure, even below hypertension threshold, linked to greater artery damage: Study - CNBC TV18](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdTVwZkhwU2VPOVl4SldlUkk2Q3pCakhnY2loTGdRbDZvb1BTOXpaWU0xeXYyZVdUTlRITXVqOUVTeXRiRmlIZ3BGdHZ1NjBmUXplXzNwSW5rOHlzN3FEQ0U2dHRJWEpNZzA4T1ZYQ0dnRTNwN0dMSmpDV0lZT0Z0alJwYThIUXZEN19Xdk11alVkQjh3LXV2VTdiaU5Eck1ORmFwNkI0aXFzYXVHbFp6MnhqdXMtbFpmekZsdF80RnYyOHE4RFFockFvd9IB0AFBVV95cUxQaTRremwyVWctbzBKZk5IeEtiWnhpQ1VreFNHcHpLYnAzMUVuWnoxSmJCc09vaUJndVRHMjUtUTJxclhXMzB4bnY1LTFEV1JVbHpiSlN0QWxzanpyUnpiSkpEbGJqYzlwQ3djY1ZuTEhKc3JCRWZvOWRzd2Zpa21OY0lSZnNVVDVjdC1aWllFUWwwNXg1Q2tuVUF5cl9SLWRpeTYySjEycmhaTnhTdFRqM282MU9pLXE2M184WExnVnBxeWhjSVJMTS1LYm9hZVVm?oc=5)
+
+2026-12-03
+
+Source: [CNBC TV18](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdTVwZkhwU2VPOVl4SldlUkk2Q3pCakhnY2loTGdRbDZvb1BTOXpaWU0xeXYyZVdUTlRITXVqOUVTeXRiRmlIZ3BGdHZ1NjBmUXplXzNwSW5rOHlzN3FEQ0U2dHRJWEpNZzA4T1ZYQ0dnRTNwN0dMSmpDV0lZT0Z0alJwYThIUXZEN19Xdk11alVkQjh3LXV2VTdiaU5Eck1ORmFwNkI0aXFzYXVHbFp6MnhqdXMtbFpmekZsdF80RnYyOHE4RFFockFvd9IB0AFBVV95cUxQaTRremwyVWctbzBKZk5IeEtiWnhpQ1VreFNHcHpLYnAzMUVuWnoxSmJCc09vaUJndVRHMjUtUTJxclhXMzB4bnY1LTFEV1JVbHpiSlN0QWxzanpyUnpiSkpEbGJqYzlwQ3djY1ZuTEhKc3JCRWZvOWRzd2Zpa21OY0lSZnNVVDVjdC1aWllFUWwwNXg1Q2tuVUF5cl9SLWRpeTYySjEycmhaTnhTdFRqM282MU9pLXE2M184WExnVnBxeWhjSVJMTS1LYm9hZVVm?oc=5)
+
+---
+
+### [Telemedicine-Supported Single-Pill Titration Modestly Improves BP Lowering in Treated Hypertension - Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2UyQUpocDlkMG1PeURnV3ZFQldpaVliVGt0aWUwdEtmMWdPN29mbTlJakxhV2MzVVdTZ3h3U1Jreklka2lqb2dTU2duNFBlUnJ6ck84REI1MWEtQ2xSTHBqV2k0MW9vLUNJelBvZWVkTHMwd3V5ODhuYW5wbE0yOGpWOEtIWDNVMGEwNzlaRU5neW5MRkFpdkdmM3c3R3h1V3ZyYm1TWXljc2h6SVhXVlNuZkV2U0RwUm1YREJfTzUzOU9sWEN2VXRkeVh0Zw?oc=5)
+
+2026-12-03
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2UyQUpocDlkMG1PeURnV3ZFQldpaVliVGt0aWUwdEtmMWdPN29mbTlJakxhV2MzVVdTZ3h3U1Jreklka2lqb2dTU2duNFBlUnJ6ck84REI1MWEtQ2xSTHBqV2k0MW9vLUNJelBvZWVkTHMwd3V5ODhuYW5wbE0yOGpWOEtIWDNVMGEwNzlaRU5neW5MRkFpdkdmM3c3R3h1V3ZyYm1TWXljc2h6SVhXVlNuZkV2U0RwUm1YREJfTzUzOU9sWEN2VXRkeVh0Zw?oc=5)
+
+---
+
+### [‘Know your numbers’: Pressley medical episode highlights hidden hypertension dangers - The Boston Globe](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUZjaGw0YkZtME9KRUNqQUtydVZnNXBQZDJDRUlwWTdWa0dNR0VTYjNXZmFxdm1xQ3lKQnR5eEkyOW03RFM2N2xhMEQ2UWs5WlI5TF9aRkZiVXZkOTZYSTE2R3ZIUUZPeEpHOWx2dHRFRGlCSy1VRFpiTEpCc21MZTdNZDBnbEphQWc?oc=5)
+
+2026-12-03
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUZjaGw0YkZtME9KRUNqQUtydVZnNXBQZDJDRUlwWTdWa0dNR0VTYjNXZmFxdm1xQ3lKQnR5eEkyOW03RFM2N2xhMEQ2UWs5WlI5TF9aRkZiVXZkOTZYSTE2R3ZIUUZPeEpHOWx2dHRFRGlCSy1VRFpiTEpCc21MZTdNZDBnbEphQWc?oc=5)
+
+---
+
+### [Ayanna Pressley Hospitalized for Severe Hypertension: What Black Women Should Know - EEW Magazine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1k1ZFlFaTF5TDJxNE1wX0xoT1VLRDV3YUVWdGtkMWhWUVRSSGU4MUI1MElXTzVlc2RueGxXTXVrMkRXV0JUTVNVT2NTcVMza3VNb1N4LWI0Q2ttMzJ2NEdRTEp1R1RqOGd3T2hORk10Nkc0SWxGYjU2OVFFbEdhZU9TN2NIeTdOY0hhcGFWZkF1TmZZX2k3OXJ4REl4V29VVHN6SGRqRWpES21JU0NlVFJvRTU0TGFlUm0w?oc=5)
+
+2026-12-03
+
+Source: [EEW Magazine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1k1ZFlFaTF5TDJxNE1wX0xoT1VLRDV3YUVWdGtkMWhWUVRSSGU4MUI1MElXTzVlc2RueGxXTXVrMkRXV0JUTVNVT2NTcVMza3VNb1N4LWI0Q2ttMzJ2NEdRTEp1R1RqOGd3T2hORk10Nkc0SWxGYjU2OVFFbEdhZU9TN2NIeTdOY0hhcGFWZkF1TmZZX2k3OXJ4REl4V29VVHN6SGRqRWpES21JU0NlVFJvRTU0TGFlUm0w?oc=5)
+
+---
+
+### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
+
+2026-12-03
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
+
+---
+
+### [Anemia Linked to Higher Intracranial Hypertension Risk](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObWtvSEE2ajJhdTgwbm9YdVBvREJadTg2VW14LS1IQmpkUTY3OXpHT182ZXNkcUozVU4yZDl5aF8yZ2FHQWNQS3hyb3d2cnRMckgxcEZjenloQ1IxQTNBRVEyRWNlNWp0N1V6Nkc4eTdwSTMzYUxVX3pDZEpXbHVTMWlmQi02TE1USXgw?oc=5)
+
+2026-12-03
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObWtvSEE2ajJhdTgwbm9YdVBvREJadTg2VW14LS1IQmpkUTY3OXpHT182ZXNkcUozVU4yZDl5aF8yZ2FHQWNQS3hyb3d2cnRMckgxcEZjenloQ1IxQTNBRVEyRWNlNWp0N1V6Nkc4eTdwSTMzYUxVX3pDZEpXbHVTMWlmQi02TE1USXgw?oc=5) · [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
+
+---
+
+### [Rep. Ayanna Pressley Hospitalized: 5 Sneaky Signs of High Blood Pressure - Woman's World](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWlrck11bThQUldjYjJpTV9JVEhXODFjMk5oTzZMRkI1T3k3Mm1PMWdtNnhQS0Z2VkRfNGZBbWVXcU9CSXp6NmhjczUwa2V6ZzFrREZEWURjYzVqaF9ZVnFDVHVKTFFqOFBvWXRydU8ycXdEXy1OaHAyemg2QmdSSFZBeEFkd1dLWDRkWXdhWHJ3R3NqZERIU3V6MHZsTWZhOHZ4LWRLMGw?oc=5)
+
+2026-12-03
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWlrck11bThQUldjYjJpTV9JVEhXODFjMk5oTzZMRkI1T3k3Mm1PMWdtNnhQS0Z2VkRfNGZBbWVXcU9CSXp6NmhjczUwa2V6ZzFrREZEWURjYzVqaF9ZVnFDVHVKTFFqOFBvWXRydU8ycXdEXy1OaHAyemg2QmdSSFZBeEFkd1dLWDRkWXdhWHJ3R3NqZERIU3V6MHZsTWZhOHZ4LWRLMGw?oc=5)
+
+---
+
+### [Cardiology Drug Pipeline 2026: Top 5 FDA Approvals and Phase 3 Results in Lp(a), Hypertension, and Stroke](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcU45cnpObGhIMjZUVW9lRGVldGFMR0lhMGFwbVJ3a3l3WmhPUk1LRDl2enZOb2lKSVZzSFlHMkFSd2FHdVl3Q1BqckppazFHLUtqOG14cmwtSVhhcVpnNHZ0MGFXbUNxbVJCSjBtcGx0RmdRRWZlU3hlWmp3cUM4Z3VvMWwyekNabnBVaEh4eW51V0ZBSDYw?oc=5)
+
+2026-12-03
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcU45cnpObGhIMjZUVW9lRGVldGFMR0lhMGFwbVJ3a3l3WmhPUk1LRDl2enZOb2lKSVZzSFlHMkFSd2FHdVl3Q1BqckppazFHLUtqOG14cmwtSVhhcVpnNHZ0MGFXbUNxbVJCSjBtcGx0RmdRRWZlU3hlWmp3cUM4Z3VvMWwyekNabnBVaEh4eW51V0ZBSDYw?oc=5)
+
+---
+
+### [Pregnancy High Blood Pressure Was Linked to Nearly Double the Risk of Major Heart Events in English Mothers - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
+
+2026-12-03
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
+
+---
+
+### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+2026-12-03
+
+Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+---
+
+### [Beyond swollen feet: Understanding high blood pressure in pregnancy - The Standard Media Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjlqbnZEb0ZRWldxVHZab1RVN1ktdVRrNU1EN2tMYzRoYVJkVzZZOWIzM2ZhNFlKcUZFOVFub25IT3dwcGhqdWNCT0lneHhCZVk1dTI2Z1JHcFpDQzNJelUtTmh3YUd0Sng1TWt0Z0VzRzk2WndadUR4ZHBOMUt6eVlkdkpoaDM0akp1UDJlRk9MdDFhcFRnZjIyVGdpTUxFVk1vaktXM2pSNWtaeDlKcTJGcFJrTUtBWDg1dURTZ1kxM0VlNi1xWmJmV3ExcEtPOWFvSXF30gHbAUFVX3lxTE5wbmR0ck55X1E2cTh6NmR4YnoyWUhhOGJuQ2gtQzQ0RWx3SWQ0anNsWS16YkpYN2tVa1ZkOHBudWNyb0tKek5NS3VwY3RxSTVua29jaGM4MjJxQ2ZnRG5UNUZLZ0o1QlVfMDItUGhoLU43OU1rUi1nM2Y5WkN2NEFSYWVGQ3dkbGQyNVNQQWxDMFVBQVU0WkhrRlJCNGpPbkpYLVcyeFRLdXVYR3dKMmg5WW9STWY2aXJHQXQzb2NuUVE3RFZJeE5LV2lyaEFOX0FXanozYnA4dWZNYw?oc=5)
+
+2026-11-30
+
+Source: [The Standard Media Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjlqbnZEb0ZRWldxVHZab1RVN1ktdVRrNU1EN2tMYzRoYVJkVzZZOWIzM2ZhNFlKcUZFOVFub25IT3dwcGhqdWNCT0lneHhCZVk1dTI2Z1JHcFpDQzNJelUtTmh3YUd0Sng1TWt0Z0VzRzk2WndadUR4ZHBOMUt6eVlkdkpoaDM0akp1UDJlRk9MdDFhcFRnZjIyVGdpTUxFVk1vaktXM2pSNWtaeDlKcTJGcFJrTUtBWDg1dURTZ1kxM0VlNi1xWmJmV3ExcEtPOWFvSXF30gHbAUFVX3lxTE5wbmR0ck55X1E2cTh6NmR4YnoyWUhhOGJuQ2gtQzQ0RWx3SWQ0anNsWS16YkpYN2tVa1ZkOHBudWNyb0tKek5NS3VwY3RxSTVua29jaGM4MjJxQ2ZnRG5UNUZLZ0o1QlVfMDItUGhoLU43OU1rUi1nM2Y5WkN2NEFSYWVGQ3dkbGQyNVNQQWxDMFVBQVU0WkhrRlJCNGpPbkpYLVcyeFRLdXVYR3dKMmg5WW9STWY2aXJHQXQzb2NuUVE3RFZJeE5LV2lyaEFOX0FXanozYnA4dWZNYw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
