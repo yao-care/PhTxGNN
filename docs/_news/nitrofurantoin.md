@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li>diabetic nephropathy</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>methemoglobinemia, alpha type</li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>methemoglobinemia</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Primary Sclerosing Cholangitis (PSC) Market to Reach US$987.26](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem9IUWFtckNDZHZ5MTVKa29GbUdsZHJTa3kyY016RkVGRlUxem1xQTRLLXJ0cVkxTFBSUVdEUEM0ZWxQUTM5VktyQ1RraEtlZS1CZmRrYUxqN0NMOWt1T3RRZjlLa0xyRmswTjBIWW5YTVBGMG1DVHM1TTVqXzhkZVcxSXd5Tm9pWVVKVkZ3R19sV25TRTA0ZDI?oc=5)
+
+---
 
 ### [JD Sports takes Mary Fowler, Gout Gout and a trans-Tasman all-star cast off duty in new Christmas campaign via Andpeople - Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
 

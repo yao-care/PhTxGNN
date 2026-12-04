@@ -28,6 +28,30 @@
       "count": 2
     }
   ],
+  "/drugs/acetylcysteine/": [
+    {
+      "url": "/news/acetylcysteine/",
+      "title": "Acetylcysteine News",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Acyclovir News",
+      "count": 1
+    },
+    {
+      "url": "/news/common-wart/",
+      "title": "wart (common wart) News",
+      "count": 1
+    }
+  ],
   "/drugs/allopurinol/": [
     {
       "url": "/news/allopurinol/",
@@ -73,6 +97,11 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
+      "count": 2
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "chronic sinusitis (chronic rhinosinusitis) News",
       "count": 1
     },
     {
@@ -146,6 +175,18 @@
       "count": 7
     }
   ],
+  "/drugs/bacitracin/": [
+    {
+      "url": "/news/bacitracin/",
+      "title": "Bacitracin News",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 2
+    }
+  ],
   "/drugs/bicalutamide/": [
     {
       "url": "/news/bicalutamide/",
@@ -170,16 +211,69 @@
       "count": 11
     }
   ],
+  "/drugs/bromocriptine/": [
+    {
+      "url": "/news/bromocriptine/",
+      "title": "Bromocriptine News",
+      "count": 2
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "schizophrenia News",
+      "count": 2
+    }
+  ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Budesonide News",
+      "count": 2
+    },
+    {
+      "url": "/news/fibroepithelial-polyp/",
+      "title": "skin tags (fibroepithelial polyp) News",
+      "count": 2
+    }
+  ],
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Calcipotriol News",
+      "count": 1
+    },
+    {
+      "url": "/news/seborrheic-keratosis/",
+      "title": "seborrheic keratosis News",
+      "count": 1
+    }
+  ],
   "/drugs/capreomycin/": [
     {
       "url": "/news/capreomycin/",
       "title": "Capreomycin News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
       "count": 5
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/cefazolin/": [
+    {
+      "url": "/news/cefazolin/",
+      "title": "Cefazolin News",
+      "count": 1
+    },
+    {
+      "url": "/news/endocarditis/",
+      "title": "endocarditis News",
+      "count": 1
     }
   ],
   "/drugs/ceftazidime/": [
@@ -194,16 +288,28 @@
       "count": 7
     }
   ],
+  "/drugs/chlorambucil/": [
+    {
+      "url": "/news/chlorambucil/",
+      "title": "Chlorambucil News",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 1
+    }
+  ],
   "/drugs/clobetasol/": [
     {
       "url": "/news/clobetasol/",
       "title": "Clobetasol News",
-      "count": 8
+      "count": 21
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
-      "count": 8
+      "title": "tumor (cancer) News",
+      "count": 21
     }
   ],
   "/drugs/clofazimine/": [
@@ -222,7 +328,12 @@
     {
       "url": "/news/clonidine/",
       "title": "Clonidine News",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -230,11 +341,28 @@
       "count": 1
     }
   ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Clopidogrel News",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "tendinitis News",
+      "count": 1
+    }
+  ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
       "title": "Clozapine News",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -254,16 +382,50 @@
       "count": 5
     }
   ],
+  "/drugs/colistin/": [
+    {
+      "url": "/news/colistin/",
+      "title": "Colistin News",
+      "count": 2
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "sinusitis News",
+      "count": 2
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "chronic sinusitis (chronic rhinosinusitis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/cycloserine/": [
+    {
+      "url": "/news/cycloserine/",
+      "title": "Cycloserine News",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine News",
-      "count": 8
+      "count": 21
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
-      "count": 8
+      "title": "tumor (cancer) News",
+      "count": 21
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 1
     }
   ],
   "/drugs/dacarbazine/": [
@@ -311,48 +473,72 @@
     {
       "url": "/news/dobutamine/",
       "title": "Dobutamine News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel News",
-      "count": 8
+      "count": 21
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
-      "count": 8
+      "title": "tumor (cancer) News",
+      "count": 21
+    }
+  ],
+  "/drugs/donepezil/": [
+    {
+      "url": "/news/donepezil/",
+      "title": "Donepezil News",
+      "count": 5
+    },
+    {
+      "url": "/news/lingual-facial-buccal-dyskinesia/",
+      "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
+      "count": 5
     }
   ],
   "/drugs/dorzolamide/": [
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin News",
-      "count": 8
+      "count": 21
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
-      "count": 8
+      "title": "tumor (cancer) News",
+      "count": 21
+    }
+  ],
+  "/drugs/doxycycline/": [
+    {
+      "url": "/news/doxycycline/",
+      "title": "Doxycycline News",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 2
     }
   ],
   "/drugs/efavirenz/": [
@@ -408,16 +594,52 @@
       "count": 1
     }
   ],
+  "/drugs/epirubicin/": [
+    {
+      "url": "/news/epirubicin/",
+      "title": "Epirubicin News",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 1
+    }
+  ],
+  "/drugs/etoposide/": [
+    {
+      "url": "/news/etoposide/",
+      "title": "Etoposide News",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 1
+    }
+  ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Everolimus News",
-      "count": 8
+      "count": 21
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
-      "count": 8
+      "title": "tumor (cancer) News",
+      "count": 21
+    }
+  ],
+  "/drugs/fentanyl/": [
+    {
+      "url": "/news/fentanyl/",
+      "title": "Fentanyl News",
+      "count": 3
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     }
   ],
   "/drugs/flutamide/": [
@@ -432,11 +654,52 @@
       "count": 1
     }
   ],
+  "/drugs/fomepizole/": [
+    {
+      "url": "/news/fomepizole/",
+      "title": "Fomepizole News",
+      "count": 1
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/gemcitabine/": [
+    {
+      "url": "/news/gemcitabine/",
+      "title": "Gemcitabine News",
+      "count": 1
+    },
+    {
+      "url": "/news/ovarian-cancer/",
+      "title": "ovarian cancer News",
+      "count": 1
+    }
+  ],
+  "/drugs/haloperidol/": [
+    {
+      "url": "/news/haloperidol/",
+      "title": "Haloperidol News",
+      "count": 2
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "schizophrenia News",
+      "count": 2
+    }
+  ],
   "/drugs/halothane/": [
     {
       "url": "/news/halothane/",
       "title": "Halothane News",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -467,31 +730,48 @@
     {
       "url": "/news/iopromide/",
       "title": "Iopromide News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/ioversol/": [
     {
       "url": "/news/ioversol/",
       "title": "Ioversol News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
+    }
+  ],
+  "/drugs/ipratropium/": [
+    {
+      "url": "/news/ipratropium/",
+      "title": "Ipratropium News",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     }
   ],
   "/drugs/isoflurane/": [
     {
       "url": "/news/isoflurane/",
       "title": "Isoflurane News",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -523,6 +803,18 @@
       "count": 1
     }
   ],
+  "/drugs/mecobalamin/": [
+    {
+      "url": "/news/mecobalamin/",
+      "title": "Mecobalamin News",
+      "count": 1
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 1
+    }
+  ],
   "/drugs/memantine/": [
     {
       "url": "/news/memantine/",
@@ -539,12 +831,17 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine News",
-      "count": 9
+      "count": 22
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
-      "count": 8
+      "title": "tumor (cancer) News",
+      "count": 21
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 1
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -564,10 +861,27 @@
       "count": 7
     }
   ],
+  "/drugs/mesalazine/": [
+    {
+      "url": "/news/mesalazine/",
+      "title": "Mesalazine News",
+      "count": 1
+    },
+    {
+      "url": "/news/seborrheic-keratosis/",
+      "title": "seborrheic keratosis News",
+      "count": 1
+    }
+  ],
   "/drugs/metformin/": [
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
+      "count": 2
+    },
+    {
+      "url": "/news/classic-stiff-person-syndrome/",
+      "title": "stiff person syndrome (classic stiff person syndrome) News",
       "count": 1
     },
     {
@@ -612,11 +926,40 @@
       "count": 1
     }
   ],
+  "/drugs/metronidazole/": [
+    {
+      "url": "/news/metronidazole/",
+      "title": "Metronidazole News",
+      "count": 1
+    },
+    {
+      "url": "/news/endocarditis/",
+      "title": "endocarditis News",
+      "count": 1
+    }
+  ],
+  "/drugs/mitoxantrone/": [
+    {
+      "url": "/news/mitoxantrone/",
+      "title": "Mitoxantrone News",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 1
+    }
+  ],
   "/drugs/morphine/": [
     {
       "url": "/news/morphine/",
       "title": "Morphine News",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -640,6 +983,11 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
+      "count": 2
+    },
+    {
+      "url": "/news/seborrheic-keratosis/",
+      "title": "seborrheic keratosis News",
       "count": 1
     },
     {
@@ -688,12 +1036,17 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
       "count": 5
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 1
     }
   ],
   "/drugs/nitroglycerin/": [
@@ -712,12 +1065,12 @@
     {
       "url": "/news/nitroprusside/",
       "title": "Nitroprusside News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -737,16 +1090,64 @@
       "count": 1
     }
   ],
+  "/drugs/octreotide/": [
+    {
+      "url": "/news/octreotide/",
+      "title": "Octreotide News",
+      "count": 1
+    },
+    {
+      "url": "/news/seborrheic-keratosis/",
+      "title": "seborrheic keratosis News",
+      "count": 1
+    }
+  ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Oxaliplatin News",
-      "count": 8
+      "count": 21
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
-      "count": 8
+      "title": "tumor (cancer) News",
+      "count": 21
+    }
+  ],
+  "/drugs/oxymetazoline/": [
+    {
+      "url": "/news/oxymetazoline/",
+      "title": "Oxymetazoline News",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/piperacillin/": [
+    {
+      "url": "/news/piperacillin/",
+      "title": "Piperacillin News",
+      "count": 1
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/propofol/": [
+    {
+      "url": "/news/propofol/",
+      "title": "Propofol News",
+      "count": 3
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     }
   ],
   "/drugs/quetiapine/": [
@@ -777,6 +1178,16 @@
     {
       "url": "/news/rifabutin/",
       "title": "Rifabutin News",
+      "count": 3
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 1
+    },
+    {
+      "url": "/news/endocarditis/",
+      "title": "endocarditis News",
       "count": 1
     },
     {
@@ -874,22 +1285,56 @@
       "count": 1
     }
   ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Salbutamol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/selegiline/": [
+    {
+      "url": "/news/selegiline/",
+      "title": "Selegiline News",
+      "count": 2
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "schizophrenia News",
+      "count": 2
+    }
+  ],
   "/drugs/sennosides/": [
     {
       "url": "/news/sennosides/",
       "title": "Sennosides News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/sevoflurane/": [
     {
       "url": "/news/sevoflurane/",
       "title": "Sevoflurane News",
+      "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "tendinitis News",
       "count": 1
     },
     {
@@ -941,16 +1386,52 @@
       "count": 7
     }
   ],
+  "/drugs/streptomycin/": [
+    {
+      "url": "/news/streptomycin/",
+      "title": "Streptomycin News",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 2
+    }
+  ],
+  "/drugs/sulfacetamide/": [
+    {
+      "url": "/news/sulfacetamide/",
+      "title": "Sulfacetamide News",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 2
+    }
+  ],
+  "/drugs/tacrolimus/": [
+    {
+      "url": "/news/tacrolimus/",
+      "title": "Tacrolimus News",
+      "count": 5
+    },
+    {
+      "url": "/news/seborrheic-dermatitis/",
+      "title": "dandruff (seborrheic dermatitis) News",
+      "count": 5
+    }
+  ],
   "/drugs/tamsulosin/": [
     {
       "url": "/news/tamsulosin/",
       "title": "Tamsulosin News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/tenofovir/": [
@@ -969,24 +1450,70 @@
     {
       "url": "/news/terazosin/",
       "title": "Terazosin News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
+    }
+  ],
+  "/drugs/tetracycline/": [
+    {
+      "url": "/news/tetracycline/",
+      "title": "Tetracycline News",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "chronic sinusitis (chronic rhinosinusitis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/theophylline/": [
+    {
+      "url": "/news/theophylline/",
+      "title": "Theophylline News",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     }
   ],
   "/drugs/thiopental/": [
     {
       "url": "/news/thiopental/",
       "title": "Thiopental News",
-      "count": 1
+      "count": 9
+    },
+    {
+      "url": "/news/substance-abusedependence/",
+      "title": "substance abuse (substance abuse/dependence) News",
+      "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 1
+    }
+  ],
+  "/drugs/tobramycin/": [
+    {
+      "url": "/news/tobramycin/",
+      "title": "Tobramycin News",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 2
     }
   ],
   "/drugs/travoprost/": [
@@ -1027,12 +1554,12 @@
     {
       "url": "/news/varenicline/",
       "title": "Varenicline News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",

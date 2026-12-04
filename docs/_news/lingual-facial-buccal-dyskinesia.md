@@ -1,0 +1,78 @@
+---
+layout: default
+title: "tardive dyskinesia (lingual-facial-buccal dyskinesia) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 5 articles, 1 related drugs."
+permalink: /news/lingual-facial-buccal-dyskinesia/
+last_modified_at: 2026-12-04
+---
+
+# tardive dyskinesia (lingual-facial-buccal dyskinesia) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about tardive dyskinesia (lingual-facial-buccal dyskinesia)?">
+<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “tardive dyskinesia” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/donepezil/' | relative_url }}">Donepezil</a></li>
+</ul>
+</div>
+
+## Related News (5)
+
+### [Tardive Dyskinesia Online Education Prompts Patient Evaluation - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhuX1NJRUliZ1JDUWRLTGxsNWYyUXQwMXFzelQ4VmFweGpLNkVvRFdOOEE2cmhobDZMY3FKcXoyUlNHTl9vb1QzSGRqT3ZqTmY2WXFxRzZMbzlYQWVRR0xuc0JyYUpiTTBnWTlfS1BtLTJ6aVJCOU1FUUtQcEZsaGd6dXEzVmJnX3l4WGdEVWVaSDlNV0hza0pNM3B3ZEVoSjAxUmt3MXhwSW9uOXN2RHAta1k1clZUejVOUlFsLWx3bEVIVVRMLXZ4TnV6WWtkMWRzSA?oc=5)
+
+2026-12-02
+
+Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhuX1NJRUliZ1JDUWRLTGxsNWYyUXQwMXFzelQ4VmFweGpLNkVvRFdOOEE2cmhobDZMY3FKcXoyUlNHTl9vb1QzSGRqT3ZqTmY2WXFxRzZMbzlYQWVRR0xuc0JyYUpiTTBnWTlfS1BtLTJ6aVJCOU1FUUtQcEZsaGd6dXEzVmJnX3l4WGdEVWVaSDlNV0hza0pNM3B3ZEVoSjAxUmt3MXhwSW9uOXN2RHAta1k1clZUejVOUlFsLWx3bEVIVVRMLXZ4TnV6WWtkMWRzSA?oc=5)
+
+---
+
+### [AIMS Tardive Dyskinesia Screening Increased by Pharmacists - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
+
+2026-12-01
+
+Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
+
+---
+
+### [What Should Clinicians Ask Patients About the Functional Impact of Tardive Dyskinesia? - Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlJ4d1hQUXFCaWY2ZHF5VFdVZDlXRDFlYUtBNVY2R05ZNERhYkxHVEg0eEM0RVpSYXRjN2o4VGdvYXJFR3NtUGExQkdSV1ZOdFJLSlVBekxyRGJMLTlPQ1hpaUludGttSlZVQUs4QmRIQjJSOHJhdy1uQlRwakc3dFFhcXZPaWRMMzFvZ0gyckdZNHJnakZyeHdDaUttYXVPUVpKR2RHdmFodHRDMnVOMkFFTDQzUXZCZFhORUNhNUc?oc=5)
+
+2026-11-30
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlJ4d1hQUXFCaWY2ZHF5VFdVZDlXRDFlYUtBNVY2R05ZNERhYkxHVEg0eEM0RVpSYXRjN2o4VGdvYXJFR3NtUGExQkdSV1ZOdFJLSlVBekxyRGJMLTlPQ1hpaUludGttSlZVQUs4QmRIQjJSOHJhdy1uQlRwakc3dFFhcXZPaWRMMzFvZ0gyckdZNHJnakZyeHdDaUttYXVPUVpKR2RHdmFodHRDMnVOMkFFTDQzUXZCZFhORUNhNUc?oc=5)
+
+---
+
+### [How Tardive Dyskinesia Impacts Daily Productivity - Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
+
+2026-11-30
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
+
+---
+
+### [Asking What Has Changed Reveals the Hidden Social Burden of Tardive Dyskinesia - Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2xxWi02SlIwQUk1cWRkaTlYM2NQcXZBdW1OcTV1bGduUUVFazB5dnNtN3VCb0VtSG16SEhZWlJROVlCWUtoeFFsXzJ1SGFBd2ZqVXktVmJjOHpWMWhzYnQtTHJUaGZwYzhCX05DdVZYc2NST3hhOVNxWEJONVlGS3BGUXFIVEp6SlZwNmVLZmd2b1poYjRmMGJHWVVaekdWZWtXUmdxUFRFMVdVdzBRZ3Z0dDB2bVU?oc=5)
+
+2026-11-29
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2xxWi02SlIwQUk1cWRkaTlYM2NQcXZBdW1OcTV1bGduUUVFazB5dnNtN3VCb0VtSG16SEhZWlJROVlCWUtoeFFsXzJ1SGFBd2ZqVXktVmJjOHpWMWhzYnQtTHJUaGZwYzhCX05DdVZYc2NST3hhOVNxWEJONVlGS3BGUXFIVEp6SlZwNmVLZmd2b1poYjRmMGJHWVVaekdWZWtXUmdxUFRFMVdVdzBRZ3Z0dDB2bVU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

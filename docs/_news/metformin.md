@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li>focal stiff limb syndrome</li>
-<li>classic stiff person syndrome</li>
+<li class="indication-matched">classic stiff person syndrome<span class="indication-tag">📰 stiff person syndrome</span></li>
 <li>opsismodysplasia</li>
 <li>thiamine-responsive dysfunction syndrome</li>
 <li>drug-induced localized lipodystrophy</li>
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [How is Celine Dion's health now? Back on stage, she calls her stiff person syndrome a progressive condition](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkZQdHI3ZTB0Y1Rwd2liRDdFSlIzbUNMcUJlN3djanJ0bGFXbnUzMUp2RkkwLWhndmpTSkxGLVd0azJ4ZlJsZTFWbUdpOW5vdF9sWVR2XzZqY01FMTJkeHM4WXVMSHBRT0lwSWp0akt1b2FWd01SbmJqcG5GbFRDSlR5cW5aZnYxNHpDME1ncVAyVTR4aUNkal84WlltWnVjYnQyR08xdk84bl9HS0wxS0FyWQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkZQdHI3ZTB0Y1Rwd2liRDdFSlIzbUNMcUJlN3djanJ0bGFXbnUzMUp2RkkwLWhndmpTSkxGLVd0azJ4ZlJsZTFWbUdpOW5vdF9sWVR2XzZqY01FMTJkeHM4WXVMSHBRT0lwSWp0akt1b2FWd01SbmJqcG5GbFRDSlR5cW5aZnYxNHpDME1ncVAyVTR4aUNkal84WlltWnVjYnQyR08xdk84bl9HS0wxS0FyWQ?oc=5)
+
+---
 
 ### [Rice for people with diabetes and suitable selection criteria](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNV9yOWVWdjdHdHlsVVY2cVRWcTRETGx1Ym5DMzBRR3BES2xVcjVsdDdISENXSWJXZDdWVWpYanVLaVM4SmZvdzgwSWg4QjdPRVZBX05ScHp4Rm5zV1FFMlU4WENuNkZaYjhIUjJ0b1hYQ1pia3VHc3FQbk9vSDF5S2k0UTlqOXBOc1d6VkxHakdaazlIb1lKTERmNA?oc=5)
 
