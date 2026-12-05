@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Extreme weather could undo decades of progress against malaria](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTjVRR1RsY3JBbHhxN0ptUXRLM1VvZHlEbFNxYTNNYnI1d3BmejFZaXUwNExvVkZ3T2N3Qm9Ub0xfN2tSVTd6aGg4ekthV1dSdWdGaTRraUUzZ0FjU1NQVXlId21zTEliXzZ1VFg4RTNWLXY0bWZoUDVZTTQyTFVMSFFlTjc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTjVRR1RsY3JBbHhxN0ptUXRLM1VvZHlEbFNxYTNNYnI1d3BmejFZaXUwNExvVkZ3T2N3Qm9Ub0xfN2tSVTd6aGg4ekthV1dSdWdGaTRraUUzZ0FjU1NQVXlId21zTEliXzZ1VFg4RTNWLXY0bWZoUDVZTTQyTFVMSFFlTjc?oc=5)
+
+---
 
 ### [El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India - Research Matters](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkJ6b2RWemVPUFR4dDI3SGNGM2dVdW1Xc092aGVMZkR1UnZ4enB1RGoxQ0RyamVoUzM1eTJpNWpuVElUdFJLbWg1dU1xOW5JRDdjX3VoN3FaQWFSZHZlTTJRa0NwN0hzb3BPQXhrRkF3aDhVZlgxWWgzOG9lUG1SWGRpT0VZU1lkLVZUTWtuRnFmTXhTTkp5SEJXUHUyRjFSeWExSVo0WHJja3M1MC1tdnFlYUdudEFtSzZJWVJ0UVU4NGJ3?oc=5)
 
@@ -44,6 +54,26 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [Research Matters](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkJ6b2RWemVPUFR4dDI3SGNGM2dVdW1Xc092aGVMZkR1UnZ4enB1RGoxQ0RyamVoUzM1eTJpNWpuVElUdFJLbWg1dU1xOW5JRDdjX3VoN3FaQWFSZHZlTTJRa0NwN0hzb3BPQXhrRkF3aDhVZlgxWWgzOG9lUG1SWGRpT0VZU1lkLVZUTWtuRnFmTXhTTkp5SEJXUHUyRjFSeWExSVo0WHJja3M1MC1tdnFlYUdudEFtSzZJWVJ0UVU4NGJ3?oc=5)
+
+---
+
+### [Ayo Maff – Love Na Malaria Ft. Zinoleesky](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OFNfRGw1djhKNG1ZMmNmOEZtOHM0RHJjdFh0VU44QktMSWdiNnpTMXh2ajhaWDdQVGFtcEtQX3ZVYXl2RzdwVjBTZHJsTHNPZUxvcjJFcFZsS2NyS1BIYWFYSVI4SjJiSDBBNkNZLVpuTmJRM2V4TFZOYw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Voxtrendy](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OFNfRGw1djhKNG1ZMmNmOEZtOHM0RHJjdFh0VU44QktMSWdiNnpTMXh2ajhaWDdQVGFtcEtQX3ZVYXl2RzdwVjBTZHJsTHNPZUxvcjJFcFZsS2NyS1BIYWFYSVI4SjJiSDBBNkNZLVpuTmJRM2V4TFZOYw?oc=5)
+
+---
+
+### [Cambodia Records Eight Years Without Malaria Deaths](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVE9BeDE0QnZYcFExMEtnX2pEQWloSlNlVTYwREkwWmpPNV83UkdLLXR0ZmJnWVRnZkxOS3BIRjJvZElyM2NuMDdKS01QLUpINi1VZTY5U1kwWU05aHNrMWlCdFdFakhXdGlJRC10Wk56ZFZFbnZUS0lrSVptVFNDb0tmVEh3SzRMYUdhR3dVQTIyR3lQYzQxZF9R?oc=5)
+
+2026-12-04 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Cambodianess](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVE9BeDE0QnZYcFExMEtnX2pEQWloSlNlVTYwREkwWmpPNV83UkdLLXR0ZmJnWVRnZkxOS3BIRjJvZElyM2NuMDdKS01QLUpINi1VZTY5U1kwWU05aHNrMWlCdFdFakhXdGlJRC10Wk56ZFZFbnZUS0lrSVptVFNDb0tmVEh3SzRMYUdhR3dVQTIyR3lQYzQxZF9R?oc=5)
 
 ---
 
