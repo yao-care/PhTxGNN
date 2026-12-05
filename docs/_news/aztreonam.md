@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aztreonam. 10 predicted indications."
 permalink: /news/aztreonam/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Aztreonam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
 <li>epiglottitis</li>
-<li>monoclonal gammopathy</li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
 <li>xanthogranulomatous pyelonephritis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">monoclonal gammopathy</span>
+
+<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
+
+---
 
 ### [EMA accepts Innoviva's zoliflodacin application for gonorrhea as WHO issues conditional recommendation](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
 

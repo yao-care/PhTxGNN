@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <li>congenital analbuminemia</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
-<li>monoclonal gammopathy</li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
 <li>congenital hematological disorder</li>
 <li class="indication-matched">hematopoietic and lymphoid system neoplasm<span class="indication-tag">📰 blood cancer</span></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">monoclonal gammopathy</span>
+
+<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
+
+---
 
 ### [Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - Darlington & Stockton Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4OW9ma3B2bXFBRUxXaU5KQXBPcXNzWkEtODMyWVRuY2VlVUMzVlRsQ3Qzc3A2cU1DRmRTM1hPZk1BWERfazhlYU9fSEdhMFY1SFhKOTd5Z3FCd3RZdHo3YWJpWnY1RXdkeFQzcnF2azlkQ21ZeHVMRV80dUJpcE9SbDZ3YlBjLWhMcXlyLU1nVjI2TWZIaTZLUmNfU241Wk1GbmtmeXZMQ0xyZGl5Si1ZQ0ZXa2s?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
+
+---
+
+### [DC calls for joint action to stop monkey fever from advancing - The Hans India](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJMdVJ5Ymx1M3JkRjAxMExjZEZOTDE0OHBTZklSckw3SXI3SFBHX2NyT0MtME1uT1VxSnVHLXRZTndmSGRvQzhXSElwQ2IwdVZzUnB4R0dMVHVzamJadkREaXlGVUhqQzM0SlZrd3NQVVNhV3BVdWRsV01WaVlpZ1BSMURtV2hhRzJDaVUwYVozU19Gbm5WQVo2Qk9WcFYwT18zZTBkdUdtVHk0dE1HN0Q1T0xWQnpHNTUxMtIBwgFBVV95cUxOYXFKQ1lXRlZsN3pNTURRdWh0SF9mYVloWWpraFZaSmtvSElsT01Ja0lJeXVuWW1QQWE2WXQxZUE1c2piUGpvV1JBOWk4eXJMbXNHZTRZR1E3UlNRUHE1TjVQaWJxX2l5cWVka1pBSFgyblNLSDRiZV9qM1ctRFR5aWdsWEpRb0UxWmZVRW9JdGdCT3BNdVZDcHZvMmdBaV9ZZkU2YW9tU09qVFRmTWNtSEJwQXQ2YXVnUjJxVzU0cGlIdw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJMdVJ5Ymx1M3JkRjAxMExjZEZOTDE0OHBTZklSckw3SXI3SFBHX2NyT0MtME1uT1VxSnVHLXRZTndmSGRvQzhXSElwQ2IwdVZzUnB4R0dMVHVzamJadkREaXlGVUhqQzM0SlZrd3NQVVNhV3BVdWRsV01WaVlpZ1BSMURtV2hhRzJDaVUwYVozU19Gbm5WQVo2Qk9WcFYwT18zZTBkdUdtVHk0dE1HN0Q1T0xWQnpHNTUxMtIBwgFBVV95cUxOYXFKQ1lXRlZsN3pNTURRdWh0SF9mYVloWWpraFZaSmtvSElsT01Ja0lJeXVuWW1QQWE2WXQxZUE1c2piUGpvV1JBOWk4eXJMbXNHZTRZR1E3UlNRUHE1TjVQaWJxX2l5cWVka1pBSFgyblNLSDRiZV9qM1ctRFR5aWdsWEpRb0UxWmZVRW9JdGdCT3BNdVZDcHZvMmdBaV9ZZkU2YW9tU09qVFRmTWNtSEJwQXQ2YXVnUjJxVzU0cGlIdw?oc=5)
 
 ---
 

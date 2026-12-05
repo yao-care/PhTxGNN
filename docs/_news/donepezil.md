@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <li>psychogenic movement disorders</li>
 <li>chronic tic disorder</li>
 <li>primary orthostatic tremor</li>
-<li>extrapyramidal and movement disease</li>
+<li class="indication-matched">extrapyramidal and movement disease<span class="indication-tag">📰 movement disorders</span></li>
 <li>benign shuddering attacks</li>
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Sleep disorder linked to tenfold Parkinson’s, dementia risk, but coffee may help - South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
+
+---
+
+### [GeneMOV Masterclass 2027 – International Masterclass in Genetics of Movement Disorders - UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
+
+---
 
 ### [Tardive Dyskinesia Online Education Prompts Patient Evaluation - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhuX1NJRUliZ1JDUWRLTGxsNWYyUXQwMXFzelQ4VmFweGpLNkVvRFdOOEE2cmhobDZMY3FKcXoyUlNHTl9vb1QzSGRqT3ZqTmY2WXFxRzZMbzlYQWVRR0xuc0JyYUpiTTBnWTlfS1BtLTJ6aVJCOU1FUUtQcEZsaGd6dXEzVmJnX3l4WGdEVWVaSDlNV0hza0pNM3B3ZEVoSjAxUmt3MXhwSW9uOXN2RHAta1k1clZUejVOUlFsLWx3bEVIVVRMLXZ4TnV6WWtkMWRzSA?oc=5)
 
@@ -79,6 +99,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
+
+---
+
+### [World Movement Disorders Day 2026: Parkinson’s, essential tremor and other conditions explained - The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
+
+2026-11-29 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
 
 ---
 

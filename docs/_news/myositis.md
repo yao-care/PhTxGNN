@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 1 articles, 1 related drugs."
+description: "Health news about myositis. 3 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Efgartigimod Meets Primary Endpoint in Myositis Trial](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5)
+
+2026-12-01
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5)
+
+---
+
+### [Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
+
+2026-12-01
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
+
+---
 
 ### [Immune-Mediated Necrotizing Myositis Following Intravesical Bacillus Calmette-Guérin (BCG) for Urothelial Bladder Cancer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNHN4bVp2UVFMS1V6VWZudUpUTl9Fd09lcXN5VU9DMjVKVkZBTzhjdkFNVUNQbzJWQ0xaRVBYQ0xjYmVFM1ZEYzZRbGJWNmd3anlFb05EZG9COGdUZzZ5U2tSVGxuYWVTTFRVZDBVY1I4RWRjZjFvMFotZWpBTjBJTmxjazExYVc5b0YwQU1XYlR3aTNKSnRvbFNyMHBqdHJmVTRPaTN2TGM3LXpMQVRhc3E5aHVWMlZjVXRJQnp5bFBBdEY3TWFnTVBJcVZ5dzh2VkcxRk1OeE4wU1M2aFJUaFNpd3l5U0Nia01jdg?oc=5)
 

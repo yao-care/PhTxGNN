@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (10)
+
+### [What illness does Miranda Hart have? Lyme disease and ME, she has said, as she hosts a BBC Christmas Eve show](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSGhOM0JJT3BoTGVNYl9oeVRHQ2FuMDhQRmtLX3dvVnZlZGV0MERoSDNldE9yRkZ1YTA3Y3FRQ1VwemVTcTRzNkNVdDdBQ2lJR3JzTkNWeE9Hamg3dXJVTlc4TWNwalljWHpSc2w3YllxemlUUTd3TkV3T1FwblUtdlh5TE03NzJOVV83eUNFempNQzhDMG9IWHNnZEdiRGJXbThFaW96QktBWUN1OGJPMXJFZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSGhOM0JJT3BoTGVNYl9oeVRHQ2FuMDhQRmtLX3dvVnZlZGV0MERoSDNldE9yRkZ1YTA3Y3FRQ1VwemVTcTRzNkNVdDdBQ2lJR3JzTkNWeE9Hamg3dXJVTlc4TWNwalljWHpSc2w3YllxemlUUTd3TkV3T1FwblUtdlh5TE03NzJOVV83eUNFempNQzhDMG9IWHNnZEdiRGJXbThFaW96QktBWUN1OGJPMXJFZw?oc=5)
+
+---
+
+### [Miranda Hart Describes Doctor's Dismissal of Lyme Disease Symptoms](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yZE1LeUNpQkVsUWQxYU40NWF4dUl6dzJvcmdNc1JPdTJ2U1l0QXRlTmNESXN0OThVTHRUZHJSUHJRbEVuMkM1Ti1sMGdyZzhCQzZzOXBsVVJfa1drWURKSUpnUTFrSmFR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yZE1LeUNpQkVsUWQxYU40NWF4dUl6dzJvcmdNc1JPdTJ2U1l0QXRlTmNESXN0OThVTHRUZHJSUHJRbEVuMkM1Ti1sMGdyZzhCQzZzOXBsVVJfa1drWURKSUpnUTFrSmFR?oc=5)
+
+---
+
+### [Miranda Hart Reveals Years of Dismissed Lyme Disease Symptoms](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wUk1hTHAtUUItUkhzV1E1bVI5V3VlQjVnczRINW00U3o4Z2d0ZGV5OVhaVV9jQjNfQlRGUS00dmY2VGdnU0FzRlBPbTE2YWtBbXlHTWxyLVVYOUF3T3RuZ2JnakRpcWNkUFI4a3NfQ2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wUk1hTHAtUUItUkhzV1E1bVI5V3VlQjVnczRINW00U3o4Z2d0ZGV5OVhaVV9jQjNfQlRGUS00dmY2VGdnU0FzRlBPbTE2YWtBbXlHTWxyLVVYOUF3T3RuZ2JnakRpcWNkUFI4a3NfQ2c?oc=5)
+
+---
+
+### [Miranda Hart Details Years of Undiagnosed Lyme Disease](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUVEplV2dGOXkxNExGc2JlWGhIV0U2c2RIeUpIZmVfdWxZVXFtU2F5RWtkQ2xwUlNfV1hnMVZiWnpkaWZaN1d2WDBqUmY1ZjlYQ0FGNHJXaTRPSTJ4Y3EtMmNoMjIzYVktdUdR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUVEplV2dGOXkxNExGc2JlWGhIV0U2c2RIeUpIZmVfdWxZVXFtU2F5RWtkQ2xwUlNfV1hnMVZiWnpkaWZaN1d2WDBqUmY1ZjlYQ0FGNHJXaTRPSTJ4Y3EtMmNoMjIzYVktdUdR?oc=5)
+
+---
+
+### [Maine to set new record for Lyme disease cases this year; CDC reports 4,300+ cases so far](https://news.google.com/rss/articles/CBMiggJBVV95cUxObUp1VkNOZ3dxeVBHeUJWam9mSWpNSHhtbEZVZWJBcWRLaUFxdDUzWFR0UVNBbmNEVm1zUVByVXFGV3NiTldxZ29GVnpQXzNIc0hSRHFjb3YwTkVvYkVyQXBkMEZycF9YWHlBeE50RDhGVWRXaWFqLXZiS2VKdkZIMURfTU9lSEdmUEF6ZGplNGhybjhoNFZCZENVcEY2RjQ3V08yd2ZkZEd5eE55MHJ5TS1WMEVsclFRUktlMVRmaVpsb3UtbGJuM0M5czZqbS1UUk9HMS10S3dBYUN5amZabGFnSmNvUmxfY21vZVFYbk11N3dyZGlUZVBqeVpKQjlxMFE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [newscentermaine.com](https://news.google.com/rss/articles/CBMiggJBVV95cUxObUp1VkNOZ3dxeVBHeUJWam9mSWpNSHhtbEZVZWJBcWRLaUFxdDUzWFR0UVNBbmNEVm1zUVByVXFGV3NiTldxZ29GVnpQXzNIc0hSRHFjb3YwTkVvYkVyQXBkMEZycF9YWHlBeE50RDhGVWRXaWFqLXZiS2VKdkZIMURfTU9lSEdmUEF6ZGplNGhybjhoNFZCZENVcEY2RjQ3V08yd2ZkZEd5eE55MHJ5TS1WMEVsclFRUktlMVRmaVpsb3UtbGJuM0M5czZqbS1UUk9HMS10S3dBYUN5amZabGFnSmNvUmxfY21vZVFYbk11N3dyZGlUZVBqeVpKQjlxMFE?oc=5)
+
+---
+
+### [Record breaking number of lyme disease cases reported in Maine](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRF9zRDhXVXhZMlhmOHRoVnU5V1pKbGs3all2cE5VU0YxQzlGS3NKOU91anN5XzlPSDJNd1h0SGhUSWVfd1BEMHBQcW5TZjlQYWEwOG9FcHU1RkpEQUhkYzVYU19PRnI2VDNwMEtqWVVVajgyVE5yUWVxemltWU5heXpIbDQ2UEdwek5vM1kxa2M0VjJycDVLdzREMEtoX1dfc08yR2M1UkFuejJVTFZsTkxWcUFhS1NwS00tWHJwRUdRVTE1ZmFsbVdJcU0zQ1ZvTU1PaGlpR2dYTnFlTnpkQlEzdHk5bUxxR09kblI5STZINGx2V0JJVG5R?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [newscentermaine.com](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRF9zRDhXVXhZMlhmOHRoVnU5V1pKbGs3all2cE5VU0YxQzlGS3NKOU91anN5XzlPSDJNd1h0SGhUSWVfd1BEMHBQcW5TZjlQYWEwOG9FcHU1RkpEQUhkYzVYU19PRnI2VDNwMEtqWVVVajgyVE5yUWVxemltWU5heXpIbDQ2UEdwek5vM1kxa2M0VjJycDVLdzREMEtoX1dfc08yR2M1UkFuejJVTFZsTkxWcUFhS1NwS00tWHJwRUdRVTE1ZmFsbVdJcU0zQ1ZvTU1PaGlpR2dYTnFlTnpkQlEzdHk5bUxxR09kblI5STZINGx2V0JJVG5R?oc=5)
+
+---
+
+### [Record breaking number of lyme disease cases reported in Maine - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHJpNXIyWDFxUHg4ZnZFdDR0STByZXBnMGx2ZkVFakhjR0xRa1puRXhCZDJvZ1Z2V05DdXFhcmtqNl9rREk4SGhJUHlUY3Z0ckk2cWxSLVkzc0Z4SFF5MUhGVURKQjhNZmE3djZhU0lCY1lVczI5b1ZQZmotUnlkYzhMY08wLXF5T2lMZGxVclA5YmplSW1oUUVRU09jbUg4MXE5WUN5bE8wczhTb0U2bTEyY0x3WlNMbFAwTjdwVm9EY2Y1V2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHJpNXIyWDFxUHg4ZnZFdDR0STByZXBnMGx2ZkVFakhjR0xRa1puRXhCZDJvZ1Z2V05DdXFhcmtqNl9rREk4SGhJUHlUY3Z0ckk2cWxSLVkzc0Z4SFF5MUhGVURKQjhNZmE3djZhU0lCY1lVczI5b1ZQZmotUnlkYzhMY08wLXF5T2lMZGxVclA5YmplSW1oUUVRU09jbUg4MXE5WUN5bE8wczhTb0U2bTEyY0x3WlNMbFAwTjdwVm9EY2Y1V2c?oc=5)
+
+---
+
+### [‘I went to the doctor every 6 months’: Miranda Hart’s Lyme disease experience – and 15 key symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZmFrSjVZaHV2ZzREenhZUUg3cDVIYUNCUk84Tl9XREVGeTQxYndzVzlKMVFNS2JZSTM4VmV5em1qT3VzZTZPRVlKYUVYYzZDUHpQN2FsdDI1TXFEaU1mcXY1MkVEazhCMHBnUUVuY0pNU2RwWUxNTEwyVGZNcER0U19pU2JNY0lIaUtpZXhwXy04WkU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZmFrSjVZaHV2ZzREenhZUUg3cDVIYUNCUk84Tl9XREVGeTQxYndzVzlKMVFNS2JZSTM4VmV5em1qT3VzZTZPRVlKYUVYYzZDUHpQN2FsdDI1TXFEaU1mcXY1MkVEazhCMHBnUUVuY0pNU2RwWUxNTEwyVGZNcER0U19pU2JNY0lIaUtpZXhwXy04WkU?oc=5)
+
+---
 
 ### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 
