@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (5)
+
+### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
+
+2026-12-03 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
+
+---
 
 ### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
 
@@ -51,6 +61,36 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
+
+---
+
+### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
+
+---
+
+### [World AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
+
+---
+
+### [Access to Tuberculosis Treatment Remains a Priority for People with HIV | Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
+
+2026-11-30 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
 
 ---
 

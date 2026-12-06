@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Mesalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>congenital hypotrichosis with juvenile macular dystrophy</li>
-<li>osteoarthritis</li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li>rheumatoid arthritis</li>
 <li class="indication-matched">seborrheic keratosis<span class="indication-tag">📰 seborrheic keratosis</span></li>
 <li>vulvar inverted follicular keratosis</li>
@@ -38,7 +38,57 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (6)
+
+### [Plant compound falcarindiol slows osteoarthritis cartilage damage in rats via Nrf2](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
+
+---
+
+### [Terumo BCT & Taiwan Bio expand collaboration to automate manufacturing of knee osteoarthritis cell therapy - Indian Pharma Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXdkX1FzZTdoNDBNRXBoa01LdUNwZTlXM1BiWHUtS1g3b3ZMbUpra0h2VUhsd2tpcEhPMjZ3RGh1eUR3QVBRZnZvR002ZTBFUHZHbnVKNzhRT2MxbEN1LWhfOWJMSGJqX2pwTTJmLVAyNkNqaUxuSzBwX3l1UzVtelphakNwRmRLWGtFVTBBeDNfaVZHVEs1QW5EWFZqZVFoX0t0TFlKNWxjOTZWRk1vRFhhSGF2eXZPdUFFX0pCQ2hiaExJYnBla0h2aENWSG43V19MelkwcUNyQ1RKTFI2QjhR0gHoAUFVX3lxTE1sTTVOOVVrYUE3ZG0wQzhzaFlmaVRmZ0FmTHRmbDJiOF9aT3hSZjNmNGJIem56azU5MHZvOXd2V1RBeWE5bS1xTXRoLWJpMkQ3b2JsS3NSVl9vRjVFWVd4UjBlM3ZkOGFoNXZ0LU1UQTFlSnBJM3FpQW5GT2xicldXSmNIUDd0bjVENlo3ajhPZ0VEYkU4ZjJEcUdlenlNTTRQb2tuS21nRU1Nb3BqUzZSMUxFUHZHMGR0aTV4bDNZandkU0hSZDdYcFlBR0FCUURBV3ZEdjhUM2ZXT1ZmSkpuSUhUeExIa3o?oc=5)
+
+2026-12-06 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXdkX1FzZTdoNDBNRXBoa01LdUNwZTlXM1BiWHUtS1g3b3ZMbUpra0h2VUhsd2tpcEhPMjZ3RGh1eUR3QVBRZnZvR002ZTBFUHZHbnVKNzhRT2MxbEN1LWhfOWJMSGJqX2pwTTJmLVAyNkNqaUxuSzBwX3l1UzVtelphakNwRmRLWGtFVTBBeDNfaVZHVEs1QW5EWFZqZVFoX0t0TFlKNWxjOTZWRk1vRFhhSGF2eXZPdUFFX0pCQ2hiaExJYnBla0h2aENWSG43V19MelkwcUNyQ1RKTFI2QjhR0gHoAUFVX3lxTE1sTTVOOVVrYUE3ZG0wQzhzaFlmaVRmZ0FmTHRmbDJiOF9aT3hSZjNmNGJIem56azU5MHZvOXd2V1RBeWE5bS1xTXRoLWJpMkQ3b2JsS3NSVl9vRjVFWVd4UjBlM3ZkOGFoNXZ0LU1UQTFlSnBJM3FpQW5GT2xicldXSmNIUDd0bjVENlo3ajhPZ0VEYkU4ZjJEcUdlenlNTTRQb2tuS21nRU1Nb3BqUzZSMUxFUHZHMGR0aTV4bDNZandkU0hSZDdYcFlBR0FCUURBV3ZEdjhUM2ZXT1ZmSkpuSUhUeExIa3o?oc=5)
+
+---
+
+### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
+
+2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
+
+---
+
+### [Analysis names braces, hydrotherapy and exercise as most promising for knee osteoarthritis — ScienceDaily](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
+
+---
+
+### [Knee Braces, Hydrotherapy and Exercise Lead Drug-Free Treatments for Knee Osteoarthritis](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
+
+---
 
 ### [Seborrheic Keratosis Linked to Increased Breast and Colorectal Cancer Risk, finds study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQdIB2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQQ?oc=5)
 

@@ -1,16 +1,113 @@
 ---
-layout: id_redirect
-permalink: /news/baclofen/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Baclofen News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Baclofen. 2 predicted indications."
+permalink: /news/baclofen/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/baclofen/">
-<meta http-equiv="refresh" content="0; url=/drugs/baclofen/">
-<script>location="/drugs/baclofen/"</script>
-<a href="/drugs/baclofen/">/drugs/baclofen/</a>
-</html>
+
+# Baclofen News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Baclofen?">
+<strong>Baclofen</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Baclofen with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (2)</strong>:<ul>
+<li>attention deficit-hyperactivity disorder</li>
+<li class="indication-matched">nicotine dependence<span class="indication-tag">📰 nicotine addiction</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [John Dicey Launches ‘That Quit Smoking Guy’ to Help People Break Free From Nicotine Addiction - The Des Moines Register](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkFIWW42cmZYUFg4bVJ1YUdnbFJhRm0ySFFjVkEyU1k4MGttRS1ueDB4WHFQMlBMaHctbGhiVENSRU9sUVROV0ZKaGNnZWNIUGpvM2tLbDFpbXZiYW5RcHB6SmU3WDhQWmwySlpZNHNuaVV0SEhRdVZKSzRCZnBuQWhiUkh2cW5DVllER1lmZkZxNmRNTnFXOVA3ak5UMl9OVzZvaGduSGR4QUg0ZE5CS2haZmROUV9YN1ZXSm1rSHk5aFpLclpZUHlXdFlhQUNBOHlvODVoclp5eFB5RGJvNmZ0WDlma0lj?oc=5)
+
+2026-12-05 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkFIWW42cmZYUFg4bVJ1YUdnbFJhRm0ySFFjVkEyU1k4MGttRS1ueDB4WHFQMlBMaHctbGhiVENSRU9sUVROV0ZKaGNnZWNIUGpvM2tLbDFpbXZiYW5RcHB6SmU3WDhQWmwySlpZNHNuaVV0SEhRdVZKSzRCZnBuQWhiUkh2cW5DVllER1lmZkZxNmRNTnFXOVA3ak5UMl9OVzZvaGduSGR4QUg0ZE5CS2haZmROUV9YN1ZXSm1rSHk5aFpLclpZUHlXdFlhQUNBOHlvODVoclp5eFB5RGJvNmZ0WDlma0lj?oc=5) · [The Columbus Dispatch](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLVU2MUlPNUotZEJBWGNRTUtWdTFwaE4zNWlpeG5McEpuWWNkRFBzOHd5QzQ1TEx6ckEyWl8yTGl2YzVLXzYtTnlxWEtGc1p3dGlieU91bm5MZm9EQ1VkYm5wdWhmMlQ5RXFpSHRiTE9fSTJPVkEtZ25nQVlFWTdqdG5qLVR1Ymtza0hZV2gwNUFhUGRPYWk0aUhqUXBKeFRRQlk2bWR6TUxIdGlHczRuZWNiNGF0TVBxMU9KYXRDQXJwaWVzZXRtOHdadmtQRDJCdGZ1YkExZWdFeVNH?oc=5)
+
+---
+
+### [Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
+
+---
+
+### [Working Toward a Vaccine to Stop Nicotine Addiction](https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5)
+
+2026-12-01 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

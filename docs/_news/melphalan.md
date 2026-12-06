@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Melphalan?">
-<strong>Melphalan</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Melphalan</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Does obesity affect breast cancer recurrence differently across subtypes? - Targeted Oncology](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVYwellsdEs0bHNLb3ZaVzNWbV9tVkJFSTFmMkQ5YnVrLWZtRUNyMm9QNloxNVRET2dER1hJM2pJVHdqbklfSjJTZGxVVFRrdTNHZkFqMGEzaDhCVUMyb0JfQm1fblZLR2tja0xUNzRSNmdYb3gwTzJ4V2EtSUNpMEJEd0JvdkJqaUl3RjRFRjlaZUJjNDhuTEg3cGRKUDJmMjNVYkQxQzJNRTA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVYwellsdEs0bHNLb3ZaVzNWbV9tVkJFSTFmMkQ5YnVrLWZtRUNyMm9QNloxNVRET2dER1hJM2pJVHdqbklfSjJTZGxVVFRrdTNHZkFqMGEzaDhCVUMyb0JfQm1fblZLR2tja0xUNzRSNmdYb3gwTzJ4V2EtSUNpMEJEd0JvdkJqaUl3RjRFRjlaZUJjNDhuTEg3cGRKUDJmMjNVYkQxQzJNRTA?oc=5)
+
+---
 
 ### [New tools could improve breast cancer detection and help doctors tailor treatment - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0FxRnJaOGVFV09DVHF0b29PT19wTGxPX1dkN1cxY1ZRcFB3Zmt6SkdlS2llLVZ0THFXencza3UtMGFiUld6WS1hNXkyTVppSDJXSjk5alotczd2Vk5aaVVHbG5ZM194c2tpSFdtLWNveDU0T256eTJfd2tvTWZUamNCY0g?oc=5)
 
