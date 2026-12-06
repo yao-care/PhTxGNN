@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
+
+---
+
+### [FDA approves Hibsago for chronic hepatitis B - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
+
+Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5) · [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5)
 
 ---
 

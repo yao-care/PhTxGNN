@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 1 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 2 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Diabetes May Hold the Key to a New Generation of Cancer Treatments](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJWRl9pUmE3TXA4VVlzZjJ0emUwVDFWbEVCSGYwMm0wQ2NkSGVxWlQ2Rk9wUHhOTUQwb2RSamN5a0xNbXhFSVUzdkRDUmc0RnBtY29pUFNxUjdzY09xNkRucS1SVEVrUjM0RnhieFdLZHl0bTZkT0h4RTBNT1hwOWdCSzdKZW91UGpmTmFVRGNYN1Nyamxr?oc=5)
+
+2026-12-05
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJWRl9pUmE3TXA4VVlzZjJ0emUwVDFWbEVCSGYwMm0wQ2NkSGVxWlQ2Rk9wUHhOTUQwb2RSamN5a0xNbXhFSVUzdkRDUmc0RnBtY29pUFNxUjdzY09xNkRucS1SVEVrUjM0RnhieFdLZHl0bTZkT0h4RTBNT1hwOWdCSzdKZW91UGpmTmFVRGNYN1Nyamxr?oc=5)
+
+---
 
 ### [Rice for people with diabetes and suitable selection criteria](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNV9yOWVWdjdHdHlsVVY2cVRWcTRETGx1Ym5DMzBRR3BES2xVcjVsdDdISENXSWJXZDdWVWpYanVLaVM4SmZvdzgwSWg4QjdPRVZBX05ScHp4Rm5zV1FFMlU4WENuNkZaYjhIUjJ0b1hYQ1pia3VHc3FQbk9vSDF5S2k0UTlqOXBOc1d6VkxHakdaazlIb1lKTERmNA?oc=5)
 

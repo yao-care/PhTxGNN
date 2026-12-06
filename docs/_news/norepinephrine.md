@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norepinephrine. 3 predicted indications."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Norepinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Norepinephrine?">
-<strong>Norepinephrine</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Norepinephrine</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Norepinephrine with the late
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Derivation and Validation of the Ghosh-Pal Score: A Novel Bedside Composite Score for Predicting the Need for Invasive Mechanical Ventilation in Acute Exacerbation of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdkRRNDBVZXkyT0J6S1VpRVZaUUs0RlhDRFQtR0l3Ui11bC0wNkZOZElTWjNXb0JYLTlZR3ktekZUMEpoMUFjdi01TTdPc3JKdUd2aTR6ekhZTjIyRTEwRlRQU0h0amlGNFV2WjQ1dXlSUUpnZlBaUXlFOEtzZXZTLWUtT3E4RmVqRDlleFRKcmVXUDdneTBzZXpNQXFJdTc5YzJfS3U1dFMwcFZaMFliQy1iX2VQVk5WSWR3eHVFMEhtSW1mZi1HbWhCdEc4RnFtXzFOaHB1MlRyU2RabVhyWF9SaUxWa0hEaUxTOTczYmx6ZGllSjRmTW95aUhDdU9QX0phZmxuYWMyNmgxU0JHbl9FTndKLXFKQ1JkRXJCNDN4NHNqdGRFMFdjejBlbFFlVThwU2FMNENyUXdkS25aSGt2cUd4U3dvaXVOaGZEeHkzQmlYLWo5R0JCZ01CZm8?oc=5)
+
+2026-12-04 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
+
+<span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdkRRNDBVZXkyT0J6S1VpRVZaUUs0RlhDRFQtR0l3Ui11bC0wNkZOZElTWjNXb0JYLTlZR3ktekZUMEpoMUFjdi01TTdPc3JKdUd2aTR6ekhZTjIyRTEwRlRQU0h0amlGNFV2WjQ1dXlSUUpnZlBaUXlFOEtzZXZTLWUtT3E4RmVqRDlleFRKcmVXUDdneTBzZXpNQXFJdTc5YzJfS3U1dFMwcFZaMFliQy1iX2VQVk5WSWR3eHVFMEhtSW1mZi1HbWhCdEc4RnFtXzFOaHB1MlRyU2RabVhyWF9SaUxWa0hEaUxTOTczYmx6ZGllSjRmTW95aUhDdU9QX0phZmxuYWMyNmgxU0JHbl9FTndKLXFKQ1JkRXJCNDN4NHNqdGRFMFdjejBlbFFlVThwU2FMNENyUXdkS25aSGt2cUd4U3dvaXVOaGZEeHkzQmlYLWo5R0JCZ01CZm8?oc=5)
+
+---
 
 ### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 

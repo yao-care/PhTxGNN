@@ -3,9 +3,9 @@ layout: default
 title: "chronic sinusitis (chronic rhinosinusitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic sinusitis (chronic rhinosinusitis). 1 articles, 3 related drugs."
+description: "Health news about chronic sinusitis (chronic rhinosinusitis). 2 articles, 3 related drugs."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # chronic sinusitis (chronic rhinosinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about chronic sinusitis (chronic rhinosinusitis)?">
-<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “chronic sinusitis” a
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
+
+2026-12-03
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
+
+---
 
 ### [Chronic sinusitis linked to higher risk of multiple inflammatory diseases: Study](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESmFLSVRJbHJFZy1HOWU2MXhjLXMwSGNZR1Y0UGpSSERQT3M4ampZVXQwb3hoM1lNMTVZaUVtYXREVVZuUWNhNEU0aWdpb2NQU1M0VndSeDhjTnN1SmJ2SURFQmhXSXd1MWV5clVySFlPeWRBTTJN?oc=5)
 

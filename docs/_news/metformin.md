@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Diabetes May Hold the Key to a New Generation of Cancer Treatments](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJWRl9pUmE3TXA4VVlzZjJ0emUwVDFWbEVCSGYwMm0wQ2NkSGVxWlQ2Rk9wUHhOTUQwb2RSamN5a0xNbXhFSVUzdkRDUmc0RnBtY29pUFNxUjdzY09xNkRucS1SVEVrUjM0RnhieFdLZHl0bTZkT0h4RTBNT1hwOWdCSzdKZW91UGpmTmFVRGNYN1Nyamxr?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJWRl9pUmE3TXA4VVlzZjJ0emUwVDFWbEVCSGYwMm0wQ2NkSGVxWlQ2Rk9wUHhOTUQwb2RSamN5a0xNbXhFSVUzdkRDUmc0RnBtY29pUFNxUjdzY09xNkRucS1SVEVrUjM0RnhieFdLZHl0bTZkT0h4RTBNT1hwOWdCSzdKZW91UGpmTmFVRGNYN1Nyamxr?oc=5)
+
+---
 
 ### [How is Celine Dion's health now? Back on stage, she calls her stiff person syndrome a progressive condition](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkZQdHI3ZTB0Y1Rwd2liRDdFSlIzbUNMcUJlN3djanJ0bGFXbnUzMUp2RkkwLWhndmpTSkxGLVd0azJ4ZlJsZTFWbUdpOW5vdF9sWVR2XzZqY01FMTJkeHM4WXVMSHBRT0lwSWp0akt1b2FWd01SbmJqcG5GbFRDSlR5cW5aZnYxNHpDME1ncVAyVTR4aUNkal84WlltWnVjYnQyR08xdk84bl9HS0wxS0FyWQ?oc=5)
 

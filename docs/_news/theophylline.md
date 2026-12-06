@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Sales of asthma and lung medicines surge amid rising air pollution and winter illnesses](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZ1lONUxCcjNmOHE5UVFacVpyOWhVRDY0NG1VS0pwU1hfMVBscW1rX0pfb3M2SjNqQzI0MXBuc1VEc0VlRW1BWnk3bTZYUnJ3allQM3gwNWNnSWtoUHIwUHN1R2JiWWVIdEE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZ1lONUxCcjNmOHE5UVFacVpyOWhVRDY0NG1VS0pwU1hfMVBscW1rX0pfb3M2SjNqQzI0MXBuc1VEc0VlRW1BWnk3bTZYUnJ3allQM3gwNWNnSWtoUHIwUHN1R2JiWWVIdEE?oc=5)
+
+---
+
+### [A genetic test to assess asthma risk will become available in Belarus - Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+---
 
 ### [Rheumatic heart disease: how a sore throat can damage the heart - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
 
@@ -47,6 +67,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
+
+---
+
+### [Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma - PR Newswire Canada](https://news.google.com/rss/articles/CBMirAJBVV95cUxORWRRd1hfOTlXVFR5TDV4cldReHVOTW5qOVNWcmQ5enpnN3VKOG5SdnBod0ZLMnNoMGdHYW00WEM2dDFnV1c5b3dsQlpBbnZSZFZuOGNjVzdBZkxnSUdSTFg4Z0FEVFlUNjhVWS1tZ29ZNXZVMXFhUkk5Z1EtTzhsYkpoLUYwN3B1TzBFY0JCMWtTanluOEhqdF81b2VOaGJuYWc5ZEJubUdncDNaNHMwNEtvYTgwakpEQjNWYm51Slk1LVlWa053TXFESVVpd2trbEpiTzlrZUk0R0JENGdOSlBwa3dHdUFoVm1qdmN3LXVuekI4aHZORjRhQ0p3SHlNdmM3UURZdzFlUEFzVHFjczVKZDFpQTVOYkdZNGVtWkRoRE5yLVBEWkdIU0Y?oc=5)
+
+2026-12-01 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMirAJBVV95cUxORWRRd1hfOTlXVFR5TDV4cldReHVOTW5qOVNWcmQ5enpnN3VKOG5SdnBod0ZLMnNoMGdHYW00WEM2dDFnV1c5b3dsQlpBbnZSZFZuOGNjVzdBZkxnSUdSTFg4Z0FEVFlUNjhVWS1tZ29ZNXZVMXFhUkk5Z1EtTzhsYkpoLUYwN3B1TzBFY0JCMWtTanluOEhqdF81b2VOaGJuYWc5ZEJubUdncDNaNHMwNEtvYTgwakpEQjNWYm51Slk1LVlWa053TXFESVVpd2trbEpiTzlrZUk0R0JENGdOSlBwa3dHdUFoVm1qdmN3LXVuekI4aHZORjRhQ0p3SHlNdmM3UURZdzFlUEFzVHFjczVKZDFpQTVOYkdZNGVtWkRoRE5yLVBEWkdIU0Y?oc=5)
 
 ---
 
