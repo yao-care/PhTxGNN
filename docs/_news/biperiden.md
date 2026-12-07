@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biperiden. 10 predicted indications."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Biperiden News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Biperiden?">
-<strong>Biperiden</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Biperiden</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Biperiden with the latest he
 <li>progressive supranuclear palsy-corticobasal syndrome</li>
 <li>paralysis agitans, juvenile, of Hunt</li>
 <li>Lewy body dementia</li>
-<li>attention deficit-hyperactivity disorder</li>
+<li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>X-linked intellectual disability-ataxia-apraxia syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [5 Links Between ADHD, Autism, And Chronic Pain - HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYTVk4Y2Vtc1AzOGdaa1hmRWE4aGJKU0d0TktjNTFPeFZxUVVSZ3BoNzBJZVV1MUxrWFY0MHctWEJTVEstel8xNjF6OG92Z25WanQ2TVpoZnl1eWZRdUhfTFZMaDRZbFNmMUQ3ek1GRDhBRHVRZ0VRTXl1QWlHaVlmNktPMkVGTmVaTFRabGIweEw0clE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYTVk4Y2Vtc1AzOGdaa1hmRWE4aGJKU0d0TktjNTFPeFZxUVVSZ3BoNzBJZVV1MUxrWFY0MHctWEJTVEstel8xNjF6OG92Z25WanQ2TVpoZnl1eWZRdUhfTFZMaDRZbFNmMUQ3ek1GRDhBRHVRZ0VRTXl1QWlHaVlmNktPMkVGTmVaTFRabGIweEw0clE?oc=5)
+
+---
 
 ### [Suspected Pediatric Transverse Myelitis Case Managed Without Advanced Imaging in Gaza](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5)
 
