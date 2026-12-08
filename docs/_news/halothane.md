@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halothane. 6 predicted indications."
 permalink: /news/halothane/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Halothane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Halothane?">
-<strong>Halothane</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
+<strong>Halothane</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <p><a href="{{ '/drugs/halothane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Chart Review Finds Fewer Bipolar I Hospitalizations After Two-Month Aripiprazole Switch](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzNVVGIwNmtVOHotQjNIamQ4WFZGYlg1SkFkekJoTXpRRkhCeVNVZ1d4OGtfQnJFQmF4R2JVMF9uZ2JoWWh6alRyZTZzX0ZsV1NDVjdDNkpXR0FTQ3o2Z1VPcENWREk1OXdhQzhkclloUjE4VjVnbjZLVWNoQmpGLVRTTGZzR1dlRVRFX3ozTnQtZ0JmV3VsZzdVTENHQkd4UHM5dm5yTVdIekpOTUIyRkV3?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Aripiprazole</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzNVVGIwNmtVOHotQjNIamQ4WFZGYlg1SkFkekJoTXpRRkhCeVNVZ1d4OGtfQnJFQmF4R2JVMF9uZ2JoWWh6alRyZTZzX0ZsV1NDVjdDNkpXR0FTQ3o2Z1VPcENWREk1OXdhQzhkclloUjE4VjVnbjZLVWNoQmpGLVRTTGZzR1dlRVRFX3ozTnQtZ0JmV3VsZzdVTENHQkd4UHM5dm5yTVdIekpOTUIyRkV3?oc=5)
+
+---
 
 ### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
 
@@ -77,6 +87,16 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
+
+---
+
+### [Bipolar-Schizophrenic Woman Reported Missing Out Of Lindenwold: Authorities](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">schizophrenic</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Patch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
 
 ---
 

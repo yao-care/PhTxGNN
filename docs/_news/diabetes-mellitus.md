@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 2 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 3 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Diabetes May Hold the Key to a New Generation of Cancer Treatments](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJWRl9pUmE3TXA4VVlzZjJ0emUwVDFWbEVCSGYwMm0wQ2NkSGVxWlQ2Rk9wUHhOTUQwb2RSamN5a0xNbXhFSVUzdkRDUmc0RnBtY29pUFNxUjdzY09xNkRucS1SVEVrUjM0RnhieFdLZHl0bTZkT0h4RTBNT1hwOWdCSzdKZW91UGpmTmFVRGNYN1Nyamxr?oc=5)
 
 2026-12-05
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJWRl9pUmE3TXA4VVlzZjJ0emUwVDFWbEVCSGYwMm0wQ2NkSGVxWlQ2Rk9wUHhOTUQwb2RSamN5a0xNbXhFSVUzdkRDUmc0RnBtY29pUFNxUjdzY09xNkRucS1SVEVrUjM0RnhieFdLZHl0bTZkT0h4RTBNT1hwOWdCSzdKZW91UGpmTmFVRGNYN1Nyamxr?oc=5)
+
+---
+
+### [Diabetes and IBD Risk; SSRI for Achalasia Chest Pain; Transplant Docs' Mental Health - MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
+
+2026-12-03
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
 
 ---
 

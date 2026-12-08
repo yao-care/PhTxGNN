@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis (liver disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis (liver disease). 20 articles, 4 related drugs."
+description: "Health news about hepatitis (liver disease). 21 articles, 4 related drugs."
 permalink: /news/liver-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # hepatitis (liver disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis (liver disease)?">
-<strong>hepatitis (liver disease)</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
+<strong>hepatitis (liver disease)</strong> currently has <strong>21 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “hepatitis” and lists
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Mayo Clinic AI Flags Liver Disease Complications](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2FyNVpYczdNM0VHMFRsZGtrWTE0UkFCYlBIUGhrQ2FBMlpDdi04UG5wY3FXb2xzVHFBTmZ6THVWbHhsbXpPMXNhU2VGYlg0Z3o3cWJFTjJtRV96QjdRXzVsczJXU1NKM0lSZGoxdXRKTGZyUHZRWGlubndNem9fdVFNN1RDeDVhbGpLRjhuWFhwNHVmOGhiTjdhaGczN2pEbWZn?oc=5)
+
+2026-12-04
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2FyNVpYczdNM0VHMFRsZGtrWTE0UkFCYlBIUGhrQ2FBMlpDdi04UG5wY3FXb2xzVHFBTmZ6THVWbHhsbXpPMXNhU2VGYlg0Z3o3cWJFTjJtRV96QjdRXzVsczJXU1NKM0lSZGoxdXRKTGZyUHZRWGlubndNem9fdVFNN1RDeDVhbGpLRjhuWFhwNHVmOGhiTjdhaGczN2pEbWZn?oc=5)
+
+---
 
 ### [England reports record hepatitis B diagnoses in 2025](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UdIBjwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UQ?oc=5)
 

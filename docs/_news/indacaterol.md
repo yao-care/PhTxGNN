@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Exagen stock sets December 15 webcast on myositis platform](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
+
+2026-12-08 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
+
+---
 
 ### [Immune Checkpoint Inhibitor-Associated Myositis Following Atezolizumab-Bevacizumab Therapy for Advanced Hepatocellular Carcinoma: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdEhlLXVNU2NNdGZyZE8xTmhDNGpnMzl3S3N2ODJmeDU4ZHhKaVNPZVhwRmE5VG5NbnNRbkM2bnNDZkRHVXpaanNNTHhsVC1NN0FWc0F3U3RlaFJiM1cwVVFTUThGOGpLSWpxNTFib0VLN3p4aXM5WGhLQThrVGxJWkVPR0UxN2w1aXotNjRyc2s0cnJ2V0MzY1lvMXpOY1F5bUw2SHI4eGhkckd1Z2M4dEE4ajQwZGJHRWJQVTdxTUNRXzBuU05aby1HOVc1RnJxOXB1OUwtd193RElRMV8wMHZXVkd6YkpGSFlqbTZ5TjlGRlpqS2RpLTR2UlphaUhGSkg5bmVySGc?oc=5)
 

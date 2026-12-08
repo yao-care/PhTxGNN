@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribavirin. 9 predicted indications."
 permalink: /news/ribavirin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ribavirin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ribavirin?">
-<strong>Ribavirin</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Ribavirin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ribavirin with the latest he
 <p><a href="{{ '/drugs/ribavirin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Mayo Clinic AI Flags Liver Disease Complications](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2FyNVpYczdNM0VHMFRsZGtrWTE0UkFCYlBIUGhrQ2FBMlpDdi04UG5wY3FXb2xzVHFBTmZ6THVWbHhsbXpPMXNhU2VGYlg0Z3o3cWJFTjJtRV96QjdRXzVsczJXU1NKM0lSZGoxdXRKTGZyUHZRWGlubndNem9fdVFNN1RDeDVhbGpLRjhuWFhwNHVmOGhiTjdhaGczN2pEbWZn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2FyNVpYczdNM0VHMFRsZGtrWTE0UkFCYlBIUGhrQ2FBMlpDdi04UG5wY3FXb2xzVHFBTmZ6THVWbHhsbXpPMXNhU2VGYlg0Z3o3cWJFTjJtRV96QjdRXzVsczJXU1NKM0lSZGoxdXRKTGZyUHZRWGlubndNem9fdVFNN1RDeDVhbGpLRjhuWFhwNHVmOGhiTjdhaGczN2pEbWZn?oc=5)
+
+---
 
 ### [England reports record hepatitis B diagnoses in 2025](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UdIBjwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UQ?oc=5)
 

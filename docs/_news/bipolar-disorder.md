@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bipolar disorder News"
+title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar disorder. 1 articles, 2 related drugs."
+description: "Health news about bipolar (bipolar disorder). 3 articles, 2 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
-# bipolar disorder News
+# bipolar (bipolar disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bipolar disorder?">
-<strong>bipolar disorder</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bipolar disorder” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bipolar” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “bipolar disorder” an
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Chart Review Finds Fewer Bipolar I Hospitalizations After Two-Month Aripiprazole Switch](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzNVVGIwNmtVOHotQjNIamQ4WFZGYlg1SkFkekJoTXpRRkhCeVNVZ1d4OGtfQnJFQmF4R2JVMF9uZ2JoWWh6alRyZTZzX0ZsV1NDVjdDNkpXR0FTQ3o2Z1VPcENWREk1OXdhQzhkclloUjE4VjVnbjZLVWNoQmpGLVRTTGZzR1dlRVRFX3ozTnQtZ0JmV3VsZzdVTENHQkd4UHM5dm5yTVdIekpOTUIyRkV3?oc=5)
+
+2026-12-07
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzNVVGIwNmtVOHotQjNIamQ4WFZGYlg1SkFkekJoTXpRRkhCeVNVZ1d4OGtfQnJFQmF4R2JVMF9uZ2JoWWh6alRyZTZzX0ZsV1NDVjdDNkpXR0FTQ3o2Z1VPcENWREk1OXdhQzhkclloUjE4VjVnbjZLVWNoQmpGLVRTTGZzR1dlRVRFX3ozTnQtZ0JmV3VsZzdVTENHQkd4UHM5dm5yTVdIekpOTUIyRkV3?oc=5)
+
+---
+
+### [Bipolar-Schizophrenic Woman Reported Missing Out Of Lindenwold: Authorities](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
+
+2026-12-01
+
+Source: [Patch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGpWSTZaQUNRQ21sRkhQbWdoYlBRZ2pvMG1YQ0FLSk1PZV9aSVdTTFY3Qm5aOUV5UThKUkdDVHpMRTl0b2lYRTJFTHdGQUgyMHR1eUk2eHAtMTJzRjdJSGhxQ1dqQ0RyT19FdXhDd3RkRGNEVVUtWDB4Ri1hZm9PYmFnT3NHdkc0UWxjNkJEODBzRngzTEs2aEZKZmxiRFlVM0tBXzTSAdABQVVfeXFMUC1FNGk4Z04ta1JIMlBDYXZTY1BpLW9jWXdKY2RuMXJWYTB3ZS1BVW1oS1lzcEZ5LWRYX2ZpODZhTzlMcjFFdVh6aWFvWXI0LTdqcElYRzdPMFg0UGo4LWpVVUpQZzlfS29WTmNDSE1Nb1B2Unl4UUpod3BiYnRiTjVhTnk4TXJmR1UwYjR3MkpaaWUxYUVlNzYxSDV5XzVMWml1bXltM1RlSWlvbVJVNEEwM29ocHEtaUhMZVdjREVUNlFnbWZwbGZUYVhheERfSQ?oc=5)
+
+---
 
 ### [Bipolar Disorder Market to Reach US$ 6.39 Billion by 2033 at 2.7% CAGR | Persistence Market Research](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
 

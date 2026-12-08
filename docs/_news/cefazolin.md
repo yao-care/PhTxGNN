@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefazolin. 8 predicted indications."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Cefazolin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Be aware of the risk of pneumonia complications when you have seasonal flu.](https://news.google.com/rss/articles/CBMifEFVX3lxTE8yRFdRMUg3TUxNcE5TaDVqbkFwSGozN2lMOUNaNkVOczR4cWhhdERGN0syQktFcjJnSjhiRkVUMThBUFM0d09vM2NTN3RzQTFjS194cmw0Wk1VdG9lWmxNT19Wb3M0Ym5jUXJhTmpZdVpmM0oyZlU2TnE3cFg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE8yRFdRMUg3TUxNcE5TaDVqbkFwSGozN2lMOUNaNkVOczR4cWhhdERGN0syQktFcjJnSjhiRkVUMThBUFM0d09vM2NTN3RzQTFjS194cmw0Wk1VdG9lWmxNT19Wb3M0Ym5jUXJhTmpZdVpmM0oyZlU2TnE3cFg?oc=5)
+
+---
+
+### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">septic arthritis</span> <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
+
+---
 
 ### [KATSEYE's Megan Says She Has Bronchitis, Group Backs Out of Jingle Ball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmZ2VGRiVjBFZnF2U3o2NlJKSFEyTE1BSlhpdnVtMHE4YmRyREtXMzB6cTV0OWtjVWVGNDY2SE1PZV9iblhHdmdyQ0QxSUs1X1NmcXFYRUpHaE40RXJnSkpzcW53YWlNM1YyQnE1NHZ3NTVVODhSZkhfVjhoTGhQamI5THlOT1BqbzZ1TEFBdldveldvSVZhT2pqcFFtTUFZS2lPdlp3RnB5Y2VwOWc?oc=5)
 

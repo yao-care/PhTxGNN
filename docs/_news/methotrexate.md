@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Methotrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Predictors of inadequate response to methotrexate identified in RA - Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWhIMDRxNlh2bG9zYjZlbVNKNHVWYUZJdW1HRTZWVVUyekt3MUNXaEl3NTJkLWtHbHo5TGRHbHNBQmRVNHNJRHJOMWNVSjZxWHRkdHVWWi0tRHZDNlA1ZVVuV25uZm9LUFp0SnB1S2M4U2I1YjBjcVh0WklzM1pZV3RtZ2o0SjU4YXczVnVOYzh0M01m?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Methotrexate</span>
+
+<span class="news-basis">Link: “methotrexate” → the news mentions this drug</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWhIMDRxNlh2bG9zYjZlbVNKNHVWYUZJdW1HRTZWVVUyekt3MUNXaEl3NTJkLWtHbHo5TGRHbHNBQmRVNHNJRHJOMWNVSjZxWHRkdHVWWi0tRHZDNlA1ZVVuV25uZm9LUFp0SnB1S2M4U2I1YjBjcVh0WklzM1pZV3RtZ2o0SjU4YXczVnVOYzh0M01m?oc=5)
+
+---
 
 ### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
 
