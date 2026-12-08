@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
 
 ### [What illness does Miranda Hart have? Lyme disease and ME, she has said, as she hosts a BBC Christmas Eve show](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSGhOM0JJT3BoTGVNYl9oeVRHQ2FuMDhQRmtLX3dvVnZlZGV0MERoSDNldE9yRkZ1YTA3Y3FRQ1VwemVTcTRzNkNVdDdBQ2lJR3JzTkNWeE9Hamg3dXJVTlc4TWNwalljWHpSc2w3YllxemlUUTd3TkV3T1FwblUtdlh5TE03NzJOVV83eUNFempNQzhDMG9IWHNnZEdiRGJXbThFaW96QktBWUN1OGJPMXJFZw?oc=5)
 

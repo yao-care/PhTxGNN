@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-08T02:36:38.448262+00:00",
-  "total_count": 440,
-  "matched_count": 344,
+  "last_updated": "2026-12-08T02:39:25.488453+00:00",
+  "total_count": 435,
+  "matched_count": 346,
   "news": [
+    {
+      "id": "f8c98cc86e09",
+      "title": "4 canh and soup dishes that cold people should eat to reduce fatigue",
+      "published": "2026-12-08T02:30:00+00:00",
+      "summary": "4 canh and soup dishes that cold people should eat to reduce fatigue&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFVsSVM0SW1hUFdGeVpCT2RsbDdQYnRQTGZ0MDFRUlZNNHZKQzV4Vi1uQ3REc2t3TWFWX2lfQVFENlhWZDlZVGNPNkphVXNSakpvQmM4R0FiVXFEc2ZWODh4RDFfQVE4dUVFWUdJLTNwVTN6UVlMRV85S0xjV3NybXhncVlMRGtnNmJ2RWlMSHpacHpRbkVSTjlFR2VqdGRP?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "5754e74a4ada",
       "title": "No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress",
@@ -363,17 +376,23 @@
       "matched_keywords": []
     },
     {
-      "id": "af560b3a8d78",
-      "title": "Extended Interval Dosing With Rituximab Noninferior for Relapsing-Remitting MS",
-      "published": "2026-12-07T16:45:43+00:00",
-      "summary": "Extended Interval Dosing With Rituximab Noninferior for Relapsing-Remitting MS&nbsp;&nbsp;HealthDay",
+      "id": "cd6e00b0c42d",
+      "title": "Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis",
+      "published": "2026-12-07T16:53:51+00:00",
+      "summary": "Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis&nbsp;&nbsp;Digg",
       "sources": [
         {
-          "name": "HealthDay",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWhEcUpiUUhGU3JRMWtXSEtxN0x1cFNNOFRYOHY3SDRodF9QSTJlb3V6a1NWeXAwbmhPdzcxNV80U3VwOW54MnY5ZmFwRlJRYlFSMnA1UUptOHQwN2tMZ2dibUpVeE9DRDNWT2cxd2kyOGVBRUtsLVBHUExrbWo1MlA4U2lZZUxWQTJVczBmUUlSMEtaSGNQZ05mTGJtVTIzdGxDVVdXUEJVOFFhZTFneWUzNVNybVUxVTdDazF6NXFEU2dndUIyRw?oc=5"
+          "name": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease"
+        }
+      ]
     },
     {
       "id": "7e2b990c843f",
@@ -567,14 +586,14 @@
       "matched_keywords": []
     },
     {
-      "id": "7bdb69cf59e2",
+      "id": "eea9c4b1a869",
       "title": "Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals",
       "published": "2026-12-07T14:14:00+00:00",
       "summary": "Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals&nbsp;&nbsp;TradingView",
       "sources": [
         {
           "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZFJGTXNSNWpsMTJNb2tEbFNvUnJDWFZBRTAtWVVCcXpJRDNWWnlMNVl6VnJnQ1RIMy1tVEJobXRPSWc2bE1uTjRDZXJ1Ql9KdEw0Qmw2VVVuY1RRdzNfNk80cjJxWUtlQms0LXgxejJ4dTFWeDFJaXVRRUN1V2puN2NwSEo4SWdFVkVycElWNnJGMkdXZjJXUmJBUjRCS0stM1ZxU3ZlYlVTQnUxbldtdkluVFVlZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0xtaVdncGtpMjhaeTNmOVhscFExMFIzcHdqbFhlYWM3Q05mSmdLd3VMZXk1d1I4SkpHY0lSNFdEZHRxb0pDYVFjR0Y3RUtRMDltOG50UFlLb3Y0VEVNZzVNVUE0UmZLRmVOLWd3TVdiVkxvQkdZbUdyZE5aX2pWZ3JkdDh4c2FSeThyVVdndWNHbjNjMWhiOS1ZNjJkX2tVMnNkWGhwRU1mMXdQaXdhdDB6cUs?oc=5"
         }
       ],
       "matched_keywords": []
@@ -638,6 +657,19 @@
       ]
     },
     {
+      "id": "4399a4c40c01",
+      "title": "A 67-year-old man suffered septic shock and critical multi-organ failure after stepping on a seafood shell.",
+      "published": "2026-12-07T12:36:27+00:00",
+      "summary": "A 67-year-old man suffered septic shock and critical multi-organ failure after stepping on a seafood shell.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmZNUE45a3hqVklZT2tWa2VnZkI0bldQOEYzaEZncXE1SFdOUnBRb2FXblNJeUJ2MEp5cDVabU9pTnhHOENOX2tWcHdyLTBZbmREQzdwbW0wNGxGLWVpZWFlMF9QRlY4S01xWHlXVjZYbmFBTUFoN3p3RmUzam5vRkhJMXVaaG9zazJ4emExLTl4enVjTG1wSE5PbFFFaVlsTThv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "fd56477babe2",
       "title": "United Therapeutics price target raised to $710 from $695 at JPMorgan",
       "published": "2026-12-07T12:20:36+00:00",
@@ -646,19 +678,6 @@
         {
           "name": "TipRanks",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEFGWUJhdjNJTWZSTk1zQWNITUV4NEZlWDlzT1lZZGJrZkRvWGZoVUlmdFZlTGdwc283Q3F6OS1rOXE2V19iX0JFR3dPUGR2NzA1ajN3N29pOVdVbGg5T1ZycDlJS1c4S2QtTktjTEdwVVlEdU1MSDNnQjYxN0FnQlJ3NmEzODNMTlZpNjFRZENjQWtVTGZjcWhxdUpTaHZIcjNhNHQycUJESzFvdGViRFdtMzl1RDEy?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c1c1a83bd1a1",
-      "title": "Anti-TNF Tapering in RA: Is It Feasible in Long-Term?",
-      "published": "2026-12-07T12:00:52+00:00",
-      "summary": "Anti-TNF Tapering in RA: Is It Feasible in Long-Term?&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVG9lMjM4bWcwY0JKU0VjOE9aOTZZLXdsX1BUd3ZBQUZCbF9UNlpJaUtpd3R5ZTdxS0dDaXZiUlhISkgxN013UmxQY1lxNHZQZWpFbl83S3FQUEY5Wk0waU9Uc2pJZ2xnVVRaME9oSDFLNzJ0UDNnX1dOZnB4RlM5MUpPQnpsbGcxeWl2OFFPdU1qQlJQWUJEZ0hJYTJ3eTNfdGNkTTg5YUhmLXc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -808,19 +827,6 @@
         {
           "name": "Rolling Out",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5UmQ0aTk0enBMNDJlaHdCVnFtNE9Hc2RmSzNheDBnZHctdk9KaWE4ZEdvY1E0c2p4LV9BNWxWY0JQT2VVb0RzUGZxeENxbGJTbFFXNk85ZDlhaHViSlJEcXluU0Y2VXZiV3RkcFFYRDNscUNWQlhz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "521ba1681503",
-      "title": "Multiple sclerosis can progress despite effective treatment - Uppsala universitet",
-      "published": "2026-12-07T00:00:00+00:00",
-      "summary": "Multiple sclerosis can progress despite effective treatment&nbsp;&nbsp;Uppsala universitet",
-      "sources": [
-        {
-          "name": "Uppsala universitet",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc29mbjlQa2piUDJkcTNuZU1Cc0hQaGNIbk9rVkdWZlp2SHhlN1RYQVNEb2lxY0lHUGNkVmtuS1hiWkNzV09WQWtaSlppdTFxZnIzemhZeDdXVkd1RklKMnlnOEZSUVhpMmxoc0hrZEVVX0dsTHh5WWFHQzNMekptd1hZSjdpYXBqYW90d1ZMV3p3XzdTS0ZTN0dhVmpRZ3d2SmR3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1094,14 +1100,14 @@
       "matched_keywords": []
     },
     {
-      "id": "3c2d971064a3",
-      "title": "Risk of seasonal flu complications in the elderly",
-      "published": "2026-12-06T01:32:10+00:00",
-      "summary": "Risk of seasonal flu complications in the elderly&nbsp;&nbsp;Vietnam.vn",
+      "id": "52e7aafea460",
+      "title": "Over 900 Patients Await Organ Transplants in Bulgaria as of October 2026",
+      "published": "2026-12-06T01:02:51+00:00",
+      "summary": "Over 900 Patients Await Organ Transplants in Bulgaria as of October 2026&nbsp;&nbsp;БТА",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5"
+          "name": "БТА",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SQU9LSW91cTJSNlFjNE9CbzkzcTRrVGs5SHVKc0hSRkxHaEtoR3NIeDR4TWhYOXZJSXNuVjh2dURHb0Z0b1lRck5kVUtQUnpUUzJmeGxhTFE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1292,32 +1298,6 @@
       ]
     },
     {
-      "id": "af379ddb381c",
-      "title": "This is the most dangerous seafood you could ever eat - BBC Science Focus Magazine",
-      "published": "2026-12-04T19:15:00+00:00",
-      "summary": "This is the most dangerous seafood you could ever eat&nbsp;&nbsp;BBC Science Focus Magazine",
-      "sources": [
-        {
-          "name": "BBC Science Focus Magazine",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3NaRjNNak95Z2FJLUhRc0NsRXhQaERBeG9HZkdQdWdMaEZJbEl1Q3dRLTFmTmh2RjViRlduWDV2T2U1VWZDb01Eb195QXZIRjZfTGw2X041c1REWDFKUWwtWmpEVUI4d08yc0tLNl9HOUd5UEp5SWdpRVB5RUdremYyVG4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "015c7a956312",
-      "title": "Early B-Cell Therapy Linked to Fewer MS Relapses, Similar Disability",
-      "published": "2026-12-04T19:01:42+00:00",
-      "summary": "Early B-Cell Therapy Linked to Fewer MS Relapses, Similar Disability&nbsp;&nbsp;AJMC",
-      "sources": [
-        {
-          "name": "AJMC",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcl9fN1ZndFhKSkI2aUgxOENIa2MwVkdtU1FrNkJETC1KamxlekdwNzlaWFdaaExGWHgwcDhGVWZpX2lVNUZCSFNUOVV3MU85WEtZM1RwUk9uQ182NmsxZW9PbmdiZjNNdkRLVC10X1lEU3VPRWJ1MV80OWFqS0xYZ2ZZT2dDZFFOSzAxX1NXdkxzb0VodVdteEZyUGdJZ0tHNUlqOV9EVVotdmhicVc2azRTcE00QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "17d066f55af4",
       "title": "The $1.50 Aldi Mocktail That Improves Sleep and Stops 3 a.m. Wake-Ups - Woman's World",
       "published": "2026-12-04T17:00:19+00:00",
@@ -1326,19 +1306,6 @@
         {
           "name": "Woman's World",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnhJdWREc1haWjlwRlhISWtKVkVnb2tvdlBNWE12SEd0Mi14NFFBZmRPX0VnSFFpb3pQaEIzUWg5WUxERmQ3TWNkaTBOZllqdWYtd0J4WWVCSjdEX3JBaFFXeXhnX0JPRmRLNjJBX2VFTTRzdDhHNWdqcWhScUhpSFJHam5CU3A0aXotclVoeFZxbF9HLV9tdnJhN3BmY2g5M2hZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "73995d352a64",
-      "title": "CalciMedica FDA Accepts IND for Auxora Phase 1b/2a Trial in CTEPH",
-      "published": "2026-12-04T14:39:00+00:00",
-      "summary": "CalciMedica FDA Accepts IND for Auxora Phase 1b/2a Trial in CTEPH&nbsp;&nbsp;Minichart",
-      "sources": [
-        {
-          "name": "Minichart",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTm9BN3ZBQjRybTA5d1NkWEpNNnQxYzJVQlR2RkI0ZUdTX19Wc3FOQUswU1pUbjlkRzc0eDZBX3F1QVZ2djRJeFFCaF9kTjdOMHFGUmE4VGY5XzlKczFJaFl3Q3phTEItb2ZnTjhXOTFKNUZCa1dGODRaQWlqX1cxcFc2ZlUzb2FKb0tyMVNmSm9kT0lzb0JuZzNScUNCcXA2TDUwaEZvdUF6Q0ZhT1c1amlORmtRSmItUVFLZ3FuX0RMdy1jdVJqcjQzb1hyUjJiU2NCN1F6d2VtakFhVDJqRQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1421,19 +1388,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a307dff7a9f5",
-      "title": "IRulya Therapeutics (IRLA) Stock Price, News & Analysis - Stock Titan",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "IRulya Therapeutics (IRLA) Stock Price, News & Analysis&nbsp;&nbsp;Stock Titan",
-      "sources": [
-        {
-          "name": "Stock Titan",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jcDhhSlgtb05JMm1JS1dzMnJSQ003Y0Jvcnd0UEo4Q0ZCb2ZRa3dveXgxbDNGSzIzejBMNGtON01HMDJYVVZWelBaRHJsSklHN3Jj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f80f622bb994",
       "title": "Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study",
       "published": "2026-12-03T22:20:53+00:00",
@@ -1498,19 +1452,6 @@
       ]
     },
     {
-      "id": "c3a5dfb9ab38",
-      "title": "Cognitive function remains stable in MS patients on oral treatment - Multiple Sclerosis News Today",
-      "published": "2026-12-03T19:28:49+00:00",
-      "summary": "Cognitive function remains stable in MS patients on oral treatment&nbsp;&nbsp;Multiple Sclerosis News Today",
-      "sources": [
-        {
-          "name": "Multiple Sclerosis News Today",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNTI3OWwtLWE3R3ZJRzJ5Mnd2MF9GdUxWNXlFUFRNLTExUDFOYVQ4ekpUTE5WUGxEQThMX1pzVXB5bDE5aE1iNW9DdlFqOXhjaG9PODVKekRIRjdlY0ZvdnI5ZGZrb1lwTG9ySWZqamNCX3ppYk14N3NKWkpSdnJMaG4yMXhJcWNqT1NPZ2FUaDZENDUyMmlRVWI4ZXZzcEZ3X2I2eXUxcDNIZlBTd3hkN0NpdTJzdjZUaU1Udg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "06b9de2fd798",
       "title": "Kitty Café in Birmingham Grand Central under investigation over 'fresh complaints' - Birmingham Live",
       "published": "2026-12-03T17:42:00+00:00",
@@ -1535,6 +1476,35 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "509edcea6f27",
+      "title": "THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF",
+      "published": "2026-12-03T16:17:53+00:00",
+      "summary": "THINK PH – From COPD to Pulmonary Hypertension&nbsp;&nbsp;European Lung Foundation | ELF",
+      "sources": [
+        {
+          "name": "European Lung Foundation | ELF",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension"
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension"
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD"
+        }
+      ]
     },
     {
       "id": "30d26da737de",
@@ -1683,14 +1653,14 @@
       ]
     },
     {
-      "id": "64ec25f17bc2",
-      "title": "The young man was diagnosed with two illnesses at the same time at the age of 28.",
-      "published": "2026-12-02T23:59:04+00:00",
-      "summary": "The young man was diagnosed with two illnesses at the same time at the age of 28.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fff4ac07a689",
+      "title": "Rockdale County football players earn All-Region 4-AAAAAAA honors - Rockdale Citizen",
+      "published": "2026-12-03T02:34:00+00:00",
+      "summary": "Rockdale County football players earn All-Region 4-AAAAAAA honors&nbsp;&nbsp;Rockdale Citizen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lQlpuUHlSQUs0TDcwWFE1NWlZdThXdTRxN3dSN1gtOFE5OXNTbzFVRHI1OHlVaUFYUi1ONDhDX1VMeUpMNlk5X0hrRkpEeENIY0x3dGplNHUwZXZxRGNZWENNLWZ3WHVsWVRzRl8tT2hRYXNOVk51eDlYeXA?oc=5"
+          "name": "Rockdale Citizen",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY19FY2dTTG5CNjNwald5Q3JfcFR1RDVtZkJsNFFGckw5a3daQzFDc1VsZm1HbTV3ME8xWlp4Umt3LWxPTUhJLVBmTU4wTnhqSFJlSFFod2xyRlJIS04yd0FEc2tSLUN6M0RtWllYZTI4bEtiZzhJZjVpcDIzenpMczlyYWQyTFE3NHpVelFsWkNsTko4NmcySUVaN3N0X3FrYUI3Y0RYVXpYcF80WmhMRFRDTmlXOWZHR1U1S3JHVUd1VWZxR054MVZxWTJDV1BGanhRbFZySWdrRTc2Y2tmeWZSWmhlSmE5cU16c2p3dU8?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1743,19 +1713,6 @@
         {
           "name": "PhillyVoice",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX3poQ1kxazVuUmtpbElpOElsci1ESTVHbjc1VnlPNnBWaGxNU3RRTkQwUkZLVHlyNjFpbE5za0E0VndqMFZhT0JsTHRCWHZSSUpPUi1sdzFMSkgzOEg1anlwM2paVXNOd3V5czFUd1lpbXJkcjRiWm1UYUtUSjAxMy1iM2s?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "20666dfde573",
-      "title": "Long-term data back safety of experimental nasal spray for MS - Multiple Sclerosis News Today",
-      "published": "2026-12-02T17:27:51+00:00",
-      "summary": "Long-term data back safety of experimental nasal spray for MS&nbsp;&nbsp;Multiple Sclerosis News Today",
-      "sources": [
-        {
-          "name": "Multiple Sclerosis News Today",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0hhU0dfbEdJVFN4aFVvNUVZOF9kdnhHSjZuc1pGc3lUUFJGNUEwZDBuc1JXS3l0LTYyRUZ2SUdrX1BRZ2doU01RZ0E4Tm1zV1lkRExybm92c0c3MVNtQXdqSS14cWM5UVRMV05hSk1SQ0kzQ0VnOXJ3b3p0R2cwUWYzZk5Lcmo2SzZBamQ1QnN0V0VwLTBONDY1M0ZPOHdwanBqWmlKNUJEbC1od3JMVjdTTjVHbFE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1889,6 +1846,19 @@
       "matched_keywords": []
     },
     {
+      "id": "2e3aeb68c9ac",
+      "title": "Siemens Healthineers Pushes AI Deeper Into Hospitals With Sana Pilot and Synion Launch",
+      "published": "2026-12-02T02:23:16+00:00",
+      "summary": "Siemens Healthineers Pushes AI Deeper Into Hospitals With Sana Pilot and Synion Launch&nbsp;&nbsp;ad-hoc-news.de",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWElKSVJwUFlkaGNUTnpYdkhfVmo0ZFg4cUpZeC03N0xaYjRBOUU2Tjh1Z2duZ012dUxxcjc4Y0Q1MGZvVl9ablFSWWY2LTVCT3c2MTVBUUtweVFZWGp5TEFnX0JqQ0FUd0JhUW1PSFZ5dzR3UEZpVGNZcnFZRXZpZTkyNmpqc2ZjbGw3M05HblZGREpqbEpHTkp4M3ZrMHoyM25qcDBER3lHSVFMcTNYRW52S3lUNzJjNkJERlhlaUpSTk1IZTN3bXF3VWRjLV9VNll0UGd3aHBvLXFNWElORTFmTVdwa25TVk1SSXdYcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "82b1b7917d00",
       "title": "Bipolar-Schizophrenic Woman Reported Missing Out Of Lindenwold: Authorities",
       "published": "2026-12-01T22:15:28+00:00",
@@ -1926,19 +1896,6 @@
       "matched_keywords": []
     },
     {
-      "id": "af88f7cdf55a",
-      "title": "Red Spouter, Yellowstone’s Multi-Personality Thermal, Created By 1959 Earthquake - Cowboy State Daily",
-      "published": "2026-12-01T17:57:00+00:00",
-      "summary": "Red Spouter, Yellowstone’s Multi-Personality Thermal, Created By 1959 Earthquake&nbsp;&nbsp;Cowboy State Daily",
-      "sources": [
-        {
-          "name": "Cowboy State Daily",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGowQURLNkllS1FSZkFZSk9lNHJlWGptMFpCUVBjRW1CZEpBVkZOb1JhdjlKamktdmNlRXlpcEV1bW02YVFFaVNhajBtbWlKalV4SHRSSmtrcnYwYXNBa01mbnVXVzcyRDM1eUdCdjZvdmtvYnBsUmwwcURGS0RXWGhOSUFWTmhGNm9kZUk0UUx2STJkX2hvR3NfYUQ3Z1h1MzBxZUUxQjBVWkFFa3pHVThEZTI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "dd88a49e139e",
       "title": "Experts Urge Independent Board to Investigate Food Safety Failures",
       "published": "2026-12-01T14:01:23+00:00",
@@ -1963,6 +1920,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "6a9a737e7fe3",
+      "title": "Tyson Fury cleared to fight Joshua after schizophrenia claim edited",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Tyson Fury cleared to fight Joshua after schizophrenia claim edited&nbsp;&nbsp;NewsGhana",
+      "sources": [
+        {
+          "name": "NewsGhana",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia"
+        }
+      ]
     },
     {
       "id": "6e63905724fc",
@@ -7040,35 +7016,6 @@
           "type": "indication",
           "name": "hypertension",
           "keyword": "hypertension"
-        }
-      ]
-    },
-    {
-      "id": "509edcea6f27",
-      "title": "THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF",
-      "published": "2026-12-03T16:17:53+00:00",
-      "summary": "THINK PH – From COPD to Pulmonary Hypertension&nbsp;&nbsp;European Lung Foundation | ELF",
-      "sources": [
-        {
-          "name": "European Lung Foundation | ELF",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension"
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension"
-        },
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "COPD"
         }
       ]
     },
