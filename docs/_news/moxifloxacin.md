@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Jo thought her night sweats and exhaustion were simply the menopause, until doctors told her she had just weeks to live. 😢
 
@@ -64,6 +64,16 @@ In Bradford, 26-year-old tyre fitter Harry Lewin h](https://news.google.com/rss/
 <span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+---
+
+### [US Track Star Faces Blood Cancer Diagnosis at 24; Starts GoFundMe to Support Herself](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
+
+### [Doctor explains the co-infection risk of HIV and tuberculosis and the importance of timely diagnosis | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPckp1OThtamhKR0haMUExR0VUcjg4Zm5XS0t2ZU5HM21mbXdHcG5UTXgwMTExSVlPV3E3N2VRN1RYZmVOVDV5NGRhakYyaVBxYVI4c1NqcE8zMTRMOWxHamhnTW55d0hycDROaVJKejFsLXVMa3Z0bWpDeWM2aVhMNFVzb0w4eDRhRjBiTG4zT1RmWE53YV94SXFXWkRDYXM2TlhmQ1dPTkt3d18tdjg4cWtwM2pCOGppWjRleXRjNE5LVzBlUXRDZnBPeWI3Y3E1LUFpZkxTWk1MRXhMS1h0cGRnYlZQV2dodFNGbFBJcU1JYnVOa1pOQ2pCYmpFQdIBgwJBVV95cUxOUW45Vmc1Q1lQRkg3ank3LWJlM3MxWTNaWTQ0VkZ3UW5BcExmbWJFT1hiX1hsTmFXY28wN1MzSEZGVlpIbEwtdWpLZWM1QmtwWHJDanozek1wcUFHQzdFSEtWdnh3dG91MVdnTjJtcERIUkp5X08tSXphYi1yV1JLRUxMRnRKcjBFUVVYMEJJTzFudTR5WXFNUXhBVksxRW5IZjA4RTIzZUlZd0dsNGhSMVN5bUJSQ3k0SWZOZTFnNEJIVGtHUElHSUR1cFZEUDltUEdxa0M5c3FDMk1aMXM0bVVKeUQwU1VuYmZWaXVvMVRfbXdaUXFoRUZyOVBPLXQwbDlN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPckp1OThtamhKR0haMUExR0VUcjg4Zm5XS0t2ZU5HM21mbXdHcG5UTXgwMTExSVlPV3E3N2VRN1RYZmVOVDV5NGRhakYyaVBxYVI4c1NqcE8zMTRMOWxHamhnTW55d0hycDROaVJKejFsLXVMa3Z0bWpDeWM2aVhMNFVzb0w4eDRhRjBiTG4zT1RmWE53YV94SXFXWkRDYXM2TlhmQ1dPTkt3d18tdjg4cWtwM2pCOGppWjRleXRjNE5LVzBlUXRDZnBPeWI3Y3E1LUFpZkxTWk1MRXhMS1h0cGRnYlZQV2dodFNGbFBJcU1JYnVOa1pOQ2pCYmpFQdIBgwJBVV95cUxOUW45Vmc1Q1lQRkg3ank3LWJlM3MxWTNaWTQ0VkZ3UW5BcExmbWJFT1hiX1hsTmFXY28wN1MzSEZGVlpIbEwtdWpLZWM1QmtwWHJDanozek1wcUFHQzdFSEtWdnh3dG91MVdnTjJtcERIUkp5X08tSXphYi1yV1JLRUxMRnRKcjBFUVVYMEJJTzFudTR5WXFNUXhBVksxRW5IZjA4RTIzZUlZd0dsNGhSMVN5bUJSQ3k0SWZOZTFnNEJIVGtHUElHSUR1cFZEUDltUEdxa0M5c3FDMk1aMXM0bVVKeUQwU1VuYmZWaXVvMVRfbXdaUXFoRUZyOVBPLXQwbDlN?oc=5)
 
 ---
 

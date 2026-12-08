@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Epinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>19 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,57 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (19)
+
+### [On obeying the warnings that come with supplemental oxygen - COPD News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEVyVkt5dkZsOHFXZGpBd1AyT2RfZXh5M1U2X1RPMTc1d1JlX3RRWmU3WkV4d3pyMkhjRnI5SnZEdEVIWlFpdC1hUnNEbGNXREJqUUZfTnFfVkJBX05oLU5CdThiV0Ffd3R5cldBSFBVR0k1UEFOb184djEzTmlEcWJB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [COPD News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEVyVkt5dkZsOHFXZGpBd1AyT2RfZXh5M1U2X1RPMTc1d1JlX3RRWmU3WkV4d3pyMkhjRnI5SnZEdEVIWlFpdC1hUnNEbGNXREJqUUZfTnFfVkJBX05oLU5CdThiV0Ffd3R5cldBSFBVR0k1UEFOb184djEzTmlEcWJB?oc=5)
+
+---
+
+### [Bouargoub health center: COPD screening caravan on December 11 - Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
+
+---
+
+### [Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
+
+---
+
+### [Caution over digital skills gap in COPD care - Medical Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeFRwYThlbHVGUGt6dkNCNW5EbUFXU3NiZjZMMjZYRy1JZTVaZW9WZXBwcVFSTlpZY0dOTzNBRXBySzJVR1Y4VDVlbnFBTkdiY2FTN1RVc3AyeFpGejFWY3J1NGR2S3ZGSWF3UkxLLXE2VDBpamo5ZHQ2UVJhZ1ZhZkxkdzhwamdkeUtqUDB2WndhNS1jeko2Xw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Medical Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeFRwYThlbHVGUGt6dkNCNW5EbUFXU3NiZjZMMjZYRy1JZTVaZW9WZXBwcVFSTlpZY0dOTzNBRXBySzJVR1Y4VDVlbnFBTkdiY2FTN1RVc3AyeFpGejFWY3J1NGR2S3ZGSWF3UkxLLXE2VDBpamo5ZHQ2UVJhZ1ZhZkxkdzhwamdkeUtqUDB2WndhNS1jeko2Xw?oc=5)
+
+---
+
+### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+---
 
 ### [KATSEYE's Megan Says She Has Bronchitis, Group Backs Out of Jingle Ball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmZ2VGRiVjBFZnF2U3o2NlJKSFEyTE1BSlhpdnVtMHE4YmRyREtXMzB6cTV0OWtjVWVGNDY2SE1PZV9iblhHdmdyQ0QxSUs1X1NmcXFYRUpHaE40RXJnSkpzcW53YWlNM1YyQnE1NHZ3NTVVODhSZkhfVjhoTGhQamI5THlOT1BqbzZ1TEFBdldveldvSVZhT2pqcFFtTUFZS2lPdlp3RnB5Y2VwOWc?oc=5)
 

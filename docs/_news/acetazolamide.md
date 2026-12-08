@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
 <li>intestinal obstruction</li>
-<li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
+<li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe disease</span></li>
 <li>myopathic intestinal pseudoobstruction</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [From Enzyme Replacement Therapy to Gene Therapy: A Cross-Sectional Registry Analysis of Interventional Clinical Trials in Pompe Disease](https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5)
+
+---
+
+### [Pompe Disease Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1J1MmJDaHJqREV1Vk9ZUm1Db281VGxVSDlYR2Izb0IxS01UMFQwM2VOeURzUlJwOFl4b21vYW0zRy0xcWtqZjZwOEswazFIcndxRGJSZEgwWU5BRXRidjRoY1hkUktoZUZmaTZ6a1pSb0RRZkx0R1VjS2VXa2VCNXZSSWJ6MU9MT3VmclhDSDlGeVl1dWhVNg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1J1MmJDaHJqREV1Vk9ZUm1Db281VGxVSDlYR2Izb0IxS01UMFQwM2VOeURzUlJwOFl4b21vYW0zRy0xcWtqZjZwOEswazFIcndxRGJSZEgwWU5BRXRidjRoY1hkUktoZUZmaTZ6a1pSb0RRZkx0R1VjS2VXa2VCNXZSSWJ6MU9MT3VmclhDSDlGeVl1dWhVNg?oc=5)
+
+---
 
 ### [Sustained Wide-Complex Tachycardia as the Initial Presentation of Arrhythmogenic Right Ventricular Cardiomyopathy in an Adolescent: A Case Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
 

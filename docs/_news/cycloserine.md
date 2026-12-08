@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Doctor explains the co-infection risk of HIV and tuberculosis and the importance of timely diagnosis | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPckp1OThtamhKR0haMUExR0VUcjg4Zm5XS0t2ZU5HM21mbXdHcG5UTXgwMTExSVlPV3E3N2VRN1RYZmVOVDV5NGRhakYyaVBxYVI4c1NqcE8zMTRMOWxHamhnTW55d0hycDROaVJKejFsLXVMa3Z0bWpDeWM2aVhMNFVzb0w4eDRhRjBiTG4zT1RmWE53YV94SXFXWkRDYXM2TlhmQ1dPTkt3d18tdjg4cWtwM2pCOGppWjRleXRjNE5LVzBlUXRDZnBPeWI3Y3E1LUFpZkxTWk1MRXhMS1h0cGRnYlZQV2dodFNGbFBJcU1JYnVOa1pOQ2pCYmpFQdIBgwJBVV95cUxOUW45Vmc1Q1lQRkg3ank3LWJlM3MxWTNaWTQ0VkZ3UW5BcExmbWJFT1hiX1hsTmFXY28wN1MzSEZGVlpIbEwtdWpLZWM1QmtwWHJDanozek1wcUFHQzdFSEtWdnh3dG91MVdnTjJtcERIUkp5X08tSXphYi1yV1JLRUxMRnRKcjBFUVVYMEJJTzFudTR5WXFNUXhBVksxRW5IZjA4RTIzZUlZd0dsNGhSMVN5bUJSQ3k0SWZOZTFnNEJIVGtHUElHSUR1cFZEUDltUEdxa0M5c3FDMk1aMXM0bVVKeUQwU1VuYmZWaXVvMVRfbXdaUXFoRUZyOVBPLXQwbDlN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPckp1OThtamhKR0haMUExR0VUcjg4Zm5XS0t2ZU5HM21mbXdHcG5UTXgwMTExSVlPV3E3N2VRN1RYZmVOVDV5NGRhakYyaVBxYVI4c1NqcE8zMTRMOWxHamhnTW55d0hycDROaVJKejFsLXVMa3Z0bWpDeWM2aVhMNFVzb0w4eDRhRjBiTG4zT1RmWE53YV94SXFXWkRDYXM2TlhmQ1dPTkt3d18tdjg4cWtwM2pCOGppWjRleXRjNE5LVzBlUXRDZnBPeWI3Y3E1LUFpZkxTWk1MRXhMS1h0cGRnYlZQV2dodFNGbFBJcU1JYnVOa1pOQ2pCYmpFQdIBgwJBVV95cUxOUW45Vmc1Q1lQRkg3ank3LWJlM3MxWTNaWTQ0VkZ3UW5BcExmbWJFT1hiX1hsTmFXY28wN1MzSEZGVlpIbEwtdWpLZWM1QmtwWHJDanozek1wcUFHQzdFSEtWdnh3dG91MVdnTjJtcERIUkp5X08tSXphYi1yV1JLRUxMRnRKcjBFUVVYMEJJTzFudTR5WXFNUXhBVksxRW5IZjA4RTIzZUlZd0dsNGhSMVN5bUJSQ3k0SWZOZTFnNEJIVGtHUElHSUR1cFZEUDltUEdxa0M5c3FDMk1aMXM0bVVKeUQwU1VuYmZWaXVvMVRfbXdaUXFoRUZyOVBPLXQwbDlN?oc=5)
+
+---
 
 ### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
 

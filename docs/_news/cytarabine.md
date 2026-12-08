@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Cytarabine News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 
 ## Related News (50)
 
+### [How to be your own advocate—from a breast cancer survivor - THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5)
+
+---
+
+### [Cancer Patient Worries He Won’t Get To Play Elder Scrolls VI: Sentinel, So Bethesda Lets Him Play It Early](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWExREVCNjRZYW5ZWVcwOVpCOV9WVVVUU3RRczZwaVlVMW5KQzNHUW53QURaVEhDalJvNG1mNWh6cDBWc1JHWTFobzAwN2JacER1bjVLbUN1MC15VV84Wnd2d1M2cFQ2SC0xS1Y0OTRIRWxnYUdBZnVUSUtydFhjT3NfUVpPeVVZb3hIRlRvTVRjWUZTc21Z?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Kotaku](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWExREVCNjRZYW5ZWVcwOVpCOV9WVVVUU3RRczZwaVlVMW5KQzNHUW53QURaVEhDalJvNG1mNWh6cDBWc1JHWTFobzAwN2JacER1bjVLbUN1MC15VV84Wnd2d1M2cFQ2SC0xS1Y0OTRIRWxnYUdBZnVUSUtydFhjT3NfUVpPeVVZb3hIRlRvTVRjWUZTc21Z?oc=5)
+
+---
+
 ### [Exact diagnosis, expertise and the right donor give patients a fresh start at Zydus Cancer Hospital, Ahmedabad - ANI News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ3NwWXdnandoWm5KVDVNVXQtZ3IySHlMYmIzOXNXR3l5MzdsU1UzWkgxNU0tY1l1Qkd6R1lyalFwMS1SYm5aZkVZZDYwZlR6Ul9tbVNncXRBX1NNaUpvcEMwWTg5T3ZBaHFuSjdRTW91LVAxdWg4QWpxajJtTnMyRnhkZWctR3BkMlRmZFZzb0RMTExuTTk2ZmFWd0lGUDRtQmcwd29sYVFaLWw5MHdUWF82WVpiTDN6bnBWSEk1ZmxBYkgtay1oV2Y1RGxQdTk2eTRfc3FOWEFWcFVOV2RHN3pZLWk3cldUUDY0QzdUZWg?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cancer</span>
@@ -70,6 +90,16 @@ Source: [Grimsby Live](https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1Jl
 <span class="news-basis">Link: “malignancy” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXk0YTNmNFRmZDZTdXFXY2VmVDExS1IxVlczLVJEVnhWODBCMDFpNDBnSkxlOVVBb0RvcGprRDd5anpTOXQzd3J2bFZmNTNZalNlWjVGeWNELUx6Zk01dFNlWGRWQk9mbXJmQjcxUXE5NUtOVE1fMjRsX01WRS16R3J4UnpyTU00MnVlcVhXYlNHa0RfLV8zZkNZTzlaNTg?oc=5)
+
+---
+
+### [Bethesda invites cancer patients who say they are 'afraid of dying before they can play' to play 'The Elder Scrolls VI: Sentinel' early.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1RfSm1Wa2l2aVlEaUJlV1Uyb0dSZlozR2h2N3FlemtKMHh3SXRxTGtTLVloRnVoY1BiMUJEY3FETm9CYTE0UlViMExJRnZrdV9PdnRIM05qRC1GRHVKUVpkR2FLbEtNRVRqcm44WFl0bVBWdXY5UFZDWUZ2MUFhVElNMGdQRjAwUHBqdnppSVBRMHR0VDJuaW9lQVdCZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [GIGAZINE](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1RfSm1Wa2l2aVlEaUJlV1Uyb0dSZlozR2h2N3FlemtKMHh3SXRxTGtTLVloRnVoY1BiMUJEY3FETm9CYTE0UlViMExJRnZrdV9PdnRIM05qRC1GRHVKUVpkR2FLbEtNRVRqcm44WFl0bVBWdXY5UFZDWUZ2MUFhVElNMGdQRjAwUHBqdnppSVBRMHR0VDJuaW9lQVdCZw?oc=5)
 
 ---
 
@@ -174,6 +204,16 @@ Source: [Scoop Upworthy](https://news.google.com/rss/articles/CBMitwFBVV95cUxOcm
 <span class="news-basis">Link: “malignancy” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWk1ETlpaREFfZGlmRVZQbHUyRVR6Mk9TYTZnLUFKNjVYZ1YwT19LamdJaVhjMlllTUZENUQ0dldKNlNTa3ZReTVIbFlzQU90WVpmdENOekI0ODdrRHhhTXhmQjk0TXNvbWY1cGtvSGN3X0JHYWpuUmhLWTBPaUR6WWVlaTlLdDZ2bTlpYmg0NmxSUk4zOFR6d21ZOHM0Wjk1UmV5WWh0aWx5aUZB?oc=5)
+
+---
+
+### [Breast Cancer Recurrence: GLP-1s, Hormone Therapy May Lower Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5)
 
 ---
 
@@ -528,46 +568,6 @@ Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMimwFBVV95c
 <span class="news-basis">Link: “tumor” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFNReVVwbld5VVI4RzZpMnN6UnBMNEdPLTBCUHoyN3JBTHlFNXpXU3FIUkxaeV9OLVZ5U3pfUWJ0dUs2YWNvV05HdmFYZ1FMcmc0eGhrSnZTTGJKaHRhTVBTb3dDRi1aMk9RQTBlaHNSUGthR2VxRzI4bzFGNDBnVXJwNjFpamJZM0VmT1k2Q1VpOWpGQW9mT0ZkT3B5U09VM3diVjUxXzQ?oc=5)
-
----
-
-### [Poorly Differentiated Thyroid Carcinoma: Isabella’s Story - Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmZLek1mRnU0SUZYSWRFeVNmSkdJS3drbEwwQkx6REtMVW5QVk1nUXJSQXdvTHFYRWdtSmtKMWxYdElNQ0l6MHIyVkJ4MG8tb01zTEV6anRUQ0Q1T0ZBVUNBSG5jOUJHX2lZUHJ0N2pzQkFMRThmajNhUkpIUlFlOUZ3anQ3OHBhdzdra1lYa3h1aW9HbUtjZmloUTc2bldpOTY5aWpoaWh5WGl5ZTBsUVNaY05raEs0N1E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmZLek1mRnU0SUZYSWRFeVNmSkdJS3drbEwwQkx6REtMVW5QVk1nUXJSQXdvTHFYRWdtSmtKMWxYdElNQ0l6MHIyVkJ4MG8tb01zTEV6anRUQ0Q1T0ZBVUNBSG5jOUJHX2lZUHJ0N2pzQkFMRThmajNhUkpIUlFlOUZ3anQ3OHBhdzdra1lYa3h1aW9HbUtjZmloUTc2bldpOTY5aWpoaWh5WGl5ZTBsUVNaY05raEs0N1E?oc=5)
-
----
-
-### [DISTINCT-I Phase 2 Trial: Kidney-Preserving Strategy in High-Risk Upper Tract Urothelial Carcinoma](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
-
----
-
-### [Padeliporfin Shows 89% Response in Bladder Cancer Trial](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmtuby13dEs1M043YmFIMHp4X2pSTC1ZSUxkVk9mc2ZKVHFjM2xVOWMzS2lha056YUlUcXZ1T20yenZSclZGQjNSd2dKUF93Qy1qaENXVUlaSTZ2RzFqT3FZZFlWeWhSWGNjdk5wOUdjLUduMU5iUWFjVXBmOUluVS16bFJGeWhJLXp6WmEybTZ1bEd2NlpFSEhhcw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmtuby13dEs1M043YmFIMHp4X2pSTC1ZSUxkVk9mc2ZKVHFjM2xVOWMzS2lha056YUlUcXZ1T20yenZSclZGQjNSd2dKUF93Qy1qaENXVUlaSTZ2RzFqT3FZZFlWeWhSWGNjdk5wOUdjLUduMU5iUWFjVXBmOUluVS16bFJGeWhJLXp6WmEybTZ1bEd2NlpFSEhhcw?oc=5)
-
----
-
-### [Gowanda 4-year-old battling cancer to be featured in NFL's 'My Cause My Cleats' campaign](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0NCZU1ORWtHM3BTWDBXVTkybm42QlR2ZVVvNzAyUnh0enZBRTVpUVpHWDQxRTFQUjd3S2tPbmU3ME81QmJURmZnMEZTbXNodUxRNXBTY2N1UlZ6ZE1GeG1qNkprbFMxN3RyYVo4SVctakVvQWtTMDN5LV9kVTRLdUVMeHpIWVNKb3UtQno5Sm5CaDVWeVVIZWFwLUxONXY3VGFuWTBZSDB1cGNyTlF6T1VCMU9lQWV1VkQwX3dDS2YtY2JoczZJSUVDQjl6ZjhDOWw1MTVCWXE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [WKBW](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0NCZU1ORWtHM3BTWDBXVTkybm42QlR2ZVVvNzAyUnh0enZBRTVpUVpHWDQxRTFQUjd3S2tPbmU3ME81QmJURmZnMEZTbXNodUxRNXBTY2N1UlZ6ZE1GeG1qNkprbFMxN3RyYVo4SVctakVvQWtTMDN5LV9kVTRLdUVMeHpIWVNKb3UtQno5Sm5CaDVWeVVIZWFwLUxONXY3VGFuWTBZSDB1cGNyTlF6T1VCMU9lQWV1VkQwX3dDS2YtY2JoczZJSUVDQjl6ZjhDOWw1MTVCWXE?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "AIDS (hiv infectious disease) News"
+title: "HIV infection (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 3 articles, 19 related drugs."
+description: "Health news about HIV infection (hiv infectious disease). 6 articles, 19 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# AIDS (hiv infectious disease) News
+# HIV infection (hiv infectious disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>3 news articles</strong> and 19 related drugs.
+<p class="key-answer" data-question="What news is there about HIV infection (hiv infectious disease)?">
+<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>6 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “AIDS” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “HIV infection” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -54,7 +54,31 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Woman investigated over claims of HIV infection, blood donations - Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
+
+2026-12-08
+
+Source: [Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
+
+---
+
+### [Young Americans Have No Memory of AIDS at its Worst – They’re Still at Risk of Infection, Even When HIV Doesn’t Feel Like a Threat - CU Anschutz newsroom](https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZ9IBigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZw?oc=5)
+
+2026-12-07
+
+Source: [CU Anschutz newsroom](https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZ9IBigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZw?oc=5)
+
+---
+
+### [Vivent Health + TPAN commemorates World AIDS Day with community gathering - Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
+
+2026-12-05
+
+Source: [Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
+
+---
 
 ### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
 

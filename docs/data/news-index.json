@@ -1,7 +1,1815 @@
 {
-  "generated": "2026-12-08T02:39:25.627811+00:00",
-  "count": 346,
+  "generated": "2026-12-08T19:08:54.078451+00:00",
+  "count": 383,
   "news": [
+    {
+      "id": "fdc63c0f7f9a",
+      "title": "On obeying the warnings that come with supplemental oxygen - COPD News Today",
+      "published": "2026-12-08T16:52:18+00:00",
+      "sources": [
+        {
+          "name": "COPD News Today",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEVyVkt5dkZsOHFXZGpBd1AyT2RfZXh5M1U2X1RPMTc1d1JlX3RRWmU3WkV4d3pyMkhjRnI5SnZEdEVIWlFpdC1hUnNEbGNXREJqUUZfTnFfVkJBX05oLU5CdThiV0Ffd3R5cldBSFBVR0k1UEFOb184djEzTmlEcWJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07fe58537e04",
+      "title": "From Enzyme Replacement Therapy to Gene Therapy: A Cross-Sectional Registry Analysis of Interventional Clinical Trials in Pompe Disease",
+      "published": "2026-12-08T16:46:39+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "Pompe disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bf63898da99",
+      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,BLCO,ALT,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,SPMC,GEF-B,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-08T13:01:12+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb01LOFVUYUJTUkVtY3JXbGJTREhTN0pzTkV0bF9taDhqRWUydV9WT3BmNHJsb3VNTUlRVGh6YjZVUkJ1QkU3eDBaQ29FRVB1SXZ0U0JYVEZEc01yMUIxYS1pdnBTQmRhclNWd1lWWk9aRTJidFd3Z2FKM2NiVEluN2hTUDQxUHFlblRqQWZNaDFGaUtfSGdjVFFlZzdCZEMzMXcxRFhEV2ZlUzZURkFUTWNFUHg3MDFYM25nc3luYVVJOEhua2ZkSUFvcWtBSkdoUEpvT05uRWZ2eXdSV0dNbw?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMWFmdU1YMUJrZDVLWkJIR3c1RTZBVHo0LTNtcHhMTTk5OUxKbTUxa3BFcWxYbDNnOXFSMTRkRnhnaklFVmhxU3lKaFMzN3k4cTdMNWJ0cHpBZVpaSEQ4bktGSlE4ejhjVmR1ZFFSRndHREI4Z1RoOEhSWTEzaVV2XzFad2FDZk9GOXlWMkFFTHgzQlhnV19sd0lnQmRsVzl2bVRUSHJpRnhCM1NEd0h1SXZzcmJKSHR2bGJEVjdKbUxUQW00bXYwMVVVcE4wX1ZjQlpzYmQxN3lhVkFVenNTQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77b26e11245e",
+      "title": "Scientists create breakthrough vaccine to fight canine Chagas disease",
+      "published": "2026-12-08T16:25:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chagas cardiomyopathy",
+          "keyword": "Chagas disease",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "chloramphenicol",
+              "name": "Chloramphenicol",
+              "url": "/drugs/chloramphenicol/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            },
+            {
+              "slug": "sulfacetamide",
+              "name": "Sulfacetamide",
+              "url": "/drugs/sulfacetamide/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "371c7c1a329b",
+      "title": "Cerebral Toxoplasmosis As the Initial Presentation of Advanced HIV Infection in an Elderly Patient: A Case Report",
+      "published": "2026-12-08T15:46:38+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmosis",
+          "related_drugs": [
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2700b280fab0",
+      "title": "Bouargoub health center: COPD screening caravan on December 11 - Nessma TV",
+      "published": "2026-12-08T10:05:00+00:00",
+      "sources": [
+        {
+          "name": "Nessma TV",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fcdee06e53d",
+      "title": "Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes",
+      "published": "2026-12-08T09:56:18+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8fc601ac1a3",
+      "title": "Woman investigated over claims of HIV infection, blood donations - Focus Taiwan",
+      "published": "2026-12-08T09:48:00+00:00",
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "HIV infection",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5cf7d283f8b",
+      "title": "'See the person, not the disease': Leprosy surgeon wins HD Hyundai award - Korea JoongAng Daily",
+      "published": "2026-12-08T08:05:06+00:00",
+      "sources": [
+        {
+          "name": "Korea JoongAng Daily",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3ZiVG9wZHphQm1ZbUlvZThCTUVILUoySmVla1Q1b0JxcUZmODBFVjRnQnBhOWFZSGdFdEFWZVJJazZDd2JYM2ZMNnVwNXdVQVRJbkY4TXpBS1pIQ0VUZVhwRlVQenliQnVIMG1uQ1V6U0NTem44U1FETXpINHNrRzZtdzRxVHJudENFTHFlcWV3N3JZcnozVG5LVURvWVhHaV93UTdxdUlISk5PenE1WHBwa3pYV0tJUVkxbEd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b754ce8187be",
+      "title": "Annual Rituximab Matches 6-Monthly Dosing in RRMS",
+      "published": "2026-12-08T07:31:16+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "relapsing-remitting multiple sclerosis",
+          "keyword": "RRMS",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96af73dc48c6",
+      "title": "Caution over digital skills gap in COPD care - Medical Independent",
+      "published": "2026-12-08T07:27:20+00:00",
+      "sources": [
+        {
+          "name": "Medical Independent",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeFRwYThlbHVGUGt6dkNCNW5EbUFXU3NiZjZMMjZYRy1JZTVaZW9WZXBwcVFSTlpZY0dOTzNBRXBySzJVR1Y4VDVlbnFBTkdiY2FTN1RVc3AyeFpGejFWY3J1NGR2S3ZGSWF3UkxLLXE2VDBpamo5ZHQ2UVJhZ1ZhZkxkdzhwamdkeUtqUDB2WndhNS1jeko2Xw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f0360faabcc",
+      "title": "[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review",
+      "published": "2026-12-08T07:22:17+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff2fe71753eb",
+      "title": "How to be your own advocate—from a breast cancer survivor - THIRTEEN - New York Public Media",
+      "published": "2026-12-07T23:03:36+00:00",
+      "sources": [
+        {
+          "name": "THIRTEEN - New York Public Media",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "breast cancer",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "irinotecan",
+              "name": "Irinotecan",
+              "url": "/drugs/irinotecan/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e453b135b72",
+      "title": "Chagas disease diagnosis depends on clinical scenario and region, review finds",
+      "published": "2026-12-07T21:50:08+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chagas cardiomyopathy",
+          "keyword": "Chagas disease",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "chloramphenicol",
+              "name": "Chloramphenicol",
+              "url": "/drugs/chloramphenicol/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            },
+            {
+              "slug": "sulfacetamide",
+              "name": "Sulfacetamide",
+              "url": "/drugs/sulfacetamide/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f49c8fbd454",
+      "title": "Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News",
+      "published": "2026-12-07T19:05:19+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34837be79757",
+      "title": "Young Americans Have No Memory of AIDS at its Worst – They’re Still at Risk of Infection, Even When HIV Doesn’t Feel Like a Threat - CU Anschutz newsroom",
+      "published": "2026-12-07T18:47:30+00:00",
+      "sources": [
+        {
+          "name": "CU Anschutz newsroom",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZ9IBigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb1692393cc2",
+      "title": "Cancer Patient Worries He Won’t Get To Play Elder Scrolls VI: Sentinel, So Bethesda Lets Him Play It Early",
+      "published": "2026-12-07T18:30:24+00:00",
+      "sources": [
+        {
+          "name": "Kotaku",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWExREVCNjRZYW5ZWVcwOVpCOV9WVVVUU3RRczZwaVlVMW5KQzNHUW53QURaVEhDalJvNG1mNWh6cDBWc1JHWTFobzAwN2JacER1bjVLbUN1MC15VV84Wnd2d1M2cFQ2SC0xS1Y0OTRIRWxnYUdBZnVUSUtydFhjT3NfUVpPeVVZb3hIRlRvTVRjWUZTc21Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daa77e96d45f",
+      "title": "Girl, 13, with Tourette's 'put in isolation' at school over racist tic",
+      "published": "2026-12-07T08:01:08+00:00",
+      "sources": [
+        {
+          "name": "Metro.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5"
+        },
+        {
+          "name": "Yahoo Life UK",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByOVRSaThkYkgwSTNKcGo0S3NrNkhYSmU2dmtpSWhzN0kwaktWaHBPRGtXUV9Vc0tOUG9rNm11MkpiZEVWaDZMU1E3WVJhQ0pyOVJiZi1JSGlIQVk4YlI2YnNRMEpZa3hmRzFORWtXUThpSkVYb055UVFJZGZ0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e2485a77ed6",
+      "title": "IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,BLCO,ALT,VSNT,TSLX,LAKE,FRST,ENTX,GRNT,BLIN,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-06T16:21:54+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1YtRjgxY2RUOVYxNjNVZ3V3c0lmdUdkWmpxM1BZX0JRX0M5UGM0MVJETVYzNDRYc1Y3YXBKZFp3WW9MQkk5clFyTEVPaC1Ba012U1ItVjlqcGlGNS1YdFVUWnhvdWJqSlVwY09GcUFhbC12MGttejRJemtLN1pCeWF0SEhXbE9ZbHZaQ29XNE1idVVqc3FZb255dDkyay1WdUpURkhPZ0lhVE5LenZtdzEydlpsWXNkNVVsd0hsQXZPcERxYzlSaFhWTExzS2YyLU9vcHY2NFVqTFk?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRHluVzZIYmgzYkVRTW9PbWhXT3ZrWjRnaFphOExBUmRWVGhmX1BXekhQZF85bnhJSENmMWZZSFBUMVdPRFlEbWt2ckRkUV9BUmRvNldHNzVHMUdadjc1SmU1NTJqbVBxRDBjMWZISnhlWURObzZTTWhzSzNVRm9zejRhaEk0TjFiamFheDVGSEVkTVJjMjlubHpXM3BQRjlxOE9CSVktVFptVHBBUUZ2NXZNaEFGbEk0Vk5jajdCWTdRYXp2MUZJUnNwallpOEYybHBOYXdHN2M2UkxOeXdRXw?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSnFiY2RuZ2czZWY2clFkLVBmWlQ5SkpNUUJGTk1XVUdTUFNURFlQTjBVekRYS25iWVBnUkNNVC16ZUR0cUlyX2NHckVIMGo4QWVYVjRsQlJETk9SQWtXTzY4NUNURy1tUHdmYkRKQ0hfQ3M3Wko0SXRWS2daRmlveFkzcmg4UDBoUHhsZnJMZUk5TklKV241OVhwQ3p5blJXQ1NCdnBCLXNPQmxZRWlLeEx4ZzBQM3BybjNCS0VCeEdZRFZ1RHA2MXRUWTJrQkFGQjVJVERpUUhhcXNqR3hyVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7bf27051ba7f",
+      "title": "Doctor explains the co-infection risk of HIV and tuberculosis and the importance of timely diagnosis | Health - Hindustan Times",
+      "published": "2026-12-07T11:05:47+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPckp1OThtamhKR0haMUExR0VUcjg4Zm5XS0t2ZU5HM21mbXdHcG5UTXgwMTExSVlPV3E3N2VRN1RYZmVOVDV5NGRhakYyaVBxYVI4c1NqcE8zMTRMOWxHamhnTW55d0hycDROaVJKejFsLXVMa3Z0bWpDeWM2aVhMNFVzb0w4eDRhRjBiTG4zT1RmWE53YV94SXFXWkRDYXM2TlhmQ1dPTkt3d18tdjg4cWtwM2pCOGppWjRleXRjNE5LVzBlUXRDZnBPeWI3Y3E1LUFpZkxTWk1MRXhMS1h0cGRnYlZQV2dodFNGbFBJcU1JYnVOa1pOQ2pCYmpFQdIBgwJBVV95cUxOUW45Vmc1Q1lQRkg3ank3LWJlM3MxWTNaWTQ0VkZ3UW5BcExmbWJFT1hiX1hsTmFXY28wN1MzSEZGVlpIbEwtdWpLZWM1QmtwWHJDanozek1wcUFHQzdFSEtWdnh3dG91MVdnTjJtcERIUkp5X08tSXphYi1yV1JLRUxMRnRKcjBFUVVYMEJJTzFudTR5WXFNUXhBVksxRW5IZjA4RTIzZUlZd0dsNGhSMVN5bUJSQ3k0SWZOZTFnNEJIVGtHUElHSUR1cFZEUDltUEdxa0M5c3FDMk1aMXM0bVVKeUQwU1VuYmZWaXVvMVRfbXdaUXFoRUZyOVBPLXQwbDlN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tuberculosis",
+          "keyword": "tuberculosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9d053b244f14",
+      "title": "Pompe Disease Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
+      "published": "2026-12-07T11:03:57+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1J1MmJDaHJqREV1Vk9ZUm1Db281VGxVSDlYR2Izb0IxS01UMFQwM2VOeURzUlJwOFl4b21vYW0zRy0xcWtqZjZwOEswazFIcndxRGJSZEgwWU5BRXRidjRoY1hkUktoZUZmaTZ6a1pSb0RRZkx0R1VjS2VXa2VCNXZSSWJ6MU9MT3VmclhDSDlGeVl1dWhVNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "Pompe disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb3ce5bffd3c",
+      "title": "HIV-Associated Kaposi Sarcoma With Suspected Immune Reconstitution Inflammatory Syndrome and Supracondylar Amputation: A Case Report",
+      "published": "2026-12-07T03:51:20+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPMFc3TmtqN0dIX29PSzVhTW1KOC1fMGJrM1N5TzByWXFUYkxqblJrVEo0TmFrYVJ1VWlYN1ZhTzhDZnBoenp5MHJCNHNGUWNJZE11SzdwcjFIOV9qWWtmdXNWLVJzOWh1X3AyVi1kVHA4UUhJQjVrRWxkNE10NXdBZVdFRWF0STFiZGQ2ZE01WGlzdU43ZDZFZlZkLWNZOEFod0hOcUJpTmpxWHRJN0E0djlBbTBOd0VSUEpxWFJyT3dlWXI0NW1fZ3IxeTZUbzZhN1pObm54b1NESkxiVnRXb05GakdCb0xXcEhCanpKS0d5T0gwbzI1NHliX0g2V1drV1FvYklySEZ0SVRhdF82VTA0NTU0Undw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "human herpesvirus 8-related tumor",
+          "keyword": "Kaposi sarcoma",
+          "related_drugs": [
+            {
+              "slug": "trastuzumab",
+              "name": "Trastuzumab",
+              "url": "/drugs/trastuzumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65318107af27",
+      "title": "Bethesda invites cancer patients who say they are 'afraid of dying before they can play' to play 'The Elder Scrolls VI: Sentinel' early.",
+      "published": "2026-12-07T01:47:00+00:00",
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU1RfSm1Wa2l2aVlEaUJlV1Uyb0dSZlozR2h2N3FlemtKMHh3SXRxTGtTLVloRnVoY1BiMUJEY3FETm9CYTE0UlViMExJRnZrdV9PdnRIM05qRC1GRHVKUVpkR2FLbEtNRVRqcm44WFl0bVBWdXY5UFZDWUZ2MUFhVElNMGdQRjAwUHBqdnppSVBRMHR0VDJuaW9lQVdCZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11c0b274052a",
+      "title": "Breast Cancer Recurrence: GLP-1s, Hormone Therapy May Lower Risk",
+      "published": "2026-12-06T11:44:22+00:00",
+      "sources": [
+        {
+          "name": "Healthline",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "breast cancer",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "irinotecan",
+              "name": "Irinotecan",
+              "url": "/drugs/irinotecan/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fe54e8140c1",
+      "title": "IMNM270115P00017000 Interactive Stock Chart | IMNM Jan 2027 17.000 put Stock - Yahoo Finance",
+      "published": "2026-12-06T10:26:17+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBocE9sMnpiRmN6bldSQWswd3BiNml5Z0J0RXBBNkY5VnItMTUxdTlPTnBCWkl4OWJLWW5uNUJQamVZSEozbVEzNElTeDFQN1gzQ3pldW1yRG5wc1VReHIzWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a5daddc33a5",
+      "title": "IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,TSLX,FRST,LAKE,ENTX,GRNT,BLIN,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-06T00:55:37+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMV9PM1hsaDVIWklJRmI0eWp0Z0VTbVlpak9ORVlDUDZ4Q05tRURrQkRkNXlfN1BTUVgxMk5BYWFOaWtuUE5UY1UwZkJXaWVOYjVkRkdKVlRLU0RSNzBRZVFheVhMQnFONFRVb05qZkUyUF90TWtFR18tektBWUpaRjNGQVFFaWw5VlAxN2dkejZBeVVXaFY4b3pzZ0VPaEctQzBReHhaZWR2TXZpWTBxekd0eWYxSF9Pa1VsMGplMC1veXVCdDZmWV8wVUpEN2J6clh6SmRrWVlqX0E?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMmYwT19QUHc5cFBpSjlHcFVEckJwUWs2dzdPVnJXbVpDSEt5QmdIZ0YtOFJGWFRtMWRrcThYU2FvQmpwR255YTVzUG45RFNWTFZmbjBiaENOenJJY0VCTk9ySVp5T3lrdy04N24tQ1FSWUtEcEE5U0hGbVlJMmZJZE5qOFB0OHVWSDFIeTJ5OTlocE1NR0NwZDN1Z0tMQy1QMkM5LXk2aDZSekRyVEtvaVpMTm9WZlc0ZnRYQXU5R1RsandxRVZUTHJseTRZUVdYaGtodHZLeHZ3Qmc?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObEZRelJPTWh2NzZYbjZfT3NHekxaRUFoRS1vcFpmZEw3RDZuNHUtVFZ1UmM4RW0wMW1CN1l3UGNXRjFDcWo4c2dBVDFGcVg5eUxsZkY5VGRZWDFSSVdCZkdUQjBlZDZOZnVtMW5WQzdVYXlHSS05Smt5QXVnT2NWQzhsQm9BQXE1VDc0MWhjN1V6MHFob1VoMXF2ekxtS0ptSjNZZTNJaTNDTXotYS15M0JxcUtXZTgtUFVsS2dDVDB4YzVta2dWX2dfNERzM1BzeVpzQmtpcXNDTVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69142593c6e6",
+      "title": "A Michigan Mom Says Her 8-Year-Old Has ‘Childhood Dementia' and Could Lose the Ability to Walk, Talk and Recognize Her Parents. Her Dad Left His Job to Fight for a Cure - NewsBreak: Local News & Alerts",
+      "published": "2026-12-06T00:52:45+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0fdfd08dffd8",
+      "title": "SCAD opens ‘Common Threads’ at Atlanta History Center Dec. 18 - Rough Draft Atlanta",
+      "published": "2026-12-05T17:37:00+00:00",
+      "sources": [
+        {
+          "name": "Rough Draft Atlanta",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWljdGxVbWlybHFKZERrVmwzYm5hN1lZQ2VVM2FoNkl6U1N1NjhaLUJ1SUVDYm9XQ0tqdEo5MkxpOFZzeVZJbXpHTVBVOEl2T1ktTkt6cXBEblFjTXlZTGNLMGNSVTlIZkhpQXhQdHhiTUp6eDk2Z3owNE1hVVROajZxM1ZHbkVNaFlUTVY0YzI4MWh4dl92UUVYRDEyVExhdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f4790ca979e",
+      "title": "Vivent Health + TPAN commemorates World AIDS Day with community gathering - Windy City Times",
+      "published": "2026-12-05T16:01:14+00:00",
+      "sources": [
+        {
+          "name": "Windy City Times",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9713979f26df",
+      "title": "US Track Star Faces Blood Cancer Diagnosis at 24; Starts GoFundMe to Support Herself",
+      "published": "2026-12-04T19:42:00+00:00",
+      "sources": [
+        {
+          "name": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd586f2215ab",
+      "title": "Anxiety attack? No. She was having a heart attack at age 31",
+      "published": "2026-12-04T17:26:08+00:00",
+      "sources": [
+        {
+          "name": "www.heart.org",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "312ebb58bd07",
+      "title": "Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up",
+      "published": "2026-12-04T17:15:00+00:00",
+      "sources": [
+        {
+          "name": "InForum",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin's lymphoma",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98df5aabb703",
+      "title": "Cancer-hit mum shuns more chemo 'after trying everything in NHS toolbox' - The Sentinel",
+      "published": "2026-12-04T15:10:00+00:00",
+      "sources": [
+        {
+          "name": "The Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWdlU0hTUE0xLV9WWHFwQXhlMUU1YmlLOVh2ZVl0aDZtdm9xLVJuVndiUS1Fdm1RMnJuYThVQWZ5aEZTYjdubTQtZ0dOUldNMFB6cEF6a3I0UzRKVXpnOUtBNXktQzFJa3hsQXpNSGt5Ukl3ZC1vY2lHSFozODhJLVFiUmlyV0FYdmVSMzVXeTBLcGFQUUtaeWFMa9IBmwFBVV95cUxORWdlU0hTUE0xLV9WWHFwQXhlMUU1YmlLOVh2ZVl0aDZtdm9xLVJuVndiUS1Fdm1RMnJuYThVQWZ5aEZTYjdubTQtZ0dOUldNMFB6cEF6a3I0UzRKVXpnOUtBNXktQzFJa3hsQXpNSGt5Ukl3ZC1vY2lHSFozODhJLVFiUmlyV0FYdmVSMzVXeTBLcGFQUUtaeWFMaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28efa392d1e6",
+      "title": "Joe’s Bagel & Grill in Beachwood Hosts a Special Christmas Fundraiser for Local Teen Battling Cancer - 92.7 WOBM",
+      "published": "2026-12-04T13:45:24+00:00",
+      "sources": [
+        {
+          "name": "92.7 WOBM",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yak9jbEFaYlpQSk9iY3ZreEZQZnkxVm94ZTZuLUh0SGw5REFaRlFsbGoxdzNtckxGOTRkWF9YYXFxUi11blpkZ0ZmZlk3V3RNcG9GTnhTWlktSHBnLXg3d3pMR0VWU2RZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c529a8cc8b84",
+      "title": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record",
+      "published": "2026-12-04T08:05:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f80f622bb994",
+      "title": "Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study",
+      "published": "2026-12-03T22:20:53+00:00",
+      "sources": [
+        {
+          "name": "PLOS",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "relapsing-remitting multiple sclerosis",
+          "keyword": "relapsing-remitting multiple sclerosis",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42312e6183f0",
+      "title": "Scientists have figured out how to grow a cancer chemotherapy drug from tobacco - New York Post",
+      "published": "2026-12-03T15:14:00+00:00",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGVJRU1KTjl4bXNXQ1U2aGJWWXZZVkQ2aDBOU0E3aE5CazZPU2FnSXdiNTdaNkIwYzd0cDJhZ0FFdk9kWXdVRzhfMW4yQTQwYWQ2VVFiRkdnZEtnU0l2UDVzMDYtUlYtRTYyUi1MZHluN0VoQ1U4UEY1M21jVWZFVnd0N2swYTRKT2tMaV9JR3dkdzBQYU5VdmRVdXhWOWNvN2NpcmNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98d0c28f970e",
+      "title": "Tobacco Relative Produces Cancer Drug",
+      "published": "2026-12-02T10:53:39+00:00",
+      "sources": [
+        {
+          "name": "Denkstrom",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJVjZFbVRXcGsxV19VMGlTd3JndldUaDNtQWxkMTUwcjRRZUFYcGs4b2JRREsxR3dTazdGTzY2LTdNMk00eURJZlo2andVTXIwc0JmdEFmcWR2Z0hqQUJMQlMwWHo2dWd6OEQ0UHFleXNoOFd5bnoybWdvMzY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34347b32ce7a",
+      "title": "‘Feels like a second chance’: Delta Goodrem shares rare comments on her cancer battle",
+      "published": "2026-12-02T06:27:14+00:00",
+      "sources": [
+        {
+          "name": "News24",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOUW5yWExpUFpfZnotUHJRc0MtNXo0QkdTM05FZzdONXFJNHJQRXVWVHF5SVdCU3lqQk93ZFpjY001OWpBLVdqcV9VSW5yMnNpUVZYQnlzS1VZRklyU05wcVdsaVZjUXE0UlUzcHVnZ1JIbUJRWG5uSS1JNllYc1ZHUGFyRnVFcmstVnJuZGUtVkhrTUJ5U0d1VkxhUzlaeEJ0UVNMczlIQVV6bU5XUW5XUWpKRTlGdC0tT2dld0pqUHVWM25CZUxzM204by0yVktuT25UUDZBZWF0Tm9qNEd1ZDdCWUUyRlNiUTc1eHdFVzg2VEJleUM5aS15bFJCMmQ2MUpGT3Y4MzRoakswaXRwZTYxVi1UQ1k2TXJHa0luQlYtbFM3ZWpqckRNSUZNQdIBswJBVV95cUxOUVlTY1FqcUp2UzhjcEMwSGoxUGlVdEs0Q09mQzBqU2lfaDkybEZjYTRtY2FOTkxTRXFhcHhvNjJZSnRtaUNxb1g3M2xQdmk2ZlJHcF9HRjNXbHI2ZjlHZ1NZUVIzeUJfdFlmNl9UNzJKbzdLZG5nUkY1cVRwTlYyRF9PaS1FRFVWWHhKRWRaTlFhbFRVX3BsdmhEbkIyRDRSTjhHdl9Lc1NGd2QxZmRFT1ZybUN4eS05eEpLLU9BNmJpWWVQT29XRHhQV1BQdDFCWVJ2ZHpNcTdoekE1Q0dOOE9jeTk2SkxUZF9XMDdzT3lLZXNuOXV0M2MtM19EaDNTYU8xM0lpLS13T0VCdE56bG5Sak5Pc1BXaDdSTXAxOTNSYjZPT3VqSnF2NF90NVI2T3RR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfadbd0982a7",
+      "title": "Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News",
+      "published": "2026-12-02T05:13:00+00:00",
+      "sources": [
+        {
+          "name": "The Bolton News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5754e74a4ada",
       "title": "No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress",
@@ -276,67 +2084,6 @@
               "slug": "isoxsuprine",
               "name": "Isoxsuprine",
               "url": "/drugs/isoxsuprine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f49c8fbd454",
-      "title": "Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News",
-      "published": "2026-12-07T19:05:19+00:00",
-      "sources": [
-        {
-          "name": "Pulmonary Hypertension News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -992,31 +2739,6 @@
               "slug": "tacrolimus",
               "name": "Tacrolimus",
               "url": "/drugs/tacrolimus/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f80f622bb994",
-      "title": "Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study",
-      "published": "2026-12-03T22:20:53+00:00",
-      "sources": [
-        {
-          "name": "PLOS",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "relapsing-remitting multiple sclerosis",
-          "keyword": "relapsing-remitting multiple sclerosis",
-          "related_drugs": [
-            {
-              "slug": "dactinomycin",
-              "name": "Dactinomycin",
-              "url": "/drugs/dactinomycin/"
             }
           ]
         }
@@ -12762,71 +14484,6 @@
               "slug": "oxaliplatin",
               "name": "Oxaliplatin",
               "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dfadbd0982a7",
-      "title": "Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News",
-      "published": "2026-12-02T05:13:00+00:00",
-      "sources": [
-        {
-          "name": "The Bolton News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "halothane",
-              "name": "Halothane",
-              "url": "/drugs/halothane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
             }
           ]
         }

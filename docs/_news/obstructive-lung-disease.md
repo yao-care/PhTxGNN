@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
+title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 5 articles, 2 related drugs."
+description: "Health news about COPD (obstructive lung disease). 10 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# chronic obstructive pulmonary disease (obstructive lung disease) News
+# COPD (obstructive lung disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “chronic obstructive pulmonary disease” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “COPD” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (5)
+## Related News (10)
+
+### [On obeying the warnings that come with supplemental oxygen - COPD News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEVyVkt5dkZsOHFXZGpBd1AyT2RfZXh5M1U2X1RPMTc1d1JlX3RRWmU3WkV4d3pyMkhjRnI5SnZEdEVIWlFpdC1hUnNEbGNXREJqUUZfTnFfVkJBX05oLU5CdThiV0Ffd3R5cldBSFBVR0k1UEFOb184djEzTmlEcWJB?oc=5)
+
+2026-12-08
+
+Source: [COPD News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEVyVkt5dkZsOHFXZGpBd1AyT2RfZXh5M1U2X1RPMTc1d1JlX3RRWmU3WkV4d3pyMkhjRnI5SnZEdEVIWlFpdC1hUnNEbGNXREJqUUZfTnFfVkJBX05oLU5CdThiV0Ffd3R5cldBSFBVR0k1UEFOb184djEzTmlEcWJB?oc=5)
+
+---
+
+### [Bouargoub health center: COPD screening caravan on December 11 - Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
+
+2026-12-08
+
+Source: [Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
+
+---
+
+### [Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
+
+2026-12-08
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
+
+---
+
+### [Caution over digital skills gap in COPD care - Medical Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeFRwYThlbHVGUGt6dkNCNW5EbUFXU3NiZjZMMjZYRy1JZTVaZW9WZXBwcVFSTlpZY0dOTzNBRXBySzJVR1Y4VDVlbnFBTkdiY2FTN1RVc3AyeFpGejFWY3J1NGR2S3ZGSWF3UkxLLXE2VDBpamo5ZHQ2UVJhZ1ZhZkxkdzhwamdkeUtqUDB2WndhNS1jeko2Xw?oc=5)
+
+2026-12-08
+
+Source: [Medical Independent](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeFRwYThlbHVGUGt6dkNCNW5EbUFXU3NiZjZMMjZYRy1JZTVaZW9WZXBwcVFSTlpZY0dOTzNBRXBySzJVR1Y4VDVlbnFBTkdiY2FTN1RVc3AyeFpGejFWY3J1NGR2S3ZGSWF3UkxLLXE2VDBpamo5ZHQ2UVJhZ1ZhZkxkdzhwamdkeUtqUDB2WndhNS1jeko2Xw?oc=5)
+
+---
+
+### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+2026-12-08
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+---
 
 ### [North India Tops the Country for Obstructive Lung Disease, and Most People Don't Know It, Warns Doctor](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0Wi1FbndueklIMzVnOGdxTjR6aktKa2FaUFIyV2xWVEhNVDl6Qk82WEp3bG1oOGxBY2V4U2lSVXc2Nko2cEJnRm5ILVZmSXVUcmRMWURURVNrMFlyaUVfeVNJMzVTc2hVdEI2eW1FSU1rWW1BWEJ2NVZUdDlWWWlwNFUwQ3M0dnlUM2E0enB6SUY1RVRuN3BhXzVXYmZnOW9RUUMtXzd5LXhNLW82dzdoSWhZZWZBN0tOTnFYZDZSQjA4VFpPZko4V1NYVWNDNE9RNE9QSkdMbzkyb1UtcTNDSU10a3h5T3Z0ZUtIcnFrdVE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [A Michigan Mom Says Her 8-Year-Old Has ‘Childhood Dementia' and Could Lose the Ability to Walk, Talk and Recognize Her Parents. Her Dad Left His Job to Fight for a Cure - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5)
+
+---
 
 ### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 

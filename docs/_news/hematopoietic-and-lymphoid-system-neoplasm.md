@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 3 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 4 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Jo thought her night sweats and exhaustion were simply the menopause, until doctors told her she had just weeks to live. 😢
 
@@ -51,6 +51,14 @@ In Bradford, 26-year-old tyre fitter Harry Lewin h](https://news.google.com/rss/
 2026-12-06
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHdNUmI5SmI3ZlFuM09ZV19wWFpLRHdrRnlrbF9uOXNIU3hvaC1HTmVYU2lLbFBKeXhmTVVKMURwczZlM0VYcHY4LVhXZG5BaHVoM2NnUmEyLV93NWFhWUVub25adWg2UWNZRFV0cTBrck1jUzZCOFIxLTVrMG9qRXE2QzB6S1lWTnJTQzlzQ19hbTIybEZMbm9TSUNIQTJSeWJpMFp0OHZvS3k1eC1Idk41YWRCTVhydEQzSXZXZFBHUzZnNlMtbG9GeVRWdGdwMXYzYmpOdmh0TkRnMVQxdw?oc=5)
+
+---
+
+### [US Track Star Faces Blood Cancer Diagnosis at 24; Starts GoFundMe to Support Herself](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
+
+2026-12-04
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
 
 ---
 
