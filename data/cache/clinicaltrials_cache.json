@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T06:54:39.389041",
+  "last_check": "2026-12-08T01:33:07.527496",
   "seen_trials": {
     "Acetaminophen": [
       "NCT05039619",
@@ -2414,6 +2414,9 @@
     ],
     "Nepafenac": [
       "NCT07962981"
+    ],
+    "Acyclovir": [
+      "NCT07978256"
     ]
   }
 }
