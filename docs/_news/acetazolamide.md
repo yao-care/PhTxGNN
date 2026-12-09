@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [From Enzyme Replacement Therapy to Gene Therapy: A Cross-Sectional Registry Analysis of Interventional Clinical Trials in Pompe Disease](https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnl5Z3BKZk1JMUpHaDdwWGVZN2tQM0pkVzhtT3BZRnBRN3FaMU9hVjVUVndZdGVhRlI4VXdzVmkxOUZIWmpWaVdrMWFlWXRlWnBQVXliSDZMVEdjdmR0QU1BaTRwdlh4TzVDcVY0dzRPOEYzYVJ0blNBMjZnMlprdXVVb1BhTlVPcDlRUkpKakNxdjl1SllBWlFBMWtlT1UwaWxJeTFOWW1pR0tYZ2hlTG56TlJGUXVEQnpXTzh1MFlfR0llYUotdWc3VHQ2cHdMS2VOdmlwenkxSjNjdDFKQTBDYjQ3UUktaTFNdUxfOHNXMDg3TzFiY1J5M05RQzd4dXZj?oc=5)
+
+---
+
+### [Transthyretin Amyloid Cardiomyopathy (ATTR-CM) Market](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 10 articles, 2 related drugs."
+description: "Health news about COPD (obstructive lung disease). 11 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Persistent cough? 5 early signs of COPD you should never ignore - India Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORjhCNC1OcG9ublNIM2Z2SlpDelpEdmF1aDNjaG9UTVNCT2s2aEQ0U2pQNUJidERvNGVkUlRlX2VUYk5TaHFaYzhSRWNaNm9yU3dvRGNMQjlzSGpGRjNxNG5iYy02aG9USE5ERmtQdUltb3BMWlJfVmRIUnlISEZpT29VM0RWVjU1elZQQWUwRVV5UUlpa2QxQ3Z5UGFha2pDdndRLXdNRkdOWmx1U05Ka3pCYnFYMnB6UFE40gHAAUFVX3lxTE1PbnZEaTlzYjcwQlRQRFVlUmJfNWo4MXJra3h6RkdsZWFoeTc2QmpUMUpLcWNLYXk2aUIyQUFCMVlCaUYzLTZ1TzRUdXVvUjJoOWpLRC1kZmRRcjd0MzQ2YmVTTWhsYmxkRDV3WlNhQzNNS244cGp3eDlLSDFqZktGLW9VTWtIeDkwM0c1MXFET3V6QzNsTE1fbWFpd1hXaEhiUFNuMEI2NHQyZ0JxWktKQmFVVS1yVzFZTUhZMU03Wg?oc=5)
+
+2026-12-09
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORjhCNC1OcG9ublNIM2Z2SlpDelpEdmF1aDNjaG9UTVNCT2s2aEQ0U2pQNUJidERvNGVkUlRlX2VUYk5TaHFaYzhSRWNaNm9yU3dvRGNMQjlzSGpGRjNxNG5iYy02aG9USE5ERmtQdUltb3BMWlJfVmRIUnlISEZpT29VM0RWVjU1elZQQWUwRVV5UUlpa2QxQ3Z5UGFha2pDdndRLXdNRkdOWmx1U05Ka3pCYnFYMnB6UFE40gHAAUFVX3lxTE1PbnZEaTlzYjcwQlRQRFVlUmJfNWo4MXJra3h6RkdsZWFoeTc2QmpUMUpLcWNLYXk2aUIyQUFCMVlCaUYzLTZ1TzRUdXVvUjJoOWpLRC1kZmRRcjd0MzQ2YmVTTWhsYmxkRDV3WlNhQzNNS244cGp3eDlLSDFqZktGLW9VTWtIeDkwM0c1MXFET3V6QzNsTE1fbWFpd1hXaEhiUFNuMEI2NHQyZ0JxWktKQmFVVS1yVzFZTUhZMU03Wg?oc=5)
+
+---
 
 ### [On obeying the warnings that come with supplemental oxygen - COPD News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEVyVkt5dkZsOHFXZGpBd1AyT2RfZXh5M1U2X1RPMTc1d1JlX3RRWmU3WkV4d3pyMkhjRnI5SnZEdEVIWlFpdC1hUnNEbGNXREJqUUZfTnFfVkJBX05oLU5CdThiV0Ffd3R5cldBSFBVR0k1UEFOb184djEzTmlEcWJB?oc=5)
 

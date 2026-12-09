@@ -3,9 +3,9 @@ layout: default
 title: "chronic hepatitis B (chronic hepatitis b virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic hepatitis B (chronic hepatitis b virus infection). 1 articles, 3 related drugs."
+description: "Health news about chronic hepatitis B (chronic hepatitis b virus infection). 4 articles, 3 related drugs."
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # chronic hepatitis B (chronic hepatitis b virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about chronic hepatitis B (chronic hepatitis b virus infection)?">
-<strong>chronic hepatitis B (chronic hepatitis b virus infection)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>chronic hepatitis B (chronic hepatitis b virus infection)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “chronic hepatitis B”
 </ul>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Health news update December 9th: Warning about the risk of liver cancer in people with chronic hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
+
+2026-12-09
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
+
+---
+
+### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
+
+2026-12-08
+
+Source: [PIX11](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
+
+---
+
+### [Quest Diagnostics launches FDA-authorized diagnostic for chronic hepatitis B](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
+
+2026-12-08
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
+
+---
 
 ### [FDA approves Hibsago for chronic hepatitis B - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoniazid. 1 predicted indications."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Isoniazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Isoniazid?">
-<strong>Isoniazid</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Isoniazid</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,13 +27,23 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MkV1MVl6T0Z2a01JR0JLTHVyTEs4bkxUSVVVT3JNbE05WXlxZ3ptN0NDd0pyTThYS0ZEUDFhRkYxSlZ3dTlGTGRoNUM1ZFJETmdUd3hIXy1pd3RV0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5) · [3News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGRYdE15bm5PZmdUV3ZNNlFMcERTMEVwMzRtZ2o3dHdNdnI4RERNLTV2WXNLYl9tN1N0cmZLQlg5ODdlY3NROEVIaWNKZ0R2T2E4Y0x1NVpiRVlPbS0xeGQwNV8xYk9oVmZJaVhSZ05jc2F2Qnc5OEdLNDZkeFRVcmNYWEZSUQ?oc=5)
+
+---
 
 ### [Doctor explains the co-infection risk of HIV and tuberculosis and the importance of timely diagnosis | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPckp1OThtamhKR0haMUExR0VUcjg4Zm5XS0t2ZU5HM21mbXdHcG5UTXgwMTExSVlPV3E3N2VRN1RYZmVOVDV5NGRhakYyaVBxYVI4c1NqcE8zMTRMOWxHamhnTW55d0hycDROaVJKejFsLXVMa3Z0bWpDeWM2aVhMNFVzb0w4eDRhRjBiTG4zT1RmWE53YV94SXFXWkRDYXM2TlhmQ1dPTkt3d18tdjg4cWtwM2pCOGppWjRleXRjNE5LVzBlUXRDZnBPeWI3Y3E1LUFpZkxTWk1MRXhMS1h0cGRnYlZQV2dodFNGbFBJcU1JYnVOa1pOQ2pCYmpFQdIBgwJBVV95cUxOUW45Vmc1Q1lQRkg3ank3LWJlM3MxWTNaWTQ0VkZ3UW5BcExmbWJFT1hiX1hsTmFXY28wN1MzSEZGVlpIbEwtdWpLZWM1QmtwWHJDanozek1wcUFHQzdFSEtWdnh3dG91MVdnTjJtcERIUkp5X08tSXphYi1yV1JLRUxMRnRKcjBFUVVYMEJJTzFudTR5WXFNUXhBVksxRW5IZjA4RTIzZUlZd0dsNGhSMVN5bUJSQ3k0SWZOZTFnNEJIVGtHUElHSUR1cFZEUDltUEdxa0M5c3FDMk1aMXM0bVVKeUQwU1VuYmZWaXVvMVRfbXdaUXFoRUZyOVBPLXQwbDlN?oc=5)
 

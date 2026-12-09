@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
 <li>anaphylaxis</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
 </ul></li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Influenza, Common Cold Or Something Else? Understanding Winter Respiratory Infections In Children](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
+
+2026-12-09 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
+
+---
 
 ### [Rheumatic heart disease: how a sore throat can damage the heart - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
 

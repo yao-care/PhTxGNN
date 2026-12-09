@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [EcoPortal.net](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
+
+---
 
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 

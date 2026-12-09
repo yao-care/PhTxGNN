@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Efavirenz. 3 predicted indications."
 permalink: /news/efavirenz/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Efavirenz News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Efavirenz?">
-<strong>Efavirenz</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Efavirenz</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Efavirenz with the latest he
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Woman investigated over claims of HIV infection, blood donations - Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Efavirenz with the latest he
 <span class="news-basis">Link: “HIV infection” → original (approved) indication</span>
 
 Source: [Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
+
+---
+
+### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
 
 ---
 

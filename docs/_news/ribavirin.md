@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribavirin. 9 predicted indications."
 permalink: /news/ribavirin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ribavirin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ribavirin?">
-<strong>Ribavirin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Ribavirin</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,147 @@ This page combines the AI-predicted indications for Ribavirin with the latest he
 <p><a href="{{ '/drugs/ribavirin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (35)
+
+### [Abbott launches next-generation Alinity Anti-HCV assay to enable early detection of Hepatitis C antibodies - BioSpectrum India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNzdLb1prYi1PVXNFVDlLQjZ6QnA2c2JqTktFTWwwbnNvRFdwdkxQc1RBazZLcVZhbDliSG1CRjRya0kwdDhWYV91encyVDFtbG9ITFNBYmlLLVdtcUM3NE5EVDJva3NoRGRENmJoaWJJUmxFVy1HdHRYajBObjc3aEFXUlVwNENvYVRnM2xObFRhSTg4bXpVd1dwdU1EMGlqUkRaa0pRZ0w2WTZNUTBENHZ4TUtIZFRLTHRCXzZEaUE5T3VTNG1COXZjNFg2dGpKdlpPZ2xtNzZSNXVNemFvNVVVSDltX2Nlb3JVUU90OA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNzdLb1prYi1PVXNFVDlLQjZ6QnA2c2JqTktFTWwwbnNvRFdwdkxQc1RBazZLcVZhbDliSG1CRjRya0kwdDhWYV91encyVDFtbG9ITFNBYmlLLVdtcUM3NE5EVDJva3NoRGRENmJoaWJJUmxFVy1HdHRYajBObjc3aEFXUlVwNENvYVRnM2xObFRhSTg4bXpVd1dwdU1EMGlqUkRaa0pRZ0w2WTZNUTBENHZ4TUtIZFRLTHRCXzZEaUE5T3VTNG1COXZjNFg2dGpKdlpPZ2xtNzZSNXVNemFvNVVVSDltX2Nlb3JVUU90OA?oc=5)
+
+---
+
+### [Abbott launches Alinity Anti-HCV assay for Hepatitis C antibodies - Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
+
+---
+
+### [Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch - Indian Pharma Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXRtRzhQelJHQXFSa3AwUGVyejV0SUpyWFZOVXpXM3FtbVZhNGs3bmZiMFctVDV4c1V2ekVLaExSS2dsWGpaUXRscjZYeHZXY2pUQUxNWTlQTkZFVmt0cEszckhPMl9hV0tGcHZwejF2emhsYkV6UFFSaERUcHlsT3poTFNGSF8tdG9SMnRJS0g0aXVGOVI5QjdVMEQyTktIMmVJZDRaWGNscDAwSUxoM2VwZ05HM1R5bkUtRlNvLUxDTnJvWE4xRGxWbktSdjYwc01iNtIB2wFBVV95cUxQTmxrVm9tSkRFYTdIdTFqVV9PWGFCdnl2R0lOMFBQRDJ0U0c4ejUwN3BGc2Y0SnA1NUpUQkU5bFRXY1R5YW5uc0VJTWNvMndRMm5OemRsV1pvMW1VQjEwazF1RUxldHFfZk1oN2llT2pkamtGd0dxYXhrcFN3WHlxU0Zkckw0Uy11M3lZLVpGU1hNU0tPX191S3A0WHdJYXZPMzQyMzlYM3YyWjZKM2wyWnVsby1ZMUlHY3JzdUlZN0tMVTZtdmYxS3dhNzVyVHpadFZIVHJlUTRCOGs?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXRtRzhQelJHQXFSa3AwUGVyejV0SUpyWFZOVXpXM3FtbVZhNGs3bmZiMFctVDV4c1V2ekVLaExSS2dsWGpaUXRscjZYeHZXY2pUQUxNWTlQTkZFVmt0cEszckhPMl9hV0tGcHZwejF2emhsYkV6UFFSaERUcHlsT3poTFNGSF8tdG9SMnRJS0g0aXVGOVI5QjdVMEQyTktIMmVJZDRaWGNscDAwSUxoM2VwZ05HM1R5bkUtRlNvLUxDTnJvWE4xRGxWbktSdjYwc01iNtIB2wFBVV95cUxQTmxrVm9tSkRFYTdIdTFqVV9PWGFCdnl2R0lOMFBQRDJ0U0c4ejUwN3BGc2Y0SnA1NUpUQkU5bFRXY1R5YW5uc0VJTWNvMndRMm5OemRsV1pvMW1VQjEwazF1RUxldHFfZk1oN2llT2pkamtGd0dxYXhrcFN3WHlxU0Zkckw0Uy11M3lZLVpGU1hNU0tPX191S3A0WHdJYXZPMzQyMzlYM3YyWjZKM2wyWnVsby1ZMUlHY3JzdUlZN0tMVTZtdmYxS3dhNzVyVHpadFZIVHJlUTRCOGs?oc=5)
+
+---
+
+### [Health news update December 9th: Warning about the risk of liver cancer in people with chronic hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
+
+---
+
+### [NYC Hepatitis B Cases Fall 16% in 2025](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
+
+---
+
+### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L2)</span>
+
+Source: [PIX11](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
+
+---
+
+### [Quest Rolls Out Quantitative HBsAg Companion Diagnostic for Hepatitis B Treatment - Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDFUWmNFWW16YS1pUjJQbGFaTGQ0eHZ2c2xjemlGMXhiejlGM2tnMnRiWVFUa2o1UU5sSXdBUlhUZ0t0TmZIOE52cS1HZkFzQ0FuVDRqaXZYV0JxN0FlTzZTN3RmLVp1LUIzR01oQXVtZEszMVRESFNQWUNIRVQzdm9QcFFEaHBMZEtDcEhTVE1DLW4zWUF2OG1BbjMwMjE3b2prTUMzV3l0RnBnOUp6bTNFVEdMVzZITTgyLVdlYjBDSnRjTmhNejlPR2JkZDhKc3YwUm5nTlMxcXU5WkE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDFUWmNFWW16YS1pUjJQbGFaTGQ0eHZ2c2xjemlGMXhiejlGM2tnMnRiWVFUa2o1UU5sSXdBUlhUZ0t0TmZIOE52cS1HZkFzQ0FuVDRqaXZYV0JxN0FlTzZTN3RmLVp1LUIzR01oQXVtZEszMVRESFNQWUNIRVQzdm9QcFFEaHBMZEtDcEhTVE1DLW4zWUF2OG1BbjMwMjE3b2prTUMzV3l0RnBnOUp6bTNFVEdMVzZITTgyLVdlYjBDSnRjTmhNejlPR2JkZDhKc3YwUm5nTlMxcXU5WkE?oc=5)
+
+---
+
+### [Quest Diagnostics launches FDA-authorized diagnostic for chronic hepatitis B](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L2)</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
+
+---
+
+### [Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
+
+---
+
+### [Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B - PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
+
+---
+
+### [9 in 10 people living with HIV or hepatitis B report legal problems, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
+
+---
+
+### [A soldier was diagnosed twice with liver cirrhosis, but the military medical commission did not change the fitness conclusion: the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
+
+---
+
+### [Nine in ten people living with HIV or hepatitis B report legal problems](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjhCOHJQbnBfTkhnTmpQVmJwSGItd1Jodzd6bGg1VjB3TlI2RU1vXzM0RDlyWW9ZWnZhSWppZkFHUnhVcEVRXzdJYUVYdUUycTBVSVhmbHc0cGxsdmV3d2Foa3lFWEtWUDJocWpsU1Y4WHI5em1SV2Q3OU80dExDR0hLMFRNQzhhUHN1bE53NVBWc01leVZWZjRPbW8yX2Qx?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [OUTinPerth](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjhCOHJQbnBfTkhnTmpQVmJwSGItd1Jodzd6bGg1VjB3TlI2RU1vXzM0RDlyWW9ZWnZhSWppZkFHUnhVcEVRXzdJYUVYdUUycTBVSVhmbHc0cGxsdmV3d2Foa3lFWEtWUDJocWpsU1Y4WHI5em1SV2Q3OU80dExDR0hLMFRNQzhhUHN1bE53NVBWc01leVZWZjRPbW8yX2Qx?oc=5)
+
+---
+
+### [Multi-center validation of a machine learning powered FIB-6 index for ruling out advanced fibrosis in autoimmune hepatitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
+
+---
 
 ### [Mayo Clinic AI Flags Liver Disease Complications](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2FyNVpYczdNM0VHMFRsZGtrWTE0UkFCYlBIUGhrQ2FBMlpDdi04UG5wY3FXb2xzVHFBTmZ6THVWbHhsbXpPMXNhU2VGYlg0Z3o3cWJFTjJtRV96QjdRXzVsczJXU1NKM0lSZGoxdXRKTGZyUHZRWGlubndNem9fdVFNN1RDeDVhbGpLRjhuWFhwNHVmOGhiTjdhaGczN2pEbWZn?oc=5)
 

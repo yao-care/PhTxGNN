@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ifosfamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ifosfamide?">
-<strong>Ifosfamide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Ifosfamide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Retrospective Study Suggests Poorer Postpartum Breast Cancer Prognosis Beyond Five Years](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
+
+---
+
+### [Retrospective Study Finds Frequent Metastasis in Rare Inflammatory Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
+
+---
 
 ### [How to be your own advocate—from a breast cancer survivor - THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5)
 

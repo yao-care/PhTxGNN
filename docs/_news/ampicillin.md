@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,44 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <li class="indication-matched">gingivitis<span class="indication-tag">📰 gingivitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li class="indication-matched">bacterial arthritis<span class="indication-tag">📰 septic arthritis</span></li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>pericoronitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Sinus Dilation Devices Market To 2035: Chronic Sinusitis Burden Supports Growth - News and Statistics](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chronic sinusitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “chronic sinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
+
+---
+
+### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MkV1MVl6T0Z2a01JR0JLTHVyTEs4bkxUSVVVT3JNbE05WXlxZ3ptN0NDd0pyTThYS0ZEUDFhRkYxSlZ3dTlGTGRoNUM1ZFJETmdUd3hIXy1pd3RV0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5) · [3News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGRYdE15bm5PZmdUV3ZNNlFMcERTMEVwMzRtZ2o3dHdNdnI4RERNLTV2WXNLYl9tN1N0cmZLQlg5ODdlY3NROEVIaWNKZ0R2T2E4Y0x1NVpiRVlPbS0xeGQwNV8xYk9oVmZJaVhSZ05jc2F2Qnc5OEdLNDZkeFRVcmNYWEZSUQ?oc=5)
+
+---
+
+### [chronic rhinosinusitis with nasal polyps (CRSwNP) treatment](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

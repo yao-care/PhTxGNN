@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamoxifen. 3 predicted indications."
 permalink: /news/tamoxifen/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Tamoxifen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Tamoxifen?">
-<strong>Tamoxifen</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
+<strong>Tamoxifen</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Tamoxifen with the latest he
 <p><a href="{{ '/drugs/tamoxifen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Retrospective Study Suggests Poorer Postpartum Breast Cancer Prognosis Beyond Five Years](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
+
+---
+
+### [Retrospective Study Finds Frequent Metastasis in Rare Inflammatory Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
+
+---
 
 ### [How to be your own advocate—from a breast cancer survivor - THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5)
 

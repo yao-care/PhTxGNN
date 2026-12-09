@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 3 articles, 1 related drugs."
+description: "Health news about asthma. 4 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Everyday Health Talk: Nighttime Cough After a Cold Can Signal Asthma in Children](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yY2lFamtrOVRvYXRFNmp0Ni1uejVwcV9GbEdGeVBxNU1oZWZ0Z2Nsb0M0cHB3QWM5cWRCdXVYOFNqMEpjWUo1eV9sd0hyZkM4Z1E?oc=5)
+
+2026-12-09
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yY2lFamtrOVRvYXRFNmp0Ni1uejVwcV9GbEdGeVBxNU1oZWZ0Z2Nsb0M0cHB3QWM5cWRCdXVYOFNqMEpjWUo1eV9sd0hyZkM4Z1E?oc=5)
+
+---
 
 ### [Sales of asthma and lung medicines surge amid rising air pollution and winter illnesses](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZ1lONUxCcjNmOHE5UVFacVpyOWhVRDY0NG1VS0pwU1hfMVBscW1rX0pfb3M2SjNqQzI0MXBuc1VEc0VlRW1BWnk3bTZYUnJ3allQM3gwNWNnSWtoUHIwUHN1R2JiWWVIdEE?oc=5)
 

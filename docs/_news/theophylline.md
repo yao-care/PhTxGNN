@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Everyday Health Talk: Nighttime Cough After a Cold Can Signal Asthma in Children](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yY2lFamtrOVRvYXRFNmp0Ni1uejVwcV9GbEdGeVBxNU1oZWZ0Z2Nsb0M0cHB3QWM5cWRCdXVYOFNqMEpjWUo1eV9sd0hyZkM4Z1E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yY2lFamtrOVRvYXRFNmp0Ni1uejVwcV9GbEdGeVBxNU1oZWZ0Z2Nsb0M0cHB3QWM5cWRCdXVYOFNqMEpjWUo1eV9sd0hyZkM4Z1E?oc=5)
+
+---
 
 ### [Sales of asthma and lung medicines surge amid rising air pollution and winter illnesses](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZ1lONUxCcjNmOHE5UVFacVpyOWhVRDY0NG1VS0pwU1hfMVBscW1rX0pfb3M2SjNqQzI0MXBuc1VEc0VlRW1BWnk3bTZYUnJ3allQM3gwNWNnSWtoUHIwUHN1R2JiWWVIdEE?oc=5)
 

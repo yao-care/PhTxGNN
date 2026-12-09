@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasol. 1 predicted indications."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Clobetasol News
@@ -34,6 +34,116 @@ This page combines the AI-predicted indications for Clobetasol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Growth in the Nuclear Protein in Testis Midline Carcinoma](https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFhVYnVUbTl3dC1DRHNYMGxMTE8taUFQQy1QM0poVEQ2ZThNTDVQNGwtR3BOT0dDWHdaVmRZRElXNEN1Znk3a2laZEhfQ0xZTkZ0RGV4UFpZcHFha1dOOFIzMTRCcktPV1g5Z0tCZm1MR2xXeTJCVWdoSGpxandGQWF5aW1ON1A1S2FjUFJZVUU3WE1XM0EzTQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFhVYnVUbTl3dC1DRHNYMGxMTE8taUFQQy1QM0poVEQ2ZThNTDVQNGwtR3BOT0dDWHdaVmRZRElXNEN1Znk3a2laZEhfQ0xZTkZ0RGV4UFpZcHFha1dOOFIzMTRCcktPV1g5Z0tCZm1MR2xXeTJCVWdoSGpxandGQWF5aW1ON1A1S2FjUFJZVUU3WE1XM0EzTQ?oc=5)
+
+---
+
+### [Retrospective Study Suggests Poorer Postpartum Breast Cancer Prognosis Beyond Five Years](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
+
+---
+
+### [Retrospective Study Finds Frequent Metastasis in Rare Inflammatory Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
+
+---
+
+### [Global Hepatocellular Carcinoma Drug Market Expected to Exceed $1.89 Billion by 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkJBSktsZ1R1andjNE9zV2VjVEg5Z082VWduSUpzVU9EN1I4NTVEcWNwQ2NXMmZRT1NCUWk3M3FqSHY2UUI5VEM1NFpkUENHM2hrRUxWLUxyc2Q5ckdvX2I5dnlZREc4SWVYQzVQNXlXLWUzLTUzalYtMjRQejVCU3JKa0lNZERfUEJhdl9falVIemtNWFdzR09nd3RfZkswRjdwRXhyN2hvQkRMMUVJRG0tcEV0c2wxTXhlM285ZkVhZkh6cDRkend3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkJBSktsZ1R1andjNE9zV2VjVEg5Z082VWduSUpzVU9EN1I4NTVEcWNwQ2NXMmZRT1NCUWk3M3FqSHY2UUI5VEM1NFpkUENHM2hrRUxWLUxyc2Q5ckdvX2I5dnlZREc4SWVYQzVQNXlXLWUzLTUzalYtMjRQejVCU3JKa0lNZERfUEJhdl9falVIemtNWFdzR09nd3RfZkswRjdwRXhyN2hvQkRMMUVJRG0tcEV0c2wxTXhlM285ZkVhZkh6cDRkend3?oc=5)
+
+---
+
+### [Forecast Indicates Merkel Cell Carcinoma Treatment Market Will Grow to $4.7 Billion by 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXN2cFlaSDBha0NpVVk5d1NFeXNWUWNxZ1d1dzAzTlRTajlWNi1sSncyRmJsV0Z3Q2lsa3JqMEJVSTg1NlN4VWdXY1NWeWZzRkk1WnVwQjcyY2V5MDZKUEZIRndJNVpsd0k5cGlOT1MtTTRoRlNjdUM1X2FUY202UmxVTXBwcEZiR2lvdDY2R0M1WVRwVFpxNkRFaVU2Vlk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXN2cFlaSDBha0NpVVk5d1NFeXNWUWNxZ1d1dzAzTlRTajlWNi1sSncyRmJsV0Z3Q2lsa3JqMEJVSTg1NlN4VWdXY1NWeWZzRkk1WnVwQjcyY2V5MDZKUEZIRndJNVpsd0k5cGlOT1MtTTRoRlNjdUM1X2FUY202UmxVTXBwcEZiR2lvdDY2R0M1WVRwVFpxNkRFaVU2Vlk?oc=5)
+
+---
+
+### [Health news update December 9th: Warning about the risk of liver cancer in people with chronic hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
+
+---
+
+### [Jimmy Buffett Cause of Death: Merkel Cell Carcinoma at 76](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDZJVk5QUVh1V1BITUtxeGxZeFdycDNDcVY1Ml81M05iSzdXMC1TZXpaY3kzdjA4VDg1c0diN2g1ZkRwQ2JyQjdaYUwyRjFhaEhCNGt1dERWS2kzYVZKa2xCZEFodWdSa09TcXpQZU4yWkpvMkE4VmxaX29mQXFFajBUN2VKTVlKWHc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDZJVk5QUVh1V1BITUtxeGxZeFdycDNDcVY1Ml81M05iSzdXMC1TZXpaY3kzdjA4VDg1c0diN2g1ZkRwQ2JyQjdaYUwyRjFhaEhCNGt1dERWS2kzYVZKa2xCZEFodWdSa09TcXpQZU4yWkpvMkE4VmxaX29mQXFFajBUN2VKTVlKWHc?oc=5)
+
+---
+
+### [MeCP2 recruits KDM2A to epigenetically drive pazopanib resistance in clear cell renal cell carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X25oQm0yc2JseGVrQVI2M1g0dC1VNzdQcjJWU19XRHVsazRpX0dxWHplenoyWUVjOVhnNVJZMWRCT0F5VklsYXN6SV9oOUg4TWVKenhuaVU3ZUxVamNN?oc=5)
+
+2026-12-09 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X25oQm0yc2JseGVrQVI2M1g0dC1VNzdQcjJWU19XRHVsazRpX0dxWHplenoyWUVjOVhnNVJZMWRCT0F5VklsYXN6SV9oOUg4TWVKenhuaVU3ZUxVamNN?oc=5)
+
+---
+
+### [Pathology fellow’s research focuses on diagnosing metaplastic carcinoma - University of Nebraska Medical Center](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdmFBNGEtMFFoWHJRSzlWdk4ybnpiQVk1ZDdDcVlpMnBVTGJieTlkS2JPcHFXYnRjWE5vSFB1X0phcHFWTUtjZXJZd2hZU3lXdWNOaU9ReHFnWUE4VU8tQjFaNlhUUWVVeC1YSUdtSGdEQ1N5TldVc1F5RXdCQTBGRHd1NXVSeTM4MUoyZzRrSkh0bk8xMWZHR1g5RExfX2FlZ0dZLTJUY2V1MEJFME5veVRn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [University of Nebraska Medical Center](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdmFBNGEtMFFoWHJRSzlWdk4ybnpiQVk1ZDdDcVlpMnBVTGJieTlkS2JPcHFXYnRjWE5vSFB1X0phcHFWTUtjZXJZd2hZU3lXdWNOaU9ReHFnWUE4VU8tQjFaNlhUUWVVeC1YSUdtSGdEQ1N5TldVc1F5RXdCQTBGRHd1NXVSeTM4MUoyZzRrSkh0bk8xMWZHR1g5RExfX2FlZ0dZLTJUY2V1MEJFME5veVRn?oc=5)
+
+---
+
+### [Genfit launches Phase 2a trial for its biliary tract cancer treatment following positive results - Idéal Investisseur](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRG92SzVZLWJxSm9zNUhUd193SFQxa0tpMzFlaUJsQktOR2V4aWZnR09qd0ZNdlVEaDVTckRwcmZodE95U3FveTBsbE9oUG5fODBFbWdPRXFFd1NHak80ZlFYZHdJRUdDN1dSd1hiQXdqaDNmbFBJMWdqYTlVNE1rVHV0Y0JtRXdfZVBBaVlPZU5OcVVpa3RTX3dydzZselVZWE44cFl3ZGxSR0V0WGNWN25pdjdCcFRFY3hET19teTF4NFVaY1gwWHF4by1GS2RLTDhEaEJsbElmd2szcE04bGhmZXVGX25yWko4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRG92SzVZLWJxSm9zNUhUd193SFQxa0tpMzFlaUJsQktOR2V4aWZnR09qd0ZNdlVEaDVTckRwcmZodE95U3FveTBsbE9oUG5fODBFbWdPRXFFd1NHak80ZlFYZHdJRUdDN1dSd1hiQXdqaDNmbFBJMWdqYTlVNE1rVHV0Y0JtRXdfZVBBaVlPZU5OcVVpa3RTX3dydzZselVZWE44cFl3ZGxSR0V0WGNWN25pdjdCcFRFY3hET19teTF4NFVaY1gwWHF4by1GS2RLTDhEaEJsbElmd2szcE04bGhmZXVGX25yWko4?oc=5)
+
+---
+
+### [GENFIT (GNFT) Advanced GNS561 Program After Positive Early-Stage Results In Bile Duct Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
+
+---
 
 ### [How to be your own advocate—from a breast cancer survivor - THIRTEEN - New York Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGhXNjN2c0xRLUtER2tsSzRDYWZiQTN3X1FGaWlSc3VTa28tN0MzMFFMY0ppOU84UjY3Y1VIMlpVaklDZVhXbTZmcGN1OXh2SGxpNG1RVmhuUF96RHVHM2xzUHZYY0xnN1RTTHMteTBWNHV1a01YMlljVV9YNncyMFYzeVBfSkh4MlpMUDkyQWhSYXZpeFo1Sllydl9wNzFBOWVqc3drSTYxbUNrV2JLcWdaak5TZlRhN1Bmczd2bl9IWFZKUjZr?oc=5)
 
@@ -450,116 +560,6 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0FxRnJaOGVFV09DVHF0b29PT19wTGxPX1dkN1cxY1ZRcFB3Zmt6SkdlS2llLVZ0THFXencza3UtMGFiUld6WS1hNXkyTVppSDJXSjk5alotczd2Vk5aaVVHbG5ZM194c2tpSFdtLWNveDU0T256eTJfd2tvTWZUamNCY0g?oc=5)
-
----
-
-### [Multi-omics advances clinically actionable precision medicine in breast cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
-
----
-
-### [Study: Healthy diet helps patients prepare for colorectal cancer surgery - UChicago Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVNFM19HOWZUdUV2eXFrcW14WFF3YzctX25vUkd3LWhzRnliRV9GU3gyTFNvN0Fod2JBZ0wwZlE3MkNlbEZ5dW1zR09fSVJ3YkdwMFUzVEFYQTcySGdsM1dPZkJIYkg0cFpfT2ljMmsyNHdpMFY3VHBLYllicnFPdnVjczdsODMtZ1k2bHJFTzV2UUw4amJ5SlpfV0d6bXlmMnVRejJIVTBzRVFWZGR1cEVXUGMyRVg5bUQ3ZVEzRUFhbFgySmx4cFo1ME1CNWEwZG1XZA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [UChicago Medicine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVNFM19HOWZUdUV2eXFrcW14WFF3YzctX25vUkd3LWhzRnliRV9GU3gyTFNvN0Fod2JBZ0wwZlE3MkNlbEZ5dW1zR09fSVJ3YkdwMFUzVEFYQTcySGdsM1dPZkJIYkg0cFpfT2ljMmsyNHdpMFY3VHBLYllicnFPdnVjczdsODMtZ1k2bHJFTzV2UUw4amJ5SlpfV0d6bXlmMnVRejJIVTBzRVFWZGR1cEVXUGMyRVg5bUQ3ZVEzRUFhbFgySmx4cFo1ME1CNWEwZG1XZA?oc=5)
-
----
-
-### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
-
----
-
-### [Nearly 40% of Cancer Cases Are Linked to These Preventable Risk Factors, Research Finds](https://news.google.com/rss/articles/CBMicEFVX3lxTE1zUXp2b1Q0Q3g1RWJydkRsbkExQXJPR0d3Zi0wT3hjeVBiYnM3dldjbHprQlZIWWtJd04yUEE2SFI0VEY1QW16WlkycW5WT0xYWE1nd2ZzMkRyMVg5UEdwM0VDbjFxa2ttdkZQWnVBbTU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE1zUXp2b1Q0Q3g1RWJydkRsbkExQXJPR0d3Zi0wT3hjeVBiYnM3dldjbHprQlZIWWtJd04yUEE2SFI0VEY1QW16WlkycW5WT0xYWE1nd2ZzMkRyMVg5UEdwM0VDbjFxa2ttdkZQWnVBbTU?oc=5)
-
----
-
-### [Enlarged lymph nodes turned out to be a symptom of advanced cancer. 2-year-old Leon is fighting stage IV neuroblastoma - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
-
----
-
-### [My Cause My Cleats: Eagles' Will Shipley to raise money for CHOP cancer trial - FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUNsZko4UDZvN2EzRTFwWXYyeFd3emIxTkdOTWM5OTZoelpkTjRNNkhSdFY0VTJWejhxY2hCajF4YVpFUlpqU2FQNnMwN3RsaDdJM0JKZGpsdTF4aGF2bEtnX3ZhYjFuUzdma1BMRW1OTFhHZUpUdmFrOGc4VmIxUU92ZFcwRW85QWFNZkQ3ZjZiTVU1Z2FWYnFYMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUNsZko4UDZvN2EzRTFwWXYyeFd3emIxTkdOTWM5OTZoelpkTjRNNkhSdFY0VTJWejhxY2hCajF4YVpFUlpqU2FQNnMwN3RsaDdJM0JKZGpsdTF4aGF2bEtnX3ZhYjFuUzdma1BMRW1OTFhHZUpUdmFrOGc4VmIxUU92ZFcwRW85QWFNZkQ3ZjZiTVU1Z2FWYnFYMA?oc=5)
-
----
-
-### [Model Classifies Cholangiocarcinoma Tumor Subtypes](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFNReVVwbld5VVI4RzZpMnN6UnBMNEdPLTBCUHoyN3JBTHlFNXpXU3FIUkxaeV9OLVZ5U3pfUWJ0dUs2YWNvV05HdmFYZ1FMcmc0eGhrSnZTTGJKaHRhTVBTb3dDRi1aMk9RQTBlaHNSUGthR2VxRzI4bzFGNDBnVXJwNjFpamJZM0VmT1k2Q1VpOWpGQW9mT0ZkT3B5U09VM3diVjUxXzQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">cholangiocarcinoma</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFNReVVwbld5VVI4RzZpMnN6UnBMNEdPLTBCUHoyN3JBTHlFNXpXU3FIUkxaeV9OLVZ5U3pfUWJ0dUs2YWNvV05HdmFYZ1FMcmc0eGhrSnZTTGJKaHRhTVBTb3dDRi1aMk9RQTBlaHNSUGthR2VxRzI4bzFGNDBnVXJwNjFpamJZM0VmT1k2Q1VpOWpGQW9mT0ZkT3B5U09VM3diVjUxXzQ?oc=5)
-
----
-
-### [Poorly Differentiated Thyroid Carcinoma: Isabella’s Story - Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmZLek1mRnU0SUZYSWRFeVNmSkdJS3drbEwwQkx6REtMVW5QVk1nUXJSQXdvTHFYRWdtSmtKMWxYdElNQ0l6MHIyVkJ4MG8tb01zTEV6anRUQ0Q1T0ZBVUNBSG5jOUJHX2lZUHJ0N2pzQkFMRThmajNhUkpIUlFlOUZ3anQ3OHBhdzdra1lYa3h1aW9HbUtjZmloUTc2bldpOTY5aWpoaWh5WGl5ZTBsUVNaY05raEs0N1E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmZLek1mRnU0SUZYSWRFeVNmSkdJS3drbEwwQkx6REtMVW5QVk1nUXJSQXdvTHFYRWdtSmtKMWxYdElNQ0l6MHIyVkJ4MG8tb01zTEV6anRUQ0Q1T0ZBVUNBSG5jOUJHX2lZUHJ0N2pzQkFMRThmajNhUkpIUlFlOUZ3anQ3OHBhdzdra1lYa3h1aW9HbUtjZmloUTc2bldpOTY5aWpoaWh5WGl5ZTBsUVNaY05raEs0N1E?oc=5)
-
----
-
-### [DISTINCT-I Phase 2 Trial: Kidney-Preserving Strategy in High-Risk Upper Tract Urothelial Carcinoma](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y25jVU5hcVloLXE1V3VqVlAwWms5ZUVyTldfSVdhM0RSQUZfeFI5a3hoUFFxOTNiNFNwWmUxU3RfN3ZtbU1rNzJwUWt1QmI1TjhRUU5fLVctLTJOSHprSU9fOTdrZw?oc=5)
-
----
-
-### [US Track Star Faces Blood Cancer Diagnosis at 24; Starts GoFundMe to Support Herself](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd0tDa0hUcGtYWUd4ME9LWTZZckI5VFNiTDRfUHl5cEhUUTh0cW5kTXl1elBpRk9RQXBMbTdGU011RU1aRVkyOXdLWm1wY3htVkdnM3pmOVd1aERlY3FMMDNJMkRWVHBGTDZQOGpuR1FNcUxKRy12eVdkcU1ZdE5Ia1dIX1dhMnplZl9MbUREZXphTlNYMEZBZnUyRVdOTVVCNW5KWGt6NWFnMGRhOW12bFM5eHIxbnJWYV9ydlNQRGhQN0V6YW1ydDNsbVRpWFd2aUMyVEZfUQ?oc=5)
-
----
-
-### [Padeliporfin Shows 89% Response in Bladder Cancer Trial](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmtuby13dEs1M043YmFIMHp4X2pSTC1ZSUxkVk9mc2ZKVHFjM2xVOWMzS2lha056YUlUcXZ1T20yenZSclZGQjNSd2dKUF93Qy1qaENXVUlaSTZ2RzFqT3FZZFlWeWhSWGNjdk5wOUdjLUduMU5iUWFjVXBmOUluVS16bFJGeWhJLXp6WmEybTZ1bEd2NlpFSEhhcw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmtuby13dEs1M043YmFIMHp4X2pSTC1ZSUxkVk9mc2ZKVHFjM2xVOWMzS2lha056YUlUcXZ1T20yenZSclZGQjNSd2dKUF93Qy1qaENXVUlaSTZ2RzFqT3FZZFlWeWhSWGNjdk5wOUdjLUduMU5iUWFjVXBmOUluVS16bFJGeWhJLXp6WmEybTZ1bEd2NlpFSEhhcw?oc=5)
 
 ---
 
