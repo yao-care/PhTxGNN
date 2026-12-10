@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+---
 
 ### [Health news update December 9th: Warning about the risk of liver cancer in people with chronic hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefazolin. 8 predicted indications."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Cefazolin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Addiction Consults Linked to Better Outcomes in Drug Use Endocarditis - Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → original (approved) indication</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
+
+---
+
+### [Diane Keaton Cause of Death: Pneumonia and the Sudden Decline of a Hollywood Icon - The Union Star](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTVKZDlVYjdUYUJMTHZpTkxUU1dzYXFKaW83V3BKV0M0RFdMdHFCdGxjblYzMlNCZ0I1dl9RMjQ4TzVyWkE0RDNQNWE4akJibE9pZTlsS25vZ2hwNnBzaUN5eVRCNTVUUEYtZlhPMmZsU3V5R05MeFExMGtoRTBjOXhZSkxkc2pHYTNWSkZEYW85X2xuX1VlVUVoZmVkbjdJY25TdFJRMW1aOHIxNmow?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTVKZDlVYjdUYUJMTHZpTkxUU1dzYXFKaW83V3BKV0M0RFdMdHFCdGxjblYzMlNCZ0I1dl9RMjQ4TzVyWkE0RDNQNWE4akJibE9pZTlsS25vZ2hwNnBzaUN5eVRCNTVUUEYtZlhPMmZsU3V5R05MeFExMGtoRTBjOXhZSkxkc2pHYTNWSkZEYW85X2xuX1VlVUVoZmVkbjdJY25TdFJRMW1aOHIxNmow?oc=5)
+
+---
 
 ### [Be aware of the risk of pneumonia complications when you have seasonal flu.](https://news.google.com/rss/articles/CBMifEFVX3lxTE8yRFdRMUg3TUxNcE5TaDVqbkFwSGozN2lMOUNaNkVOczR4cWhhdERGN0syQktFcjJnSjhiRkVUMThBUFM0d09vM2NTN3RzQTFjS194cmw0Wk1VdG9lWmxNT19Wb3M0Ym5jUXJhTmpZdVpmM0oyZlU2TnE3cFg?oc=5)
 

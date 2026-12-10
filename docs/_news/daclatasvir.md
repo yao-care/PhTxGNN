@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daclatasvir. 10 predicted indications."
 permalink: /news/daclatasvir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Daclatasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Daclatasvir?">
-<strong>Daclatasvir</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Daclatasvir</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 <p><a href="{{ '/drugs/daclatasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+---
 
 ### [Abbott launches next-generation Alinity Anti-HCV assay to enable early detection of Hepatitis C antibodies - BioSpectrum India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNzdLb1prYi1PVXNFVDlLQjZ6QnA2c2JqTktFTWwwbnNvRFdwdkxQc1RBazZLcVZhbDliSG1CRjRya0kwdDhWYV91encyVDFtbG9ITFNBYmlLLVdtcUM3NE5EVDJva3NoRGRENmJoaWJJUmxFVy1HdHRYajBObjc3aEFXUlVwNENvYVRnM2xObFRhSTg4bXpVd1dwdU1EMGlqUkRaa0pRZ0w2WTZNUTBENHZ4TUtIZFRLTHRCXzZEaUE5T3VTNG1COXZjNFg2dGpKdlpPZ2xtNzZSNXVNemFvNVVVSDltX2Nlb3JVUU90OA?oc=5)
 

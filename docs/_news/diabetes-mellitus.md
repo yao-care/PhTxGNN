@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 4 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 12 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,69 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (12)
+
+### [Diabetes drug could hold promise for treating autoimmune disorder - Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5)
+
+2026-12-09
+
+Source: [Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5)
+
+---
+
+### [Retrospective kidney injury score shows modest discrimination in type 2 diabetes](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb29MMXFkLS1LVEFBUUhrekdmVWd4SXJ4NFJXWDlKOXZjQ0pLVEV2ZmNxNlZOR3FGaDR4Q1dqRkwwck1FVnhUOEVuanp5SzJQQXFVSFRiNW45bktuMU5PSjRqNEdEN2VDUDFsNE1nRDg4ZURiQUVCelZaOENLbW9NTThxSHRXZDd4MFdrUGFHdC1tNlEzc2JGYmlfNm1YM1JpUkc3VVBEYWI?oc=5)
+
+2026-12-09
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb29MMXFkLS1LVEFBUUhrekdmVWd4SXJ4NFJXWDlKOXZjQ0pLVEV2ZmNxNlZOR3FGaDR4Q1dqRkwwck1FVnhUOEVuanp5SzJQQXFVSFRiNW45bktuMU5PSjRqNEdEN2VDUDFsNE1nRDg4ZURiQUVCelZaOENLbW9NTThxSHRXZDd4MFdrUGFHdC1tNlEzc2JGYmlfNm1YM1JpUkc3VVBEYWI?oc=5)
+
+---
+
+### [Review finds AI diabetes tools promising but rarely validated for clinics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
+
+---
+
+### [Three insulin resistance formulae reveal contrasting risks in type 1 diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5)
+
+2026-12-08
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5)
+
+---
+
+### [Can Physical Activity Affect Microvascular Complications? - Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
+
+2026-12-08
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
+
+---
 
 ### [Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
 
 2026-12-08
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
+
+---
+
+### [HALP Score Changes and Albuminuria Regression During SGLT2 Inhibitor Therapy in Type 2 Diabetes](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDZRRlZVVXRJZ0hyUk5ORHFmZWVTRHJpRldMcW5wNXduNHlmTlNfMjdseUxOdnkxSVNoc2VDcVFrdWRjclM2bzktMkFKeEJLS0w0N2dYc2NsekxFRFViMW9SZGdHOXRCb1JCc2xoSnRSMTFPcTh6VDJmOGpVNklzd1RFNDdiLWROQTdMb3l4QnJWLXl3WjNIRmlfTHoyaEpnMU9nekxiOW5WUVc4Ukg2Y3dRXzVZTFBaZEY2SHVzUzRQU2h6MTRIZW13Tm9NTDQ?oc=5)
+
+2026-12-07
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDZRRlZVVXRJZ0hyUk5ORHFmZWVTRHJpRldMcW5wNXduNHlmTlNfMjdseUxOdnkxSVNoc2VDcVFrdWRjclM2bzktMkFKeEJLS0w0N2dYc2NsekxFRFViMW9SZGdHOXRCb1JCc2xoSnRSMTFPcTh6VDJmOGpVNklzd1RFNDdiLWROQTdMb3l4QnJWLXl3WjNIRmlfTHoyaEpnMU9nekxiOW5WUVc4Ukg2Y3dRXzVZTFBaZEY2SHVzUzRQU2h6MTRIZW13Tm9NTDQ?oc=5)
+
+---
+
+### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
+
+2026-12-07
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
 
 ---
 
@@ -53,6 +109,14 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJW
 2026-12-03
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
+
+---
+
+### [Updated dialysis guideline recommends wider use of continuous glucose monitoring - The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
+
+2026-12-03
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
 
 ---
 

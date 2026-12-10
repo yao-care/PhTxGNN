@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Simvastatin. 5 predicted indications."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Simvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Simvastatin?">
-<strong>Simvastatin</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Simvastatin</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Simvastatin with the latest 
 <p><a href="{{ '/drugs/simvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+---
 
 ### [Woman investigated over claims of HIV infection, blood donations - Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
 

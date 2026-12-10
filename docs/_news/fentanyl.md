@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Clear Scientific wins $10.3 million to take fentanyl reversal drug into Phase III pilot - The Pharma Letter](https://news.google.com/rss/articles/CBMiygFBVV95cUxPREZ5RmVIVGd1UWF5VzNrOG1kRWR0WUdCNTJVMUNaZkl6cjZHeVR0VWlYeXlUaGx0RjFCLWw5LWxvM1FRRDlIbUdDdVdqUFBQSkl1UzVGOXpuaDNYTTMwaW9naTFoSHBPRmJXaUtsRWlCR0JGSWJma3duOUdLbTltcXFiY283NUF5LXdjME1zOXJnRDRKUGVOakhsLU51dUtkRnBFa0xMaEp6TGJycF8zdEl3dkl2ZzNIV2NJcXlrbjVFNVN0NV9fbG13?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Fentanyl</span>
+
+<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiygFBVV95cUxPREZ5RmVIVGd1UWF5VzNrOG1kRWR0WUdCNTJVMUNaZkl6cjZHeVR0VWlYeXlUaGx0RjFCLWw5LWxvM1FRRDlIbUdDdVdqUFBQSkl1UzVGOXpuaDNYTTMwaW9naTFoSHBPRmJXaUtsRWlCR0JGSWJma3duOUdLbTltcXFiY283NUF5LXdjME1zOXJnRDRKUGVOakhsLU51dUtkRnBFa0xMaEp6TGJycF8zdEl3dkl2ZzNIV2NJcXlrbjVFNVN0NV9fbG13?oc=5)
+
+---
 
 ### [Girl, 13, with Tourette's 'put in isolation' at school over racist tic](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5)
 

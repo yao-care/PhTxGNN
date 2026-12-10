@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Everolimus. 8 predicted indications."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Everolimus News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Everolimus with the latest h
 </div>
 
 ## Related News (50)
+
+### [Symptoms, Similar Diseases Tied to Oesophagogastric Cancer?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmdCVVZYTjVkSHJKV2VFNGl0RXZMOUloNVZSbkJVTUVuX1ZBMmhIS2hGSGsyaDlqX3RwOWVDT2N4dUxVZGotNUlqLWRFcTNrYVpCYmNhS2ZXMFFvajVGUXVYNFJ6bGNmRjlLWERoXzI5VlhrMXFoTUtTSmx5QjhiYmkySFQxWnNLQjdZTzFKcm8yVWpQMURzWV96R0RFWV9QOWVlS3JRUnJWUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmdCVVZYTjVkSHJKV2VFNGl0RXZMOUloNVZSbkJVTUVuX1ZBMmhIS2hGSGsyaDlqX3RwOWVDT2N4dUxVZGotNUlqLWRFcTNrYVpCYmNhS2ZXMFFvajVGUXVYNFJ6bGNmRjlLWERoXzI5VlhrMXFoTUtTSmx5QjhiYmkySFQxWnNLQjdZTzFKcm8yVWpQMURzWV96R0RFWV9QOWVlS3JRUnJWUQ?oc=5)
+
+---
 
 ### [Growth in the Nuclear Protein in Testis Midline Carcinoma](https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFhVYnVUbTl3dC1DRHNYMGxMTE8taUFQQy1QM0poVEQ2ZThNTDVQNGwtR3BOT0dDWHdaVmRZRElXNEN1Znk3a2laZEhfQ0xZTkZ0RGV4UFpZcHFha1dOOFIzMTRCcktPV1g5Z0tCZm1MR2xXeTJCVWdoSGpxandGQWF5aW1ON1A1S2FjUFJZVUU3WE1XM0EzTQ?oc=5)
 
@@ -557,16 +567,6 @@ Source: [People.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjZ5Si
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2hrY3JMbURQWVNWa0t6YkZfUENRcjBtcktJLUlySDAzek5XZURkLThoM3JQNnpVWEI2d2xZd3k1SElzVmR0VXo1Q0Voa01qYlZjR05qRXkwQ3dzQ2JvemtYdVMzYm5MbGpYM1BUbzlRWFpZaXhQbE56M2sxSnZISEtDV05ZUnFCQlNnZk1RZEVWZXlHdFpuUFk4NzBJbnd1Zjh30gGoAUFVX3lxTE41WVVHeURGUlN5RXBJbGJjQUtyb3lTbVdoaExLRVN0U3Y4N001MHVxYUxfcU1HR3lRRHFLLVVtdlh0UDJESEd6WkdCQUljMTNjampveWVFWVZ1TFktQ1BIU3FySlowZGFEakdQR2JyekQxQy0zdEwtLVhMY01OT3gwZUVNaU9DM0hJOFd5ZmQ1dHpJRlhKejBDc3kwQkRmc055Y2o3bnZ3Mg?oc=5)
-
----
-
-### [New tools could improve breast cancer detection and help doctors tailor treatment - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0FxRnJaOGVFV09DVHF0b29PT19wTGxPX1dkN1cxY1ZRcFB3Zmt6SkdlS2llLVZ0THFXencza3UtMGFiUld6WS1hNXkyTVppSDJXSjk5alotczd2Vk5aaVVHbG5ZM194c2tpSFdtLWNveDU0T256eTJfd2tvTWZUamNCY0g?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0FxRnJaOGVFV09DVHF0b29PT19wTGxPX1dkN1cxY1ZRcFB3Zmt6SkdlS2llLVZ0THFXencza3UtMGFiUld6WS1hNXkyTVppSDJXSjk5alotczd2Vk5aaVVHbG5ZM194c2tpSFdtLWNveDU0T256eTJfd2tvTWZUamNCY0g?oc=5)
 
 ---
 

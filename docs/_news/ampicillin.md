@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Sinus Dilation Devices Market To 2035: Chronic Sinusitis Burden Supports Growth - News and Statistics](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Qmxu
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+---
+
+### [Over 100,000 streams of our Christmas album in just ONE WEEK! Thank you all so much! ❤️ Jack saw the doctor today and has a double ear infection. 😢 Hopefully his new medication will have him feeling better soon. Thank you for all the kind words! 🎶 Here i - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswNBVV95cUxNd2kzeXJlSXY4UVN3YkRFOEJBdHpGRm9YUGowZTg5dXFIM3g5VEk1RC1qb29vRDdkdHhEN09DYzUwdHk0by1wSGZzRV85amlLb0hVbDFwd1o2aU83NnlZRmtRX1RIRGxmaFFRYkV2WnJZSlE3aVRWNW5lTzNSWlpBemdpT3dlaVZPeERhZXFNeXRWNFVnTlVUMGhUWnZ6LXFvYU9zSlp0VUlUTWxtY3hoS08xRk01WkVGZFN3Q2R3MERyX0ZJOUtHUUtMWndTdjBtX1BnSEI4OTY1ZDZ4ZUJkdWtoeU16NVh1QWpiUFpsZmwtbXVncWtpaUgyWmZnb1pBbFdIZTNULTBPVk9UUU1fTzBiN096V092R2R0THQxSWt0SjJsRjNmWWUxZ2tjVE5wano5MXozTnNHRTdQVHpaOXhWbG5Rd1FYSHJrQWlseFl6bU9JUTZpZmhZd2VTLTZNMlpwVTRRVTZHOGduSmltT0drOWxuT2VyTG91dmpYTnZ2bWNJdFNmU2xaamRLa2czWmdsMHVlcG1BSkxEZHRRMnpMWjZicVZ6c3ppRFRFbnMzMEE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswNBVV95cUxNd2kzeXJlSXY4UVN3YkRFOEJBdHpGRm9YUGowZTg5dXFIM3g5VEk1RC1qb29vRDdkdHhEN09DYzUwdHk0by1wSGZzRV85amlLb0hVbDFwd1o2aU83NnlZRmtRX1RIRGxmaFFRYkV2WnJZSlE3aVRWNW5lTzNSWlpBemdpT3dlaVZPeERhZXFNeXRWNFVnTlVUMGhUWnZ6LXFvYU9zSlp0VUlUTWxtY3hoS08xRk01WkVGZFN3Q2R3MERyX0ZJOUtHUUtMWndTdjBtX1BnSEI4OTY1ZDZ4ZUJkdWtoeU16NVh1QWpiUFpsZmwtbXVncWtpaUgyWmZnb1pBbFdIZTNULTBPVk9UUU1fTzBiN096V092R2R0THQxSWt0SjJsRjNmWWUxZ2tjVE5wano5MXozTnNHRTdQVHpaOXhWbG5Rd1FYSHJrQWlseFl6bU9JUTZpZmhZd2VTLTZNMlpwVTRRVTZHOGduSmltT0drOWxuT2VyTG91dmpYTnZ2bWNJdFNmU2xaamRLa2czWmdsMHVlcG1BSkxEZHRRMnpMWjZicVZ6c3ppRFRFbnMzMEE?oc=5)
 
 ---
 

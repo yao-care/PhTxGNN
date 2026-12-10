@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Cytarabine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Symptoms, Similar Diseases Tied to Oesophagogastric Cancer?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmdCVVZYTjVkSHJKV2VFNGl0RXZMOUloNVZSbkJVTUVuX1ZBMmhIS2hGSGsyaDlqX3RwOWVDT2N4dUxVZGotNUlqLWRFcTNrYVpCYmNhS2ZXMFFvajVGUXVYNFJ6bGNmRjlLWERoXzI5VlhrMXFoTUtTSmx5QjhiYmkySFQxWnNLQjdZTzFKcm8yVWpQMURzWV96R0RFWV9QOWVlS3JRUnJWUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmdCVVZYTjVkSHJKV2VFNGl0RXZMOUloNVZSbkJVTUVuX1ZBMmhIS2hGSGsyaDlqX3RwOWVDT2N4dUxVZGotNUlqLWRFcTNrYVpCYmNhS2ZXMFFvajVGUXVYNFJ6bGNmRjlLWERoXzI5VlhrMXFoTUtTSmx5QjhiYmkySFQxWnNLQjdZTzFKcm8yVWpQMURzWV96R0RFWV9QOWVlS3JRUnJWUQ?oc=5)
+
+---
 
 ### [Growth in the Nuclear Protein in Testis Midline Carcinoma](https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFhVYnVUbTl3dC1DRHNYMGxMTE8taUFQQy1QM0poVEQ2ZThNTDVQNGwtR3BOT0dDWHdaVmRZRElXNEN1Znk3a2laZEhfQ0xZTkZ0RGV4UFpZcHFha1dOOFIzMTRCcktPV1g5Z0tCZm1MR2xXeTJCVWdoSGpxandGQWF5aW1ON1A1S2FjUFJZVUU3WE1XM0EzTQ?oc=5)
 
@@ -558,16 +568,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzJuWG1wa
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Athlon Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWY0MXBrQ1dDczFUc2pPQmR6TWdyUGJ2ZjN5THBfZzBqVGd2aFZWZmJmZHppSHgwdkJKcTlVbnRZRmV2emoxTkNtbHBpSXF3a1NSLWtwbDBURFRYTnFNWFByXzJwb0otVk10WVFIZUNKMmx4TTdwMlJaemdPMnh6dm9qc3lyTWxLNzFIZlFkcllwcndhRnhodjRB?oc=5)
-
----
-
-### [FDA approves breakthrough drug to treat advanced pancreatic cancer - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzVOaEFzN0VYZFQ1VGFmaFZsVUNRTmg5TGhOTk1MVDBSVENmejFfQmJta29jaDJ4Qk5NWTkxc2QzRUhpRDJleU9BZTkxYUV4YzZDRnNIY2tkeHJMcTF5S0ZKV3lGVFAwTXlGYkE4QXRna1VOQ2RmVXE4eTl6TjdRS09XUFlqaFBOQmN2aDN0d3E1Y1pvZDlfcmJSVlF0dVZwbFpUamhBLWIyUTVJVFHSAbMBQVVfeXFMUFFHQm1SOGhLWmFEZ29HVmNYSnEzcnAwZjdvMXhwT2pWbkhTMzY4ZkUxT1IwYlFVZy1oSXl6a0E0V3I1czJKdko2SHJaWUZSNU5OaDU5b1BfNkVRNjJ4aHFzN3NRYnNPZndPQmhoVXpOZEhmY0JvbmVKSWNaRnkxdlVNWHdoazhGY2lMSnpXZnZ4YTJ0Z19RNDdSQ0VsM3hoUm1YWjJuN0ZMdlphSkZNWWNGUmM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzVOaEFzN0VYZFQ1VGFmaFZsVUNRTmg5TGhOTk1MVDBSVENmejFfQmJta29jaDJ4Qk5NWTkxc2QzRUhpRDJleU9BZTkxYUV4YzZDRnNIY2tkeHJMcTF5S0ZKV3lGVFAwTXlGYkE4QXRna1VOQ2RmVXE4eTl6TjdRS09XUFlqaFBOQmN2aDN0d3E1Y1pvZDlfcmJSVlF0dVZwbFpUamhBLWIyUTVJVFHSAbMBQVVfeXFMUFFHQm1SOGhLWmFEZ29HVmNYSnEzcnAwZjdvMXhwT2pWbkhTMzY4ZkUxT1IwYlFVZy1oSXl6a0E0V3I1czJKdko2SHJaWUZSNU5OaDU5b1BfNkVRNjJ4aHFzN3NRYnNPZndPQmhoVXpOZEhmY0JvbmVKSWNaRnkxdlVNWHdoazhGY2lMSnpXZnZ4YTJ0Z19RNDdSQ0VsM3hoUm1YWjJuN0ZMdlphSkZNWWNGUmM?oc=5)
 
 ---
 

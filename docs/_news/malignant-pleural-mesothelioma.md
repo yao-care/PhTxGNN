@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "malignant pleural mesothelioma News"
+title: "pleural mesothelioma (malignant pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malignant pleural mesothelioma. 1 articles, 1 related drugs."
+description: "Health news about pleural mesothelioma (malignant pleural mesothelioma). 2 articles, 1 related drugs."
 permalink: /news/malignant-pleural-mesothelioma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
-# malignant pleural mesothelioma News
+# pleural mesothelioma (malignant pleural mesothelioma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about malignant pleural mesothelioma?">
-<strong>malignant pleural mesothelioma</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about pleural mesothelioma (malignant pleural mesothelioma)?">
+<strong>pleural mesothelioma (malignant pleural mesothelioma)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “malignant pleural mesothelioma” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “pleural mesothelioma” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “malignant pleural meso
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+2026-12-09
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+---
 
 ### [Malignant Pleural Mesothelioma Market Outlook 2036: Growth](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
 

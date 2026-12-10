@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiomyopathy News"
+title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 4 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 5 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# cardiomyopathy News
+# enlarged heart (cardiomyopathy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiomyopathy” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “enlarged heart” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Transthyretin Amyloid Cardiomyopathy (ATTR-CM) Market](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
 
 2026-12-08
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
+
+---
+
+### [Marquay Collins Cause of Death: The Enlarged Heart That Took TikTok's 'Marquay the GOAT' at 24](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjRfSlprd2dzV0VEQ1pMbXJZQUotRVRuQ2hTMzVQNXcxNm84OUVQWGNpajUwWl9jR0U4NWNpbThibGVBSi1HaWFtNXlHT3k1U21VTVZDR3N6TGdFbzFreVp1dDBZVG4yNW5vYkVjVkFwYXdNYnViS1U2Rmhjc3lTVnlnMlBWRmd5bEcyQXRYazhPSmdMSHRXWkZzQzJENlBjX3lkZnBJR3hNeFRMN2s5TEk1VXppczQ?oc=5)
+
+2026-12-08
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjRfSlprd2dzV0VEQ1pMbXJZQUotRVRuQ2hTMzVQNXcxNm84OUVQWGNpajUwWl9jR0U4NWNpbThibGVBSi1HaWFtNXlHT3k1U21VTVZDR3N6TGdFbzFreVp1dDBZVG4yNW5vYkVjVkFwYXdNYnViS1U2Rmhjc3lTVnlnMlBWRmd5bEcyQXRYazhPSmdMSHRXWkZzQzJENlBjX3lkZnBJR3hNeFRMN2s5TEk1VXppczQ?oc=5)
 
 ---
 

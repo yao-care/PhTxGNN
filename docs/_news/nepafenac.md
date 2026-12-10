@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eye conditions</span> <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+---
+
+### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZzLVMxU0gxQ3p1MnluUTlDNnpsTUNYTjMxNVhWdHoxek1jZFFMZXJ6MzlEOVM5YkNnLWo4UGc2aGRLSS1JYnlfZWpna3NHOGFqX3l5R1F4MjFHS0JOel9RV2JRb3ltaDlpYVQ2NlpqbkY2blhXT1psRkdvam5NRU4tMUtic05OeVRtYWZmWVFhWXJOVHNyQVdfT1Z0TjhyNG5ycWNheGhHbGo5OXRHQXZSWXNEa0NBVkxMZ3ZQc3kxZTFnVm5qTVdCcGo5VTFSZ09PQ1A3Yw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZzLVMxU0gxQ3p1MnluUTlDNnpsTUNYTjMxNVhWdHoxek1jZFFMZXJ6MzlEOVM5YkNnLWo4UGc2aGRLSS1JYnlfZWpna3NHOGFqX3l5R1F4MjFHS0JOel9RV2JRb3ltaDlpYVQ2NlpqbkY2blhXT1psRkdvam5NRU4tMUtic05OeVRtYWZmWVFhWXJOVHNyQVdfT1Z0TjhyNG5ycWNheGhHbGo5OXRHQXZSWXNEa0NBVkxMZ3ZQc3kxZTFnVm5qTVdCcGo5VTFSZ09PQ1A3Yw?oc=5)
+
+---
 
 ### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 

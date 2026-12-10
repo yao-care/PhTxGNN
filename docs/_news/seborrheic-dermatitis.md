@@ -3,9 +3,9 @@ layout: default
 title: "dandruff (seborrheic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dandruff (seborrheic dermatitis). 7 articles, 1 related drugs."
+description: "Health news about dandruff (seborrheic dermatitis). 10 articles, 1 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # dandruff (seborrheic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about dandruff (seborrheic dermatitis)?">
-<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “dandruff” and lists 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [These Are the Home Remedies for Dandruff That Really Work, According to a Dermatologist](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjF4Nm1lTmhQNkZHMHZnREQ0SjExMEU0NUFvOF9PbnlsWEwyYTlGZjhqWmlRZFdQeGNheDNUdnBMTWcyNGxpVzIwaWxDd2lEOFVjT0pWTnNodml1bFRLY0FNdzF2Z1p6Zkx1S0RqaU1zSkVuTXU2ZVNNVTZuam5JYg?oc=5)
+
+2026-12-09
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjF4Nm1lTmhQNkZHMHZnREQ0SjExMEU0NUFvOF9PbnlsWEwyYTlGZjhqWmlRZFdQeGNheDNUdnBMTWcyNGxpVzIwaWxDd2lEOFVjT0pWTnNodml1bFRLY0FNdzF2Z1p6Zkx1S0RqaU1zSkVuTXU2ZVNNVTZuam5JYg?oc=5)
+
+---
+
+### [Oribe Hair Care Updates Product Information for Salicylic Acid-Based Serene Scalp Anti-Dandruff Lotion](https://news.google.com/rss/articles/CBMiygFBVV95cUxOellZUXV4aW9uWElCVTdrYkNoYnVULXRDOUF0eW5VY2x4QXFjQmhoS3BIb1pianpUbnhCaEp1UDNKazNvdUZqVU1nRmJSUWpCUW1ZZVV5WTVpUlhXdXQ4MVVtNnBFZ2h5TUR0cDI1Q2RYNVFuNDNkSUJvUkhWMktpODRrVDBxb1VQSnFHSk9oalVnVnVmTlo4QVRjTUxRLUZkWHRpZWdOeEZPZ0FnVUVkOFlpTXFkV0U3OWl5MzhQS0tHSFlkZ0xwaFVR?oc=5)
+
+2026-12-09
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxOellZUXV4aW9uWElCVTdrYkNoYnVULXRDOUF0eW5VY2x4QXFjQmhoS3BIb1pianpUbnhCaEp1UDNKazNvdUZqVU1nRmJSUWpCUW1ZZVV5WTVpUlhXdXQ4MVVtNnBFZ2h5TUR0cDI1Q2RYNVFuNDNkSUJvUkhWMktpODRrVDBxb1VQSnFHSk9oalVnVnVmTlo4QVRjTUxRLUZkWHRpZWdOeEZPZ0FnVUVkOFlpTXFkV0U3OWl5MzhQS0tHSFlkZ0xwaFVR?oc=5)
+
+---
+
+### [Does your dandruff return every winter? Here’s why it happens](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDJ4UUpKMzZUcE1mcG9kTFBEZTlncjZWcTNWcUtVdkYyMmFhX0ZOT0FCc2R3MkRnS09XZzB1aXR1Q1ZGN3hRS1BSdmw4Z3pzajhiX1Fic1ZlTS00LUxzSGNCZ0FlTjdXZFQxNERuQkFLZmY2aUhOT2hIYXE1bjE5T1N5dVlwTmo1UlV5cnpKaDNXNl9WYXVUQnlMM0RlVUZmUldsZEdvRDjSAa4BQVVfeXFMT3ZfcnFKM0x1bW1ST1J0WU9mZ2dCRTZWTEtMWGhtUzViYXh2UkJxYlFOdU9FTVNzVTBxWmRsQ1R2blVCT1RXZWFhVTFmSllYdl9aT0FoZHMtdUtoVGtJOWZLeHlzUGIzbll0c3Y5TG1YWkJDbUlYcVRqaktBSkppMkVxMUZ3YmdUU3hzdDhwVlJGb2d3V1BsdnUySzlwTHV1UmREZEhsUnU2bnVXSHdB?oc=5)
+
+2026-12-08
+
+Source: [News9live](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDJ4UUpKMzZUcE1mcG9kTFBEZTlncjZWcTNWcUtVdkYyMmFhX0ZOT0FCc2R3MkRnS09XZzB1aXR1Q1ZGN3hRS1BSdmw4Z3pzajhiX1Fic1ZlTS00LUxzSGNCZ0FlTjdXZFQxNERuQkFLZmY2aUhOT2hIYXE1bjE5T1N5dVlwTmo1UlV5cnpKaDNXNl9WYXVUQnlMM0RlVUZmUldsZEdvRDjSAa4BQVVfeXFMT3ZfcnFKM0x1bW1ST1J0WU9mZ2dCRTZWTEtMWGhtUzViYXh2UkJxYlFOdU9FTVNzVTBxWmRsQ1R2blVCT1RXZWFhVTFmSllYdl9aT0FoZHMtdUtoVGtJOWZLeHlzUGIzbll0c3Y5TG1YWkJDbUlYcVRqaktBSkppMkVxMUZ3YmdUU3hzdDhwVlJGb2d3V1BsdnUySzlwTHV1UmREZEhsUnU2bnVXSHdB?oc=5)
+
+---
 
 ### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
 

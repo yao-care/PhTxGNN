@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "HIV infection (hiv infectious disease) News"
+title: "AIDS (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about HIV infection (hiv infectious disease). 7 articles, 19 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 8 articles, 19 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# HIV infection (hiv infectious disease) News
+# AIDS (hiv infectious disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about HIV infection (hiv infectious disease)?">
-<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>7 news articles</strong> and 19 related drugs.
+<p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>8 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “HIV infection” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “AIDS” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -54,7 +54,15 @@ This page brings together the latest health news about “HIV infection” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+2026-12-09
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+---
 
 ### [Woman investigated over claims of HIV infection, blood donations - Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
 

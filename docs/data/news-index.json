@@ -1,7 +1,993 @@
 {
-  "generated": "2026-12-09T12:03:46.792369+00:00",
-  "count": 428,
+  "generated": "2026-12-10T03:45:13.215568+00:00",
+  "count": 464,
   "news": [
+    {
+      "id": "c5a877810457",
+      "title": "Hisar officials back night patrols against drug abuse, plan grievance call centre - The Times of India",
+      "published": "2026-12-10T02:08:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0R1TjZySU1JT3JFT1U1a2VvTGNfZExYTl9XRXNSRjBGR2x5UVlyLTl0NE10T0w4a1E3TFRFLWtkZ2lVU1hZWF9VRkRoSEpYNnVIQVRyTDFWZXZkZnJ2N0pUMlpjUG9vZHFQQmxYWlRGdnRjLUdPMF9IMkV5Z2ZLWW44Q0dTdkQ2czhxSjdqV3pPN1BDWGVNdllMbGFYUlptRjdJX1F5Zzg3NndrUWpxQzRJSkRMeUJzYncxVUIzZUtYeXo0Q2ItRFRKeDZWdk15aGJTeURVaTF1aW5vVFcxZWtXSVhOSnNJanh3VTdoc9IB9AFBVV95cUxQeHNlRGFYZHo3NTU3MjhnYzkzeEtNRVdBOU9XcjB0XzJvQlZtc0ZyX044NTc2amtjc1VCNTNTdzAwUE5PbG1TaTZNVnN6OXZEMEJMY2hFX2ppek9EN3dEbnQza0JYQWszTGhnY1hLb0h6dzktWGdkQWx1am1WN2lKS0VpRmhoVm4zUzF0T0Jra2FiSVNBV3B6TS1NM2d0YzNvMXBySmNrbXJoVVFkMXNSR2QyME8tZFlfeWRzOS1fcG9iamlMd2lLRmpTLVhqa3pST2lKR1lfajFLMm5BYkNObTZxRzVNcndMMWJCXzhPQzRsVWNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e056c797fa2a",
+      "title": "Clear Scientific wins $10.3 million to take fentanyl reversal drug into Phase III pilot - The Pharma Letter",
+      "published": "2026-12-09T22:40:59+00:00",
+      "sources": [
+        {
+          "name": "The Pharma Letter",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPREZ5RmVIVGd1UWF5VzNrOG1kRWR0WUdCNTJVMUNaZkl6cjZHeVR0VWlYeXlUaGx0RjFCLWw5LWxvM1FRRDlIbUdDdVdqUFBQSkl1UzVGOXpuaDNYTTMwaW9naTFoSHBPRmJXaUtsRWlCR0JGSWJma3duOUdLbTltcXFiY283NUF5LXdjME1zOXJnRDRKUGVOakhsLU51dUtkRnBFa0xMaEp6TGJycF8zdEl3dkl2ZzNIV2NJcXlrbjVFNVN0NV9fbG13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "fentanyl",
+          "name": "Fentanyl",
+          "slug": "fentanyl",
+          "url": "/drugs/fentanyl/"
+        }
+      ]
+    },
+    {
+      "id": "90905e7a55cd",
+      "title": "Drug Abuse: Medichi Fest 3 takes boxing campaign to Lagos communities - Vanguard News",
+      "published": "2026-12-09T22:21:52+00:00",
+      "sources": [
+        {
+          "name": "Vanguard News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1BvQTEybVhyZ0JkYWQ4RTR5bXVUbmV6dWlVT2ppOEdUU2lJdk1rTzdBVUNSeUFpV0I2SlhDQkFiME9qVnN3M2R0WEpaZkVuUmhMUmxSaGFGOTFHQ2J6bGNfbFA4ckNaRHRNYmdXNEk0SHVfQ0RSWnkyVkVVcS1pSWE3aHhOWVpGNUNCbDIwM2ZpX2NwSmVHWEdqcEhfNnY1WkxTbkRGQWrSAa4BQVVfeXFMTm16Q2tUUG9hWUVzRnlIaXFwWmVWNEZSMkR5NGdVVlhCeWx0NFRmVks2RGp6d04tY0JnWWJ1cWJhZXU1LXZmeWdVUFVhX3MwWXBFVzFmM1p4eGJ1NmJRM3FGNjFFa1hQZ293MUJYN2lMSWhaTE5WeUtaRVVOQ2U0UHV5WkdlSmRNM2dJeUlOMFFMeVptMmMxUXQ5ZXRseVhvRW1HSG0zVDdNZlRhck9R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35479d38f54c",
+      "title": "Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies",
+      "published": "2026-12-09T22:20:01+00:00",
+      "sources": [
+        {
+          "name": "DVM360",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36123ffcb88d",
+      "title": "Mother sentenced to Drug Addiction Treatment Centre after smoking cocaine beside one-month-old daughter in Mong Kok - Dimsum Daily",
+      "published": "2026-12-09T21:56:07+00:00",
+      "sources": [
+        {
+          "name": "Dimsum Daily",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzdWMUVNUkZtZ2hEeVdYTEh2ejBHcGduVFFiQlVmcVlKVk50QUhRM3B2alZrVGVEMXVMeXRyazlrY3dTRkxTYTBBVXlVb3lmS2pFeC1mbjJ2VVBmdWR1NWpxeWdNbDF5OGI5cVVIbTRmaUFEd3BERVRFTmdSOGoxbUgzT1dCcTJwMVRyQmJsWkhfM2h6ZERKcGt5SGl5R0JJOVhqaHNIbTNRd3VYT0k5bDJVT1pTY2VPYlY3bV9DTTJyWF91eHRud2RjMkhHWGZOaEdCdDhCaDdBdTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug addiction",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a20475ff4a0",
+      "title": "NEDC Intensifies North-East Drug Abuse War, Mobilises Parents, Traditional Rulers to Rescue Youths from Substance Abuse",
+      "published": "2026-12-09T20:40:58+00:00",
+      "sources": [
+        {
+          "name": "https://thenewspointer.com.ng/",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM3VKSG9zcE1zY3AtUVpCekVwMFZsVDRTa0ZPQUlETlUybjJDWHNOb3lQUERfeGJFakR3Q3h5UkFUdmNDcGNsZ0x5QlpWZkVXdDNIY3oyc2VyNWVYZGZEWUxlOTlTUWF2ZUZJR2FhNGZ1XzEwS0h6N0RxX0EzTV94WDVRZ0tpSHJ4dk1lcWNFaW9OUnZOckVXYjJJVmF6cWYwb1NvMUlVUGFRaFM0bUJfMTdPYU9uLXh5OVZucHVySXhWVmpBTTFYSTFRU1JWT2NfeGJRbEI5T1l2dTNmM1ktWEE4Si16VzhPRUpQeTBEcjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de19e6a22c0a",
+      "title": "Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide",
+      "published": "2026-12-09T19:22:03+00:00",
+      "sources": [
+        {
+          "name": "Mesothelioma Guide",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malignant pleural mesothelioma",
+          "keyword": "pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baef258bf367",
+      "title": "What Oculis's Cash Pile and Year-End Dry Eye Readout Could Mean for Its Pipeline (NASDAQ:OCS)",
+      "published": "2026-12-09T18:27:00+00:00",
+      "sources": [
+        {
+          "name": "kalkine.com",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVdfM3l4V1VtTTROdS1pQTZwTGk3MFlxWGRyQ3FNUlh0WU5KVllXVGVLT1EtZlAycFlFNlZyVVcxM3RVMHBlZEpnREhHTEVzTFZ2bjFIRF9hSTdiWTdRVkZMX1BsSW00blZUZ1cwX3NaNzFLNHJIVTVHMW8zaHJob0dpZE5qbHBFLWQ1aTY2N21OcE1zWGFoMTFnNVBxX3V2aXp4QW9lbHZOUTNGTTFLUXlPRlN2Umk0dGFrWVBhS2FEalU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff51923a0ead",
+      "title": "Addiction Consults Linked to Better Outcomes in Drug Use Endocarditis - Contagion Live",
+      "published": "2026-12-09T17:46:51+00:00",
+      "sources": [
+        {
+          "name": "Contagion Live",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80c76d890c50",
+      "title": "UAMS Invests William E. Fantegrossi, Ph.D., in Mills Distinguished Chair in Alcohol and Drug Abuse Prevention - UAMS News",
+      "published": "2026-12-09T17:21:43+00:00",
+      "sources": [
+        {
+          "name": "UAMS News",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjJhMGZ1SmF6RWRVdUJWbi16ZEMwQTVhQVZTZlNXSmhmcVU3eVJIQkRfY3JwTk5palYtRE5wazRDamhaOVg5THVBMnJyek5jTnRFcnBReUFvOUNVVDdtTW1OWTRQLVNWRzZXa1JaZzl0UVlZQ2xld3VxbUxobC1LRU5YQXJkcV9uejVPRUZHMkdwcl9VV05QMTJrZURrV0Z1VDRpcGg4MjdfcUhodnN3aXlGYzMwNlZqTmZwUjdxWk1ub2pfcGlVLW5xQjg3V3V2ZnhlLXBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3d444d83b6e",
+      "title": "Stakeholders raise alarm over rising drug abuse in the country, call for govt action - The Sun Nigeria",
+      "published": "2026-12-09T16:31:23+00:00",
+      "sources": [
+        {
+          "name": "The Sun Nigeria",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3gxNGRFZnZJdGRtNno2WnZKTEtTd0xKWm9HVEFWU2dJMGN3SlhSNUotMUM5OFdjM01DbzRIeWVyYzg1MkVYQ2k2S1JvXzUxUWtWMGI0d05OMm1TWmJJRWxhYkdVU2tHcnEtY2hqVlpoZElCUlFTVGVfY1p5OFltV2lseE10dW9aNm05Z2xqcDBVTk5XalByZ3RSbFZwM1dpYW5BVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a26ac07bf69",
+      "title": "Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation",
+      "published": "2026-12-09T15:26:38+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f436860f57a4",
+      "title": "Diabetes drug could hold promise for treating autoimmune disorder - Hugo News",
+      "published": "2026-12-09T13:37:42+00:00",
+      "sources": [
+        {
+          "name": "Hugo News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "92972d16dd2d",
+      "title": "These Are the Home Remedies for Dandruff That Really Work, According to a Dermatologist",
+      "published": "2026-12-09T12:44:04+00:00",
+      "sources": [
+        {
+          "name": "Prevention",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjF4Nm1lTmhQNkZHMHZnREQ0SjExMEU0NUFvOF9PbnlsWEwyYTlGZjhqWmlRZFdQeGNheDNUdnBMTWcyNGxpVzIwaWxDd2lEOFVjT0pWTnNodml1bFRLY0FNdzF2Z1p6Zkx1S0RqaU1zSkVuTXU2ZVNNVTZuam5JYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "dandruff",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79246310f43e",
+      "title": "Drug Addiction, Rape, Physical Abuse: Dhat Gyal recounts traumatic past",
+      "published": "2026-12-09T12:22:26+00:00",
+      "sources": [
+        {
+          "name": "GhanaWeb",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUEE4TGItYkp3ZFlCeThzNkdLTWN2aUU2SDYzOUtxVjhXc29kTnRQSVE4YlduLUdnYWg0MEZEM3pKQjFsakFHamUtRVZfbmZpOEo5SjVaaFZMRmxDQXJZTXpEZHpTOUZhZTl6LWRIelAtUk40aHdPSWlmcjZrel9sb29HbS1HcXJIRTJNLUJrcW9ZMUFxTzFoU3pPWGpvdlBYMjcwZjZwUWlXOU55M3ZOV2lXMEl3S1pXYWZLSzA0Y2plZHJzc2R6VXpqaFZSUDVnRTFsN2Jn?oc=5"
+        },
+        {
+          "name": "GhanaWeb",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEh1TTJGR0hsUlkwUjhPOE9DXzZBc01xbUs5eXE0UU9sS2dSVVFmVkI5bFpEVnBsOEZmemNqNW9qbjJzWm1USTI0RmdCWjdKcmt5OTMxWEZYZVpza29PTUREUTZoRk9uOHg2RG45OWgwc1hXQXM1c2hfaXJ1WUlKMFhYTFA1SEE4bjZKY1FoSXN5NEhVSHNoX2Zhb2g0Z0J0YmoyaHVrZVdLS3paRGlILU9fVWZZdDlKbnlCVUVLZU5vaTlGUGRxZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug addiction",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a18cb749be17",
+      "title": "Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal",
+      "published": "2026-12-09T12:39:32+00:00",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZzLVMxU0gxQ3p1MnluUTlDNnpsTUNYTjMxNVhWdHoxek1jZFFMZXJ6MzlEOVM5YkNnLWo4UGc2aGRLSS1JYnlfZWpna3NHOGFqX3l5R1F4MjFHS0JOel9RV2JRb3ltaDlpYVQ2NlpqbkY2blhXT1psRkdvam5NRU4tMUtic05OeVRtYWZmWVFhWXJOVHNyQVdfT1Z0TjhyNG5ycWNheGhHbGo5OXRHQXZSWXNEa0NBVkxMZ3ZQc3kxZTFnVm5qTVdCcGo5VTFSZ09PQ1A3Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af1509aafdaa",
+      "title": "Symptoms, Similar Diseases Tied to Oesophagogastric Cancer?",
+      "published": "2026-12-09T12:00:24+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmdCVVZYTjVkSHJKV2VFNGl0RXZMOUloNVZSbkJVTUVuX1ZBMmhIS2hGSGsyaDlqX3RwOWVDT2N4dUxVZGotNUlqLWRFcTNrYVpCYmNhS2ZXMFFvajVGUXVYNFJ6bGNmRjlLWERoXzI5VlhrMXFoTUtTSmx5QjhiYmkySFQxWnNLQjdZTzFKcm8yVWpQMURzWV96R0RFWV9QOWVlS3JRUnJWUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a01df71578e2",
+      "title": "Retrospective kidney injury score shows modest discrimination in type 2 diabetes",
+      "published": "2026-12-09T11:01:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb29MMXFkLS1LVEFBUUhrekdmVWd4SXJ4NFJXWDlKOXZjQ0pLVEV2ZmNxNlZOR3FGaDR4Q1dqRkwwck1FVnhUOEVuanp5SzJQQXFVSFRiNW45bktuMU5PSjRqNEdEN2VDUDFsNE1nRDg4ZURiQUVCelZaOENLbW9NTThxSHRXZDd4MFdrUGFHdC1tNlEzc2JGYmlfNm1YM1JpUkc3VVBEYWI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "28e104dfc66c",
+      "title": "Oribe Hair Care Updates Product Information for Salicylic Acid-Based Serene Scalp Anti-Dandruff Lotion",
+      "published": "2026-12-09T03:51:05+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOellZUXV4aW9uWElCVTdrYkNoYnVULXRDOUF0eW5VY2x4QXFjQmhoS3BIb1pianpUbnhCaEp1UDNKazNvdUZqVU1nRmJSUWpCUW1ZZVV5WTVpUlhXdXQ4MVVtNnBFZ2h5TUR0cDI1Q2RYNVFuNDNkSUJvUkhWMktpODRrVDBxb1VQSnFHSk9oalVnVnVmTlo4QVRjTUxRLUZkWHRpZWdOeEZPZ0FnVUVkOFlpTXFkV0U3OWl5MzhQS0tHSFlkZ0xwaFVR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "salicylic acid",
+          "name": "SALICYLIC ACID",
+          "slug": "salicylic-acid",
+          "url": "/drugs/salicylic-acid/"
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "dandruff",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39780d7ce7c3",
+      "title": "Review finds AI diabetes tools promising but rarely validated for clinics",
+      "published": "2026-12-08T23:07:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a44fbc19beca",
+      "title": "Three insulin resistance formulae reveal contrasting risks in type 1 diabetes",
+      "published": "2026-12-08T15:58:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "956ff6c0f17c",
+      "title": "Can Physical Activity Affect Microvascular Complications? - Diabetes In Control",
+      "published": "2026-12-08T15:55:37+00:00",
+      "sources": [
+        {
+          "name": "Diabetes In Control",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ba8e13f468fa",
+      "title": "Growth of the Losartan Market Driven by Increasing Applications and Rising Demand",
+      "published": "2026-12-08T15:09:53+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS2pwU1JBVWFUOVRmMUZNZjdiOTRqaGhmbU9TNkNPR0JmSEpQdnVTRmlqYVctWjZYalQtWTJ3M21oWFFZdVFCRTg2Tkk4c1dpejl1ZlI5ejNjTnBLMzE3aUoxXzJsTlZCRlVFV3lZbEFUQ1dBQXJVY1FILVp1dTVVTTl3MnoyS3BKYVFHVV96Y1RvT2ZkWkcwai1NbWMyWHRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "losartan",
+          "name": "Losartan",
+          "slug": "losartan",
+          "url": "/drugs/losartan/"
+        }
+      ]
+    },
+    {
+      "id": "9a5c8b9a645d",
+      "title": "Does your dandruff return every winter? Here’s why it happens",
+      "published": "2026-12-08T13:37:20+00:00",
+      "sources": [
+        {
+          "name": "News9live",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDJ4UUpKMzZUcE1mcG9kTFBEZTlncjZWcTNWcUtVdkYyMmFhX0ZOT0FCc2R3MkRnS09XZzB1aXR1Q1ZGN3hRS1BSdmw4Z3pzajhiX1Fic1ZlTS00LUxzSGNCZ0FlTjdXZFQxNERuQkFLZmY2aUhOT2hIYXE1bjE5T1N5dVlwTmo1UlV5cnpKaDNXNl9WYXVUQnlMM0RlVUZmUldsZEdvRDjSAa4BQVVfeXFMT3ZfcnFKM0x1bW1ST1J0WU9mZ2dCRTZWTEtMWGhtUzViYXh2UkJxYlFOdU9FTVNzVTBxWmRsQ1R2blVCT1RXZWFhVTFmSllYdl9aT0FoZHMtdUtoVGtJOWZLeHlzUGIzbll0c3Y5TG1YWkJDbUlYcVRqaktBSkppMkVxMUZ3YmdUU3hzdDhwVlJGb2d3V1BsdnUySzlwTHV1UmREZEhsUnU2bnVXSHdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "dandruff",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "976c81dfa65a",
+      "title": "R&D Day Highlights Advances in Precision Dry Eye Treatment and Eye-to-Brain Neuroprotection",
+      "published": "2026-12-08T13:29:27+00:00",
+      "sources": [
+        {
+          "name": "GlobeNewswire",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjhiaXlhbDFUUktrcnJJR216S0gwVmxwanNXWnpQMl9DcVp5SE9fQld3U3Jjam5MM3V0bXdXTGRKNDM4WGx6elFPd2ppNWlhMVVSLVdGVGtsSHhpSlNCWTdjMnVZa3laTlY3WlZPQW1mX3o5THdyNnZERDN4VzBlaGVtdkt3Z2NCX0QyRlBITDdZYkkzSjdqRW9YZFA4aDJ0NVlqTU5BNEpVdUpCTC16Tm9RTW5pMlZHM2phRWpMSGtKZDlEdm8tNjM4YTdaZDNZcmRHMnNSWTZjTk9qel9uN191ZktZZHMzTEttWUxKN2NHLWc0Q3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b674bd64fdd6",
+      "title": "People with dementia who carry extra weight may live longer - Science Daily",
+      "published": "2026-12-08T10:34:16+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yeFBFV3lpUFIydFVjX3U3WkJrQ3FnYlozLWQ5SGR5WmlsajhGY3lDMDJlV3hXeldESEo3Zmw2TXR2NXN4SU1mYWFreW5Ec1RicEpWQ2FidGFRM0RvYVdCNXNmQlRQTGpNbHhhaDBDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b8cc344f2b82",
+      "title": "Diane Keaton Cause of Death: Pneumonia and the Sudden Decline of a Hollywood Icon - The Union Star",
+      "published": "2026-12-08T06:39:50+00:00",
+      "sources": [
+        {
+          "name": "The Union Star",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTVKZDlVYjdUYUJMTHZpTkxUU1dzYXFKaW83V3BKV0M0RFdMdHFCdGxjblYzMlNCZ0I1dl9RMjQ4TzVyWkE0RDNQNWE4akJibE9pZTlsS25vZ2hwNnBzaUN5eVRCNTVUUEYtZlhPMmZsU3V5R05MeFExMGtoRTBjOXhZSkxkc2pHYTNWSkZEYW85X2xuX1VlVUVoZmVkbjdJY25TdFJRMW1aOHIxNmow?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "49931c27195a",
+      "title": "Marquay Collins Cause of Death: The Enlarged Heart That Took TikTok's 'Marquay the GOAT' at 24",
+      "published": "2026-12-08T06:38:40+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjRfSlprd2dzV0VEQ1pMbXJZQUotRVRuQ2hTMzVQNXcxNm84OUVQWGNpajUwWl9jR0U4NWNpbThibGVBSi1HaWFtNXlHT3k1U21VTVZDR3N6TGdFbzFreVp1dDBZVG4yNW5vYkVjVkFwYXdNYnViS1U2Rmhjc3lTVnlnMlBWRmd5bEcyQXRYazhPSmdMSHRXWkZzQzJENlBjX3lkZnBJR3hNeFRMN2s5TEk1VXppczQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "enlarged heart",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ecb8b037dd0",
+      "title": "HALP Score Changes and Albuminuria Regression During SGLT2 Inhibitor Therapy in Type 2 Diabetes",
+      "published": "2026-12-07T21:21:31+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDZRRlZVVXRJZ0hyUk5ORHFmZWVTRHJpRldMcW5wNXduNHlmTlNfMjdseUxOdnkxSVNoc2VDcVFrdWRjclM2bzktMkFKeEJLS0w0N2dYc2NsekxFRFViMW9SZGdHOXRCb1JCc2xoSnRSMTFPcTh6VDJmOGpVNklzd1RFNDdiLWROQTdMb3l4QnJWLXl3WjNIRmlfTHoyaEpnMU9nekxiOW5WUVc4Ukg2Y3dRXzVZTFBaZEY2SHVzUzRQU2h6MTRIZW13Tm9NTDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a8fb897f39af",
+      "title": "Folliculotropic Mycosis Fungoides and Other CTCL Variants - Dermatology Times",
+      "published": "2026-12-07T19:17:40+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHQtTDZBNmszbk00NXhYU2xyZjV3Vk5ESXEtUDc5bHAzRDY1LVdtdmxuRnVyanpJWlhyQ21MQWU1R2l4emhiVUdpQ3ZWOFdtck1zeFRQRXFwbGd1eGJfTWdSeGN5V2tRYUZRelJ1RnlmcUhGandPSFRNNkY0ODBlbFZXVVZIVGcxMG5GVnFZeUtyN3BfcXVQLUZfdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary cutaneous t-cell lymphoma",
+          "keyword": "mycosis fungoides",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "mometasone",
+              "name": "Mometasone",
+              "url": "/drugs/mometasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed142ac8bc9f",
+      "title": "Over 100,000 streams of our Christmas album in just ONE WEEK! Thank you all so much! ❤️ Jack saw the doctor today and has a double ear infection. 😢 Hopefully his new medication will have him feeling better soon. Thank you for all the kind words! 🎶 Here i - NewsBreak: Local News & Alerts",
+      "published": "2026-12-07T09:16:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNd2kzeXJlSXY4UVN3YkRFOEJBdHpGRm9YUGowZTg5dXFIM3g5VEk1RC1qb29vRDdkdHhEN09DYzUwdHk0by1wSGZzRV85amlLb0hVbDFwd1o2aU83NnlZRmtRX1RIRGxmaFFRYkV2WnJZSlE3aVRWNW5lTzNSWlpBemdpT3dlaVZPeERhZXFNeXRWNFVnTlVUMGhUWnZ6LXFvYU9zSlp0VUlUTWxtY3hoS08xRk01WkVGZFN3Q2R3MERyX0ZJOUtHUUtMWndTdjBtX1BnSEI4OTY1ZDZ4ZUJkdWtoeU16NVh1QWpiUFpsZmwtbXVncWtpaUgyWmZnb1pBbFdIZTNULTBPVk9UUU1fTzBiN096V092R2R0THQxSWt0SjJsRjNmWWUxZ2tjVE5wano5MXozTnNHRTdQVHpaOXhWbG5Rd1FYSHJrQWlseFl6bU9JUTZpZmhZd2VTLTZNMlpwVTRRVTZHOGduSmltT0drOWxuT2VyTG91dmpYTnZ2bWNJdFNmU2xaamRLa2czWmdsMHVlcG1BSkxEZHRRMnpMWjZicVZ6c3ppRFRFbnMzMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cc89484526b4",
+      "title": "Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues",
+      "published": "2026-12-07T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic nephropathy",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "646987014192",
+      "title": "Beyond Stimulants for ADHD: Orexin Agonists - Psychiatric Times",
+      "published": "2026-12-05T18:00:57+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a8b6a03ce83",
+      "title": "Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN News",
+      "published": "2026-12-03T15:30:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye syndrome",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10d589531118",
+      "title": "Updated dialysis guideline recommends wider use of continuous glucose monitoring - The Diabetes Times",
+      "published": "2026-12-03T12:19:26+00:00",
+      "sources": [
+        {
+          "name": "The Diabetes Times",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1178ff5e1cc3",
+      "title": "What’s Going Around: Flu, COVID, croup",
+      "published": "2026-12-03T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "ABC27",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "croup",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9c363f3418eb",
       "title": "Growth in the Nuclear Protein in Testis Midline Carcinoma",

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Thiopental News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Thiopental?">
-<strong>Thiopental</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
+<strong>Thiopental</strong> currently has <strong>40 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (40)
+
+### [Hisar officials back night patrols against drug abuse, plan grievance call centre - The Times of India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0R1TjZySU1JT3JFT1U1a2VvTGNfZExYTl9XRXNSRjBGR2x5UVlyLTl0NE10T0w4a1E3TFRFLWtkZ2lVU1hZWF9VRkRoSEpYNnVIQVRyTDFWZXZkZnJ2N0pUMlpjUG9vZHFQQmxYWlRGdnRjLUdPMF9IMkV5Z2ZLWW44Q0dTdkQ2czhxSjdqV3pPN1BDWGVNdllMbGFYUlptRjdJX1F5Zzg3NndrUWpxQzRJSkRMeUJzYncxVUIzZUtYeXo0Q2ItRFRKeDZWdk15aGJTeURVaTF1aW5vVFcxZWtXSVhOSnNJanh3VTdoc9IB9AFBVV95cUxQeHNlRGFYZHo3NTU3MjhnYzkzeEtNRVdBOU9XcjB0XzJvQlZtc0ZyX044NTc2amtjc1VCNTNTdzAwUE5PbG1TaTZNVnN6OXZEMEJMY2hFX2ppek9EN3dEbnQza0JYQWszTGhnY1hLb0h6dzktWGdkQWx1am1WN2lKS0VpRmhoVm4zUzF0T0Jra2FiSVNBV3B6TS1NM2d0YzNvMXBySmNrbXJoVVFkMXNSR2QyME8tZFlfeWRzOS1fcG9iamlMd2lLRmpTLVhqa3pST2lKR1lfajFLMm5BYkNObTZxRzVNcndMMWJCXzhPQzRsVWNQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0R1TjZySU1JT3JFT1U1a2VvTGNfZExYTl9XRXNSRjBGR2x5UVlyLTl0NE10T0w4a1E3TFRFLWtkZ2lVU1hZWF9VRkRoSEpYNnVIQVRyTDFWZXZkZnJ2N0pUMlpjUG9vZHFQQmxYWlRGdnRjLUdPMF9IMkV5Z2ZLWW44Q0dTdkQ2czhxSjdqV3pPN1BDWGVNdllMbGFYUlptRjdJX1F5Zzg3NndrUWpxQzRJSkRMeUJzYncxVUIzZUtYeXo0Q2ItRFRKeDZWdk15aGJTeURVaTF1aW5vVFcxZWtXSVhOSnNJanh3VTdoc9IB9AFBVV95cUxQeHNlRGFYZHo3NTU3MjhnYzkzeEtNRVdBOU9XcjB0XzJvQlZtc0ZyX044NTc2amtjc1VCNTNTdzAwUE5PbG1TaTZNVnN6OXZEMEJMY2hFX2ppek9EN3dEbnQza0JYQWszTGhnY1hLb0h6dzktWGdkQWx1am1WN2lKS0VpRmhoVm4zUzF0T0Jra2FiSVNBV3B6TS1NM2d0YzNvMXBySmNrbXJoVVFkMXNSR2QyME8tZFlfeWRzOS1fcG9iamlMd2lLRmpTLVhqa3pST2lKR1lfajFLMm5BYkNObTZxRzVNcndMMWJCXzhPQzRsVWNQ?oc=5)
+
+---
+
+### [Drug Abuse: Medichi Fest 3 takes boxing campaign to Lagos communities - Vanguard News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1BvQTEybVhyZ0JkYWQ4RTR5bXVUbmV6dWlVT2ppOEdUU2lJdk1rTzdBVUNSeUFpV0I2SlhDQkFiME9qVnN3M2R0WEpaZkVuUmhMUmxSaGFGOTFHQ2J6bGNfbFA4ckNaRHRNYmdXNEk0SHVfQ0RSWnkyVkVVcS1pSWE3aHhOWVpGNUNCbDIwM2ZpX2NwSmVHWEdqcEhfNnY1WkxTbkRGQWrSAa4BQVVfeXFMTm16Q2tUUG9hWUVzRnlIaXFwWmVWNEZSMkR5NGdVVlhCeWx0NFRmVks2RGp6d04tY0JnWWJ1cWJhZXU1LXZmeWdVUFVhX3MwWXBFVzFmM1p4eGJ1NmJRM3FGNjFFa1hQZ293MUJYN2lMSWhaTE5WeUtaRVVOQ2U0UHV5WkdlSmRNM2dJeUlOMFFMeVptMmMxUXQ5ZXRseVhvRW1HSG0zVDdNZlRhck9R?oc=5)
+
+2026-12-09 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Vanguard News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1BvQTEybVhyZ0JkYWQ4RTR5bXVUbmV6dWlVT2ppOEdUU2lJdk1rTzdBVUNSeUFpV0I2SlhDQkFiME9qVnN3M2R0WEpaZkVuUmhMUmxSaGFGOTFHQ2J6bGNfbFA4ckNaRHRNYmdXNEk0SHVfQ0RSWnkyVkVVcS1pSWE3aHhOWVpGNUNCbDIwM2ZpX2NwSmVHWEdqcEhfNnY1WkxTbkRGQWrSAa4BQVVfeXFMTm16Q2tUUG9hWUVzRnlIaXFwWmVWNEZSMkR5NGdVVlhCeWx0NFRmVks2RGp6d04tY0JnWWJ1cWJhZXU1LXZmeWdVUFVhX3MwWXBFVzFmM1p4eGJ1NmJRM3FGNjFFa1hQZ293MUJYN2lMSWhaTE5WeUtaRVVOQ2U0UHV5WkdlSmRNM2dJeUlOMFFMeVptMmMxUXQ5ZXRseVhvRW1HSG0zVDdNZlRhck9R?oc=5)
+
+---
+
+### [Mother sentenced to Drug Addiction Treatment Centre after smoking cocaine beside one-month-old daughter in Mong Kok - Dimsum Daily](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzdWMUVNUkZtZ2hEeVdYTEh2ejBHcGduVFFiQlVmcVlKVk50QUhRM3B2alZrVGVEMXVMeXRyazlrY3dTRkxTYTBBVXlVb3lmS2pFeC1mbjJ2VVBmdWR1NWpxeWdNbDF5OGI5cVVIbTRmaUFEd3BERVRFTmdSOGoxbUgzT1dCcTJwMVRyQmJsWkhfM2h6ZERKcGt5SGl5R0JJOVhqaHNIbTNRd3VYT0k5bDJVT1pTY2VPYlY3bV9DTTJyWF91eHRud2RjMkhHWGZOaEdCdDhCaDdBdTA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">drug addiction</span>
+
+<span class="news-basis">Link: “drug addiction” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Dimsum Daily](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzdWMUVNUkZtZ2hEeVdYTEh2ejBHcGduVFFiQlVmcVlKVk50QUhRM3B2alZrVGVEMXVMeXRyazlrY3dTRkxTYTBBVXlVb3lmS2pFeC1mbjJ2VVBmdWR1NWpxeWdNbDF5OGI5cVVIbTRmaUFEd3BERVRFTmdSOGoxbUgzT1dCcTJwMVRyQmJsWkhfM2h6ZERKcGt5SGl5R0JJOVhqaHNIbTNRd3VYT0k5bDJVT1pTY2VPYlY3bV9DTTJyWF91eHRud2RjMkhHWGZOaEdCdDhCaDdBdTA?oc=5)
+
+---
+
+### [NEDC Intensifies North-East Drug Abuse War, Mobilises Parents, Traditional Rulers to Rescue Youths from Substance Abuse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM3VKSG9zcE1zY3AtUVpCekVwMFZsVDRTa0ZPQUlETlUybjJDWHNOb3lQUERfeGJFakR3Q3h5UkFUdmNDcGNsZ0x5QlpWZkVXdDNIY3oyc2VyNWVYZGZEWUxlOTlTUWF2ZUZJR2FhNGZ1XzEwS0h6N0RxX0EzTV94WDVRZ0tpSHJ4dk1lcWNFaW9OUnZOckVXYjJJVmF6cWYwb1NvMUlVUGFRaFM0bUJfMTdPYU9uLXh5OVZucHVySXhWVmpBTTFYSTFRU1JWT2NfeGJRbEI5T1l2dTNmM1ktWEE4Si16VzhPRUpQeTBEcjg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [https://thenewspointer.com.ng/](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM3VKSG9zcE1zY3AtUVpCekVwMFZsVDRTa0ZPQUlETlUybjJDWHNOb3lQUERfeGJFakR3Q3h5UkFUdmNDcGNsZ0x5QlpWZkVXdDNIY3oyc2VyNWVYZGZEWUxlOTlTUWF2ZUZJR2FhNGZ1XzEwS0h6N0RxX0EzTV94WDVRZ0tpSHJ4dk1lcWNFaW9OUnZOckVXYjJJVmF6cWYwb1NvMUlVUGFRaFM0bUJfMTdPYU9uLXh5OVZucHVySXhWVmpBTTFYSTFRU1JWT2NfeGJRbEI5T1l2dTNmM1ktWEE4Si16VzhPRUpQeTBEcjg?oc=5)
+
+---
+
+### [UAMS Invests William E. Fantegrossi, Ph.D., in Mills Distinguished Chair in Alcohol and Drug Abuse Prevention - UAMS News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjJhMGZ1SmF6RWRVdUJWbi16ZEMwQTVhQVZTZlNXSmhmcVU3eVJIQkRfY3JwTk5palYtRE5wazRDamhaOVg5THVBMnJyek5jTnRFcnBReUFvOUNVVDdtTW1OWTRQLVNWRzZXa1JaZzl0UVlZQ2xld3VxbUxobC1LRU5YQXJkcV9uejVPRUZHMkdwcl9VV05QMTJrZURrV0Z1VDRpcGg4MjdfcUhodnN3aXlGYzMwNlZqTmZwUjdxWk1ub2pfcGlVLW5xQjg3V3V2ZnhlLXBn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [UAMS News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjJhMGZ1SmF6RWRVdUJWbi16ZEMwQTVhQVZTZlNXSmhmcVU3eVJIQkRfY3JwTk5palYtRE5wazRDamhaOVg5THVBMnJyek5jTnRFcnBReUFvOUNVVDdtTW1OWTRQLVNWRzZXa1JaZzl0UVlZQ2xld3VxbUxobC1LRU5YQXJkcV9uejVPRUZHMkdwcl9VV05QMTJrZURrV0Z1VDRpcGg4MjdfcUhodnN3aXlGYzMwNlZqTmZwUjdxWk1ub2pfcGlVLW5xQjg3V3V2ZnhlLXBn?oc=5)
+
+---
+
+### [Stakeholders raise alarm over rising drug abuse in the country, call for govt action - The Sun Nigeria](https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3gxNGRFZnZJdGRtNno2WnZKTEtTd0xKWm9HVEFWU2dJMGN3SlhSNUotMUM5OFdjM01DbzRIeWVyYzg1MkVYQ2k2S1JvXzUxUWtWMGI0d05OMm1TWmJJRWxhYkdVU2tHcnEtY2hqVlpoZElCUlFTVGVfY1p5OFltV2lseE10dW9aNm05Z2xqcDBVTk5XalByZ3RSbFZwM1dpYW5BVQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [The Sun Nigeria](https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3gxNGRFZnZJdGRtNno2WnZKTEtTd0xKWm9HVEFWU2dJMGN3SlhSNUotMUM5OFdjM01DbzRIeWVyYzg1MkVYQ2k2S1JvXzUxUWtWMGI0d05OMm1TWmJJRWxhYkdVU2tHcnEtY2hqVlpoZElCUlFTVGVfY1p5OFltV2lseE10dW9aNm05Z2xqcDBVTk5XalByZ3RSbFZwM1dpYW5BVQ?oc=5)
+
+---
+
+### [Drug Addiction, Rape, Physical Abuse: Dhat Gyal recounts traumatic past](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUEE4TGItYkp3ZFlCeThzNkdLTWN2aUU2SDYzOUtxVjhXc29kTnRQSVE4YlduLUdnYWg0MEZEM3pKQjFsakFHamUtRVZfbmZpOEo5SjVaaFZMRmxDQXJZTXpEZHpTOUZhZTl6LWRIelAtUk40aHdPSWlmcjZrel9sb29HbS1HcXJIRTJNLUJrcW9ZMUFxTzFoU3pPWGpvdlBYMjcwZjZwUWlXOU55M3ZOV2lXMEl3S1pXYWZLSzA0Y2plZHJzc2R6VXpqaFZSUDVnRTFsN2Jn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">drug addiction</span>
+
+<span class="news-basis">Link: “drug addiction” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUEE4TGItYkp3ZFlCeThzNkdLTWN2aUU2SDYzOUtxVjhXc29kTnRQSVE4YlduLUdnYWg0MEZEM3pKQjFsakFHamUtRVZfbmZpOEo5SjVaaFZMRmxDQXJZTXpEZHpTOUZhZTl6LWRIelAtUk40aHdPSWlmcjZrel9sb29HbS1HcXJIRTJNLUJrcW9ZMUFxTzFoU3pPWGpvdlBYMjcwZjZwUWlXOU55M3ZOV2lXMEl3S1pXYWZLSzA0Y2plZHJzc2R6VXpqaFZSUDVnRTFsN2Jn?oc=5) · [GhanaWeb](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEh1TTJGR0hsUlkwUjhPOE9DXzZBc01xbUs5eXE0UU9sS2dSVVFmVkI5bFpEVnBsOEZmemNqNW9qbjJzWm1USTI0RmdCWjdKcmt5OTMxWEZYZVpza29PTUREUTZoRk9uOHg2RG45OWgwc1hXQXM1c2hfaXJ1WUlKMFhYTFA1SEE4bjZKY1FoSXN5NEhVSHNoX2Zhb2g0Z0J0YmoyaHVrZVdLS3paRGlILU9fVWZZdDlKbnlCVUVLZU5vaTlGUGRxZA?oc=5)
+
+---
 
 ### [Girl, 13, with Tourette's 'put in isolation' at school over racist tic](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5)
 

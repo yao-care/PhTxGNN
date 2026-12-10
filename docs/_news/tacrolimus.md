@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [These Are the Home Remedies for Dandruff That Really Work, According to a Dermatologist](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjF4Nm1lTmhQNkZHMHZnREQ0SjExMEU0NUFvOF9PbnlsWEwyYTlGZjhqWmlRZFdQeGNheDNUdnBMTWcyNGxpVzIwaWxDd2lEOFVjT0pWTnNodml1bFRLY0FNdzF2Z1p6Zkx1S0RqaU1zSkVuTXU2ZVNNVTZuam5JYg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjF4Nm1lTmhQNkZHMHZnREQ0SjExMEU0NUFvOF9PbnlsWEwyYTlGZjhqWmlRZFdQeGNheDNUdnBMTWcyNGxpVzIwaWxDd2lEOFVjT0pWTnNodml1bFRLY0FNdzF2Z1p6Zkx1S0RqaU1zSkVuTXU2ZVNNVTZuam5JYg?oc=5)
+
+---
+
+### [Oribe Hair Care Updates Product Information for Salicylic Acid-Based Serene Scalp Anti-Dandruff Lotion](https://news.google.com/rss/articles/CBMiygFBVV95cUxOellZUXV4aW9uWElCVTdrYkNoYnVULXRDOUF0eW5VY2x4QXFjQmhoS3BIb1pianpUbnhCaEp1UDNKazNvdUZqVU1nRmJSUWpCUW1ZZVV5WTVpUlhXdXQ4MVVtNnBFZ2h5TUR0cDI1Q2RYNVFuNDNkSUJvUkhWMktpODRrVDBxb1VQSnFHSk9oalVnVnVmTlo4QVRjTUxRLUZkWHRpZWdOeEZPZ0FnVUVkOFlpTXFkV0U3OWl5MzhQS0tHSFlkZ0xwaFVR?oc=5)
+
+2026-12-09 <span class="news-drug-tag">SALICYLIC ACID</span> <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxOellZUXV4aW9uWElCVTdrYkNoYnVULXRDOUF0eW5VY2x4QXFjQmhoS3BIb1pianpUbnhCaEp1UDNKazNvdUZqVU1nRmJSUWpCUW1ZZVV5WTVpUlhXdXQ4MVVtNnBFZ2h5TUR0cDI1Q2RYNVFuNDNkSUJvUkhWMktpODRrVDBxb1VQSnFHSk9oalVnVnVmTlo4QVRjTUxRLUZkWHRpZWdOeEZPZ0FnVUVkOFlpTXFkV0U3OWl5MzhQS0tHSFlkZ0xwaFVR?oc=5)
+
+---
+
+### [Does your dandruff return every winter? Here’s why it happens](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDJ4UUpKMzZUcE1mcG9kTFBEZTlncjZWcTNWcUtVdkYyMmFhX0ZOT0FCc2R3MkRnS09XZzB1aXR1Q1ZGN3hRS1BSdmw4Z3pzajhiX1Fic1ZlTS00LUxzSGNCZ0FlTjdXZFQxNERuQkFLZmY2aUhOT2hIYXE1bjE5T1N5dVlwTmo1UlV5cnpKaDNXNl9WYXVUQnlMM0RlVUZmUldsZEdvRDjSAa4BQVVfeXFMT3ZfcnFKM0x1bW1ST1J0WU9mZ2dCRTZWTEtMWGhtUzViYXh2UkJxYlFOdU9FTVNzVTBxWmRsQ1R2blVCT1RXZWFhVTFmSllYdl9aT0FoZHMtdUtoVGtJOWZLeHlzUGIzbll0c3Y5TG1YWkJDbUlYcVRqaktBSkppMkVxMUZ3YmdUU3hzdDhwVlJGb2d3V1BsdnUySzlwTHV1UmREZEhsUnU2bnVXSHdB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [News9live](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDJ4UUpKMzZUcE1mcG9kTFBEZTlncjZWcTNWcUtVdkYyMmFhX0ZOT0FCc2R3MkRnS09XZzB1aXR1Q1ZGN3hRS1BSdmw4Z3pzajhiX1Fic1ZlTS00LUxzSGNCZ0FlTjdXZFQxNERuQkFLZmY2aUhOT2hIYXE1bjE5T1N5dVlwTmo1UlV5cnpKaDNXNl9WYXVUQnlMM0RlVUZmUldsZEdvRDjSAa4BQVVfeXFMT3ZfcnFKM0x1bW1ST1J0WU9mZ2dCRTZWTEtMWGhtUzViYXh2UkJxYlFOdU9FTVNzVTBxWmRsQ1R2blVCT1RXZWFhVTFmSllYdl9aT0FoZHMtdUtoVGtJOWZLeHlzUGIzbll0c3Y5TG1YWkJDbUlYcVRqaktBSkppMkVxMUZ3YmdUU3hzdDhwVlJGb2d3V1BsdnUySzlwTHV1UmREZEhsUnU2bnVXSHdB?oc=5)
+
+---
 
 ### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
 
