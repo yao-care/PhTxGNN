@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:32:11.009227+00:00",
-  "count": 103,
+  "fetched_at": "2026-12-10T23:35:56.106046+00:00",
+  "count": 96,
   "queries": [
     "peripheral vascular disease",
     "peritonitis",
@@ -64,7 +64,7 @@
     "pyropoikilocytosis, hereditary",
     "pyruvate kinase deficiency"
   ],
-  "failed": 1,
+  "failed": 2,
   "news": [
     {
       "id": "9efb86d0bc5a",
@@ -444,19 +444,6 @@
       "query": "phobia"
     },
     {
-      "id": "2b57353c2be7",
-      "title": "The Dog Academy | Watch + Stream Now on 10 - 10.com.au",
-      "published": "2026-12-10T01:29:40+00:00",
-      "summary": "The Dog Academy | Watch + Stream Now on 10&nbsp;&nbsp;10.com.au",
-      "sources": [
-        {
-          "name": "10.com.au",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEaTJCRzB5TXl1Vjk4TEtiU0dDcGozVWM0TW5Pd0xoYzBjX0oxMTM4d2hHd3RUN1k1bVhzOVo1YUJVUk83UmRmcDJDUXF6cmtjZ3VKeXphQ1YwZk4zLXRvYjJR?oc=5"
-        }
-      ],
-      "query": "phobia"
-    },
-    {
       "id": "a8c0e1a48ce9",
       "title": "Best Medicine Fall Finale Season 2: A Mid Season Medical Mystery and Much More. - Scenes In Color",
       "published": "2026-12-09T18:42:14+00:00",
@@ -561,95 +548,17 @@
       "query": "phobia"
     },
     {
-      "id": "6505790d36da",
-      "title": "Stephen Mulhern says ‘I thought I was going to die’ in emotional scenes on new ITV show - inkl",
-      "published": "2026-12-10T17:40:37+00:00",
-      "summary": "Stephen Mulhern says ‘I thought I was going to die’ in emotional scenes on new ITV show&nbsp;&nbsp;inkl",
+      "id": "d0adc12fa0e6",
+      "title": "I know my bird fear's irrational but it doesn't make it any less real - ABC Heywire - ABC News & Headlines – Australian Broadcasting Corporation",
+      "published": "2026-12-08T19:02:14+00:00",
+      "summary": "I know my bird fear's irrational but it doesn't make it any less real - ABC Heywire&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
       "sources": [
         {
-          "name": "inkl",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTNmRFUwQ2FxZWlZUk1TNEJ1UTBuN2owb1VESXpHTmVJWEhDdnFpYktrQW1oSnhMVjJua1ZoRjJmRXZkWjMtWFFEdjJMMzRXU0RQYUJIMjRvbTAwMGFtRkNqNXZMZmZ5UVJ0d1BTQXp1MVZYNE9CYWR0bUhPMTcwbVJSVXJNeVBsUmJHa2dISkhHVlBCWjduRmQxVUJZamhGcUFyV2tpcTN5MHIxOUFkaQ?oc=5"
+          "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5VFpzLXBRZU1wOGxQNWRoM0xwUndRdHg4cXFld2JGMkJwX1BWYTFjd05pUFRmX08yR05qNXo4Y0xaUTJfeEZMMWVqYnNBZFkxdW13REJmaWlKVERnZEpkaXJVbFNFa3pkZjhUMWRCcHlXT2JPTW1B?oc=5"
         }
       ],
-      "query": "phobias"
-    },
-    {
-      "id": "90443633e431",
-      "title": "Swiss vote backs restrictions on noisy fireworks over animal welfare - Latest news from Azerbaijan",
-      "published": "2026-12-10T15:05:07+00:00",
-      "summary": "Swiss vote backs restrictions on noisy fireworks over animal welfare&nbsp;&nbsp;Latest news from Azerbaijan",
-      "sources": [
-        {
-          "name": "Latest news from Azerbaijan",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN3lEQ3c3X1lUTHNBcFRKODNPVTAzc3lPcUcwanVQTW10bi1RZVkzS1lDWnFJUTlfak9EVWUzQmJHendBWEwyMlM4aGNXT2NqWTdMX3JSTG5WMUtwSlNYR3ZUNEoxTVFKNHhtQVRZTDBEcjVIeDhsRlYxbHVzUEJ2MWE0c2RMQWJ3MV9RT2UyRFR6aXc?oc=5"
-        }
-      ],
-      "query": "phobias"
-    },
-    {
-      "id": "8312d16908c9",
-      "title": "I'm A Celeb's Leigh Francis exposes jungle secrets - Daily Mail",
-      "published": "2026-12-08T12:00:14+00:00",
-      "summary": "I'm A Celeb's Leigh Francis exposes jungle secrets&nbsp;&nbsp;Daily Mail",
-      "sources": [
-        {
-          "name": "Daily Mail",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmdjdS04REFwSGdxOFpnZURBejA0Y2o0M2o3VmJzX3JFR1puUnJMUFVVN2szRC1Hb2hwMGhBRy03NzRUa05DdUlZLUVZc1dRQldpMnp1dnp3Z2piZTlJZUhKdnhDaVNZOTQ2OGFlY1c5ZDE0c2dOX0dGSm9PMUEzTWR5MnctdzJkNTlFSThEQnVmb2RSc1Zjd2tfUXZsMUJu?oc=5"
-        }
-      ],
-      "query": "phobias"
-    },
-    {
-      "id": "d7de86a46bd0",
-      "title": "ITV I'm A Celebrity replacement confirmed and it's perfect for Ant and Dec fans - The Mirror",
-      "published": "2026-12-08T07:15:00+00:00",
-      "summary": "ITV I'm A Celebrity replacement confirmed and it's perfect for Ant and Dec fans&nbsp;&nbsp;The Mirror",
-      "sources": [
-        {
-          "name": "The Mirror",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTHY5VzB2WE1NN0RmY0JVU2lWWkNWRU9IVldBckpPaDJsRkxQSU90dFl0dkVYdWh5YlE3VGpzeTFIV1V5cWN0b1dHSXdBNWI2dDJSVEJvMmNIcUI0T1pDV1BsWGJMVFhaMFk2dWVZbWlLSmpzS2tDemdxdnZFQWZTQWg5bU9FeE5XWVg2ZUo2dGHSAZABQVVfeXFMTkx2OVcwdlhNTTdEZmNCVVNpVlpDVkVPSFZXQXJKT2gybEZMUElPdHRZdHZFWHVoeWJRN1Rqc3kxSFdVeXFjdG9XR0l3QTViNnQyUlRCbzJjSHFCNE9aQ1dQbFhiTFRYWjBZNnVlWW1pS0pqc0trQ3pncXZ2RUFmU0FoOW1PRXhOV1lYNmVKNnRh?oc=5"
-        }
-      ],
-      "query": "phobias"
-    },
-    {
-      "id": "5ebf41a3601f",
-      "title": "How old is your brain? For anxious young people, it’s slightly older than their age would suggest - EducationHQ",
-      "published": "2026-12-08T03:14:22+00:00",
-      "summary": "How old is your brain? For anxious young people, it’s slightly older than their age would suggest&nbsp;&nbsp;EducationHQ",
-      "sources": [
-        {
-          "name": "EducationHQ",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTlJaVVEOVpid2VYOWd2STJjdkRYREVGNXRPV3dkR1FvSDRfb1lVNWlneDhyWERtTlVRbDdHdVh6R3JRTkZ2NzhxWTdqWHVkY09tUk5jdVV5dWwxejFCUEN0ZHJYLVhOdVI5NkFrU3VtTEU2T0F4LWF0Smx4TWdPaFIxTlVaS0dkempKZGNFWXRLaG9laHo5VnhFb3lxZ0FyNGJRLU95NkU5em1aQXhpRm9neGZSelNzRjYwaWwxLU0?oc=5"
-        }
-      ],
-      "query": "phobias"
-    },
-    {
-      "id": "f2e51d05e01c",
-      "title": "How old is your brain? For anxious young people, it's slightly older than their age would suggest - Medical Xpress",
-      "published": "2026-12-07T18:40:06+00:00",
-      "summary": "How old is your brain? For anxious young people, it's slightly older than their age would suggest&nbsp;&nbsp;Medical Xpress",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWRCY0ZQQjRUdlFkVTlrdWpneU1TYW9idXRXMmxtUHpTdFd1SGIzOEk0bDhGbUdNRWZHTlNkLXBzS3JvdTJQUjh5YWZTRXBFR0FCTWZoR3YxemFRTU9mM2dMQ2l6ZGRaMTVOQmQ3OW1GX2FIaFQyRTIyVTBZVWx1OGk4NVF4dw?oc=5"
-        }
-      ],
-      "query": "phobias"
-    },
-    {
-      "id": "8eccd76502e3",
-      "title": "On losing two phobias ... - JNS",
-      "published": "2026-12-06T00:37:08+00:00",
-      "summary": "On losing two phobias ...&nbsp;&nbsp;JNS",
-      "sources": [
-        {
-          "name": "JNS",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5"
-        }
-      ],
-      "query": "phobias"
+      "query": "phobia"
     },
     {
       "id": "d2039df09e15",
