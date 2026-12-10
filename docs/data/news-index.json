@@ -1,7 +1,822 @@
 {
-  "generated": "2026-12-10T03:45:13.215568+00:00",
-  "count": 464,
+  "generated": "2026-12-10T23:33:36.608312+00:00",
+  "count": 487,
   "news": [
+    {
+      "id": "663f4d5074b9",
+      "title": "Updated 2026 guidelines map infection prevention for patients with cancer",
+      "published": "2026-12-10T23:16:11+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXE1Wnc4cWFzN0FDX1FEZHlZc241UFpLN2d6c2dCMnNsdlRLVzhPal8zUzJpWGdrVVBla3dFRGJLcHY5SDd3LXVKRGFLa3FuWlVhVnNsdjN1VVBwb3ZzdlgwNzBOdXVnRFh6TjhzdER3MDFKalZ5Vjhmb1dhaEtvQkIxLXRDeWxmWHpsT0FrV0Ewbzlib2RPdVlRTWtqc28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c476d210c37",
+      "title": "Dr Benjamin Woolf awarded BHF Discovery Research Early Career Fellowship to advance pulmonary hypertension research - Imperial College London",
+      "published": "2026-12-10T13:13:05+00:00",
+      "sources": [
+        {
+          "name": "Imperial College London",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cef8a6305130",
+      "title": "AliveGen's ALG-801 Wins European Orphan Designation for Pulmonary Arterial Hypertension",
+      "published": "2026-12-10T12:54:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU0I3aWwwU1dzQ1RYWWk3azRNMDVaaWQzX21KbmIyUTJjR1RtOHhmMjdZSjc2YkxwdUlGT1h4RndkbnpVSl9nMkdiZmZuWlV2VE5lblFOZ1pMMEU3a24zYWRwQzUzZGZ1NWVOUVdfeWp4TVhIZFVzVEVYcDBkdVlDbTV4VlFxQlZyYUZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0fd5a3b5bd36",
+      "title": "Alivegen Receives Orphan Drug Designation From The European Commission For Alg-801 In Pulmonary Arterial Hypertension",
+      "published": "2026-12-10T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbHpHanlabU9kWXdzcnBUSGk5Tnp6T2xXdzgzUFk5aXROdDYyRHpBSnNvWmVqaHhFZDhZREFqZldGWUVXWmxoaGR5emE4OFdXRzN6N2RhVXRKTENfYWhpTmZ1U1JpeWlxTU5OYXhvbEliVW1rN1NuT0VOd1hHTktHajc1WC0weVpDVGV0am56WjRLV1RuZDd3czBXN2xiTlE2bnU1U25BdGJfMFhLb3l1eUFvTVY3N2t5UTR2R3pURUVaNzFqbHlMQnh5TVQzUXBXbUt4QTBHSkZmN3JDMThZZnpZSVoxeWtmbEFrYzFpTmtRUVBZM24wYXBhVE9JWDBrLXozTXZvZVZiRDFMc24tU21mWS1wUQ?oc=5"
+        },
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRmN3dWg3WFZBdXVjZ01tYVNHMUZvQzNwVktacjFOODZzWWxzblpCUFJiRWJEelVUZnlBbXY2cExhS0k5cF9CeGhJQ2RER29rd3doWkhXNmtmTGhVM0RXcG05N0Zheno0WDRtMWhKM2pjNkd0ZEtLYnlacTVMYTNKNmNLanFFdW0tUm1wOXAwT1duTWQ3V3FySkRpNUo2WnhDeWpHRWdma2lpR01YMlpHMmxINXltdzQ3V041WjJ4SHBZRzc3MGFLQ05VaGZ1M0lxYm9JQmdPM3NQcVR1UV83TVB2bkFtQ2JEeWdyS0tLbU1iSTJNLXlPVHB6NzBLa255MldlQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "aa29748ddcf8",
+      "title": "DWP lists 46 eye conditions that have led to successful PIP claims - Derbyshire Live",
+      "published": "2026-12-10T06:19:00+00:00",
+      "sources": [
+        {
+          "name": "Derbyshire Live",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ec8750d83fe",
+      "title": "Unboxing Lab: Researchers Identify Cells That Worsen Pulmonary Arterial Hypertension",
+      "published": "2026-12-09T20:56:00+00:00",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TYXVCZ0Qtb3hBODNkX1djbjdHZWVYZnU2cEwzek16SnBhTDFnaGF0bzQxbjdDdnVxc2MwbE1WWS1NZVgxT3BTdzIzcldDVVN1V21nUEQ0ZTI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "de19e6a22c0a",
+      "title": "Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide",
+      "published": "2026-12-09T19:22:03+00:00",
+      "sources": [
+        {
+          "name": "Mesothelioma Guide",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malignant pleural mesothelioma",
+          "keyword": "pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51c91b982bbb",
+      "title": "Review Finds TRPV4 Plays Dual Role in Tuberculosis, Remains Unproven Target",
+      "published": "2026-12-09T15:36:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORXVzMmpmUUpVNEdSOHpCR01fMVV1czFDR191VDd1czNJNG9lbDNaQVp0YTNqcmhraklDVkppYmJKZjF4WlpOSmZTUTFwY1YydFJDUk1aeHpYdXNqVTBfdVl5bWhXSTBfMThyLTBKbmw5ZF9BTDZOVDRxb2RXN1FSRmRaaW5PMWxXcVdmMW03YzlORHpKOGtfSjhDVjlXTGxh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tuberculosis",
+          "keyword": "tuberculosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "505fb18c1030",
+      "title": "Opinion: Judges buy into the state’s Krampus-phobia - The Gazette",
+      "published": "2026-12-09T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Gazette",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f53b1f22faf",
+      "title": "Lily-Rose Depp Explains Her Cheese Phobia, Chopping Wood for WERWULF",
+      "published": "2026-12-09T12:49:55+00:00",
+      "sources": [
+        {
+          "name": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGJfX2hBTk9TOVZhWEZoaGF4VjRfYnFLY0RlUVUyUEhUbmV0TE9IeHJ5WUsxckY4OXgzdms3cEthZUtrekZ2QTdKRUl5eEdiVi16dXZGd3FDeEhoRGhuVXFfYzhpNE0wVWt6bm9kdDhGYkphM1RxcG5DUEtxcUlCX0pNV0JvS25VWGltT25OTl9JTUpGeWY4T2Myd0h6YVFjMmM4YzZsODhDMjI1RXZfRXNtSnFnWTdNTnlXVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3108a675d1d1",
+      "title": "DWP confirms full list of eye conditions that qualify for £748 payment - Liverpool Echo",
+      "published": "2026-12-09T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "Liverpool Echo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e251ef616961",
+      "title": "Lily-Rose Depp sparks debate over unusual food phobia",
+      "published": "2026-12-09T11:48:01+00:00",
+      "sources": [
+        {
+          "name": "Tyla",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "962edad43f28",
+      "title": "Why Is Pulmonary Arterial Hypertension so Hard to Diagnose?",
+      "published": "2026-12-09T10:33:15+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fd77d36b89ef",
+      "title": "Red lipstick phobia? Soft mauve is the sophisticated alternative trending this winter: 9 of the best to buy - Harper's BAZAAR",
+      "published": "2026-12-09T07:28:43+00:00",
+      "sources": [
+        {
+          "name": "Harper's BAZAAR",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUZnN19iQ1JLUmwtUjBrQTg0aEphV2JnNEt2dS1uaDEteFVSVHhSbEtPVTBXWVBuU0wtYzNtcVZxeFNCNnRFZnhzWUxHVWRITl9iUmlvQkdwZVk0YUVVaUU2cjRKTkdNeFpfcm82TFM2YU1KZGxEa0NmQ0JLLXVYaF9Wek40aFhqUW5VR1o3c2c0OEVj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da1a3a2cdcb9",
+      "title": "LETTER: Billionaire phobia - Las Vegas Review",
+      "published": "2026-12-09T05:01:00+00:00",
+      "sources": [
+        {
+          "name": "Las Vegas Review-Journal",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDhiSUJkVTFwTGJyb2hoeWhKdkFzeS1oUzlqcWFyRDJQOUZrMWJQRDhucUJ1UDNiM1hrSXBYS1EzcmlYMHhJSDVxajQtMVBMbGFncXU3X1RwMGFid3Q3OFNGbmJsNDl6eUpreWU4d2l5aF9WeUVSMjBTTTA4NUU1MFNiazJjNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ce1e02d6c3f",
+      "title": "Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension",
+      "published": "2026-12-08T18:23:23+00:00",
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3429fd4dfdf6",
+      "title": "DWP confirms full list of 46 eye conditions that qualify for PIP - Birmingham Live",
+      "published": "2026-12-08T16:41:00+00:00",
+      "sources": [
+        {
+          "name": "Birmingham Live",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acd91910d89b",
+      "title": "A $0 Pneumonia Shot Most Adults 50 to 64 Haven’t Gotten. 5 Things to Know - Money Talks News",
+      "published": "2026-12-08T10:00:28+00:00",
+      "sources": [
+        {
+          "name": "Money Talks News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "25b371e2a30f",
+      "title": "Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting",
+      "published": "2026-12-08T07:24:43+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malignant pleural mesothelioma",
+          "keyword": "malignant pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "468ea28c6a5d",
+      "title": "DWP lists 46 PIP eye conditions that could qualify for up to £778 - Leeds Live",
+      "published": "2026-12-06T20:40:00+00:00",
+      "sources": [
+        {
+          "name": "Leeds Live",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0JmSkktcGlubjM5VWJMLXFIQWNEY080SXJpbldtdzZZSDhBZVRJM0J1T1pDUmxRNVd5OXp3WkE5YlhfR1hmOTNLVHVWZnRpZEN3cTFjNDZkMVBXZDFDOWN2VnBzS0hTVmFjZmk2bTJpNzZxRGg4clo4VjZBWS1Id2ZqcEXSAYoBQVVfeXFMUFNFMlRPUlFTNzVONWwzU1ZadnFZZlR4WEZheV8tMVZaTnZJYWtwNW0xeWxBMU5sdXg1bFRpSC1IOVBfbjRZT1IwcWhYOEhJa3JRRkxGN2VhQlFETnlYUGJPR0c1R1poMnZvV2c3cV9sZXBPMVpGYUdFZHNDakN5U25nTG5yVmVUREt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20380c80d2b9",
+      "title": "Cancer - Metastasis, Tumor, Cells",
+      "published": "2026-12-06T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXdOZU1pNHpKQWc1Rm5ZYzdGZk1EX1hWQWhFMGlMaXhZcGY5VWZ2TEpYYzBybWxaeGlVQXBsbFJtZndqalhrRE13N0h5UTktcHVTNFcxZFN6dFQ0c3NmT2V6cU5hRkMta2ZBeTNMVzBkRXdhQTZ2Rzd1SGtBbnZJWGpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c6720e42fe1",
+      "title": "Cancer - Chemotherapy, Treatment, Prevention",
+      "published": "2026-12-06T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nUXM2bEVyMXAxOHRNbWw0c2VZZnU0S0RSa0VOY1VSNThvalJLejFBUkdpRXF6MExwMjhjdEQyb2pOYmZSYXdOV05IUEpFandNdEdlNjBKZm0yUWRjeFFIRWdSVlBxYmw0cjJxMEZkQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e18da0714069",
+      "title": "Pancreatic cancer - Diagnosis, Prognosis, Treatment",
+      "published": "2026-12-06T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYi1qeHRwbWhBSGwzV2p2SkRZXzhNZDFQeE55V09tQUhLMS10WlB0SExVamstTTdwbXdXRThDMFBxUXdRV2tfM0JLeEtWV1lwNEZSMVBocXUxc1E3MGJ4VG96c3hiREhJVHM1UWFkcUxMTEdDNnZUNldfeHBNQUdadkFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eccd76502e3",
+      "title": "On losing two phobias ...",
+      "published": "2026-12-06T00:37:08+00:00",
+      "sources": [
+        {
+          "name": "JNS",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7b19c361b24",
+      "title": "Las Vegas Raiders honor 4 young cancer patients - Yahoo Sports",
+      "published": "2026-12-04T21:41:54+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3ZuV3dKck5uSVpmRnAxc0RaTUJkcGFrZm5PSWpHVWIycjJxR0NoLXhDbmxQU1ZiM3hSVmgzQ3FhbTNtbkxweU83SnkyTTN2LXoyejJkalNwZWZpOVh1Zy1RczNkNUp0dXJ5WE94b010aXlXOGIxcjNWaS12UWl6ZDBMVHRrcnNmRkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c5a877810457",
       "title": "Hisar officials back night patrols against drug abuse, plan grievance call centre - The Times of India",
@@ -154,31 +969,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de19e6a22c0a",
-      "title": "Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide",
-      "published": "2026-12-09T19:22:03+00:00",
-      "sources": [
-        {
-          "name": "Mesothelioma Guide",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malignant pleural mesothelioma",
-          "keyword": "pleural mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
             }
           ]
         }
@@ -1801,67 +2591,6 @@
               "slug": "acyclovir",
               "name": "Acyclovir",
               "url": "/drugs/acyclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8ce1e02d6c3f",
-      "title": "Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension",
-      "published": "2026-12-08T18:23:23+00:00",
-      "sources": [
-        {
-          "name": "StreetInsider",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }

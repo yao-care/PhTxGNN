@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary hypertension News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary hypertension. 5 articles, 8 related drugs."
+description: "Health news about pulmonary hypertension. 6 articles, 8 related drugs."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # pulmonary hypertension News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary hypertension?">
-<strong>pulmonary hypertension</strong> currently has <strong>5 news articles</strong> and 8 related drugs.
+<strong>pulmonary hypertension</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “pulmonary hypertension
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Dr Benjamin Woolf awarded BHF Discovery Research Early Career Fellowship to advance pulmonary hypertension research - Imperial College London](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5)
+
+2026-12-10
+
+Source: [Imperial College London](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5)
+
+---
 
 ### [Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
 

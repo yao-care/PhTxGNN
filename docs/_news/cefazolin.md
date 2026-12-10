@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Addiction Consults Linked to Better Outcomes in Drug Use Endocarditis - Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <span class="news-basis">Link: “endocarditis” → original (approved) indication</span>
 
 Source: [Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
+
+---
+
+### [A $0 Pneumonia Shot Most Adults 50 to 64 Haven’t Gotten. 5 Things to Know - Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5)
 
 ---
 

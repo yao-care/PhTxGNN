@@ -3,7 +3,7 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 3 articles, 1 related drugs."
+description: "Health news about pneumonia. 4 articles, 1 related drugs."
 permalink: /news/pneumonia/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>pneumonia</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [A $0 Pneumonia Shot Most Adults 50 to 64 Haven’t Gotten. 5 Things to Know - Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5)
+
+2026-12-08
+
+Source: [Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5)
+
+---
 
 ### [Diane Keaton Cause of Death: Pneumonia and the Sudden Decline of a Hollywood Icon - The Union Star](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTVKZDlVYjdUYUJMTHZpTkxUU1dzYXFKaW83V3BKV0M0RFdMdHFCdGxjblYzMlNCZ0I1dl9RMjQ4TzVyWkE0RDNQNWE4akJibE9pZTlsS25vZ2hwNnBzaUN5eVRCNTVUUEYtZlhPMmZsU3V5R05MeFExMGtoRTBjOXhZSkxkc2pHYTNWSkZEYW85X2xuX1VlVUVoZmVkbjdJY25TdFJRMW1aOHIxNmow?oc=5)
 

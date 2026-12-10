@@ -3,9 +3,9 @@ layout: default
 title: "high blood (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood (hypertension). 18 articles, 5 related drugs."
+description: "Health news about high blood (hypertension). 23 articles, 5 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # high blood (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about high blood (hypertension)?">
-<strong>high blood (hypertension)</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
+<strong>high blood (hypertension)</strong> currently has <strong>23 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page brings together the latest health news about “high blood” and list
 </ul>
 </div>
 
-## Related News (18)
+## Related News (23)
+
+### [Dr Benjamin Woolf awarded BHF Discovery Research Early Career Fellowship to advance pulmonary hypertension research - Imperial College London](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5)
+
+2026-12-10
+
+Source: [Imperial College London](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5)
+
+---
+
+### [AliveGen's ALG-801 Wins European Orphan Designation for Pulmonary Arterial Hypertension](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU0I3aWwwU1dzQ1RYWWk3azRNMDVaaWQzX21KbmIyUTJjR1RtOHhmMjdZSjc2YkxwdUlGT1h4RndkbnpVSl9nMkdiZmZuWlV2VE5lblFOZ1pMMEU3a24zYWRwQzUzZGZ1NWVOUVdfeWp4TVhIZFVzVEVYcDBkdVlDbTV4VlFxQlZyYUZR?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU0I3aWwwU1dzQ1RYWWk3azRNMDVaaWQzX21KbmIyUTJjR1RtOHhmMjdZSjc2YkxwdUlGT1h4RndkbnpVSl9nMkdiZmZuWlV2VE5lblFOZ1pMMEU3a24zYWRwQzUzZGZ1NWVOUVdfeWp4TVhIZFVzVEVYcDBkdVlDbTV4VlFxQlZyYUZR?oc=5)
+
+---
+
+### [Alivegen Receives Orphan Drug Designation From The European Commission For Alg-801 In Pulmonary Arterial Hypertension](https://news.google.com/rss/articles/CBMilgJBVV95cUxNbHpHanlabU9kWXdzcnBUSGk5Tnp6T2xXdzgzUFk5aXROdDYyRHpBSnNvWmVqaHhFZDhZREFqZldGWUVXWmxoaGR5emE4OFdXRzN6N2RhVXRKTENfYWhpTmZ1U1JpeWlxTU5OYXhvbEliVW1rN1NuT0VOd1hHTktHajc1WC0weVpDVGV0am56WjRLV1RuZDd3czBXN2xiTlE2bnU1U25BdGJfMFhLb3l1eUFvTVY3N2t5UTR2R3pURUVaNzFqbHlMQnh5TVQzUXBXbUt4QTBHSkZmN3JDMThZZnpZSVoxeWtmbEFrYzFpTmtRUVBZM24wYXBhVE9JWDBrLXozTXZvZVZiRDFMc24tU21mWS1wUQ?oc=5)
+
+2026-12-10
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMilgJBVV95cUxNbHpHanlabU9kWXdzcnBUSGk5Tnp6T2xXdzgzUFk5aXROdDYyRHpBSnNvWmVqaHhFZDhZREFqZldGWUVXWmxoaGR5emE4OFdXRzN6N2RhVXRKTENfYWhpTmZ1U1JpeWlxTU5OYXhvbEliVW1rN1NuT0VOd1hHTktHajc1WC0weVpDVGV0am56WjRLV1RuZDd3czBXN2xiTlE2bnU1U25BdGJfMFhLb3l1eUFvTVY3N2t5UTR2R3pURUVaNzFqbHlMQnh5TVQzUXBXbUt4QTBHSkZmN3JDMThZZnpZSVoxeWtmbEFrYzFpTmtRUVBZM24wYXBhVE9JWDBrLXozTXZvZVZiRDFMc24tU21mWS1wUQ?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMihAJBVV95cUxNRmN3dWg3WFZBdXVjZ01tYVNHMUZvQzNwVktacjFOODZzWWxzblpCUFJiRWJEelVUZnlBbXY2cExhS0k5cF9CeGhJQ2RER29rd3doWkhXNmtmTGhVM0RXcG05N0Zheno0WDRtMWhKM2pjNkd0ZEtLYnlacTVMYTNKNmNLanFFdW0tUm1wOXAwT1duTWQ3V3FySkRpNUo2WnhDeWpHRWdma2lpR01YMlpHMmxINXltdzQ3V041WjJ4SHBZRzc3MGFLQ05VaGZ1M0lxYm9JQmdPM3NQcVR1UV83TVB2bkFtQ2JEeWdyS0tLbU1iSTJNLXlPVHB6NzBLa255MldlQw?oc=5)
+
+---
+
+### [Unboxing Lab: Researchers Identify Cells That Worsen Pulmonary Arterial Hypertension](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TYXVCZ0Qtb3hBODNkX1djbjdHZWVYZnU2cEwzek16SnBhTDFnaGF0bzQxbjdDdnVxc2MwbE1WWS1NZVgxT3BTdzIzcldDVVN1V21nUEQ0ZTI?oc=5)
+
+2026-12-09
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TYXVCZ0Qtb3hBODNkX1djbjdHZWVYZnU2cEwzek16SnBhTDFnaGF0bzQxbjdDdnVxc2MwbE1WWS1NZVgxT3BTdzIzcldDVVN1V21nUEQ0ZTI?oc=5)
+
+---
+
+### [Why Is Pulmonary Arterial Hypertension so Hard to Diagnose?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
+
+2026-12-09
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
+
+---
 
 ### [Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
 
