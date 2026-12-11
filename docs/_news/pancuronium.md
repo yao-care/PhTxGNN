@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pancuronium. 10 predicted indications."
 permalink: /news/pancuronium/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Pancuronium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Pancuronium?">
-<strong>Pancuronium</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Pancuronium</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Pancuronium with the latest 
 <li>cauda equina syndrome</li>
 <li>irritable bowel syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
-<li>neurocirculatory asthenia</li>
+<li class="indication-matched">neurocirculatory asthenia<span class="indication-tag">📰 soldier's heart</span></li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
 <li>familial mitral valve prolapse</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pancuronium with the latest 
 <p><a href="{{ '/drugs/pancuronium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [The soldier's heart resonates with the language of dance.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">soldier's heart</span>
+
+<span class="news-basis">Link: “soldier's heart” → predicted indication “neurocirculatory asthenia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+---
 
 ### [Alicia Wolf Uses Cooking to Raise Migraine Awareness](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
 

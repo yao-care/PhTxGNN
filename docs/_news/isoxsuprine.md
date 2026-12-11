@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - The Manila Times](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTlpZdWU5cjVYbW5uRVVGSWdZams3T0IyemV3VXJvdnREY0RyUkwtdWtGZHkteFpoLWlkNFBqRjdWQVAyYS1XTURRQ04zSWtHUWM1VHpwUGJqenk0ZzFLeXItZUpBb3JJZV9ta1JVNUZLZTNLYmR6a3BFaHFKSjRLRE9tVWhzLUlHcHNVSTQ2UG1nQ1pmbWR5Z3F6cDJ4Nlp6cjI4OTREcDVfbS10clJjVThjLS14OGJBVllhaGJsTTgtSW4xWWQzMXFlY0JYZ25TaUI0YkJyQ0RxdGFrMWl4OUpaaFRJRjFYSVk0aEUzTTVvT2Nfd2FRajRmamplbWU5aXB2Z2pxbzZBSWdZUlh0Y05FdDA2UTFHYnBqT1g1dEJOUUdTNzJuQlNaRHZwdUV4ZEFDMG9MWEVfOGFHYlE5bjBxZ3p2OUlQTFVFY3ZZcnBDaUxnVl8yUy1vX1o1TGZGSlhvSFIzMm1RUdIB7wJBVV95cUxOTjI3MlZDbmo5aU56blB3bGZxRmt0OEd1OGh6TkFEc0Z2ZjNLTnppNlhfaGxxTkJOM29hanhqTTRuU1BwcGduTWs3Z3NrbW5YdzJWYzZJb0I5bkZ5amk4VUh0SnJPVmNpdWdCLWxoZTJUT2p1SUk2cWNLUVVfVEIwa0J2UWx2aXZDSldSYmp4LTJzaGE3QWtWMUVwZWEzV2duLXRvWnZKTm5QZVNNRmpxdEFXTUJWczFYaGZyeGs2WWdsRlZwMElsaFJMdVNJZDAwV2U4bWNqZngtdWNJbXlEcFRJSzViMWxRdjU0OGplUVp5bTB1dEQ0Q0xMWnotQTFYMXV5V2J1eGJEanJFbkxqWjhmYmxRVURsSVZ2dDRKTm1JVHU5ejcwbzhXR1RXTWpza1l5dFNnWWp0aWVqNFIyTHdlNk1QUHlvU3RfZ3FzYzE5NUxua0c3OElkTE42djMzY3ppNURUU3R5YWU1Zkhr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTlpZdWU5cjVYbW5uRVVGSWdZams3T0IyemV3VXJvdnREY0RyUkwtdWtGZHkteFpoLWlkNFBqRjdWQVAyYS1XTURRQ04zSWtHUWM1VHpwUGJqenk0ZzFLeXItZUpBb3JJZV9ta1JVNUZLZTNLYmR6a3BFaHFKSjRLRE9tVWhzLUlHcHNVSTQ2UG1nQ1pmbWR5Z3F6cDJ4Nlp6cjI4OTREcDVfbS10clJjVThjLS14OGJBVllhaGJsTTgtSW4xWWQzMXFlY0JYZ25TaUI0YkJyQ0RxdGFrMWl4OUpaaFRJRjFYSVk0aEUzTTVvT2Nfd2FRajRmamplbWU5aXB2Z2pxbzZBSWdZUlh0Y05FdDA2UTFHYnBqT1g1dEJOUUdTNzJuQlNaRHZwdUV4ZEFDMG9MWEVfOGFHYlE5bjBxZ3p2OUlQTFVFY3ZZcnBDaUxnVl8yUy1vX1o1TGZGSlhvSFIzMm1RUdIB7wJBVV95cUxOTjI3MlZDbmo5aU56blB3bGZxRmt0OEd1OGh6TkFEc0Z2ZjNLTnppNlhfaGxxTkJOM29hanhqTTRuU1BwcGduTWs3Z3NrbW5YdzJWYzZJb0I5bkZ5amk4VUh0SnJPVmNpdWdCLWxoZTJUT2p1SUk2cWNLUVVfVEIwa0J2UWx2aXZDSldSYmp4LTJzaGE3QWtWMUVwZWEzV2duLXRvWnZKTm5QZVNNRmpxdEFXTUJWczFYaGZyeGs2WWdsRlZwMElsaFJMdVNJZDAwV2U4bWNqZngtdWNJbXlEcFRJSzViMWxRdjU0OGplUVp5bTB1dEQ0Q0xMWnotQTFYMXV5V2J1eGJEanJFbkxqWjhmYmxRVURsSVZ2dDRKTm1JVHU5ejcwbzhXR1RXTWpza1l5dFNnWWp0aWVqNFIyTHdlNk1QUHlvU3RfZ3FzYzE5NUxua0c3OElkTE42djMzY3ppNURUU3R5YWU1Zkhr?oc=5)
+
+---
 
 ### [Woman undergoes intensive treatment after developing respiratory failure - The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
 

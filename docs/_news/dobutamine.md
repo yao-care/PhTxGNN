@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dobutamine. 10 predicted indications."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Dobutamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dobutamine?">
-<strong>Dobutamine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Dobutamine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 <p><a href="{{ '/drugs/dobutamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [GLP-1 hair loss: Causes, treatment, and how to prevent it](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Northwest Signal](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpaa2VYaXBwYWdMalg1VF9uandNamdrenZxS1AtZFlLLUhuZjE5TjlZWmxoUXN2Tl9CY3NBRDR5enpxVEJEZ2VOcEdoamZQYXJXT0owUERGVGR0VXRjem1FYVBmV1lXSnJYT1ZISFcyWTNaY08ySkNyNm9QSTdfTjRtd0FubkJpbm5FV2dkRHd2UVdMM2xhRw?oc=5) · [swiowanewssource.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdlQ4QW9ReDg4NVFJUTY1eE9CdElBMGFRdDFIdVRGbG9hTWozcXlKbi11T2k4alRUbmVIT0k2WHJsLTJaMW50NThXXzdhWDJCYjdHZDM1SlpPU2tXSWlTazNwdTZaNnphbHVMS3NkNzJ1bERXbGx5RG9sSk1LeGVxT2NBa0doSFdxbFE?oc=5) · [Indiana Gazette Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY2RiQUgxUzQ1LWVVVC16dUtYY01lcUJuV2c4dUQ1SXl2TWdRTE9xRG1OUUoxSV9oTEpFN2lRelhDV2h2eVJRd2N5VlJjQlpTbEE2TFNIQ0FlWGRUT2c5REdUSXNZeVRGQ1RoRXJ6TDV1UmJJaEdfN1YxUEJLajdIY2pscG5uY1hJMWJyOTRuS3JnNW1kZTJVdld1QXdZUF9jdUlIZDdYSTI4WEp4aElVNDAwMTcyOXh3YXlCS1UzRmlqd2VqNG5iMFRlQnYxRzFMMUtuMkJ1S1lxZWpNV0tmV3R2WHUyRWRJ?oc=5)
+
+---
 
 ### [Alicia Wolf Uses Cooking to Raise Migraine Awareness](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
 

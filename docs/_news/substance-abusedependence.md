@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "drug abuse (substance abuse/dependence) News"
+title: "substance abuse (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about drug abuse (substance abuse/dependence). 12 articles, 1 related drugs."
+description: "Health news about substance abuse (substance abuse/dependence). 19 articles, 1 related drugs."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# drug abuse (substance abuse/dependence) News
+# substance abuse (substance abuse/dependence) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about drug abuse (substance abuse/dependence)?">
-<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about substance abuse (substance abuse/dependence)?">
+<strong>substance abuse (substance abuse/dependence)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “drug abuse” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “substance abuse” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “drug abuse” and list
 </ul>
 </div>
 
-## Related News (12)
+## Related News (19)
+
+### [KolaDaisi Varsity Inaugurates Substance Abuse Awareness Club - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUpBcDZFcC0xNHNkejRqVlBpbG5EdkxndHFlMW1LLVVCUXZhcDVoRHRXR3lYMHJDOEp1QW0xYkZ6OXJvVEZibkxIaDJ3eUhpcWFERWYxTDNsVkF1cXRpRXJkcWhzLS1KQk9kOVU3NDVCaUt6VjFWVnlTaUx3Y1NEM0czOTQ2OWgtQl9CNi05RDRHaUhYZlE?oc=5)
+
+2026-12-11
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUpBcDZFcC0xNHNkejRqVlBpbG5EdkxndHFlMW1LLVVCUXZhcDVoRHRXR3lYMHJDOEp1QW0xYkZ6OXJvVEZibkxIaDJ3eUhpcWFERWYxTDNsVkF1cXRpRXJkcWhzLS1KQk9kOVU3NDVCaUt6VjFWVnlTaUx3Y1NEM0czOTQ2OWgtQl9CNi05RDRHaUhYZlE?oc=5)
+
+---
+
+### [Building Safer Schools: Cybercrime and Drug Abuse Among Students - Education Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMERFVEI3a3Q0bWJPZlk2a1JyTVZFUFR3eWNSWFJwZlI4NEVibC1iUjBPSXZwM2VWcVBBTW5FdFprY2ZZM2hOVU1COTNqOW1qcWx3RGpNYzhCak1vQ1hvZ09tWWNTNW1WWFBrWXRWTENGYlFGSVhucWtXWk1Ua1l5WjJTWTc1cHZMWU9tUkViWUpJbmppQk14Z0VGVWhsY2xZN0VKeHB3YnBZc1hlRWZ2V2dHVlhOdw?oc=5)
+
+2026-12-11
+
+Source: [Education Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMERFVEI3a3Q0bWJPZlk2a1JyTVZFUFR3eWNSWFJwZlI4NEVibC1iUjBPSXZwM2VWcVBBTW5FdFprY2ZZM2hOVU1COTNqOW1qcWx3RGpNYzhCak1vQ1hvZ09tWWNTNW1WWFBrWXRWTENGYlFGSVhucWtXWk1Ua1l5WjJTWTc1cHZMWU9tUkViWUpJbmppQk14Z0VGVWhsY2xZN0VKeHB3YnBZc1hlRWZ2V2dHVlhOdw?oc=5)
+
+---
+
+### [Forecast and Industry Outlook for the Substance Abuse and Addiction Treatment Market Through 2030](https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3VNYzdCUE1oc0RITVNvdnQxNzIxeVlMVGcwdmNZOVlGTU43V3E4T0xLaTFTYmpiNDF2bXI0dlpYbnlSNEg0OVhObElKWHBmUktDRHJwc3dGMjJac0xmTWlYYjM3RV92NjVjN0NURDRfalc1bXpYTnltR0p1TzdUVFc5QzF6Nmg0SmNMQmphMzlYTkU?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3VNYzdCUE1oc0RITVNvdnQxNzIxeVlMVGcwdmNZOVlGTU43V3E4T0xLaTFTYmpiNDF2bXI0dlpYbnlSNEg0OVhObElKWHBmUktDRHJwc3dGMjJac0xmTWlYYjM3RV92NjVjN0NURDRfalc1bXpYTnltR0p1TzdUVFc5QzF6Nmg0SmNMQmphMzlYTkU?oc=5)
+
+---
+
+### [Newlands tackles substance abuse - Tabloid Newspapers](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUTU5yLV8wYXVxYm1wRl91NWF2UndyT2x3bXJpYmc1bUJHQkpuS3M0UjRnM0tic3N1S01FS1lnZ21sZFE5dWM1eURkYjVYU0tteDdUWjA0M0ZqQV9iY2dCSkpReHphdUY3aDVOdw?oc=5)
+
+2026-12-11
+
+Source: [Tabloid Newspapers](https://news.google.com/rss/articles/CBMibEFVX3lxTFBUTU5yLV8wYXVxYm1wRl91NWF2UndyT2x3bXJpYmc1bUJHQkpuS3M0UjRnM0tic3N1S01FS1lnZ21sZFE5dWM1eURkYjVYU0tteDdUWjA0M0ZqQV9iY2dCSkpReHphdUY3aDVOdw?oc=5)
+
+---
+
+### [DOH urges families to help prevent youth drug abuse, promote stigma-free treatment - Philippine Information Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0VBTWVNaGQyVlFLR2VuY0xDT2l4LTRpY1hEb0NfTzRzRFNWNmNkQXFFc1phUFFqM0ZUd2ltM0NycDhXR3VhMW9haWdrc1JPbnVOQkxncXZxQ3BKdHdtckhnaW4tWHdlZ2lyMFRKWS1id0xMelQ0X01NbWYzbk55VmR3eUlNaW1kODZxRm5pdXhTdVZuUnBCMVNsc19HSE9TNmlLcVRCYjhzdw?oc=5)
+
+2026-12-11
+
+Source: [Philippine Information Agency](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0VBTWVNaGQyVlFLR2VuY0xDT2l4LTRpY1hEb0NfTzRzRFNWNmNkQXFFc1phUFFqM0ZUd2ltM0NycDhXR3VhMW9haWdrc1JPbnVOQkxncXZxQ3BKdHdtckhnaW4tWHdlZ2lyMFRKWS1id0xMelQ0X01NbWYzbk55VmR3eUlNaW1kODZxRm5pdXhTdVZuUnBCMVNsc19HSE9TNmlLcVRCYjhzdw?oc=5)
+
+---
+
+### [Teachers Asked To Identify Early Signs Of Drug Abuse Among Students - BW Education](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzlWX2R1RVlRbjlhWXFCaWRZdHNzVDZQc2kwTWRWUEUtX2JsamlOYjczTkkyU0ZTTFpYMzBGZThaa1ZPVXFpWDV2SjhaWUdidWQ1U2J4Q1duU2tPbFFNU2QtX1NkVGpkUGxZaXVDVF9nTm9HQ2I5ci1uenhwWHo5cmhGQnRkczBmZXF3dUQtWmc1NHhuNllpYzhkZmNuMXIxUVZtRmRnVlRWN3ctRFpF?oc=5)
+
+2026-12-11
+
+Source: [BW Education](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzlWX2R1RVlRbjlhWXFCaWRZdHNzVDZQc2kwTWRWUEUtX2JsamlOYjczTkkyU0ZTTFpYMzBGZThaa1ZPVXFpWDV2SjhaWUdidWQ1U2J4Q1duU2tPbFFNU2QtX1NkVGpkUGxZaXVDVF9nTm9HQ2I5ci1uenhwWHo5cmhGQnRkczBmZXF3dUQtWmc1NHhuNllpYzhkZmNuMXIxUVZtRmRnVlRWN3ctRFpF?oc=5)
+
+---
+
+### [Minister calls for collective fight against drug abuse](https://news.google.com/rss/articles/CBMijwFBVV95cUxObXVZeEkwMHJyWm51X3ZyQlQ0YnROX29DYWlOWkdLMnE5LUREYnRNTGdpUVRvb0pVS29FOF8tTkNNVXBQS2t4b1hzRVFZektDSVBBclhXbktYZXJodzZiLTE0NEtURjZLX19jYXFrU25pb2JPYUdwcVFqUHJTU3E1UWY4QjlaS185UTBjaEFCcw?oc=5)
+
+2026-12-10
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMijwFBVV95cUxObXVZeEkwMHJyWm51X3ZyQlQ0YnROX29DYWlOWkdLMnE5LUREYnRNTGdpUVRvb0pVS29FOF8tTkNNVXBQS2t4b1hzRVFZektDSVBBclhXbktYZXJodzZiLTE0NEtURjZLX19jYXFrU25pb2JPYUdwcVFqUHJTU3E1UWY4QjlaS185UTBjaEFCcw?oc=5)
+
+---
 
 ### [Hisar officials back night patrols against drug abuse, plan grievance call centre - The Times of India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0R1TjZySU1JT3JFT1U1a2VvTGNfZExYTl9XRXNSRjBGR2x5UVlyLTl0NE10T0w4a1E3TFRFLWtkZ2lVU1hZWF9VRkRoSEpYNnVIQVRyTDFWZXZkZnJ2N0pUMlpjUG9vZHFQQmxYWlRGdnRjLUdPMF9IMkV5Z2ZLWW44Q0dTdkQ2czhxSjdqV3pPN1BDWGVNdllMbGFYUlptRjdJX1F5Zzg3NndrUWpxQzRJSkRMeUJzYncxVUIzZUtYeXo0Q2ItRFRKeDZWdk15aGJTeURVaTF1aW5vVFcxZWtXSVhOSnNJanh3VTdoc9IB9AFBVV95cUxQeHNlRGFYZHo3NTU3MjhnYzkzeEtNRVdBOU9XcjB0XzJvQlZtc0ZyX044NTc2amtjc1VCNTNTdzAwUE5PbG1TaTZNVnN6OXZEMEJMY2hFX2ppek9EN3dEbnQza0JYQWszTGhnY1hLb0h6dzktWGdkQWx1am1WN2lKS0VpRmhoVm4zUzF0T0Jra2FiSVNBV3B6TS1NM2d0YzNvMXBySmNrbXJoVVFkMXNSR2QyME8tZFlfeWRzOS1fcG9iamlMd2lLRmpTLVhqa3pST2lKR1lfajFLMm5BYkNObTZxRzVNcndMMWJCXzhPQzRsVWNQ?oc=5)
 

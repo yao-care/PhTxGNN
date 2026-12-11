@@ -1,7 +1,1045 @@
 {
-  "generated": "2026-12-10T23:37:36.099039+00:00",
-  "count": 487,
+  "generated": "2026-12-11T15:47:53.919765+00:00",
+  "count": 514,
   "news": [
+    {
+      "id": "b51ef98e78e9",
+      "title": "KolaDaisi Varsity Inaugurates Substance Abuse Awareness Club - The Guardian Nigeria News",
+      "published": "2026-12-11T15:05:15+00:00",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUpBcDZFcC0xNHNkejRqVlBpbG5EdkxndHFlMW1LLVVCUXZhcDVoRHRXR3lYMHJDOEp1QW0xYkZ6OXJvVEZibkxIaDJ3eUhpcWFERWYxTDNsVkF1cXRpRXJkcWhzLS1KQk9kOVU3NDVCaUt6VjFWVnlTaUx3Y1NEM0czOTQ2OWgtQl9CNi05RDRHaUhYZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "substance abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c19f70a5f64",
+      "title": "Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough - The Mirror",
+      "published": "2026-12-11T13:03:00+00:00",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a968238083b2",
+      "title": "Building Safer Schools: Cybercrime and Drug Abuse Among Students - Education Today",
+      "published": "2026-12-11T12:27:27+00:00",
+      "sources": [
+        {
+          "name": "Education Today",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMERFVEI3a3Q0bWJPZlk2a1JyTVZFUFR3eWNSWFJwZlI4NEVibC1iUjBPSXZwM2VWcVBBTW5FdFprY2ZZM2hOVU1COTNqOW1qcWx3RGpNYzhCak1vQ1hvZ09tWWNTNW1WWFBrWXRWTENGYlFGSVhucWtXWk1Ua1l5WjJTWTc1cHZMWU9tUkViWUpJbmppQk14Z0VGVWhsY2xZN0VKeHB3YnBZc1hlRWZ2V2dHVlhOdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f39912e3fe0b",
+      "title": "Overview of the Tourette Syndrome Market: Key Industry Trends and Future Prospects",
+      "published": "2026-12-11T10:26:57+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UUVnMGRfcjVCX3JiZ0ZpaHhzYURtNDlwR2VDdXQ4RGVTR2hWVHNiUjZlSll2UWprMjNIWGdLYVFTNXJnQ1JRUk9JSEZDUnNLclBPMWdyem5PNFdsOVVmeV9zQm9ZdXNkdXZJa0FLdmliZHZ5SHRNZUdwTXpvR3luT2V2eUxyRU9mWDl1YkQzemd3bXdzbzlRZGU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "tourette syndrome",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d11e69eefa2e",
+      "title": "Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis",
+      "published": "2026-12-11T08:18:04+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "myelitis",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e49070346293",
+      "title": "Forecast and Industry Outlook for the Substance Abuse and Addiction Treatment Market Through 2030",
+      "published": "2026-12-11T08:06:17+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3VNYzdCUE1oc0RITVNvdnQxNzIxeVlMVGcwdmNZOVlGTU43V3E4T0xLaTFTYmpiNDF2bXI0dlpYbnlSNEg0OVhObElKWHBmUktDRHJwc3dGMjJac0xmTWlYYjM3RV92NjVjN0NURDRfalc1bXpYTnltR0p1TzdUVFc5QzF6Nmg0SmNMQmphMzlYTkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "substance abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83425dd32e22",
+      "title": "Typhoid Vi Polysaccharide Vaccine Market Outlook Reviews Industry Opportunities and Growth Trends",
+      "published": "2026-12-11T07:39:29+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34abf7ce80eb",
+      "title": "Newlands tackles substance abuse - Tabloid Newspapers",
+      "published": "2026-12-11T07:32:36+00:00",
+      "sources": [
+        {
+          "name": "Tabloid Newspapers",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUTU5yLV8wYXVxYm1wRl91NWF2UndyT2x3bXJpYmc1bUJHQkpuS3M0UjRnM0tic3N1S01FS1lnZ21sZFE5dWM1eURkYjVYU0tteDdUWjA0M0ZqQV9iY2dCSkpReHphdUY3aDVOdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "substance abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61e02ec6dc09",
+      "title": "DOH urges families to help prevent youth drug abuse, promote stigma-free treatment - Philippine Information Agency",
+      "published": "2026-12-11T07:20:54+00:00",
+      "sources": [
+        {
+          "name": "Philippine Information Agency",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0VBTWVNaGQyVlFLR2VuY0xDT2l4LTRpY1hEb0NfTzRzRFNWNmNkQXFFc1phUFFqM0ZUd2ltM0NycDhXR3VhMW9haWdrc1JPbnVOQkxncXZxQ3BKdHdtckhnaW4tWHdlZ2lyMFRKWS1id0xMelQ0X01NbWYzbk55VmR3eUlNaW1kODZxRm5pdXhTdVZuUnBCMVNsc19HSE9TNmlLcVRCYjhzdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b6259252f70",
+      "title": "Teachers Asked To Identify Early Signs Of Drug Abuse Among Students - BW Education",
+      "published": "2026-12-11T04:21:58+00:00",
+      "sources": [
+        {
+          "name": "BW Education",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzlWX2R1RVlRbjlhWXFCaWRZdHNzVDZQc2kwTWRWUEUtX2JsamlOYjczTkkyU0ZTTFpYMzBGZThaa1ZPVXFpWDV2SjhaWUdidWQ1U2J4Q1duU2tPbFFNU2QtX1NkVGpkUGxZaXVDVF9nTm9HQ2I5ci1uenhwWHo5cmhGQnRkczBmZXF3dUQtWmc1NHhuNllpYzhkZmNuMXIxUVZtRmRnVlRWN3ctRFpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddb36304c50a",
+      "title": "The soldier's heart resonates with the language of dance.",
+      "published": "2026-12-11T01:26:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurocirculatory asthenia",
+          "keyword": "soldier's heart",
+          "related_drugs": [
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9fa30823520f",
+      "title": "Minister calls for collective fight against drug abuse",
+      "published": "2026-12-10T22:09:32+00:00",
+      "sources": [
+        {
+          "name": "Herald.co.zw",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXVZeEkwMHJyWm51X3ZyQlQ0YnROX29DYWlOWkdLMnE5LUREYnRNTGdpUVRvb0pVS29FOF8tTkNNVXBQS2t4b1hzRVFZektDSVBBclhXbktYZXJodzZiLTE0NEtURjZLX19jYXFrU25pb2JPYUdwcVFqUHJTU3E1UWY4QjlaS185UTBjaEFCcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84767423470c",
+      "title": "GLP-1 hair loss: Causes, treatment, and how to prevent it",
+      "published": "2026-12-10T21:00:12+00:00",
+      "sources": [
+        {
+          "name": "themercury.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5"
+        },
+        {
+          "name": "Northwest Signal",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpaa2VYaXBwYWdMalg1VF9uandNamdrenZxS1AtZFlLLUhuZjE5TjlZWmxoUXN2Tl9CY3NBRDR5enpxVEJEZ2VOcEdoamZQYXJXT0owUERGVGR0VXRjem1FYVBmV1lXSnJYT1ZISFcyWTNaY08ySkNyNm9QSTdfTjRtd0FubkJpbm5FV2dkRHd2UVdMM2xhRw?oc=5"
+        },
+        {
+          "name": "swiowanewssource.com",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdlQ4QW9ReDg4NVFJUTY1eE9CdElBMGFRdDFIdVRGbG9hTWozcXlKbi11T2k4alRUbmVIT0k2WHJsLTJaMW50NThXXzdhWDJCYjdHZDM1SlpPU2tXSWlTazNwdTZaNnphbHVMS3NkNzJ1bERXbGx5RG9sSk1LeGVxT2NBa0doSFdxbFE?oc=5"
+        },
+        {
+          "name": "Indiana Gazette Online",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY2RiQUgxUzQ1LWVVVC16dUtYY01lcUJuV2c4dUQ1SXl2TWdRTE9xRG1OUUoxSV9oTEpFN2lRelhDV2h2eVJRd2N5VlJjQlpTbEE2TFNIQ0FlWGRUT2c5REdUSXNZeVRGQ1RoRXJ6TDV1UmJJaEdfN1YxUEJLajdIY2pscG5uY1hJMWJyOTRuS3JnNW1kZTJVdld1QXdZUF9jdUlIZDdYSTI4WEp4aElVNDAwMTcyOXh3YXlCS1UzRmlqd2VqNG5iMFRlQnYxRzFMMUtuMkJ1S1lxZWpNV0tmV3R2WHUyRWRJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33e570137bff",
+      "title": "Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times",
+      "published": "2026-12-10T19:14:42+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82c4bb77bac8",
+      "title": "Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - The Manila Times",
+      "published": "2026-12-10T13:08:30+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTlpZdWU5cjVYbW5uRVVGSWdZams3T0IyemV3VXJvdnREY0RyUkwtdWtGZHkteFpoLWlkNFBqRjdWQVAyYS1XTURRQ04zSWtHUWM1VHpwUGJqenk0ZzFLeXItZUpBb3JJZV9ta1JVNUZLZTNLYmR6a3BFaHFKSjRLRE9tVWhzLUlHcHNVSTQ2UG1nQ1pmbWR5Z3F6cDJ4Nlp6cjI4OTREcDVfbS10clJjVThjLS14OGJBVllhaGJsTTgtSW4xWWQzMXFlY0JYZ25TaUI0YkJyQ0RxdGFrMWl4OUpaaFRJRjFYSVk0aEUzTTVvT2Nfd2FRajRmamplbWU5aXB2Z2pxbzZBSWdZUlh0Y05FdDA2UTFHYnBqT1g1dEJOUUdTNzJuQlNaRHZwdUV4ZEFDMG9MWEVfOGFHYlE5bjBxZ3p2OUlQTFVFY3ZZcnBDaUxnVl8yUy1vX1o1TGZGSlhvSFIzMm1RUdIB7wJBVV95cUxOTjI3MlZDbmo5aU56blB3bGZxRmt0OEd1OGh6TkFEc0Z2ZjNLTnppNlhfaGxxTkJOM29hanhqTTRuU1BwcGduTWs3Z3NrbW5YdzJWYzZJb0I5bkZ5amk4VUh0SnJPVmNpdWdCLWxoZTJUT2p1SUk2cWNLUVVfVEIwa0J2UWx2aXZDSldSYmp4LTJzaGE3QWtWMUVwZWEzV2duLXRvWnZKTm5QZVNNRmpxdEFXTUJWczFYaGZyeGs2WWdsRlZwMElsaFJMdVNJZDAwV2U4bWNqZngtdWNJbXlEcFRJSzViMWxRdjU0OGplUVp5bTB1dEQ0Q0xMWnotQTFYMXV5V2J1eGJEanJFbkxqWjhmYmxRVURsSVZ2dDRKTm1JVHU5ejcwbzhXR1RXTWpza1l5dFNnWWp0aWVqNFIyTHdlNk1QUHlvU3RfZ3FzYzE5NUxua0c3OElkTE42djMzY3ppNURUU3R5YWU1Zkhr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9cb50b4a7510",
+      "title": "Did Greg Dickerson have epilepsy? What he said about his seizures and Tourette syndrome",
+      "published": "2026-12-10T11:02:21+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "tourette syndrome",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db001016a075",
+      "title": "Putrajaya Offers RM40 Typhoid Vaccinations To Help Small Food Business Owners",
+      "published": "2026-12-10T09:45:46+00:00",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHZBcklaTTg4ZG5LNWpuR2theE11UUNPRldaSWZuaHFJWkZ4MDJuS1dOY1QxLWF6Q21WUHJDeThJZFlLUTMxM25mMXh4a296Tmc2T0VfVk5DZDNxMmVrWFJiZnY0dXBVd01HenZoSHhFVWt2NVBGdmxRalpMQnh1ZE9Qc2E2ZGlPWldISEcxSFJzQk9zT2g1a05ibVpjblF5ME9LM2ZNNmwxZG93OFprQWZiVENVdkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82908cd7ee15",
+      "title": "Doctors Told a Nurse She Had Herpes - Then She Was Diagnosed With Rare Cancer - Wide Open Country",
+      "published": "2026-12-09T00:03:58+00:00",
+      "sources": [
+        {
+          "name": "Wide Open Country",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjlLNG5ZUDJjYzd2RXJtd3ZBWF9HZjN3YTBhSjN2TEdBVE5HZS00UWNkVDd6ZXo0dFlQY05YMjFtYm55ZmRMUG1tOHR4aUpVNklpdnZENGdSWVR6RUZUeVlIU0VlTGZ2SjgwRjVjNjlGOUxiT3dLZ0N6QW9uSXJaQVUxRmo4ZWZ6aEdrb2xoOTRjb09ldHpobnRuaHYxbFJFV0xrMkVqR2ZtU3hz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc5942cd8d0e",
+      "title": "Gustavo Alva, MD, on Tardive Dyskinesia, Muscarinic Agents, and the Regional Meeting Model - Psychiatric Times",
+      "published": "2026-12-08T15:52:34+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFlFX2lkejBvcUFZeXJIWUdUbDhSU3R4eVhSd1dDM1FuaVhsbkVUaFJVZmpsQldRR1hoaGl1ZzRCdU5MUHZjZTJPVFM2NDJzcVIyV1JGZnlseHFBdVJ1c0N1TTI0T2c1Q1hSQ1ZNWGlzMHdnOFp5Vk9QS3VZbm9BYVY0VC1HMHMtZ1lUdXVYekItWllEYzFvWlZ5NjlGU0d6Z3A3VjNQQUptQkV4WHRILV81S25KQWgtcnVsY3kyUy12UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lingual-facial-buccal dyskinesia",
+          "keyword": "tardive dyskinesia",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "371c7c1a329b",
+      "title": "Cerebral Toxoplasmosis As the Initial Presentation of Advanced HIV Infection in an Elderly Patient: A Case Report",
+      "published": "2026-12-08T15:46:38+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxoplasmosis",
+          "keyword": "toxoplasmosis",
+          "related_drugs": [
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a062d1eaf74a",
+      "title": "Gerald Maguire, MD, on Earlier LAI Use in Schizophrenia and Treating Alzheimer Disease Agitation - Psychiatric Times",
+      "published": "2026-12-08T15:17:34+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenpPM0pMdDJVZ2NIUXgtNnVIYl9zUy1CZDRjcDlLbjllNlRjRV9CdE5NQ1IwNGFWaVR5bk9BRVd0RkF1ZDZ2OFNFU2VfUThsNnAydkRycE1ZQkVqeDVKLUVIWkxlT0tqbF9FcFFuMHB4T29ieE5TUmo1dHJsNGpZVkhKdGJZdW5uUzdIOFIyb3lTVjFhNlQteDB4WGhRelJPaVRNajdTNVR2ekFzN1poaExlemtENC1JT2VrZGJWeklpeXNRb3hNZVFzTVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "alzheimer disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ef1448800c2",
+      "title": "Manish Zinzuvadia, MD, on Sleep Disorders and Tardive Dyskinesia in Older Adults - Psychiatric Times",
+      "published": "2026-12-08T14:32:34+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2NOdFlHUmdhRTVuTVJ6NEl2anhfNHlBdXYxdlRoSl9sRHVzanFGMjlJNHVYeEl0MTlhb1gyMmo1ZHRUbFVTSlg1c0RRUFNFam00eGFOWDdrWDBocDFvZG5wbFcxbDh1TlBQSEpLTWppY1BWRkU2WGRBdGxHTElIaEVRR1JXWlpZSzZibW5uY2pRQlc3VWsyN1lvaFBDU0plb0Rkc1R4SlpBTjU1MWFEX0ZpMEtxUDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lingual-facial-buccal dyskinesia",
+          "keyword": "tardive dyskinesia",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e06c5bc8dc5",
+      "title": "I was told I had thrush after stinging down there - but it was deadly disease - The Sun",
+      "published": "2026-12-08T14:06:00+00:00",
+      "sources": [
+        {
+          "name": "The Sun",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "thrush",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d63317e0e48",
+      "title": "When Toothache Is Not Dental: What a New Trigeminal Neuralgia Study Shows - Gilmore Health News",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Gilmore Health News",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "006aa151119b",
+      "title": "Garry Lee Thrush Obituary (2026) - Marion, OH - Affordable Cremation & Funeral Services of Ohio - Marion",
+      "published": "2026-12-07T23:28:52+00:00",
+      "sources": [
+        {
+          "name": "Legacy",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1MxV01rYzR3WVJRSWJ5SmRETlZnbDVBbTFhV2VNcGpnR1RPb1VwUG56ZVBaQWg5QTNMbmJJY1o3TGhiZVZOQzhram1DUEluMEp2ZWdRcEZqNHFSdkVrSzZLYTNYR3AyWF93OUw4dWJ0UEVEU3JoU3FFUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "thrush",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f71b942f8cf6",
+      "title": "DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune",
+      "published": "2026-12-06T14:50:52+00:00",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b47add485ea2",
+      "title": "Five Medication Classes That Can Lower Bone Density or Raise Fracture Risk, From Steroids to Cancer Therapies",
+      "published": "2026-12-06T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEpMaHk5WFBmVkl3ZzhQY19UZ1BJb3BoR1UzamJDWVVia3FMcTd4Z2ZrbHBFQTh4S2ZCLS0xTUdkR3BEZUN2T196bng3X08ta0dNYU9rUGNMSE1kVEtWOG8yVDRHZ0pFZFNQUjluTWVsdUhqOHhCME5OVktEcU9wbUlRN1Z1QTFvSGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04c1613f98c0",
+      "title": "Elevated KCNMB2-AS1 Linked to Shorter Survival in Small Oral Cancer Study",
+      "published": "2026-12-05T23:45:31+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFhBVXNVYktKejZpa1lqcGg3cE1rRHZJTVlILVpGcWR5eFZ1YVZJSVRvR0MyWVhSemEwSTk4RXg5dUE0R2NvSzhyV0FzTkNXb2RkSDBrN2o0UG1xVDMtYUI5NkNCa09ocUpidDZIMlJKZm5nX245QWVHbENPZUpxUGkxVkhfc1FQSEthRlQzT3JpcVhvXzhtZ1ZFWVAyMTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5af9b000c1c",
+      "title": "Person sick at rehab center on Thrush Dr, Canal Winchester OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-05T23:24:02+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUk2aFd4bnNQeEFUU19XamY2T2VJYnNaQ2o0ZzF4Xzd2R25aZE50NXFDV2kxQWhhTVRKOF9lbFppcDl3WkRTMUpDRjd2aFFZdmxsVElteGpxczUzRTFiUmFuTVpodTc0WS1HTVVPOVVnNGx1SWxyS2Z2XzV3dGk5NDFNQ0xFOGUyVEF0UFk3UkdTQ1Ftd0JyNFpfM09UQkJsUF9fNUx5SnQ3RHNFa21jUGpIcW9VcllLTk1KV09HaG4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "thrush",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd586f2215ab",
+      "title": "Anxiety attack? No. She was having a heart attack at age 31",
+      "published": "2026-12-04T17:26:08+00:00",
+      "sources": [
+        {
+          "name": "www.heart.org",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "663f4d5074b9",
       "title": "Updated 2026 guidelines map infection prevention for patients with cancer",
@@ -3725,31 +4763,6 @@
       ]
     },
     {
-      "id": "371c7c1a329b",
-      "title": "Cerebral Toxoplasmosis As the Initial Presentation of Advanced HIV Infection in an Elderly Patient: A Case Report",
-      "published": "2026-12-08T15:46:38+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "toxoplasmosis",
-          "keyword": "toxoplasmosis",
-          "related_drugs": [
-            {
-              "slug": "primaquine",
-              "name": "Primaquine",
-              "url": "/drugs/primaquine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8fcdee06e53d",
       "title": "Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes",
       "published": "2026-12-08T09:56:18+00:00",
@@ -4796,25 +5809,6 @@
               "url": "/drugs/moxifloxacin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fd586f2215ab",
-      "title": "Anxiety attack? No. She was having a heart attack at age 31",
-      "published": "2026-12-04T17:26:08+00:00",
-      "sources": [
-        {
-          "name": "www.heart.org",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": []
         }
       ]
     },
@@ -11838,61 +12832,6 @@
               "slug": "rivastigmine",
               "name": "Rivastigmine",
               "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "04c1613f98c0",
-      "title": "Elevated KCNMB2-AS1 Linked to Shorter Survival in Small Oral Cancer Study",
-      "published": "2026-12-05T23:45:31+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFhBVXNVYktKejZpa1lqcGg3cE1rRHZJTVlILVpGcWR5eFZ1YVZJSVRvR0MyWVhSemEwSTk4RXg5dUE0R2NvSzhyV0FzTkNXb2RkSDBrN2o0UG1xVDMtYUI5NkNCa09ocUpidDZIMlJKZm5nX245QWVHbENPZUpxUGkxVkhfc1FQSEthRlQzT3JpcVhvXzhtZ1ZFWVAyMTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
             }
           ]
         }

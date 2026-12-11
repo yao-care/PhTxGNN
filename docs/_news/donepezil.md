@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Gustavo Alva, MD, on Tardive Dyskinesia, Muscarinic Agents, and the Regional Meeting Model - Psychiatric Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFlFX2lkejBvcUFZeXJIWUdUbDhSU3R4eVhSd1dDM1FuaVhsbkVUaFJVZmpsQldRR1hoaGl1ZzRCdU5MUHZjZTJPVFM2NDJzcVIyV1JGZnlseHFBdVJ1c0N1TTI0T2c1Q1hSQ1ZNWGlzMHdnOFp5Vk9QS3VZbm9BYVY0VC1HMHMtZ1lUdXVYekItWllEYzFvWlZ5NjlGU0d6Z3A3VjNQQUptQkV4WHRILV81S25KQWgtcnVsY3kyUy12UQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFlFX2lkejBvcUFZeXJIWUdUbDhSU3R4eVhSd1dDM1FuaVhsbkVUaFJVZmpsQldRR1hoaGl1ZzRCdU5MUHZjZTJPVFM2NDJzcVIyV1JGZnlseHFBdVJ1c0N1TTI0T2c1Q1hSQ1ZNWGlzMHdnOFp5Vk9QS3VZbm9BYVY0VC1HMHMtZ1lUdXVYekItWllEYzFvWlZ5NjlGU0d6Z3A3VjNQQUptQkV4WHRILV81S25KQWgtcnVsY3kyUy12UQ?oc=5)
+
+---
+
+### [Gerald Maguire, MD, on Earlier LAI Use in Schizophrenia and Treating Alzheimer Disease Agitation - Psychiatric Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenpPM0pMdDJVZ2NIUXgtNnVIYl9zUy1CZDRjcDlLbjllNlRjRV9CdE5NQ1IwNGFWaVR5bk9BRVd0RkF1ZDZ2OFNFU2VfUThsNnAydkRycE1ZQkVqeDVKLUVIWkxlT0tqbF9FcFFuMHB4T29ieE5TUmo1dHJsNGpZVkhKdGJZdW5uUzdIOFIyb3lTVjFhNlQteDB4WGhRelJPaVRNajdTNVR2ekFzN1poaExlemtENC1JT2VrZGJWeklpeXNRb3hNZVFzTVE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">alzheimer disease</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “alzheimer disease” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenpPM0pMdDJVZ2NIUXgtNnVIYl9zUy1CZDRjcDlLbjllNlRjRV9CdE5NQ1IwNGFWaVR5bk9BRVd0RkF1ZDZ2OFNFU2VfUThsNnAydkRycE1ZQkVqeDVKLUVIWkxlT0tqbF9FcFFuMHB4T29ieE5TUmo1dHJsNGpZVkhKdGJZdW5uUzdIOFIyb3lTVjFhNlQteDB4WGhRelJPaVRNajdTNVR2ekFzN1poaExlemtENC1JT2VrZGJWeklpeXNRb3hNZVFzTVE?oc=5)
+
+---
+
+### [Manish Zinzuvadia, MD, on Sleep Disorders and Tardive Dyskinesia in Older Adults - Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2NOdFlHUmdhRTVuTVJ6NEl2anhfNHlBdXYxdlRoSl9sRHVzanFGMjlJNHVYeEl0MTlhb1gyMmo1ZHRUbFVTSlg1c0RRUFNFam00eGFOWDdrWDBocDFvZG5wbFcxbDh1TlBQSEpLTWppY1BWRkU2WGRBdGxHTElIaEVRR1JXWlpZSzZibW5uY2pRQlc3VWsyN1lvaFBDU0plb0Rkc1R4SlpBTjU1MWFEX0ZpMEtxUDQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2NOdFlHUmdhRTVuTVJ6NEl2anhfNHlBdXYxdlRoSl9sRHVzanFGMjlJNHVYeEl0MTlhb1gyMmo1ZHRUbFVTSlg1c0RRUFNFam00eGFOWDdrWDBocDFvZG5wbFcxbDh1TlBQSEpLTWppY1BWRkU2WGRBdGxHTElIaEVRR1JXWlpZSzZibW5uY2pRQlc3VWsyN1lvaFBDU0plb0Rkc1R4SlpBTjU1MWFEX0ZpMEtxUDQ?oc=5)
+
+---
 
 ### [People with dementia who carry extra weight may live longer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE4yeFBFV3lpUFIydFVjX3U3WkJrQ3FnYlozLWQ5SGR5WmlsajhGY3lDMDJlV3hXeldESEo3Zmw2TXR2NXN4SU1mYWFreW5Ec1RicEpWQ2FidGFRM0RvYVdCNXNmQlRQTGpNbHhhaDBDQQ?oc=5)
 

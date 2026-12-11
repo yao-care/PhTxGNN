@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "candidiasis News"
+title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about candidiasis. 1 articles, 3 related drugs."
+description: "Health news about thrush (candidiasis). 4 articles, 3 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
-# candidiasis News
+# thrush (candidiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about candidiasis?">
-<strong>candidiasis</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
+<strong>thrush (candidiasis)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “candidiasis” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “thrush” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “candidiasis” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [I was told I had thrush after stinging down there - but it was deadly disease - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+2026-12-08
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+---
+
+### [Garry Lee Thrush Obituary (2026) - Marion, OH - Affordable Cremation & Funeral Services of Ohio - Marion](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1MxV01rYzR3WVJRSWJ5SmRETlZnbDVBbTFhV2VNcGpnR1RPb1VwUG56ZVBaQWg5QTNMbmJJY1o3TGhiZVZOQzhram1DUEluMEp2ZWdRcEZqNHFSdkVrSzZLYTNYR3AyWF93OUw4dWJ0UEVEU3JoU3FFUw?oc=5)
+
+2026-12-07
+
+Source: [Legacy](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1MxV01rYzR3WVJRSWJ5SmRETlZnbDVBbTFhV2VNcGpnR1RPb1VwUG56ZVBaQWg5QTNMbmJJY1o3TGhiZVZOQzhram1DUEluMEp2ZWdRcEZqNHFSdkVrSzZLYTNYR3AyWF93OUw4dWJ0UEVEU3JoU3FFUw?oc=5)
+
+---
+
+### [Person sick at rehab center on Thrush Dr, Canal Winchester OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUk2aFd4bnNQeEFUU19XamY2T2VJYnNaQ2o0ZzF4Xzd2R25aZE50NXFDV2kxQWhhTVRKOF9lbFppcDl3WkRTMUpDRjd2aFFZdmxsVElteGpxczUzRTFiUmFuTVpodTc0WS1HTVVPOVVnNGx1SWxyS2Z2XzV3dGk5NDFNQ0xFOGUyVEF0UFk3UkdTQ1Ftd0JyNFpfM09UQkJsUF9fNUx5SnQ3RHNFa21jUGpIcW9VcllLTk1KV09HaG4?oc=5)
+
+2026-12-05
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUk2aFd4bnNQeEFUU19XamY2T2VJYnNaQ2o0ZzF4Xzd2R25aZE50NXFDV2kxQWhhTVRKOF9lbFppcDl3WkRTMUpDRjd2aFFZdmxsVElteGpxczUzRTFiUmFuTVpodTc0WS1HTVVPOVVnNGx1SWxyS2Z2XzV3dGk5NDFNQ0xFOGUyVEF0UFk3UkdTQ1Ftd0JyNFpfM09UQkJsUF9fNUx5SnQ3RHNFa21jUGpIcW9VcllLTk1KV09HaG4?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

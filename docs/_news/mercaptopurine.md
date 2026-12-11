@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Mercaptopurine News
@@ -149,6 +149,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X25oQm0yc2
 <span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [University of Nebraska Medical Center](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdmFBNGEtMFFoWHJRSzlWdk4ybnpiQVk1ZDdDcVlpMnBVTGJieTlkS2JPcHFXYnRjWE5vSFB1X0phcHFWTUtjZXJZd2hZU3lXdWNOaU9ReHFnWUE4VU8tQjFaNlhUUWVVeC1YSUdtSGdEQ1N5TldVc1F5RXdCQTBGRHd1NXVSeTM4MUoyZzRrSkh0bk8xMWZHR1g5RExfX2FlZ0dZLTJUY2V1MEJFME5veVRn?oc=5)
+
+---
+
+### [Doctors Told a Nurse She Had Herpes - Then She Was Diagnosed With Rare Cancer - Wide Open Country](https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjlLNG5ZUDJjYzd2RXJtd3ZBWF9HZjN3YTBhSjN2TEdBVE5HZS00UWNkVDd6ZXo0dFlQY05YMjFtYm55ZmRMUG1tOHR4aUpVNklpdnZENGdSWVR6RUZUeVlIU0VlTGZ2SjgwRjVjNjlGOUxiT3dLZ0N6QW9uSXJaQVUxRmo4ZWZ6aEdrb2xoOTRjb09ldHpobnRuaHYxbFJFV0xrMkVqR2ZtU3hz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Wide Open Country](https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjlLNG5ZUDJjYzd2RXJtd3ZBWF9HZjN3YTBhSjN2TEdBVE5HZS00UWNkVDd6ZXo0dFlQY05YMjFtYm55ZmRMUG1tOHR4aUpVNklpdnZENGdSWVR6RUZUeVlIU0VlTGZ2SjgwRjVjNjlGOUxiT3dLZ0N6QW9uSXJaQVUxRmo4ZWZ6aEdrb2xoOTRjb09ldHpobnRuaHYxbFJFV0xrMkVqR2ZtU3hz?oc=5)
 
 ---
 
@@ -456,6 +466,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdE
 
 ---
 
+### [Five Medication Classes That Can Lower Bone Density or Raise Fracture Risk, From Steroids to Cancer Therapies](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEpMaHk5WFBmVkl3ZzhQY19UZ1BJb3BoR1UzamJDWVVia3FMcTd4Z2ZrbHBFQTh4S2ZCLS0xTUdkR3BEZUN2T196bng3X08ta0dNYU9rUGNMSE1kVEtWOG8yVDRHZ0pFZFNQUjluTWVsdUhqOHhCME5OVktEcU9wbUlRN1Z1QTFvSGc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEpMaHk5WFBmVkl3ZzhQY19UZ1BJb3BoR1UzamJDWVVia3FMcTd4Z2ZrbHBFQTh4S2ZCLS0xTUdkR3BEZUN2T196bng3X08ta0dNYU9rUGNMSE1kVEtWOG8yVDRHZ0pFZFNQUjluTWVsdUhqOHhCME5OVktEcU9wbUlRN1Z1QTFvSGc?oc=5)
+
+---
+
 ### [Elevated KCNMB2-AS1 Linked to Shorter Survival in Small Oral Cancer Study](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFhBVXNVYktKejZpa1lqcGg3cE1rRHZJTVlILVpGcWR5eFZ1YVZJSVRvR0MyWVhSemEwSTk4RXg5dUE0R2NvSzhyV0FzTkNXb2RkSDBrN2o0UG1xVDMtYUI5NkNCa09ocUpidDZIMlJKZm5nX245QWVHbENPZUpxUGkxVkhfc1FQSEthRlQzT3JpcVhvXzhtZ1ZFWVAyMTQ?oc=5)
 
 2026-12-05 <span class="news-indication-tag">cancer</span>
@@ -547,26 +567,6 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTThYLWNY
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVYwellsdEs0bHNLb3ZaVzNWbV9tVkJFSTFmMkQ5YnVrLWZtRUNyMm9QNloxNVRET2dER1hJM2pJVHdqbklfSjJTZGxVVFRrdTNHZkFqMGEzaDhCVUMyb0JfQm1fblZLR2tja0xUNzRSNmdYb3gwTzJ4V2EtSUNpMEJEd0JvdkJqaUl3RjRFRjlaZUJjNDhuTEg3cGRKUDJmMjNVYkQxQzJNRTA?oc=5)
-
----
-
-### [Melvin LK Chua Presents Advances in Nasopharyngeal Carcinoma and Precision Medicine in Taiwan](https://news.google.com/rss/articles/CBMieEFVX3lxTE5GZkdndUx5SHcydVBLeVVpYlNVS3M2WmdnbjhWeGJOY2w4NjN3N09FYTM0YjUyVWhfYjFGSXJLOW83cXZuWlNMX3lPUjJqdzN3ajJwbVlxUTRVd0FkTElwODNzZWNWRi1IcS1lZUdGem9QdHQtazVkag?oc=5)
-
-2026-12-05 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE5GZkdndUx5SHcydVBLeVVpYlNVS3M2WmdnbjhWeGJOY2w4NjN3N09FYTM0YjUyVWhfYjFGSXJLOW83cXZuWlNMX3lPUjJqdzN3ajJwbVlxUTRVd0FkTElwODNzZWNWRi1IcS1lZUdGem9QdHQtazVkag?oc=5)
-
----
-
-### [World Cancer Research Fund Awards £5.81 Million to Advance 27 New Cancer Research Projects](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTy03ZXNfSWduMFhNZnprUU1xOXZaQjcyTU5JRmEyM3JpREhxai1uSWd5LXdlWUUwblAwQk1tM0ttVFZKYjBHZnNVMTdjWUdESW81cUcxNGIwSENzTjBWWnZtV0NjTnZOX3NRVUFYSk9fbDhDcmc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTy03ZXNfSWduMFhNZnprUU1xOXZaQjcyTU5JRmEyM3JpREhxai1uSWd5LXdlWUUwblAwQk1tM0ttVFZKYjBHZnNVMTdjWUdESW81cUcxNGIwSENzTjBWWnZtV0NjTnZOX3NRVUFYSk9fbDhDcmc?oc=5)
 
 ---
 
