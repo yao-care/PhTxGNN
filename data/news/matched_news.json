@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-11T15:47:53.845567+00:00",
-  "total_count": 637,
-  "matched_count": 514,
+  "last_updated": "2026-12-11T15:53:34.643256+00:00",
+  "total_count": 645,
+  "matched_count": 523,
   "news": [
     {
       "id": "b51ef98e78e9",
@@ -19,6 +19,91 @@
           "type": "indication",
           "name": "substance abuse/dependence",
           "keyword": "substance abuse"
+        }
+      ]
+    },
+    {
+      "id": "a2236be65849",
+      "title": "Colorectal Cancer Alliance to Use Signatera Assay in Clinical Trial Protocol",
+      "published": "2026-12-11T15:03:00+00:00",
+      "summary": "Colorectal Cancer Alliance to Use Signatera Assay in Clinical Trial Protocol&nbsp;&nbsp;GenomeWeb",
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFJ1b3VVUlc5U1lwOF9xdDI1a2ozUFI5aTBEbkxvZGRHcjFLc0hneFh5ZDM5Z05DempDbVRrZERzRk44THoyV1NkZ3p2U0xIU2l3WURZQ0hSbmR1QWZOWTBEeFB6bVExYktZVHlrQ25IS184WkMzZ1pVeFZvR2ZoUW16WU56cjVjX2NEU1g0dGtEa1oxRlZYSDZZNEdxcG9JaFBHa0dpR3NfaFA5?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "a4af4fd3341c",
+      "title": "Merck KGaA’s Treatment for Rare Tumor Fails to Get EU Backing",
+      "published": "2026-12-11T13:04:26+00:00",
+      "summary": "Merck KGaA’s Treatment for Rare Tumor Fails to Get EU Backing&nbsp;&nbsp;Bloomberg.com",
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGY3dEVsc0NRdVRGVjhkaFk0NHpDZktGalE2Y2NEMlZBQ2ZpSmw2YnMtbEFsRGZyT2k5SklzOWNTaGJxbmFwVTdVaUYtdG14ZW5RQ1RmaGhOS0xERC1hcEZLWWtlWjZEemUxY3VZdXVjS054QzQ1aG5ZRmFPc0NtQmRxTUhuSHkwbDd6bGcyakpmZWh3cFpGZks5SGZZQW1IWDVOVm4xam9iaW5MdlJfY09n?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYWZCb1lwYkE0MkgzSTVHTUhYV21tcE9uNmdPUnlxZnZPRUljUmM3VF9yajU0bkllTEMyVGhwUHd0QnVtMzR0bElNQmFLaElZRTY1a1pVb3VDQWtPcnVwT0ZvbnZzcU5zOVlTdm51NjlIaE1ralEzLVdHWXozanNEdk5faE9xaTNhR2hnVXVOVEtrRWJ4YkdoT2tveHJaSWppdmxHb1ZaODNsOWRkRnJvY0NuVHZhc200aEFjUHI1VjE1TVRWdnkxQmJua0g0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor"
+        }
+      ]
+    },
+    {
+      "id": "6c19f70a5f64",
+      "title": "Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough - The Mirror",
+      "published": "2026-12-11T14:15:00+00:00",
+      "summary": "Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough&nbsp;&nbsp;The Mirror",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat"
+        }
+      ]
+    },
+    {
+      "id": "ad72c106cc7d",
+      "title": "Armando Orlandi: How AI and Advanced Tumor Profiling Are Reshaping Breast Cancer Risk Prediction?",
+      "published": "2026-12-11T13:52:20+00:00",
+      "summary": "Armando Orlandi: How AI and Advanced Tumor Profiling Are Reshaping Breast Cancer Risk Prediction?&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "breast cancer"
         }
       ]
     },
@@ -49,21 +134,21 @@
       "matched_keywords": []
     },
     {
-      "id": "6c19f70a5f64",
-      "title": "Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough - The Mirror",
-      "published": "2026-12-11T13:03:00+00:00",
-      "summary": "Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough&nbsp;&nbsp;The Mirror",
+      "id": "d0cea4334b34",
+      "title": "Sangeetha Reddy: SABCS 2026 Highlights the Overlooked Cells of the Tumor Microenvironment",
+      "published": "2026-12-11T13:03:52+00:00",
+      "summary": "Sangeetha Reddy: SABCS 2026 Highlights the Overlooked Cells of the Tumor Microenvironment&nbsp;&nbsp;Oncodaily",
       "sources": [
         {
-          "name": "The Mirror",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5"
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lWm4xbUhXcVNzQTlhc0YyeUc3dUFGNGY2YWtpQmk1c29UN1pXZmJMOG1peEVkMzBqaWF0Znc3TlNMaGhGQkRaVmZEblF2dXRSQjNxYzNzTmIwWVJPZTRFbw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "pharyngitis",
-          "keyword": "sore throat"
+          "name": "cancer",
+          "keyword": "tumor"
         }
       ]
     },
@@ -184,12 +269,16 @@
     {
       "id": "ffa799665e76",
       "title": "Rutgers Researchers Develop Cheaper Way to Diagnose Mosquito-Borne Viruses | Newswise",
-      "published": "2026-12-11T11:10:00+00:00",
+      "published": "2026-12-11T05:20:33+00:00",
       "summary": "Rutgers Researchers Develop Cheaper Way to Diagnose Mosquito-Borne Viruses | Newswise&nbsp;&nbsp;Newswise",
       "sources": [
         {
           "name": "Newswise",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzJlSmJiV04wRGsyQnpJSmxCSGNJbjJiR1hQY3QydTZhTmRoN1N2bDRaNy1wel95Ujk2MFd3RDlqVXNCNWZXcEotWlhDRTY1T282TjBsSld2YUZXbk5GakRqX1dqdVIxRmw2VkF1YVgwMkc0Tk4wbEZlT2dVakFtNU5VVTdVUFhFR3JyZE9LY3kyM0o3NHhwQ054M2tQZm94YVdHQXdYanVmTzFG0gGsAUFVX3lxTFA3MmVKYmJXTjBEazJCeklKbEJIY0luMmJHWFBjdDJ1NmFOZGg3U3ZsNFo3LXB6X3lSOTYwV3dEOWpVc0I1ZldwSi1aWENFNjVPbzZOMGxKV3ZhRlduTkZqRGpfV2p1UjFGbDZWQXVhWDAyRzROTjBsRmVPZ1VqQW01TlVVN1VQWEVHcnJkT0tjeTIzSjc0eHBDTngza1Bmb3hhV0dBd1hqdWZPMUY?oc=5"
+        },
+        {
+          "name": "Rutgers University",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXlzb2hZMG90ZkpVY0szMUVrTEJNQVUyaGtiTk1OczRtSEZfQmkzb2NUVjBrQVNjU1BudENXUmNyUWdUTkh4ZTRSWkdHRTRwQmt1WFZtb0R6YWN1TUdyTVM3d2VvOHZLLUttcFFIY3R4Tk04RG83Wmp3N2k1X3JCamRfdEVoMk5KYWpzd08wRE5GZFBZbHYyZGlTSmgtS05ITnc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -296,6 +385,25 @@
       ]
     },
     {
+      "id": "5f82fc8aaae3",
+      "title": "Metastatic Growth Patterns Track Tumor Behavior in Liver and Brain",
+      "published": "2026-12-11T08:03:40+00:00",
+      "summary": "Metastatic Growth Patterns Track Tumor Behavior in Liver and Brain&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMFJra2tlMlVKVGdEZzJ5U3pRMTdTTm9acTg3ZkVqaXFYUXRFVDMzUlpGTjl0SFN5d3JwSERfeGFXNnloMFd2VnpvWWt0bXRtbG1XejU5WVI4dTF2Y0ZXWUwwSEZxcEFkTEdWRmJCS0FlNFJDeDZQT21wWlJPQW9OLW1iNEFjbWtsQ1k5X3A4dnFQbEZSbmc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor"
+        }
+      ]
+    },
+    {
       "id": "4fa51c12cc55",
       "title": "Rizwana Roomaney reflects on reproductive health - Stellenbosch University",
       "published": "2026-12-11T07:59:06+00:00",
@@ -362,6 +470,44 @@
           "type": "indication",
           "name": "substance abuse/dependence",
           "keyword": "drug abuse"
+        }
+      ]
+    },
+    {
+      "id": "a15ac39f1d2a",
+      "title": "Review Finds Older Glioblastoma Care Depends on Fitness and Tumor Markers",
+      "published": "2026-12-11T06:58:40+00:00",
+      "summary": "Review Finds Older Glioblastoma Care Depends on Fitness and Tumor Markers&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2s1cEJxWVFpYUV2bEhiQWNsU25nLXpJR0NRUG9HLW94bVg0Qlp4bFdrSVNSamJOejBKWXlMdHUzcmdfRk9yaVNRbXp1ZElJU0RaN3h1ZVBFYU5iZkt4TDIzeXVwb1NJaUpsbW5melppZ1FqX29HZlZxQTljSlBPcHNCVFZsWFB3LXZsYVBITXZUNi10a2xMc2gtVUMtOVU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor"
+        }
+      ]
+    },
+    {
+      "id": "035f784d4fbe",
+      "title": "Localized Tenosynovial Giant Cell Tumor of the Dorsum of the Foot in an 80-Year-Old Male: A Case Report",
+      "published": "2026-12-11T05:27:33+00:00",
+      "summary": "Localized Tenosynovial Giant Cell Tumor of the Dorsum of the Foot in an 80-Year-Old Male: A Case Report&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHVRYmJzck50a1VDZ21UVWdWeWdrR1RaY3ZWVUVranNNNUZMaWxYZ0lzNVlsY0JyQms5aWxEekxFWjZvLXE0cGgzNm1sWW90SFdKNnR1bmVVYS1KYUowMENpMmtDVUIwZ3ZEeWxVSzQyV3Vrd1lXc0xxTzhsQnZobkdvSXczSm5BcXBDMmhaSjZMQThfOUJVZmo2d2JoME9JWnFLWVhkYWJWRldBR3NxYkRkalQ1YVRneFFEZklBYWstTngzcUc2MWJZbEtySEJWQWkyY05XRVM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor"
         }
       ]
     },
@@ -463,6 +609,25 @@
       "matched_keywords": []
     },
     {
+      "id": "13a18358ca74",
+      "title": "Tumor Stage Explains Much of Neoadjuvant Chemotherapy’s Apparent Risk",
+      "published": "2026-12-11T03:08:40+00:00",
+      "summary": "Tumor Stage Explains Much of Neoadjuvant Chemotherapy’s Apparent Risk&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTXo4RTNncXlPYXk5azQxcTFMa1B5T0o0cG9MQ2tTRlJZMk9lWEc0dmsxTmhqU2d5WHJGckJsb3pZVE5DLUN2enhHSUY2RXNFZTZGLTVGRnI2aTRYYUR0bEhHOXkyUGdFZzdmalh4R043VmZZc0thaGF6TjFad0dHdzhuakNVWFRMU3d1TGhhSkRfZnlMT3pSNA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor"
+        }
+      ]
+    },
+    {
       "id": "6cb85e1610d1",
       "title": "Self Serums Skin Resilience System Review: Quick Summary",
       "published": "2026-12-11T02:58:55+00:00",
@@ -474,6 +639,30 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "339fc2d72999",
+      "title": "FAPI PET outperforms CT in detecting peritoneal tumors in ovarian cancer patients",
+      "published": "2026-12-11T02:41:04+00:00",
+      "summary": "FAPI PET outperforms CT in detecting peritoneal tumors in ovarian cancer patients&nbsp;&nbsp;EurekAlert!",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcWtEWEFvSm4xb0o3SmU3bFNGZ2tJSUZ2a1FoY1RzaW04Z01jdmpoMnRBS3g5bG5XM0FWR1dScHJydG4wSVhtQlhSenFmLU5hZUdFTExPTVI1SWpk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer"
+        }
+      ]
     },
     {
       "id": "b96501a253bd",
@@ -1696,19 +1885,6 @@
         {
           "name": "International Business Times UK",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZTNiS0ZxdG1fdVVFR21lRk9zanZGZWpDYzJvVDlKc1hsTkdTb19sM1JwQ1NROG55ZFh0a1djSnJZV3h4dVlZc0d2MU1NWlBBc0o3U1pjVHhGa090RF9LTC1qM1ZfNVpHVHNWWk44M2swNC1wTGx3eS1KZ2VkeDNCWnlB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "32e09aca8bba",
-      "title": "It’s the beginning of the end for smoking - Knowsley News",
-      "published": "2026-12-07T12:37:29+00:00",
-      "summary": "It’s the beginning of the end for smoking&nbsp;&nbsp;Knowsley News",
-      "sources": [
-        {
-          "name": "Knowsley News",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYN2IyMDJJYnlYNGRYS291UXpkZGUtOXZ3WFhVbktuQlZDV2ozaTNGQTVkcmxESS1DZXV4VDItMERBOWNvMEpWcDhCVEVUa1c2UzdJWXRON0FrN0J1WW9ic3cxZHlxSWQ0bWlWUHVYTU5ZdkpWT3FzU2VSbjg?oc=5"
         }
       ],
       "matched_keywords": []

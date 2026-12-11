@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 9 articles, 7 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 10 articles, 7 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>9 news articles</strong> and 7 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>10 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Armando Orlandi: How AI and Advanced Tumor Profiling Are Reshaping Breast Cancer Risk Prediction?](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
+
+2026-12-11
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
+
+---
 
 ### [Retrospective Study Suggests Poorer Postpartum Breast Cancer Prognosis Beyond Five Years](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
 

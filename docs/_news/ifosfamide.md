@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Ifosfamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ifosfamide?">
-<strong>Ifosfamide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Ifosfamide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Armando Orlandi: How AI and Advanced Tumor Profiling Are Reshaping Breast Cancer Risk Prediction?](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
+
+---
 
 ### [Retrospective Study Suggests Poorer Postpartum Breast Cancer Prognosis Beyond Five Years](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lVckx4Unl1Q2swbnZtWFdydTUyLVNyeXJDa3JDZXdJOUJQWDVNaGdHSjA0SjRUcWxJNllIYnR2RWEtanNma2JfZDdfVFNhRGpidVlmXzJ0eGZBTlhNUllzSndLQzVyeWNSaFVHTmpTYXF5VHFDTTZ0eVMxYmpKTkFPWUZUN3IwWko0SjdMTDdPNTJfRDBCY1dEcXRMcmREY01ZWUFQWmcya2VhOWJXUHljWQ?oc=5)
 

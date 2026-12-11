@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemcitabine. 8 predicted indications."
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Gemcitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Gemcitabine?">
-<strong>Gemcitabine</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+<strong>Gemcitabine</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Gemcitabine with the latest 
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [FAPI PET outperforms CT in detecting peritoneal tumors in ovarian cancer patients](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcWtEWEFvSm4xb0o3SmU3bFNGZ2tJSUZ2a1FoY1RzaW04Z01jdmpoMnRBS3g5bG5XM0FWR1dScHJydG4wSVhtQlhSenFmLU5hZUdFTExPTVI1SWpk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcWtEWEFvSm4xb0o3SmU3bFNGZ2tJSUZ2a1FoY1RzaW04Z01jdmpoMnRBS3g5bG5XM0FWR1dScHJydG4wSVhtQlhSenFmLU5hZUdFTExPTVI1SWpk?oc=5)
+
+---
 
 ### [Salpingectomy Offered as Ovarian Cancer Prevention Option](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmhkb3Y5cURGOEYwN2pTanpnU242dHBpTnotaF9GTnpJQy01X0RySl9HYVZkTUdaMXFuWk02VF91RFctQzdUMGx2Tjd4VU5rOVcxMUZlRWZPSnFsS2ZLb0o2bERUOFRSZE5qREN4dGdEUXpxMGtIODlMVF9NcWJuTFF4Q05wT2xFR29OWHVB?oc=5)
 

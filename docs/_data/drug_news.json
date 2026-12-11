@@ -357,12 +357,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -613,7 +613,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -791,7 +791,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -941,7 +941,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -992,7 +992,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -1154,7 +1154,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -1246,12 +1246,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Gemcitabine News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/haloperidol/": [
@@ -1299,12 +1299,12 @@
     {
       "url": "/news/hydroxyurea/",
       "title": "Hydroxyurea News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1318,12 +1318,12 @@
     {
       "url": "/news/ifosfamide/",
       "title": "Ifosfamide News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -1437,12 +1437,12 @@
     {
       "url": "/news/irinotecan/",
       "title": "Irinotecan News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/isoflurane/": [
@@ -1664,12 +1664,12 @@
     {
       "url": "/news/melphalan/",
       "title": "Melphalan News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/memantine/": [
@@ -1697,7 +1697,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2131,7 +2131,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2375,12 +2375,12 @@
     {
       "url": "/news/rifapentine/",
       "title": "Rifapentine News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2736,12 +2736,12 @@
     {
       "url": "/news/tamoxifen/",
       "title": "Tamoxifen News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/tamsulosin/": [
