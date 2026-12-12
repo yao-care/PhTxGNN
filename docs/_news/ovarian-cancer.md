@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 7 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 9 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Ovarian Cancer Review Links Tumor Histotypes to Targeted Therapy Evidence](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0E1M2s3aEZqYTBQM3RoY25CNDZKT1lnbFJuSFNoTkpnM3lXQ3FmYUFZY2lHZndHZEx5ajFWNWVwTjFBWnZQSTBud094cVJaSTBwLTU3QTZWQjBGcUZZbE1VcGc4Qmg1MEp5em1seFVSX2tmbFBiUVFKRnNNMldTMTFsQWhNRDVaTjB3UDdNXzB0NnBRdmNNOGtmdy1XOUk?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0E1M2s3aEZqYTBQM3RoY25CNDZKT1lnbFJuSFNoTkpnM3lXQ3FmYUFZY2lHZndHZEx5ajFWNWVwTjFBWnZQSTBud094cVJaSTBwLTU3QTZWQjBGcUZZbE1VcGc4Qmg1MEp5em1seFVSX2tmbFBiUVFKRnNNMldTMTFsQWhNRDVaTjB3UDdNXzB0NnBRdmNNOGtmdy1XOUk?oc=5)
+
+---
+
+### [Some with Ovarian Cancer Partially Respond to Sacituzumab Govitecan](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmJKUHNkYkFiejhvNm1Na05oTElTa3p1SVZQM1RqZ2ZiVlpKUVRzS1ctRnY1bUVxdmlCZk8zOS1VM0pTYXM5QTlmQzJRS0NCa2JteTZRTE9ZVUtINHA3LUE2WUpzb3FnX190RFBENzJGNHppZjFXTFpSVW56X1ozTjhKc2VCVXNocTgxRUFsSXRsOUF4RVVIMVh0LVdydWRVYVBYSU00TFVvMGxadnc?oc=5)
+
+2026-12-11
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmJKUHNkYkFiejhvNm1Na05oTElTa3p1SVZQM1RqZ2ZiVlpKUVRzS1ctRnY1bUVxdmlCZk8zOS1VM0pTYXM5QTlmQzJRS0NCa2JteTZRTE9ZVUtINHA3LUE2WUpzb3FnX190RFBENzJGNHppZjFXTFpSVW56X1ozTjhKc2VCVXNocTgxRUFsSXRsOUF4RVVIMVh0LVdydWRVYVBYSU00TFVvMGxadnc?oc=5)
+
+---
 
 ### [FAPI PET outperforms CT in detecting peritoneal tumors in ovarian cancer patients](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcWtEWEFvSm4xb0o3SmU3bFNGZ2tJSUZ2a1FoY1RzaW04Z01jdmpoMnRBS3g5bG5XM0FWR1dScHJydG4wSVhtQlhSenFmLU5hZUdFTExPTVI1SWpk?oc=5)
 

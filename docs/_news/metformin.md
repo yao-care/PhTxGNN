@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+---
 
 ### [Diabetes drug could hold promise for treating autoimmune disorder - Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 10 articles, 7 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 21 articles, 7 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>10 news articles</strong> and 7 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>21 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,95 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (10)
+## Related News (21)
+
+### [Why Adjuvant Pembrolizumab Fell Short in Triple-Negative Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
+
+2026-12-12
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
+
+---
+
+### [Selected breast cancer patients may safely discontinue long-term HER2-targeted treatment](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
+
+---
+
+### [T-DXd shows encouraging results as a chemotherapy-sparing breast cancer treatment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRURUUlltaGw1N1RTZ0hvdFNSUXhQYUZSSlByREpaNlNpTkxmX3k5V09UeUl2a2pxS1p6WTFRTGNjdHdETVJ4SVhwU2tWWG5MRVpBNllkeWE5cTN1dXBsZ0hMUTVGU0J6dEFMenYxamEtdDF0SVdoZjMteURkbjIwRjNrTTJYU3RzeUJhZEVVeW9TUXRCZ0FYbzR0LTgyM0M1Vm05YXBYLUMta0tCLTNFbHB4bmJRV1NNOXlLMjVQQ1Y4SnFtLWtLdQ?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRURUUlltaGw1N1RTZ0hvdFNSUXhQYUZSSlByREpaNlNpTkxmX3k5V09UeUl2a2pxS1p6WTFRTGNjdHdETVJ4SVhwU2tWWG5MRVpBNllkeWE5cTN1dXBsZ0hMUTVGU0J6dEFMenYxamEtdDF0SVdoZjMteURkbjIwRjNrTTJYU3RzeUJhZEVVeW9TUXRCZ0FYbzR0LTgyM0M1Vm05YXBYLUMta0tCLTNFbHB4bmJRV1NNOXlLMjVQQ1Y4SnFtLWtLdQ?oc=5)
+
+---
+
+### [Experimental vaccine targets a key mechanism of breast cancer drug resistance](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5)
+
+---
+
+### [Can AI predict the future of breast cancer treatment? - Targeted Oncology](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXJkR0ExbjR5cnpacVNLZkVha0N0cXI0dThkWm5EQnNkTnpVSzAwTUdvNlNLUDVNYldyX1ZDV0xyRDQxd0tCdzJsbk9EU0c1VXNUcUMwalBFNVFGaGhwQkR3QUdlb2k5V0JNLVVkc1RicU5IWlVXQzh4Z3lHTU1XSU9SajduajNRblRpQlhKbEc?oc=5)
+
+2026-12-12
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXJkR0ExbjR5cnpacVNLZkVha0N0cXI0dThkWm5EQnNkTnpVSzAwTUdvNlNLUDVNYldyX1ZDV0xyRDQxd0tCdzJsbk9EU0c1VXNUcUMwalBFNVFGaGhwQkR3QUdlb2k5V0JNLVVkc1RicU5IWlVXQzh4Z3lHTU1XSU9SajduajNRblRpQlhKbEc?oc=5)
+
+---
+
+### [Upfront Camizestrant Misses PFS End Point in ER+/HER2– Breast Cancer](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXB0MTNYNDJzQVVoSktGNzg3Ujh1RXZaM0VmWW1BYVlhS2tUWTV5STMzamxKQmo3ZG9fMUpuYUpoMFptNGV4WTg1SU1sdzg0VUM3SWF1YlhqX2ZNRTJTV0pZbGpidEYxV1didjZ0d21PY29IVnA4c1NFWXZhbEJQM2xhQm1iUndYR2ZybDJyUUpSaF9uQURqZDg1NWVsa0FGanZZ?oc=5)
+
+2026-12-11
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXB0MTNYNDJzQVVoSktGNzg3Ujh1RXZaM0VmWW1BYVlhS2tUWTV5STMzamxKQmo3ZG9fMUpuYUpoMFptNGV4WTg1SU1sdzg0VUM3SWF1YlhqX2ZNRTJTV0pZbGpidEYxV1didjZ0d21PY29IVnA4c1NFWXZhbEJQM2xhQm1iUndYR2ZybDJyUUpSaF9uQURqZDg1NWVsa0FGanZZ?oc=5)
+
+---
+
+### [Validating AI-Based Risk Assessment for Clinical Use in Breast Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWR4ZktJamlxWjZSMnAwWDAtRGhiNUFCVTdoRGN2UnJwOUpNUXJuMUJMVkRaYzFpVG9WN3M5S0YzNDNyekI0N0F4VXRFNHIzek92T2NZLWdaaktreFdUUEIzMTFWU2pfd3ZHRWxTY1kxWVYwQkVYclUtT0FVbmR2azhwM3dEbUZheElQclBtdWNpeXVLMU5UaXhWN1haX1Nnd3c?oc=5)
+
+2026-12-11
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWR4ZktJamlxWjZSMnAwWDAtRGhiNUFCVTdoRGN2UnJwOUpNUXJuMUJMVkRaYzFpVG9WN3M5S0YzNDNyekI0N0F4VXRFNHIzek92T2NZLWdaaktreFdUUEIzMTFWU2pfd3ZHRWxTY1kxWVYwQkVYclUtT0FVbmR2azhwM3dEbUZheElQclBtdWNpeXVLMU5UaXhWN1haX1Nnd3c?oc=5)
+
+---
+
+### [Dr Fujisawa on Omitting Breast Surgery in HER2+ Breast Cancer With cCR](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGl1UnBRbFBNdWNfeUdyLWcxVHZCYUR1ZlFJellJR09JMzZVb2l2eVQtUEpXZmFFS3daNkZMRGZvS3Jkak01Z0R2UDlCOVdKNW15c0VZTklxUGJqN0VDRmpfS0Zid2h3UXFfb0ZXLU5sV25vYkZ2ZXV4Q3M1NzFfeG1zd01LTTZPM3ZuVV82enFpcFFUUjNiUGt4R3IwTHc?oc=5)
+
+2026-12-11
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGl1UnBRbFBNdWNfeUdyLWcxVHZCYUR1ZlFJellJR09JMzZVb2l2eVQtUEpXZmFFS3daNkZMRGZvS3Jkak01Z0R2UDlCOVdKNW15c0VZTklxUGJqN0VDRmpfS0Zid2h3UXFfb0ZXLU5sV25vYkZ2ZXV4Q3M1NzFfeG1zd01LTTZPM3ZuVV82enFpcFFUUjNiUGt4R3IwTHc?oc=5)
+
+---
+
+### [Study Questions Neoadjuvant T-DXd Alone in Early HER2-Positive Breast Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvWVBZVHRkYnI1dkstejJlcHhpVldpWW9sOFQxcTRYMkpiLVNXQ3ZYaDVHbUs5SEJqaEROeHRZM3lEX25uWlNVenRGMTFKQzhiRURKZVBfaXZRS1VFdGJUQnJzRzhjRWhX?oc=5)
+
+2026-12-11
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvWVBZVHRkYnI1dkstejJlcHhpVldpWW9sOFQxcTRYMkpiLVNXQ3ZYaDVHbUs5SEJqaEROeHRZM3lEX25uWlNVenRGMTFKQzhiRURKZVBfaXZRS1VFdGJUQnJzRzhjRWhX?oc=5)
+
+---
+
+### [3D imaging improves detection of evasive breast cancer](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGhZYlZOYVliR01SNXBtNmJWUzVtdm5seWdhVXJBc2czLU0zd1hmRS1FNTlzMFZqb3l2X2dBQ21HZ1R6eThuWks1bF9xMDVOS3VJVlhMQkdMbjRTTWtBTFZqSWFKbFdsMEI0X3BORTR6Wm4yQkdObmVDd1FXUFZrTkVGLWF1TFU4eXZpMF9tdDVvN2k0V0p1TzVnOG4zekE2Y0s4?oc=5)
+
+2026-12-11
+
+Source: [WBAL-TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGhZYlZOYVliR01SNXBtNmJWUzVtdm5seWdhVXJBc2czLU0zd1hmRS1FNTlzMFZqb3l2X2dBQ21HZ1R6eThuWks1bF9xMDVOS3VJVlhMQkdMbjRTTWtBTFZqSWFKbFdsMEI0X3BORTR6Wm4yQkdObmVDd1FXUFZrTkVGLWF1TFU4eXZpMF9tdDVvN2k0V0p1TzVnOG4zekE2Y0s4?oc=5)
+
+---
+
+### [Imlunestrant Yields 11-Month OS Gain in ESR1-Mutated Advanced Breast Cancer](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXdjOEhTR09LdUhheV90MkJ0M0pzdFlBejR3OFUxUzE1SzZLM21ta2Y2a0ozMjg4WjNvaEVpN2l6aEJVOTZxUXJ6cXc4VHZWUUJ0U1JBNllBSllvUmpabV95V2JLRUdvYXFDNzVjV0xkRFJHRWcwTTAwT1pzVTlSUnhyN3BQWElEbXc3cVJQRGk1Q2pIQkUtVzJDakpFZHNuQTJBWVZwTHpOel92Tjg0?oc=5)
+
+2026-12-11
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXdjOEhTR09LdUhheV90MkJ0M0pzdFlBejR3OFUxUzE1SzZLM21ta2Y2a0ozMjg4WjNvaEVpN2l6aEJVOTZxUXJ6cXc4VHZWUUJ0U1JBNllBSllvUmpabV95V2JLRUdvYXFDNzVjV0xkRFJHRWcwTTAwT1pzVTlSUnhyN3BQWElEbXc3cVJQRGk1Q2pIQkUtVzJDakpFZHNuQTJBWVZwTHpOel92Tjg0?oc=5)
+
+---
 
 ### [Armando Orlandi: How AI and Advanced Tumor Profiling Are Reshaping Breast Cancer Risk Prediction?](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDRhbFNhTTZUaEJ1MEYxY05ieUNha1Zya0FuWTA4NHVZbDhIY0ktZzU0QlgxYzRZRnY3OHo1Wm9TSGVmSWg2MHphdGl3ZjExTGJJeGpKYVhiUTVhNnlJVlh5WUtPUzROTUN0cWFFdFk?oc=5)
 

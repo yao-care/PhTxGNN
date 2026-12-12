@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 bowel obstruction</span></li>
 <li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe disease</span></li>
 <li>myopathic intestinal pseudoobstruction</li>
 </ul></li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (15)
+
+### [Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+---
+
+### [Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
+
+2026-12-11 <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → original (approved) indication</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
+
+---
+
+### [Study Finds 25.8% Mortality Among Women With Peripartum Cardiomyopathy in Louisiana Registry](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5)
+
+---
+
+### [Peripartum Cardiomyopathy Cohort Shows High Mortality, Late Relapse - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
+
+---
 
 ### [Acetazolamide Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eldXOEp6dTREM3kzTlJ3dDJReUdGTjdLeS1yandTRFlxOTlhc0ZDRzNjWjRTNVRiWkx3bEpxa3NIQkZpOXdfR2FiMFJ0YXZpNlEwWklXc3dfN0NoM3o0?oc=5)
 
@@ -51,6 +91,16 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <span class="news-basis">Link: “acetazolamide” → the news mentions this drug</span>
 
 Source: [Fact.MR](https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eldXOEp6dTREM3kzTlJ3dDJReUdGTjdLeS1yandTRFlxOTlhc0ZDRzNjWjRTNVRiWkx3bEpxa3NIQkZpOXdfR2FiMFJ0YXZpNlEwWklXc3dfN0NoM3o0?oc=5)
+
+---
+
+### [Person with bowel obstruction and right abdominal pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
 
 ---
 
@@ -81,6 +131,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRV
 <span class="news-basis">Link: “enlarged heart” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjRfSlprd2dzV0VEQ1pMbXJZQUotRVRuQ2hTMzVQNXcxNm84OUVQWGNpajUwWl9jR0U4NWNpbThibGVBSi1HaWFtNXlHT3k1U21VTVZDR3N6TGdFbzFreVp1dDBZVG4yNW5vYkVjVkFwYXdNYnViS1U2Rmhjc3lTVnlnMlBWRmd5bEcyQXRYazhPSmdMSHRXWkZzQzJENlBjX3lkZnBJR3hNeFRMN2s5TEk1VXppczQ?oc=5)
+
+---
+
+### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
 
 ---
 

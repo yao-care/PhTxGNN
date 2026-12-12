@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcipotriol. 10 predicted indications."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Calcipotriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Calcipotriol?">
-<strong>Calcipotriol</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Calcipotriol</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Calcipotriol with the latest
 <li>vulvar inverted follicular keratosis</li>
 <li>vulvovaginitis</li>
 <li>vulvitis</li>
-<li>vulvar neoplasm</li>
+<li class="indication-matched">vulvar neoplasm<span class="indication-tag">📰 vulvar cancer</span></li>
 <li>ulceration of vulva</li>
 <li>vulvar squamous neoplasm</li>
 <li>postmenopausal atrophic vaginitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Calcipotriol with the latest
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Persistent Vulvar Sore Diagnosed as Vulvar Cancer, Later Linked to Anal Cancer in Woman in Her 30s](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vulvar cancer</span>
+
+<span class="news-basis">Link: “vulvar cancer” → predicted indication “vulvar neoplasm” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
+
+---
 
 ### [Seborrheic Keratosis Linked to Increased Breast and Colorectal Cancer Risk, finds study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQdIB2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQQ?oc=5)
 

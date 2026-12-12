@@ -3,7 +3,7 @@ layout: default
 title: "anaphylactic shock (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic shock (anaphylaxis). 6 articles, 3 related drugs."
+description: "Health news about anaphylactic shock (anaphylaxis). 7 articles, 3 related drugs."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
-<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “anaphylactic shock” 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZTNyMFhic0hyTm5QTHlKeVpCUmg4bzNhS21nVHlOUEdEbFFUUFZ3aWtqSGJCYk1Sb25WOElTTXF4dGRsYzNkTnpZcVNYRVc3OXdVQ0t2TTZRVDhsUGVYdTVoZGJrX3VsQURyaXZhYzBhdFZGaUZKb0RaU1NaT2lncTdKeFRpMVJsRmgxQUctM2gxSmQyUy1sdVVCWW9pV21KWXFqVmhHeFhldkV3S0M4WnZOaUJQdjFIYW1DWEFJSEtPNXI4OGhTZi12dlhlQVEyZEY0bS1mSFg1Tk1SRmhlcTNpMGFoMUdUd2xROUpnWllpdlljQ2RNUDlrWGZqQVh5ZnBRR0NyX0hVS21JMDY3YWNFdkl0U2pJZjBYWXFOVFlfUnhaYm54bjdNZVl3NThDNFY4X1N4WEJ1WUNOcTIybVZrZ0lvZjY1WnhUaTlwaGRKS3QwZm9jeVFFTlNQaWt3?oc=5)
 
@@ -63,6 +63,14 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BC
 2026-12-10
 
 Source: [KING5.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLWZyZGdvWmZzbnNaVnAtNEwwalR0d2dNRHYtLVVMYmx3dnQ0bms3aHZqS1hFSDZEWVR5MkJ0YXlua1M2SFBDTmdEN0ZmR1EzR2o3a3VLN2pNVzdJWEpESFZIWmp3aXZtV0M2eWI4bjlqbWJrS0VOQXZJZzZvNlFSY294NF9kZWFUeVJabzZlN1hvd2swbEJsUkZpZi15clN5b2o1dnl6Sm42ZnVUcUQ4ZHMwb01sTVk0eXdmVkpLcmdmM1g0dHpJcXU3RXJaSk00cG10STVGOWRYazdFNXg2bDJUOElCTE1QalVJTndsOWkyNkljd2hkMnJRVl93RGM?oc=5)
+
+---
+
+### [Successful rapid desensitization in IgE-mediated anaphylaxis to liposomal amphotericin B](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
+
+2026-12-10
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
 
 ---
 
