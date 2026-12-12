@@ -15,21 +15,21 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "enlarged heart (cardiomyopathy) News",
-      "count": 5
-    },
-    {
-      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
-      "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "hypertrophic cardiomyopathy News",
+      "count": 3
+    },
+    {
+      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
+      "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
       "count": 2
     }
   ],
@@ -224,17 +224,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/conjunctivitis/",
@@ -340,17 +340,29 @@
     {
       "url": "/news/baclofen/",
       "title": "Baclofen News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 3
+      "count": 8
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "nicotine addiction (nicotine dependence) News",
       "count": 3
+    }
+  ],
+  "/drugs/bedaquiline/": [
+    {
+      "url": "/news/bedaquiline/",
+      "title": "Bedaquiline News",
+      "count": 1
+    },
+    {
+      "url": "/news/fascioliasis/",
+      "title": "liver fluke (fascioliasis) News",
+      "count": 1
     }
   ],
   "/drugs/bicalutamide/": [
@@ -379,12 +391,12 @@
     {
       "url": "/news/biperiden/",
       "title": "Biperiden News",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 3
+      "count": 8
     },
     {
       "url": "/news/myelitis/",
@@ -432,7 +444,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 5
+      "count": 10
+    },
+    {
+      "url": "/news/atopic-eczema/",
+      "title": "atopic dermatitis (atopic eczema) News",
+      "count": 6
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -443,11 +460,6 @@
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
       "count": 2
-    },
-    {
-      "url": "/news/atopic-eczema/",
-      "title": "atopic dermatitis (atopic eczema) News",
-      "count": 1
     }
   ],
   "/drugs/calcipotriol/": [
@@ -692,17 +704,17 @@
     {
       "url": "/news/clozapine/",
       "title": "Clozapine News",
-      "count": 14
+      "count": 19
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
       "count": 7
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 3
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -879,12 +891,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 3
+      "count": 8
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -920,17 +932,17 @@
     {
       "url": "/news/dobutamine/",
       "title": "Dobutamine News",
-      "count": 30
+      "count": 45
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "baldness (alopecia) News",
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 22
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
     }
   ],
   "/drugs/docetaxel/": [
@@ -949,7 +961,7 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
@@ -959,7 +971,7 @@
     {
       "url": "/news/alzheimer-disease/",
       "title": "dementia (alzheimer disease) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -971,12 +983,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide News",
-      "count": 9
+      "count": 24
     },
     {
       "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
+      "title": "baldness (alopecia) News",
+      "count": 23
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1065,7 +1077,7 @@
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/obstructive-lung-disease/",
@@ -1075,7 +1087,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/bronchitis/",
@@ -1180,6 +1192,18 @@
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
       "count": 4
+    }
+  ],
+  "/drugs/fluocinonide/": [
+    {
+      "url": "/news/fluocinonide/",
+      "title": "Fluocinonide News",
+      "count": 6
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "alopecia areata News",
+      "count": 6
     }
   ],
   "/drugs/fluorescein/": [
@@ -1292,7 +1316,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 1
+      "count": 7
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "alopecia areata News",
+      "count": 6
     }
   ],
   "/drugs/hydroxyurea/": [
@@ -1335,12 +1364,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 8
+      "count": 15
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 6
     },
     {
       "url": "/news/myositis/",
       "title": "myositis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1381,12 +1415,12 @@
     {
       "url": "/news/iopromide/",
       "title": "Iopromide News",
-      "count": 14
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
+      "title": "baldness (alopecia) News",
+      "count": 23
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1403,12 +1437,12 @@
     {
       "url": "/news/ioversol/",
       "title": "Ioversol News",
-      "count": 14
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
+      "title": "baldness (alopecia) News",
+      "count": 23
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1425,7 +1459,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 2
+      "count": 8
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 6
     },
     {
       "url": "/news/pharyngitis/",
@@ -1551,12 +1590,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Lactulose News",
-      "count": 14
+      "count": 21
     },
     {
       "url": "/news/bile-duct-neoplasm/",
-      "title": "cholangiocarcinoma (bile duct neoplasm) News",
-      "count": 12
+      "title": "bile duct cancer (bile duct neoplasm) News",
+      "count": 19
     },
     {
       "url": "/news/nephrolithiasis/",
@@ -1810,12 +1849,12 @@
     {
       "url": "/news/methylphenidate/",
       "title": "Methylphenidate News",
-      "count": 3
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 3
+      "count": 8
     }
   ],
   "/drugs/metoprolol/": [
@@ -1846,12 +1885,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Midazolam News",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 1
+      "count": 9
     },
     {
       "url": "/news/anxiety/",
@@ -1887,17 +1926,17 @@
     {
       "url": "/news/montelukast/",
       "title": "Montelukast News",
-      "count": 3
+      "count": 8
+    },
+    {
+      "url": "/news/atopic-eczema/",
+      "title": "atopic dermatitis (atopic eczema) News",
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
       "count": 2
-    },
-    {
-      "url": "/news/atopic-eczema/",
-      "title": "atopic dermatitis (atopic eczema) News",
-      "count": 1
     }
   ],
   "/drugs/morphine/": [
@@ -2057,17 +2096,17 @@
     {
       "url": "/news/nitroprusside/",
       "title": "Nitroprusside News",
-      "count": 36
+      "count": 50
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "baldness (alopecia) News",
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 22
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2109,6 +2148,18 @@
       "url": "/news/monoclonal-gammopathy/",
       "title": "monoclonal gammopathy News",
       "count": 1
+    }
+  ],
+  "/drugs/olanzapine/": [
+    {
+      "url": "/news/olanzapine/",
+      "title": "Olanzapine News",
+      "count": 4
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "agoraphobia News",
+      "count": 4
     }
   ],
   "/drugs/oxacillin/": [
@@ -2230,6 +2281,30 @@
       "url": "/news/sclerosing-cholangitis/",
       "title": "sclerosing cholangitis News",
       "count": 1
+    }
+  ],
+  "/drugs/prednisolone/": [
+    {
+      "url": "/news/prednisolone/",
+      "title": "Prednisolone News",
+      "count": 6
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "alopecia areata News",
+      "count": 6
+    }
+  ],
+  "/drugs/prednisone/": [
+    {
+      "url": "/news/prednisone/",
+      "title": "Prednisone News",
+      "count": 6
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "alopecia areata News",
+      "count": 6
     }
   ],
   "/drugs/primaquine/": [
@@ -2460,12 +2535,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/rocuronium/": [
@@ -2525,7 +2600,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 3
+      "count": 9
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 6
     },
     {
       "url": "/news/pharyngitis/",
@@ -2542,12 +2622,12 @@
     {
       "url": "/news/salmeterol/",
       "title": "Salmeterol News",
-      "count": 1
+      "count": 6
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 1
+      "count": 6
     }
   ],
   "/drugs/selegiline/": [
@@ -2566,12 +2646,12 @@
     {
       "url": "/news/sennosides/",
       "title": "Sennosides News",
-      "count": 8
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
+      "title": "baldness (alopecia) News",
+      "count": 23
     }
   ],
   "/drugs/sevoflurane/": [
@@ -2719,7 +2799,7 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Tacrolimus News",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -2729,7 +2809,7 @@
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 1
+      "count": 6
     }
   ],
   "/drugs/tamoxifen/": [
@@ -2748,12 +2828,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Tamsulosin News",
-      "count": 8
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
+      "title": "baldness (alopecia) News",
+      "count": 23
     }
   ],
   "/drugs/telmisartan/": [
@@ -2789,17 +2869,17 @@
     {
       "url": "/news/terazosin/",
       "title": "Terazosin News",
-      "count": 30
+      "count": 45
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "baldness (alopecia) News",
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 22
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
     }
   ],
   "/drugs/tetracaine/": [
@@ -2897,6 +2977,18 @@
       "count": 1
     }
   ],
+  "/drugs/tocilizumab/": [
+    {
+      "url": "/news/tocilizumab/",
+      "title": "Tocilizumab News",
+      "count": 2
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "ankylosing spondylitis News",
+      "count": 2
+    }
+  ],
   "/drugs/trastuzumab/": [
     {
       "url": "/news/trastuzumab/",
@@ -2913,7 +3005,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/hypertension/",
@@ -2923,7 +3015,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -2974,17 +3066,17 @@
     {
       "url": "/news/varenicline/",
       "title": "Varenicline News",
-      "count": 36
+      "count": 50
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "baldness (alopecia) News",
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 22
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3014,6 +3106,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
       "count": 1
+    }
+  ],
+  "/drugs/zolpidem/": [
+    {
+      "url": "/news/zolpidem/",
+      "title": "Zolpidem News",
+      "count": 4
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "agoraphobia News",
+      "count": 4
     }
   ]
 }

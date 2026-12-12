@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 1 articles, 1 related drugs."
+description: "Health news about anxiety (anxiety disorder). 9 articles, 1 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (1)
+## Related News (9)
+
+### [Gotye seeks $10 million in lawsuit vs. Doechii over 'Anxiety' - GMA Network](https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2d1VGdlWjI2VG04SzFWUFRtdDloSE5iRWNucm00T2FHbzg4a3hVMFNaUmtVeVRYemY4Z0JXa0FnRjZkTkhDZDBqNWtiMUZLUExfYXhzZEpiaE5kUXd0b3haZHU0SXFSb0t1ekFxS0ltaklxSG4yZFctaVdwLVpKaXFZZjF2eTM4SGNxdFF5SGtDS0wtbnJqRXc3VzJfZGRKZWV4WlJONlJhcjNZQ3BEQ0hJM0VaTnNUbHctMXdjWDZtV3R50gHKAUFVX3lxTE10VTA3eklFUi00aXhKcVU1dXpfNEEtem9xb1gwWVJFeUg1TVlJdGpOSkNTdHRsLXUta2k4NktkcEFlRDF3c0VzcWd1QjdVY0RBYU1ZYUR6MHAzNW1hcklpUVhpeGRqXzJBdU9EYUtlSWRnRHR0SlRnZzl4T3Jjc3hiQjF5WFg3bWp1QVdKOU1WRXlLbG5XemdTa21EUnlLbDJfQ0ZSeU5fY1ZSMzZRU0pQbkQwdjdRV3Foa0hYM0Vmd3pMeHZWWEJpV0E?oc=5)
+
+2026-12-12
+
+Source: [GMA Network](https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2d1VGdlWjI2VG04SzFWUFRtdDloSE5iRWNucm00T2FHbzg4a3hVMFNaUmtVeVRYemY4Z0JXa0FnRjZkTkhDZDBqNWtiMUZLUExfYXhzZEpiaE5kUXd0b3haZHU0SXFSb0t1ekFxS0ltaklxSG4yZFctaVdwLVpKaXFZZjF2eTM4SGNxdFF5SGtDS0wtbnJqRXc3VzJfZGRKZWV4WlJONlJhcjNZQ3BEQ0hJM0VaTnNUbHctMXdjWDZtV3R50gHKAUFVX3lxTE10VTA3eklFUi00aXhKcVU1dXpfNEEtem9xb1gwWVJFeUg1TVlJdGpOSkNTdHRsLXUta2k4NktkcEFlRDF3c0VzcWd1QjdVY0RBYU1ZYUR6MHAzNW1hcklpUVhpeGRqXzJBdU9EYUtlSWRnRHR0SlRnZzl4T3Jjc3hiQjF5WFg3bWp1QVdKOU1WRXlLbG5XemdTa21EUnlLbDJfQ0ZSeU5fY1ZSMzZRU0pQbkQwdjdRV3Foa0hYM0Vmd3pMeHZWWEJpV0E?oc=5)
+
+---
+
+### [A 3-Year-Old Who Loved Fries and Juice Shows a 'Surprising' Rise in Anxiety and Distractibility by Age 5](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UUlRqVkZ5Wm8wUU9BcEN6dGxpd2tTM3NOS3pSaE1ReDI2YmhDOGVfLTNhNlcxZUh6a3ZRdkdSeWJSMUpiU29fcFRTdw?oc=5)
+
+2026-12-12
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UUlRqVkZ5Wm8wUU9BcEN6dGxpd2tTM3NOS3pSaE1ReDI2YmhDOGVfLTNhNlcxZUh6a3ZRdkdSeWJSMUpiU29fcFRTdw?oc=5)
+
+---
+
+### [Mark Cuban Calls His AI Overload "Agent Anxiety", Suggests Bringing Back Human Interns](https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXVuQ2lYN3A1UnpzQ1oxMHVCdmx5SG8tbURGSk9FdmYyVXoxYUtnSW42RUZIMHRxN2xsSnRqSkpjbE1OOEpUbFFHc2pkLXlHdzRicGVSQUNlMG15bEw2OXFObXZTdUU5LVhVTzV2XzM2LWo2MXpWV0tQQ1NhX2hWSlFaaTBlMjg1OXhlVG1NeXl0TUxUMl9mNlV3d0VhVWctMml1VzhsaFZzTjMzWGtIOFpPeFNOSmcxZG1aWDRB0gHGAUFVX3lxTE5TcDIzd0RlWFZscE9TX1NfVG1BSWtxNnRGNlZyWENtUkYxbWtvZFBHX01fMVVkNzdPRkw1SnoxVWpzMkZROEwxRmlScXRreUJlU0ROSWRKNm9NWGJ1aVBKcXR1ajN0dFEzWkQxemkxak80LWRuRGhwbU5jWWtvLXNFelhoNTBfb19PRjJZZ3Z1dXd6ZmN6akRrWGxvTzYzZXl0QkpTaThtN0QxM2twUklNZldheEo0S3lwT2FIMDBkTldZR3VwQQ?oc=5)
+
+2026-12-12
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXVuQ2lYN3A1UnpzQ1oxMHVCdmx5SG8tbURGSk9FdmYyVXoxYUtnSW42RUZIMHRxN2xsSnRqSkpjbE1OOEpUbFFHc2pkLXlHdzRicGVSQUNlMG15bEw2OXFObXZTdUU5LVhVTzV2XzM2LWo2MXpWV0tQQ1NhX2hWSlFaaTBlMjg1OXhlVG1NeXl0TUxUMl9mNlV3d0VhVWctMml1VzhsaFZzTjMzWGtIOFpPeFNOSmcxZG1aWDRB0gHGAUFVX3lxTE5TcDIzd0RlWFZscE9TX1NfVG1BSWtxNnRGNlZyWENtUkYxbWtvZFBHX01fMVVkNzdPRkw1SnoxVWpzMkZROEwxRmlScXRreUJlU0ROSWRKNm9NWGJ1aVBKcXR1ajN0dFEzWkQxemkxak80LWRuRGhwbU5jWWtvLXNFelhoNTBfb19PRjJZZ3Z1dXd6ZmN6akRrWGxvTzYzZXl0QkpTaThtN0QxM2twUklNZldheEo0S3lwT2FIMDBkTldZR3VwQQ?oc=5)
+
+---
+
+### [Gotye Sues Doechii Over ‘Anxiety,’ Seeks at Least $10 Million in Song Profits](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EQ2N1M3E1eVJIS2RnS2pNUVNqQy1wLWdnMndCc0ZEYndxNE9iRU1tVW00VGVCTVBSb013S1R5Q2d3UW9SNEhBeUhxX0ZTS2pQUzVCdnJ4SHlLNU1ZMlp4NXRCYkNCQQ?oc=5)
+
+2026-12-12
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EQ2N1M3E1eVJIS2RnS2pNUVNqQy1wLWdnMndCc0ZEYndxNE9iRU1tVW00VGVCTVBSb013S1R5Q2d3UW9SNEhBeUhxX0ZTS2pQUzVCdnJ4SHlLNU1ZMlp4NXRCYkNCQQ?oc=5)
+
+---
+
+### [Gotye sues Doechii for $10 million over ‘Somebody That I Used to Know’ sample in ‘Anxiety’](https://news.google.com/rss/articles/CBMinwFBVV95cUxObUpXUVFwYnpmckMzWjVHR0FWcFhUSG5RdTdlR1F6LUVQMTZsVEZmS3A1T1cwSmFkY3N0Z3ROa3JJbVowdkdqakZnVEVCMFBxRUM0akhnUnFQNEsxbDFlQ0ttTkpQVWtrWGtmT2I2WVctcGxlalR2a1llUFRGYkF5ejRnNk5WU3pzSEQ5NWc1TjN5QVlYcG9ZOHd3RTBqUW8?oc=5)
+
+2026-12-12
+
+Source: [HOLA](https://news.google.com/rss/articles/CBMinwFBVV95cUxObUpXUVFwYnpmckMzWjVHR0FWcFhUSG5RdTdlR1F6LUVQMTZsVEZmS3A1T1cwSmFkY3N0Z3ROa3JJbVowdkdqakZnVEVCMFBxRUM0akhnUnFQNEsxbDFlQ0ttTkpQVWtrWGtmT2I2WVctcGxlalR2a1llUFRGYkF5ejRnNk5WU3pzSEQ5NWc1TjN5QVlYcG9ZOHd3RTBqUW8?oc=5) · [People.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWt2Z2xuQVJhemx0Q3dTUWlPVWdQYnBiTGdEX0FENWg4ZUd6UnZGaDQ4NzJLMVUxVWhzUG5fT1Z3QmxSVGVTNWRHMXJpZC04LTViWG1tS0ZMYnYxVjJtci1KdFEzSFZpVEJkWkViRW1lNkg1Tk9SS0pwbkFPNkNEMXpFNVlWZlhWWXJNUkhWb3gyX3lta0xTbTFqYmhHTDNweWp3dkM0VFltZzNxanFER0VpTVdPQlZJNUZieg?oc=5)
+
+---
+
+### [Doechii's Sampling Of Gotye Song For 'Anxiety' Sparks IP Suit](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENHQXFTYzRoUV9WMUxLU0hMOEtPRGh3QVpCSUVnUUNNeDVNM3dCSmRyN2FLSGhWLVFOX1JpMVhMdkxkUzlRVTVzbjVHcnc5Q2VvbjBjaW5tVW0wazAyOFR6Q1ZTZWRwVkJDR1hVSGtaUWxrOUxsZUxXcjlLVlRFb0NTYl9KOFJuc3hrRkNRQkl6QVNxd3Bjd0FWdFMyeDJD0gFWQVVfeXFMTXA2Yms4clE3aHAzbjkwS1hWdzlHcmNETl95SGxsVW91ZFJxWUZrZVhmNXVZMlN0NjNhZUYxZkVTMFREanliOGd3UTZjRDVYUEYwblRwRkE?oc=5)
+
+2026-12-12
+
+Source: [Law360](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENHQXFTYzRoUV9WMUxLU0hMOEtPRGh3QVpCSUVnUUNNeDVNM3dCSmRyN2FLSGhWLVFOX1JpMVhMdkxkUzlRVTVzbjVHcnc5Q2VvbjBjaW5tVW0wazAyOFR6Q1ZTZWRwVkJDR1hVSGtaUWxrOUxsZUxXcjlLVlRFb0NTYl9KOFJuc3hrRkNRQkl6QVNxd3Bjd0FWdFMyeDJD0gFWQVVfeXFMTXA2Yms4clE3aHAzbjkwS1hWdzlHcmNETl95SGxsVW91ZFJxWUZrZVhmNXVZMlN0NjNhZUYxZkVTMFREanliOGd3UTZjRDVYUEYwblRwRkE?oc=5)
+
+---
+
+### [One veteran’s solution for pain and anxiety will go up in smoke with the new hemp ban - NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFdaakZGSWY5bFZJbVJFeG5YT2d6S1JTdEFRVlBUcXowWmlSSWpEdHFxNFFYV0d3X203Qnk1VjB4dDFpSF90MUV1b2ZabWNnSHdKaEdwU01faEN5YWxzTjdQWm5HRDJPWHM4clVobFhwX1k4aVBDcmZEQWNzZm1qRllNeWUxc0RNZm5WTFhrUUE?oc=5)
+
+2026-12-11
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFdaakZGSWY5bFZJbVJFeG5YT2d6S1JTdEFRVlBUcXowWmlSSWpEdHFxNFFYV0d3X203Qnk1VjB4dDFpSF90MUV1b2ZabWNnSHdKaEdwU01faEN5YWxzTjdQWm5HRDJPWHM4clVobFhwX1k4aVBDcmZEQWNzZm1qRllNeWUxc0RNZm5WTFhrUUE?oc=5)
+
+---
+
+### [Scott Parker felt 'anxiety' in stadium as West Ham's Championship woes deepened](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
+
+2026-12-08
+
+Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
+
+---
 
 ### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
