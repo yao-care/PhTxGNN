@@ -3,9 +3,9 @@ layout: default
 title: "baldness (alopecia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about baldness (alopecia). 23 articles, 11 related drugs."
+description: "Health news about baldness (alopecia). 24 articles, 11 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # baldness (alopecia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about baldness (alopecia)?">
-<strong>baldness (alopecia)</strong> currently has <strong>23 news articles</strong> and 11 related drugs.
+<strong>baldness (alopecia)</strong> currently has <strong>24 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “baldness” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Strabane woman raises £1,000 for alopecia awareness - We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
 
@@ -141,6 +141,14 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 2026-12-10
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
+
+---
+
+### [How Shaina Rainford's Hair Loss Nightmare Inspired Bask & Lather](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
+
+2026-12-10
+
+Source: [MadameNoire](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
 
 ---
 

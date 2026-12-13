@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 1 articles, 6 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 2 articles, 6 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+2026-12-12
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+---
 
 ### [Molecular Partners Reports Encouraging Initial Safety Data for MP0712 in Phase 1/2a Study in Small Cell Lung Cancer - Quiver Quantitative](https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEJnckMyUFM5VUNyTUNjQWVLQjlIWEZiQTYtR2lPVlI1dEZIdDRDc25SdWFfZFYzUjZtMVd5WVZ4SFRZd1V4RkhIc19xNHRjVGNlTGlZZmxPbzJySGVGZnhHLWZDREZNdE9wVnN4Rm5Jc3Z6T0d0MDRrVVBnQk5MSGtzMmNWaVBFcjRZdnZUZUdMNUNWMEJqa3J3S0I2QmZ6ejQ0TmtQXzdKemg0U1poeEIwU051Yk9RdGp4YTBlMXRLRTBOR2ZLdDlIYURzcVZkcHBNYldNNm9tN2h5X19VLWtsSi0?oc=5)
 

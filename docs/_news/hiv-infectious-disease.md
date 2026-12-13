@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 9 articles, 19 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 10 articles, 19 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # AIDS (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>9 news articles</strong> and 19 related drugs.
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>10 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -54,7 +54,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+2026-12-12
+
+Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
 
 ### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
 

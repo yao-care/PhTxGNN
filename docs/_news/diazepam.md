@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
 
 ### [Column: Understanding my ADHD helped me come into my own - The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
 
@@ -91,6 +91,26 @@ Source: [The University of Hong Kong (HKU)](https://news.google.com/rss/articles
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
+
+---
+
+### [A 3,000-Year History of Sleep Shows Humans Have Always Struggled With Insomnia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2hfYzMxSHN2R0VCUkYwNmpGU3FYc3NId1l5TTE4RUVtYmFLYk0tRUlaTG9vbHhJZlJzUDVzVkQ5QzNYT2JqYmJzZWx4UERFWUk3WGtKa20xeVU3WWprdG5GVnlZTTU0eXJBWDFoNGtjdVpYbTAzQ0prOF96SC1zdmdONjdYQ0FsWVU2aE8tMWV6YU1rV1VyZU82T1BMYkFrMDJpY0RvTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2hfYzMxSHN2R0VCUkYwNmpGU3FYc3NId1l5TTE4RUVtYmFLYk0tRUlaTG9vbHhJZlJzUDVzVkQ5QzNYT2JqYmJzZWx4UERFWUk3WGtKa20xeVU3WWprdG5GVnlZTTU0eXJBWDFoNGtjdVpYbTAzQ0prOF96SC1zdmdONjdYQ0FsWVU2aE8tMWV6YU1rV1VyZU82T1BMYkFrMDJpY0RvTQ?oc=5)
+
+---
+
+### [The Molecular Night Shift: Cloud-Clone Maps the Biology Behind Sleeplessness - EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “sleeplessness” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
 
 ---
 

@@ -1,7 +1,1658 @@
 {
-  "generated": "2026-12-13T04:58:18.757916+00:00",
-  "count": 742,
+  "generated": "2026-12-13T22:21:56.494075+00:00",
+  "count": 777,
   "news": [
+    {
+      "id": "85bdda82243f",
+      "title": "TP53 and EGFR Mutations Mark Four Lung Cancer Brain Metastasis Groups",
+      "published": "2026-12-13T13:18:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHBnTm80cFBwQk5pTmJwdEEwTUN2VmRwUFVWSC1RVXlGS0Z6aUlpUXh0OC1uX2M4RmQ2TkpId091MThzQXpZMnBsVU5CX184S3NFY1BEYkNIdzkybGQ0ellfQU9ISUxSNXN2S29qWDN3MEpGS3Jsd3pVR0NWeU1lV2x4eV9wMGhPWk1ueWxKMExvMXJnNU5meUt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "946ad9d46504",
+      "title": "Common cold: What actually works for a stuffy nose, scratchy throat and sneezing? Doctors expose popular remedies that may not help - The Times of India",
+      "published": "2026-12-13T12:31:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPem5VcnBWc2RGWTB3T3o5aG5yZnN6emhwY2E2bXlqMGdBNzd5a2kycFZsR3djMjc4RlUzanAzTVhrMXFCaDNSRGgtWkxSUThpZ3JaQkM0NjdCMDZaOXBiY28xa1lCMEtjclFNM3JsNDBIYXVTbFg1N3lUcHNpUjliSVl4aElPb2xmbl9mSzZwREl0dlMySGdWRTFSM0IyR0cweGZBaFJTemtJYVpOLWozREVsLVloZEd2dzNxSG52SzFjV0w0NFNBdFR0dFRuTTB5NWE1S2tOU1RreGVHM1RUMXdPMGp3NFJTenlXS3AzZ00zcEpfZk0tQTlKc2dqNHZ1UWRCMXhyb0ZSeU5zaFRZSkhrUTFFampvTXMxVlN1R3VkUdIBqgJBVV95cUxNSnVGTjI4Z0xkbEo1MktNU0Qyd1I3NEZNRE9WSUlJajNoaWs1SnZDZVhxNGd4SVNmeTQ1bFo0dnNSeGx4bFZUaHRudXFUb3RVRVNLVm5QLU9mNzRQSkl6SVFWMDM4aFN6YXl2T0tGa3ZoX0tSU0dBNGx5MGQ1ZEsxRjE5NjhzUmo5ZXp0djY4aE8wbUJId25QaG9ic2piZjdSaTRkYjIzcHhpMVk1azBlNmZzV3JKUm8zRjVDU1U4VGpDcW5BcFk1ckhFazJtbmNpMlVzRW9UeU1ZYUxFcGRuRmpuU0JBcHNpN21aXzY1QkJHdURtZEsyWTFoYUtQeXJkQ2ZST3VId3FCNTlIdHd0alNybTg1WFJ0YkhUUXBfTzk1akUzY29rTDN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6dea8be58a8b",
+      "title": "FDA Clears New Phone App for “Negative Symptoms” of Schizophrenia - Mad In America",
+      "published": "2026-12-13T11:00:54+00:00",
+      "sources": [
+        {
+          "name": "Mad In America",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTRLamFwa1AxMXQxUDQyVUJOUlZYeDVKRGdRUEJoZ245Y0pXNVp1ZHpnak5VX0lGTnRxVjBnWkEzUnE5LUxmLXpiMm5rX2tFZVZyZllxc1VvYzFaR1lmeWU3eUQ2cnMxY0dnTjdRQ0ZsRFFmd2VnQzI4TnlSMllLU0NvWWd3QlBWcHhyOFktQmtLWXdyNkRUVTVYejNEbDJZV3Nj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09c6bf602f59",
+      "title": "Luye: US FDA Approves NDA For Erzofri for schizophrenia, schizoaffective disorder",
+      "published": "2026-12-13T10:42:19+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcFpPeG9GVXllV3M4QzV5TEQyM05wcW9mQUc4dUgzYTVBM1d6WXFTcTZDVVlUbW0xUXkxcGk1YVk4dUZzVGl3TnlzTjhieEx5M0FkY2FWTnMwM3BRZ2xWTk04eFE4d29aUnlVa29yVEUwVmVvcWEwOUpwU3RQVzQ5QTBZY0c0SnZKaE9Gc3ZIYnhWTFcxSHNrTkJFVzF3OTJGMzhlSDN3UWxuOERMUS1XRGc1TEtDSFkxb2p1dzNseFBEbDNuUnROb0lrQmUwclFjOUtpSms2dDFnY1FxS2JhbVFfbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4f0051e1417",
+      "title": "Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network",
+      "published": "2026-12-13T10:11:28+00:00",
+      "sources": [
+        {
+          "name": "India News Network",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34cb1f0c4b07",
+      "title": "EMA recommends Yorlivi for rare liver disease - Indian Pharma Post",
+      "published": "2026-12-13T06:28:57+00:00",
+      "sources": [
+        {
+          "name": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "liver disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "93d18f76a2e2",
+      "title": "Search continues for man with schizophrenia missing during family picnic - NST Online",
+      "published": "2026-12-13T03:36:52+00:00",
+      "sources": [
+        {
+          "name": "NST Online",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1VmSU5wYUlwOUU3ZW5NV2ZKQ2h0SjlycndReUdOcUJpVENTdVg0R0hzZlpJR1ptVU5CNHVBSmJqS3cwdVRmMnZHOTRpSWVsRlVWNkl6czVObXNYX1VBbWpZQUxiMm5HLWJ4UFBveFBjMlBhWUplc2dlQWVUaFkwc193a013c2VuYXU3N1ZfYlpaRXd3Rk1uMUtwOU5nN1h0THRZWmlhSFJEaElvM0xoMlV5aXRqd2fSAbwBQVVfeXFMTzZHd3hFRjNPUXhlTjNodUN2bkRXOGIwOHZVZTdad1B3bFNOVVk3anhTdjlSdzNtb3R3U0EtWm93Rm5qOHR4WElGQXJDclJiQkVzWXJjZDE0ZE1UQmR4SG9lR2poc2xWNUtxQ3M4Tkg1Zkt6bTBZS0I0U3dxNEx2eXZ5TGRhNkt5UGdCSld0aTZTVUZYM2NpenRfVXBwYUFDUEZhbDBHWGpiRlVRTXBFYldlN2RnR3BvMkp4OGY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fba33fbe9ad5",
+      "title": "One Patient Had Yearlong Stability During Combined Lung Cancer Treatment",
+      "published": "2026-12-13T02:53:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcnB0Skt1M2MyWkdlZ0ZYc0FhMFJsUlpLTVVmOU92ZDM4NGhPQXRxVTYxSG5zM0F5bTRUSExaZ0JrQzRjRnR4ZGllNGphMV9nNjJDY2JTQW5pLVUzZkhRTTVYdkxHc2N2YjZZWDR3X2JkSVowSzJlaHZNYTJWcWlyaTRreWFNVHFkaGdyanhoVWxXUjZsVGgtMHB5Sjkydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00b1b31e3cb1",
+      "title": "Lead Most Often Showed an Association With Schizophrenia in Review",
+      "published": "2026-12-13T02:08:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjRSeEE4azdkMXpBanZKaHJVTDFrMkFFVi1GTXBZZGJLTlhRWGs2dGdTRjdzTHhidC1aMTh2R2tWVGZDcld4RFJYQTZ1OUF6dHp6eElZeUpiYTdidmZfRGRaUlVtRmNsRExlb1RTY1VncmJHdjZvYWlKUnVLU24zQWlXRUNOM3FEWUhwblYxQlpjcVFTenc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36dbff13d176",
+      "title": "A 63-year-old woman is in critical condition due to respiratory failure after coming into contact with her grandchild who had influenza A.",
+      "published": "2026-12-13T01:22:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlh0T1lGR1dHOWdTRGsxUUZhZlp4ZmxTWE5mU0JhVFNKZDVETXpCajJKSkpUT1B0YlQ0LXZBc0Jqc2JISDBxeHVtYkpIQzlJdzBKaTk4X290Q3dVQnRRel8ySVhuYjMyV0FranAtYlRyalFRc0c1M2NSanRaeVhGVTJqcDlGU0tqUTBERVpmWDJkRjBrUlIwNDhLck1DajQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feb60e6e624c",
+      "title": "Man with schizophrenia goes missing during family picnic, search underway - NST Online",
+      "published": "2026-12-13T00:34:00+00:00",
+      "sources": [
+        {
+          "name": "NST Online",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2VZTlBvNVFpc0R3YnFrbm9Pc3pIemlXSkt2U0YtMGw1QXdLR3VkX0RSNVNhX2lwaVYwZ3pKSTgyeW5iNURnMFcxREVtNF9uRzhFME51cFlweWZPRUtQWENEUkFEekctTTlPak9GR0hFUmloVHVNMktBbnJFZC1MRTB0SlhEcUR6c0R4UG9KX295TWU3LTB0Y3V2dUZqS2UxQjhaZ01TVkV4Uy1VWWdkdm9HVzdPUE15YnBNcNIBwgFBVV95cUxPNldhdFk0bHhtYUVDZ3BVb1B2WEdlLWFucjNocjdibWtESUlJMjhwZDRacjA4eU5LOXk0bU1NXzJ0RlVLX3FwdjJ4RDV2dzZsOUZxR3Z5a054UFh0ZElxam15dlBXYlJ2Vld4SDJ0aXdTWUY2OWdGek02MHNJOVpIMHpjOE9UYnZYeFBEX2VmTnFPMFZfM20wSy1VT3FWS3lGQjhYaTBIMy12UlM4TW5rTURIeTJwZ2lrMno1NWVrX3JYdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3daffff0cb9",
+      "title": "Can Toxic Air Aggravate Lupus And Rheumatoid Arthritis? Doctors Explain How Pollution Affects People With Auto - Times Now",
+      "published": "2026-12-13T00:30:00+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "846c54fdba74",
+      "title": "Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization",
+      "published": "2026-12-12T22:36:05+00:00",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67acea84cb89",
+      "title": "Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News",
+      "published": "2026-12-12T17:05:02+00:00",
+      "sources": [
+        {
+          "name": "Oncology Nursing News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "small cell lung cancer",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f897d82d84c",
+      "title": "Otsuka’s Phase III trial for ulotaront in adults with schizophrenia disappoints - The Pharma Letter",
+      "published": "2026-12-12T17:02:53+00:00",
+      "sources": [
+        {
+          "name": "The Pharma Letter",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15b5c9a1e184",
+      "title": "SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald",
+      "published": "2026-12-12T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Clinton Herald",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbbb6ed13566",
+      "title": "Man was treated 13 times in a psychiatric hospital and cited schizophrenia: why the court did not cancel the 17,000 UAH fine from the Military Commissariat - Судово-юридична газета",
+      "published": "2026-12-12T11:01:00+00:00",
+      "sources": [
+        {
+          "name": "Судово-юридична газета",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSXBwaXFxck4xX0NhUGZZYzNqTjRFbWdzcnQyWFhfMDJJelg5Tzh0WVBCY05SNUhpOE5pdHhocFpPdFJraU95R2ZnR01rcThwR25nS1dhSlhIbGJ4NGRrVGN3OGhRSlJxdmhoWWdkNTNTQU5OTGVwdFlkNV8yUWZEc0VvYmx2S21tYlI3a3NpbXo5MzE2cjRTaFFKRDJ0eGdCbURKR0J3bEM5OUJ0VmdpTVRzR2hKOHZ6TkFHM1Z2SEd2NVcyY2FfTm9ERTVUczY0ZkJ2R3NpTDNOOGs5eVFIRHdvVnNEb25nZ2ZoRThXaE5FNnlIc3Z0emJHbHJiVE9wUGE4RGFaZGVRbEpkRnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90de609be8a1",
+      "title": "Persistent dry cough, followed by a medical examination revealing simultaneous diagnosis of two types of lung cancer.",
+      "published": "2026-12-12T09:25:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkh2YnlFY0tnZDN1dVpQREpDNUdSTjhxQmxrUElvbTJhTExoakFvR3NIQTE0azJIck5BUjE0X2lWcVVvaldHdlBzOTAtWUpxb0otOGt1b3N5MFBOWVg4M3dzUFQwVW1URUZKRzJOcndYYzVPQmdwUDI0OXBvRmVXbnA0OE0wOUpUZ1REVzhDU20taVNnU1Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e134c9eb8035",
+      "title": "LINC01996 restrains lung cancer cells in preclinical experiments",
+      "published": "2026-12-12T09:18:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHY4VjFYUmw4bG94SC02NWZDb1VUTFBnVElrMkFQeHRqWG1jVmU5WkI0LUUzSU1OUEhRU0xBTWROZlh3UlE0ZG8zQlR2NTNGU3hsQVAxQUR0bEp6SDBMWmE0a2drSWZqbE43Mk5XXzJNaHlNb01sV3RaZFlDQ0NaQkY3SWIzOXZIQ3VUTThOdXlNZzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b9f8bda5241",
+      "title": "NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model",
+      "published": "2026-12-12T08:18:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db3323267ae1",
+      "title": "Male with schizophrenia requests hospital transport at city hall, Beachwood OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-12T05:47:12+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlFYUGlKdHFKbmFxOEFJWjhPTVZhR0YtQTBja3M0eWI5VE54Qlc0NEY1RmM4TmhLbU1jc05UcDIyTFZDS0xoc09wRGgtNzRxRXdOSXhEMUhtYzRZWWRRN0VYV2EzQnR3bC1OZGQ5RzJ3aHYySnF4c0ZMRnFqcFQ4NGV4R2ZCSGdaYnFVSWY2MEI1Q1dvdmlhS2RRUWFwa3JRMEd1NWljSU9reUg3N0Z1bGNwd1VwVWhvX29TZThHSGJhTE04VF9wTFZCSzVDbzZ6M3NEY3VQSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "116ef283dc1f",
+      "title": "Moroccan Hospital Cohort Shows Rising Lung Cancer Caseload, Persistent Late Diagnosis",
+      "published": "2026-12-12T02:53:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWJnMldVSm9sdTFERFFTMEExXzZMWFN4bGpCcHA2c011Z2x0OEFKQVpXWGxkX3JzV3BwRGlEcWxWelowZ3pyZDg1SmRJU2pyc1RtZm05MjdzNFIxU1VrYVpTX3pDYXNLX3hKeG94eVJHVHZGLWxxS1dfN1VNTGxvS3R6OFhZR0JmeTNDMnRacFpJU0QtUzg5REZrMlFjdFZocGhLeDlLa0hJLTl6a0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02a456ea76dc",
+      "title": "Review Finds Short-Term Signals, but No Reliable Lung Cancer Decoction Ranking",
+      "published": "2026-12-12T00:28:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFRzUkJPQV9aM0VyTHhXQXJLcmw3Njh1NHhQTGc2RzBlYTU5SDdtb1hVS0FHMUFxTm1Vb3VZdzhsT3pTdUltS1UwZHA3VmZRTEJ6N3lnYjhoMlBJRXo2U0lRdHpVVzR0dU5oTGZKcHl3V3hyWEtLNWdicDBNc1M2aHNRaGNyN3RZS2dlbE9GMXAzTU9YMUlFcVpnck1NeE1CZ1dBbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ae66ae124a9",
+      "title": "Davids Recovery From Cardiac Arrest and Respiratory Failure - Kindred Hospitals",
+      "published": "2026-12-11T19:51:18+00:00",
+      "sources": [
+        {
+          "name": "Kindred Hospitals",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUF6MVJYTW1YMmc5am9idlBlUWUtMnFCblBSc21nV3lVcllzcjFCNlItR0o0MDRNTEtRbmQ1NTFWbGIwQ2Y3bDB6a1VNM05IUVdjZWRrZ0ZFWUo0NnhQUkQwSkd4MGdTNmtybkFvaHpxS1d5NFdqZ2NWY2l5aTNNQndnNWs0SG05SDJMMlhnM20yUmxhb1FzUjdsSWwwVDhT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c830219d0d5",
+      "title": "EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis",
+      "published": "2026-12-11T12:36:00+00:00",
+      "sources": [
+        {
+          "name": "CASRAI",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5"
+        },
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzZIRWJieGZTU1VCUGpldENTLW16UnhocDE1TkRFTnZJbVA5OHNBOU05YmpSeEdTR3F2QjNrSzRwMkIteGliMlhWRE1NcmtfVHJ1OTRGNnY4LW9lNVZROGxNb3JuX1gxNndPUWdyS0k2VW5WSFY1R1dFdE1FM01IUmdKVktqcEJZcHoycHBsU1pUa0lHR3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sclerosing cholangitis",
+          "keyword": "sclerosing cholangitis",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "fomepizole",
+              "name": "Fomepizole",
+              "url": "/drugs/fomepizole/"
+            },
+            {
+              "slug": "mecobalamin",
+              "name": "Mecobalamin",
+              "url": "/drugs/mecobalamin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "529dbe96bb79",
+      "title": "Woman Bumps Into Schizophrenic Brother Missing for Year in California",
+      "published": "2026-12-11T18:14:00+00:00",
+      "sources": [
+        {
+          "name": "Newsweek",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzRCWUE3QVhZdmxVcXJuTHFtVU8walNJZnNsZkJCcEtBakFhc0t5WGZLdWF2dVJxazRLWmE1NXdUVjY5a0lzUW1TV0I3SVhHa2tudlNjQ1Foc0M4QkkzN29SU3hYVGhZUnQ1ODhqdXpvb29wLUV3dHNvUC1aX2p4TjZ2d1RwQkg1Z2gwaDRMRVotbk1GU3RyLW8yTjBRTVJmM0NqbC1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenic",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2f6dcb53062",
+      "title": "Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times",
+      "published": "2026-12-11T13:12:56+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed773fd36c40",
+      "title": "Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times",
+      "published": "2026-12-11T13:07:56+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bd354421734",
+      "title": "South Korea's Penitrium Bio Returns Rheumatoid Arthritis Rights to CnPharm, Bets on Cancer Drug with 3 Billion Won Licensing Deal - BigGo Finance",
+      "published": "2026-12-11T05:05:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddb36304c50a",
+      "title": "The soldier's heart resonates with the language of dance.",
+      "published": "2026-12-11T01:26:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurocirculatory asthenia",
+          "keyword": "soldier's heart",
+          "related_drugs": [
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd5e7620e9f5",
+      "title": "Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge",
+      "published": "2026-12-10T16:26:27+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8bd509428022",
+      "title": "How Shaina Rainford's Hair Loss Nightmare Inspired Bask & Lather",
+      "published": "2026-12-10T15:00:24+00:00",
+      "sources": [
+        {
+          "name": "MadameNoire",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8a02cebd95d",
+      "title": "A 3,000-Year History of Sleep Shows Humans Have Always Struggled With Insomnia",
+      "published": "2026-12-10T14:19:20+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2hfYzMxSHN2R0VCUkYwNmpGU3FYc3NId1l5TTE4RUVtYmFLYk0tRUlaTG9vbHhJZlJzUDVzVkQ5QzNYT2JqYmJzZWx4UERFWUk3WGtKa20xeVU3WWprdG5GVnlZTTU0eXJBWDFoNGtjdVpYbTAzQ0prOF96SC1zdmdONjdYQ0FsWVU2aE8tMWV6YU1rV1VyZU82T1BMYkFrMDJpY0RvTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c832b3021c6",
+      "title": "Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - Yahoo Finance",
+      "published": "2026-12-10T13:05:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92972d16dd2d",
+      "title": "These Are the Home Remedies for Dandruff That Really Work, According to a Dermatologist",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Prevention",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjF4Nm1lTmhQNkZHMHZnREQ0SjExMEU0NUFvOF9PbnlsWEwyYTlGZjhqWmlRZFdQeGNheDNUdnBMTWcyNGxpVzIwaWxDd2lEOFVjT0pWTnNodml1bFRLY0FNdzF2Z1p6Zkx1S0RqaU1zSkVuTXU2ZVNNVTZuam5JYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "dandruff",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3dfb5cacad5",
+      "title": "The Molecular Night Shift: Cloud-Clone Maps the Biology Behind Sleeplessness - EIN News",
+      "published": "2026-12-09T02:53:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "sleeplessness",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8dbdbef2bfb3",
+      "title": "Winter's silent stroke surge - The New Indian Express",
+      "published": "2026-12-09T00:30:00+00:00",
+      "sources": [
+        {
+          "name": "The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mri defined brain infarct",
+          "keyword": "silent stroke",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82bd38f8bd61",
+      "title": "Fury reacts to schizophrenia claim and has ‘grown men’ in tears over new doc - The Irish Sun",
+      "published": "2026-12-08T14:36:39+00:00",
+      "sources": [
+        {
+          "name": "The Irish Sun",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjUwNVFidVRlSWljV2pmYkxCZ1prZTNFdW84SHVUWklQUmFBZHVWX2xxdzBrSlJXUXp6SV9ZSnpSTGMtQ0tXcldqNFl1bXFLQ2VGRURVTlN3b2JLQ3U5aXBvakI0dlJMU0xWVG96TjBONFZBRTZuSFF1TG9ObmdHSVlYSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94aa9cc62518",
+      "title": "Court jails schizophrenic man 15 years for rape, robbery - Free Malaysia Today",
+      "published": "2026-12-08T08:21:00+00:00",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTZsdktSclpnQlNTb3g4bjRsc3lySHAtMm9BN3Q1a0FnNmpRZW1DaTRlbHlmLUJleXZNMlNodXhRRDlqSGN3ZUVpZXBoQ0tWQXJSNVJwVHIzSWhLSUJhMWp1a0xRdTdIbkhhSnZ1VXI5aUExXzd5aVZUb29tN0VsdS0wWWFZRDVLdHAyalFKRnBPS2NiN2c3ZmwtZlk3aDEwYkRPaURtVlh3Z1pzTW9nZ3VCSEItSU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenic",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e4c903ba1b52",
       "title": "In One Case, Dermatomyositis Screening Found Cancer Most Consistent With Tubal Origin",
@@ -2266,31 +3917,6 @@
               "slug": "lactulose",
               "name": "Lactulose",
               "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1b9f8bda5241",
-      "title": "NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model",
-      "published": "2026-12-12T08:18:42+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusitis",
-          "related_drugs": [
-            {
-              "slug": "colistin",
-              "name": "Colistin",
-              "url": "/drugs/colistin/"
             }
           ]
         }
@@ -6101,56 +7727,6 @@
               "slug": "tobramycin",
               "name": "Tobramycin",
               "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c830219d0d5",
-      "title": "EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis",
-      "published": "2026-12-11T18:34:40+00:00",
-      "sources": [
-        {
-          "name": "CASRAI",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sclerosing cholangitis",
-          "keyword": "sclerosing cholangitis",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "fomepizole",
-              "name": "Fomepizole",
-              "url": "/drugs/fomepizole/"
-            },
-            {
-              "slug": "mecobalamin",
-              "name": "Mecobalamin",
-              "url": "/drugs/mecobalamin/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
             }
           ]
         }
@@ -10515,31 +12091,6 @@
       ]
     },
     {
-      "id": "ddb36304c50a",
-      "title": "The soldier's heart resonates with the language of dance.",
-      "published": "2026-12-11T01:26:51+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurocirculatory asthenia",
-          "keyword": "soldier's heart",
-          "related_drugs": [
-            {
-              "slug": "pancuronium",
-              "name": "Pancuronium",
-              "url": "/drugs/pancuronium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9fa30823520f",
       "title": "Minister calls for collective fight against drug abuse",
       "published": "2026-12-10T22:09:32+00:00",
@@ -12369,31 +13920,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "92972d16dd2d",
-      "title": "These Are the Home Remedies for Dandruff That Really Work, According to a Dermatologist",
-      "published": "2026-12-09T12:44:04+00:00",
-      "sources": [
-        {
-          "name": "Prevention",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjF4Nm1lTmhQNkZHMHZnREQ0SjExMEU0NUFvOF9PbnlsWEwyYTlGZjhqWmlRZFdQeGNheDNUdnBMTWcyNGxpVzIwaWxDd2lEOFVjT0pWTnNodml1bFRLY0FNdzF2Z1p6Zkx1S0RqaU1zSkVuTXU2ZVNNVTZuam5JYg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "dandruff",
-          "related_drugs": [
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
-            }
-          ]
         }
       ]
     },

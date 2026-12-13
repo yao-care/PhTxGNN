@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 
 ## Related News (50)
 
+### [EMA recommends Yorlivi for rare liver disease - Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
+
+---
+
+### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
+
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 
 2026-12-11 <span class="news-indication-tag">hepatitis</span>
@@ -521,26 +541,6 @@ Source: [CATIE.ca](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5q
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Substack](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
-
----
-
-### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
-
----
-
-### [FDA approves Hibsago for chronic hepatitis B - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5) · [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5)
 
 ---
 

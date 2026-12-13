@@ -3,7 +3,7 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 14 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 15 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Ten Genetic Clusters Span Type 2 Diabetes and Coronary Artery Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
 
 2026-12-11
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
+
+---
+
+### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+2026-12-10
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
 
 ---
 

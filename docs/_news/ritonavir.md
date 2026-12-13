@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 
 ## Related News (50)
 
+### [EMA recommends Yorlivi for rare liver disease - Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
+
+---
+
+### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
+
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 
 2026-12-11 <span class="news-indication-tag">hepatitis</span>
@@ -514,26 +534,6 @@ Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
----
-
-### [Hepatitis E in Nigeria: how it spreads, symptoms and why pregnancy is risky - Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhOcFRwdmlFaFotUUFBR2xLdkNxNHY4SVhLeDBKaF83U2UzT1dSXzMtbnVZN3o2YTdoRGpXUUVmYk14ZmJrQzBTMFpvbW1SQVVDaGV1S01uSHZ1d3Awb1RGaXV6czZmVjE0bERDczZVX0w5Vy1aeGVuMlJ5WENqMGgtMlhaM0h2VzFYcUdRSmE5RXY5LW9rRFN3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhOcFRwdmlFaFotUUFBR2xLdkNxNHY4SVhLeDBKaF83U2UzT1dSXzMtbnVZN3o2YTdoRGpXUUVmYk14ZmJrQzBTMFpvbW1SQVVDaGV1S01uSHZ1d3Awb1RGaXV6czZmVjE0bERDczZVX0w5Vy1aeGVuMlJ5WENqMGgtMlhaM0h2VzFYcUdRSmE5RXY5LW9rRFN3?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
 
 ---
 

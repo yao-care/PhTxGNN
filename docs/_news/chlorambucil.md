@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorambucil. 5 predicted indications."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Chlorambucil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorambucil?">
-<strong>Chlorambucil</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Chlorambucil</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Chlorambucil with the latest
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+---
 
 ### [Molecular Partners Reports Encouraging Initial Safety Data for MP0712 in Phase 1/2a Study in Small Cell Lung Cancer - Quiver Quantitative](https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEJnckMyUFM5VUNyTUNjQWVLQjlIWEZiQTYtR2lPVlI1dEZIdDRDc25SdWFfZFYzUjZtMVd5WVZ4SFRZd1V4RkhIc19xNHRjVGNlTGlZZmxPbzJySGVGZnhHLWZDREZNdE9wVnN4Rm5Jc3Z6T0d0MDRrVVBnQk5MSGtzMmNWaVBFcjRZdnZUZUdMNUNWMEJqa3J3S0I2QmZ6ejQ0TmtQXzdKemg0U1poeEIwU051Yk9RdGp4YTBlMXRLRTBOR2ZLdDlIYURzcVZkcHBNYldNNm9tN2h5X19VLWtsSi0?oc=5)
 

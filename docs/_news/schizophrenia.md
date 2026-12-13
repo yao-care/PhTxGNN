@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenic (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 13 articles, 3 related drugs."
+description: "Health news about schizophrenic (schizophrenia). 24 articles, 3 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # schizophrenic (schizophrenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>schizophrenic (schizophrenia)</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,79 @@ This page brings together the latest health news about “schizophrenic” and l
 </ul>
 </div>
 
-## Related News (13)
+## Related News (24)
+
+### [FDA Clears New Phone App for “Negative Symptoms” of Schizophrenia - Mad In America](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTRLamFwa1AxMXQxUDQyVUJOUlZYeDVKRGdRUEJoZ245Y0pXNVp1ZHpnak5VX0lGTnRxVjBnWkEzUnE5LUxmLXpiMm5rX2tFZVZyZllxc1VvYzFaR1lmeWU3eUQ2cnMxY0dnTjdRQ0ZsRFFmd2VnQzI4TnlSMllLU0NvWWd3QlBWcHhyOFktQmtLWXdyNkRUVTVYejNEbDJZV3Nj?oc=5)
+
+2026-12-13
+
+Source: [Mad In America](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTRLamFwa1AxMXQxUDQyVUJOUlZYeDVKRGdRUEJoZ245Y0pXNVp1ZHpnak5VX0lGTnRxVjBnWkEzUnE5LUxmLXpiMm5rX2tFZVZyZllxc1VvYzFaR1lmeWU3eUQ2cnMxY0dnTjdRQ0ZsRFFmd2VnQzI4TnlSMllLU0NvWWd3QlBWcHhyOFktQmtLWXdyNkRUVTVYejNEbDJZV3Nj?oc=5)
+
+---
+
+### [Luye: US FDA Approves NDA For Erzofri for schizophrenia, schizoaffective disorder](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcFpPeG9GVXllV3M4QzV5TEQyM05wcW9mQUc4dUgzYTVBM1d6WXFTcTZDVVlUbW0xUXkxcGk1YVk4dUZzVGl3TnlzTjhieEx5M0FkY2FWTnMwM3BRZ2xWTk04eFE4d29aUnlVa29yVEUwVmVvcWEwOUpwU3RQVzQ5QTBZY0c0SnZKaE9Gc3ZIYnhWTFcxSHNrTkJFVzF3OTJGMzhlSDN3UWxuOERMUS1XRGc1TEtDSFkxb2p1dzNseFBEbDNuUnROb0lrQmUwclFjOUtpSms2dDFnY1FxS2JhbVFfbw?oc=5)
+
+2026-12-13
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcFpPeG9GVXllV3M4QzV5TEQyM05wcW9mQUc4dUgzYTVBM1d6WXFTcTZDVVlUbW0xUXkxcGk1YVk4dUZzVGl3TnlzTjhieEx5M0FkY2FWTnMwM3BRZ2xWTk04eFE4d29aUnlVa29yVEUwVmVvcWEwOUpwU3RQVzQ5QTBZY0c0SnZKaE9Gc3ZIYnhWTFcxSHNrTkJFVzF3OTJGMzhlSDN3UWxuOERMUS1XRGc1TEtDSFkxb2p1dzNseFBEbDNuUnROb0lrQmUwclFjOUtpSms2dDFnY1FxS2JhbVFfbw?oc=5)
+
+---
+
+### [Search continues for man with schizophrenia missing during family picnic - NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1VmSU5wYUlwOUU3ZW5NV2ZKQ2h0SjlycndReUdOcUJpVENTdVg0R0hzZlpJR1ptVU5CNHVBSmJqS3cwdVRmMnZHOTRpSWVsRlVWNkl6czVObXNYX1VBbWpZQUxiMm5HLWJ4UFBveFBjMlBhWUplc2dlQWVUaFkwc193a013c2VuYXU3N1ZfYlpaRXd3Rk1uMUtwOU5nN1h0THRZWmlhSFJEaElvM0xoMlV5aXRqd2fSAbwBQVVfeXFMTzZHd3hFRjNPUXhlTjNodUN2bkRXOGIwOHZVZTdad1B3bFNOVVk3anhTdjlSdzNtb3R3U0EtWm93Rm5qOHR4WElGQXJDclJiQkVzWXJjZDE0ZE1UQmR4SG9lR2poc2xWNUtxQ3M4Tkg1Zkt6bTBZS0I0U3dxNEx2eXZ5TGRhNkt5UGdCSld0aTZTVUZYM2NpenRfVXBwYUFDUEZhbDBHWGpiRlVRTXBFYldlN2RnR3BvMkp4OGY?oc=5)
+
+2026-12-13
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1VmSU5wYUlwOUU3ZW5NV2ZKQ2h0SjlycndReUdOcUJpVENTdVg0R0hzZlpJR1ptVU5CNHVBSmJqS3cwdVRmMnZHOTRpSWVsRlVWNkl6czVObXNYX1VBbWpZQUxiMm5HLWJ4UFBveFBjMlBhWUplc2dlQWVUaFkwc193a013c2VuYXU3N1ZfYlpaRXd3Rk1uMUtwOU5nN1h0THRZWmlhSFJEaElvM0xoMlV5aXRqd2fSAbwBQVVfeXFMTzZHd3hFRjNPUXhlTjNodUN2bkRXOGIwOHZVZTdad1B3bFNOVVk3anhTdjlSdzNtb3R3U0EtWm93Rm5qOHR4WElGQXJDclJiQkVzWXJjZDE0ZE1UQmR4SG9lR2poc2xWNUtxQ3M4Tkg1Zkt6bTBZS0I0U3dxNEx2eXZ5TGRhNkt5UGdCSld0aTZTVUZYM2NpenRfVXBwYUFDUEZhbDBHWGpiRlVRTXBFYldlN2RnR3BvMkp4OGY?oc=5)
+
+---
+
+### [Lead Most Often Showed an Association With Schizophrenia in Review](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjRSeEE4azdkMXpBanZKaHJVTDFrMkFFVi1GTXBZZGJLTlhRWGs2dGdTRjdzTHhidC1aMTh2R2tWVGZDcld4RFJYQTZ1OUF6dHp6eElZeUpiYTdidmZfRGRaUlVtRmNsRExlb1RTY1VncmJHdjZvYWlKUnVLU24zQWlXRUNOM3FEWUhwblYxQlpjcVFTenc?oc=5)
+
+2026-12-13
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjRSeEE4azdkMXpBanZKaHJVTDFrMkFFVi1GTXBZZGJLTlhRWGs2dGdTRjdzTHhidC1aMTh2R2tWVGZDcld4RFJYQTZ1OUF6dHp6eElZeUpiYTdidmZfRGRaUlVtRmNsRExlb1RTY1VncmJHdjZvYWlKUnVLU24zQWlXRUNOM3FEWUhwblYxQlpjcVFTenc?oc=5)
+
+---
+
+### [Man with schizophrenia goes missing during family picnic, search underway - NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2VZTlBvNVFpc0R3YnFrbm9Pc3pIemlXSkt2U0YtMGw1QXdLR3VkX0RSNVNhX2lwaVYwZ3pKSTgyeW5iNURnMFcxREVtNF9uRzhFME51cFlweWZPRUtQWENEUkFEekctTTlPak9GR0hFUmloVHVNMktBbnJFZC1MRTB0SlhEcUR6c0R4UG9KX295TWU3LTB0Y3V2dUZqS2UxQjhaZ01TVkV4Uy1VWWdkdm9HVzdPUE15YnBNcNIBwgFBVV95cUxPNldhdFk0bHhtYUVDZ3BVb1B2WEdlLWFucjNocjdibWtESUlJMjhwZDRacjA4eU5LOXk0bU1NXzJ0RlVLX3FwdjJ4RDV2dzZsOUZxR3Z5a054UFh0ZElxam15dlBXYlJ2Vld4SDJ0aXdTWUY2OWdGek02MHNJOVpIMHpjOE9UYnZYeFBEX2VmTnFPMFZfM20wSy1VT3FWS3lGQjhYaTBIMy12UlM4TW5rTURIeTJwZ2lrMno1NWVrX3JYdw?oc=5)
+
+2026-12-13
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2VZTlBvNVFpc0R3YnFrbm9Pc3pIemlXSkt2U0YtMGw1QXdLR3VkX0RSNVNhX2lwaVYwZ3pKSTgyeW5iNURnMFcxREVtNF9uRzhFME51cFlweWZPRUtQWENEUkFEekctTTlPak9GR0hFUmloVHVNMktBbnJFZC1MRTB0SlhEcUR6c0R4UG9KX295TWU3LTB0Y3V2dUZqS2UxQjhaZ01TVkV4Uy1VWWdkdm9HVzdPUE15YnBNcNIBwgFBVV95cUxPNldhdFk0bHhtYUVDZ3BVb1B2WEdlLWFucjNocjdibWtESUlJMjhwZDRacjA4eU5LOXk0bU1NXzJ0RlVLX3FwdjJ4RDV2dzZsOUZxR3Z5a054UFh0ZElxam15dlBXYlJ2Vld4SDJ0aXdTWUY2OWdGek02MHNJOVpIMHpjOE9UYnZYeFBEX2VmTnFPMFZfM20wSy1VT3FWS3lGQjhYaTBIMy12UlM4TW5rTURIeTJwZ2lrMno1NWVrX3JYdw?oc=5)
+
+---
+
+### [Otsuka’s Phase III trial for ulotaront in adults with schizophrenia disappoints - The Pharma Letter](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5)
+
+2026-12-12
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5)
+
+---
+
+### [Man was treated 13 times in a psychiatric hospital and cited schizophrenia: why the court did not cancel the 17,000 UAH fine from the Military Commissariat - Судово-юридична газета](https://news.google.com/rss/articles/CBMijgJBVV95cUxNSXBwaXFxck4xX0NhUGZZYzNqTjRFbWdzcnQyWFhfMDJJelg5Tzh0WVBCY05SNUhpOE5pdHhocFpPdFJraU95R2ZnR01rcThwR25nS1dhSlhIbGJ4NGRrVGN3OGhRSlJxdmhoWWdkNTNTQU5OTGVwdFlkNV8yUWZEc0VvYmx2S21tYlI3a3NpbXo5MzE2cjRTaFFKRDJ0eGdCbURKR0J3bEM5OUJ0VmdpTVRzR2hKOHZ6TkFHM1Z2SEd2NVcyY2FfTm9ERTVUczY0ZkJ2R3NpTDNOOGs5eVFIRHdvVnNEb25nZ2ZoRThXaE5FNnlIc3Z0emJHbHJiVE9wUGE4RGFaZGVRbEpkRnc?oc=5)
+
+2026-12-12
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijgJBVV95cUxNSXBwaXFxck4xX0NhUGZZYzNqTjRFbWdzcnQyWFhfMDJJelg5Tzh0WVBCY05SNUhpOE5pdHhocFpPdFJraU95R2ZnR01rcThwR25nS1dhSlhIbGJ4NGRrVGN3OGhRSlJxdmhoWWdkNTNTQU5OTGVwdFlkNV8yUWZEc0VvYmx2S21tYlI3a3NpbXo5MzE2cjRTaFFKRDJ0eGdCbURKR0J3bEM5OUJ0VmdpTVRzR2hKOHZ6TkFHM1Z2SEd2NVcyY2FfTm9ERTVUczY0ZkJ2R3NpTDNOOGs5eVFIRHdvVnNEb25nZ2ZoRThXaE5FNnlIc3Z0emJHbHJiVE9wUGE4RGFaZGVRbEpkRnc?oc=5)
+
+---
+
+### [Male with schizophrenia requests hospital transport at city hall, Beachwood OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlFYUGlKdHFKbmFxOEFJWjhPTVZhR0YtQTBja3M0eWI5VE54Qlc0NEY1RmM4TmhLbU1jc05UcDIyTFZDS0xoc09wRGgtNzRxRXdOSXhEMUhtYzRZWWRRN0VYV2EzQnR3bC1OZGQ5RzJ3aHYySnF4c0ZMRnFqcFQ4NGV4R2ZCSGdaYnFVSWY2MEI1Q1dvdmlhS2RRUWFwa3JRMEd1NWljSU9reUg3N0Z1bGNwd1VwVWhvX29TZThHSGJhTE04VF9wTFZCSzVDbzZ6M3NEY3VQSQ?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlFYUGlKdHFKbmFxOEFJWjhPTVZhR0YtQTBja3M0eWI5VE54Qlc0NEY1RmM4TmhLbU1jc05UcDIyTFZDS0xoc09wRGgtNzRxRXdOSXhEMUhtYzRZWWRRN0VYV2EzQnR3bC1OZGQ5RzJ3aHYySnF4c0ZMRnFqcFQ4NGV4R2ZCSGdaYnFVSWY2MEI1Q1dvdmlhS2RRUWFwa3JRMEd1NWljSU9reUg3N0Z1bGNwd1VwVWhvX29TZThHSGJhTE04VF9wTFZCSzVDbzZ6M3NEY3VQSQ?oc=5)
+
+---
+
+### [Woman Bumps Into Schizophrenic Brother Missing for Year in California](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzRCWUE3QVhZdmxVcXJuTHFtVU8walNJZnNsZkJCcEtBakFhc0t5WGZLdWF2dVJxazRLWmE1NXdUVjY5a0lzUW1TV0I3SVhHa2tudlNjQ1Foc0M4QkkzN29SU3hYVGhZUnQ1ODhqdXpvb29wLUV3dHNvUC1aX2p4TjZ2d1RwQkg1Z2gwaDRMRVotbk1GU3RyLW8yTjBRTVJmM0NqbC1B?oc=5)
+
+2026-12-11
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMzRCWUE3QVhZdmxVcXJuTHFtVU8walNJZnNsZkJCcEtBakFhc0t5WGZLdWF2dVJxazRLWmE1NXdUVjY5a0lzUW1TV0I3SVhHa2tudlNjQ1Foc0M4QkkzN29SU3hYVGhZUnQ1ODhqdXpvb29wLUV3dHNvUC1aX2p4TjZ2d1RwQkg1Z2gwaDRMRVotbk1GU3RyLW8yTjBRTVJmM0NqbC1B?oc=5)
+
+---
 
 ### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 
@@ -54,6 +126,22 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 2026-12-08
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenpPM0pMdDJVZ2NIUXgtNnVIYl9zUy1CZDRjcDlLbjllNlRjRV9CdE5NQ1IwNGFWaVR5bk9BRVd0RkF1ZDZ2OFNFU2VfUThsNnAydkRycE1ZQkVqeDVKLUVIWkxlT0tqbF9FcFFuMHB4T29ieE5TUmo1dHJsNGpZVkhKdGJZdW5uUzdIOFIyb3lTVjFhNlQteDB4WGhRelJPaVRNajdTNVR2ekFzN1poaExlemtENC1JT2VrZGJWeklpeXNRb3hNZVFzTVE?oc=5)
+
+---
+
+### [Fury reacts to schizophrenia claim and has ‘grown men’ in tears over new doc - The Irish Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjUwNVFidVRlSWljV2pmYkxCZ1prZTNFdW84SHVUWklQUmFBZHVWX2xxdzBrSlJXUXp6SV9ZSnpSTGMtQ0tXcldqNFl1bXFLQ2VGRURVTlN3b2JLQ3U5aXBvakI0dlJMU0xWVG96TjBONFZBRTZuSFF1TG9ObmdHSVlYSQ?oc=5)
+
+2026-12-08
+
+Source: [The Irish Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjUwNVFidVRlSWljV2pmYkxCZ1prZTNFdW84SHVUWklQUmFBZHVWX2xxdzBrSlJXUXp6SV9ZSnpSTGMtQ0tXcldqNFl1bXFLQ2VGRURVTlN3b2JLQ3U5aXBvakI0dlJMU0xWVG96TjBONFZBRTZuSFF1TG9ObmdHSVlYSQ?oc=5)
+
+---
+
+### [Court jails schizophrenic man 15 years for rape, robbery - Free Malaysia Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTZsdktSclpnQlNTb3g4bjRsc3lySHAtMm9BN3Q1a0FnNmpRZW1DaTRlbHlmLUJleXZNMlNodXhRRDlqSGN3ZUVpZXBoQ0tWQXJSNVJwVHIzSWhLSUJhMWp1a0xRdTdIbkhhSnZ1VXI5aUExXzd5aVZUb29tN0VsdS0wWWFZRDVLdHAyalFKRnBPS2NiN2c3ZmwtZlk3aDEwYkRPaURtVlh3Z1pzTW9nZ3VCSEItSU0?oc=5)
+
+2026-12-08
+
+Source: [Free Malaysia Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTZsdktSclpnQlNTb3g4bjRsc3lySHAtMm9BN3Q1a0FnNmpRZW1DaTRlbHlmLUJleXZNMlNodXhRRDlqSGN3ZUVpZXBoQ0tWQXJSNVJwVHIzSWhLSUJhMWp1a0xRdTdIbkhhSnZ1VXI5aUExXzd5aVZUb29tN0VsdS0wWWFZRDVLdHAyalFKRnBPS2NiN2c3ZmwtZlk3aDEwYkRPaURtVlh3Z1pzTW9nZ3VCSEItSU0?oc=5)
 
 ---
 

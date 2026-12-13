@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 
 ## Related News (50)
 
+### [EMA recommends Yorlivi for rare liver disease - Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
+
+---
+
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 
 2026-12-11 <span class="news-indication-tag">hepatitis</span>
@@ -524,16 +534,6 @@ Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGE
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Verywell Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVEI5blQyR0ZBZDFQYmFTWndDY0ZqTXM4UDlKY25heGFTX0gxRnlaT0xrUnlaR0l0M1N1QnlXOTZkMXVWaW02TFpILWc2YjlfdzAxWUk5TGR0NHdWbm1TNFRYYk9QMUc4UUJnZGdwSFJJS2FTUUIw?oc=5)
-
----
-
-### [Hepatitis E vax approval could prevent major public health concern, say doctors - Deccan Herald](https://news.google.com/rss/articles/CBMivwFBVV95cUxONlVkQUk4SXRPQmdIRzZlT2U3bFVqUzBMcVR4cGYyclJlQkdDaUN3TUZyck1DT25SVmRjSnVsZm1pMmxwWlpDZWtMb25UZFpHR2RSVEhlREw1ZHdseEQ5UjMyNzI5QUp2SE9hY0YyVG5FbExhellITGNPQ1hVYlpXMWlSQ3lYNjdWVFltZTZQUFpwTjgtaWZkT2NoS1RQYXlLU1lHWlpGcmRIc1lKd2w5VFhvZFZwNXVYTlBId3FTTQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Deccan Herald](https://news.google.com/rss/articles/CBMivwFBVV95cUxONlVkQUk4SXRPQmdIRzZlT2U3bFVqUzBMcVR4cGYyclJlQkdDaUN3TUZyck1DT25SVmRjSnVsZm1pMmxwWlpDZWtMb25UZFpHR2RSVEhlREw1ZHdseEQ5UjMyNzI5QUp2SE9hY0YyVG5FbExhellITGNPQ1hVYlpXMWlSQ3lYNjdWVFltZTZQUFpwTjgtaWZkT2NoS1RQYXlLU1lHWlpGcmRIc1lKd2w5VFhvZFZwNXVYTlBId3FTTQ?oc=5)
 
 ---
 
