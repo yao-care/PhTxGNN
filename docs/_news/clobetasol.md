@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasol. 1 predicted indications."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Clobetasol News
@@ -125,6 +125,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS2VqazMtWE
 
 ---
 
+### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
+
+---
+
 ### [CTCF Shows Varied Cancer Associations Across Seven Digestive Tumor Types](https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9ja001ejA5LUFOd1did0F3eTVLazUzZGZIeTdJTUJiUXZhYW9Ca0ZkWTBRcnlTRWdPb1JrelZiYjNiYTVsT1pOMWU5aTYyWHd4elNCbXJlMWVNSE9xcmpYSEszQmt4M0c5a3JvcjB2b1BjUV9Yczdpemh4ZTc2QTB0b1VyRGtWOEZzMGZIVlhndUtZM0UyWnVtc0cyZw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span>
@@ -235,16 +245,6 @@ Source: [Rappler](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkxHS2VaN
 
 ---
 
-### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
-
----
-
 ### [A Minnesota Santa Claus is cancer-free after continuing to spread Christmas cheer through his treatment](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVlNDX0U5bm41R1c3SHQtMEtDMXdnVk5wZmVPa044dkFISkMzbmtmMlRvMWRwSzg1ZTVqVjJOLUpFWGZESzN2Mmc1dm55TUtnVUIwaU5hLW53MlFCZzFyNW1LUWg5ZVRtc3RjOVg5TFNwZkprU0pDQ1J6LUIxaEpGMHZuMTNsTEY1cUhPS2VXc0JvZGRnZ29FMWVCY3RpNnkxMHdmcjJVM1ZnUXRIZ1BZZ3JSQ0x0eVlhTlBWZVIyT2lRSDRjMVdZLTRSVVkzMWFGMmdz?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span>
@@ -262,6 +262,26 @@ Source: [WNEP](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVlNDX0U5bm41
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5)
+
+---
+
+### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">cystic neoplasm</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+---
+
+### [Rare Liver Tumor Reclassified After Transplant Shows Early Metastatic Recurrence](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJHdjZnbl8ybU9FU1R5X1R4WkF6YWZsYWtsTVlqaXZWdU1SN2psUW9idU5tSVVLRmRtT1pVb1l6WG5WMGw1dEZOT0VnNWJmV1FtNEJUVlhaTnptYjBfQnQzU2JxSUF0ekIzWjZucWJlem5GV0ttcWdlYkJpMks1QXB1anhUWUVPbjhoV3RoaVJsX0txZlRyT1BnWV9OUWJSdXBmVmtVa3E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJHdjZnbl8ybU9FU1R5X1R4WkF6YWZsYWtsTVlqaXZWdU1SN2psUW9idU5tSVVLRmRtT1pVb1l6WG5WMGw1dEZOT0VnNWJmV1FtNEJUVlhaTnptYjBfQnQzU2JxSUF0ekIzWjZucWJlem5GV0ttcWdlYkJpMks1QXB1anhUWUVPbjhoV3RoaVJsX0txZlRyT1BnWV9OUWJSdXBmVmtVa3E?oc=5)
 
 ---
 
@@ -485,6 +505,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcWtEW
 
 ---
 
+### [UK Study Finds Cancer of Unknown Primary Pathway Costs 62% More](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUHFORUV5Q2JZcHhoVjkyQ3dRbDFCaEQ3ZVhoUGFNUzBNT2ZKRzIxOHVOTmJkYTdGWVV4MGFkdVhLQUs4NHdKblk0YTk5cTBkZjlha2w5d0dZTlJkU2FydXMxMVBfMTVITEo4TTNKelY5aWFmOGtoQkJFNmlIcWNmemNIdHFaTW9qeUdkTXl6a2o?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUHFORUV5Q2JZcHhoVjkyQ3dRbDFCaEQ3ZVhoUGFNUzBNT2ZKRzIxOHVOTmJkYTdGWVV4MGFkdVhLQUs4NHdKblk0YTk5cTBkZjlha2w5d0dZTlJkU2FydXMxMVBfMTVITEo4TTNKelY5aWFmOGtoQkJFNmlIcWNmemNIdHFaTW9qeUdkTXl6a2o?oc=5)
+
+---
+
 ### [Selective Drainage Clarified Bile Duct Tumor Extent in One Case](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVFscUJmcEhyM3ptNnZ3ZTU1a2tlelJ3aW1lX3kxVmxqaFA4djZKa1FodkhfMVgtRFh5d21qczVmMWVJeE54aEsyYUVIMEx0Sm13dWhrX2I1NzJMSVBLdVo0QlkzTHpfbDROc2tRZHhtMlBhMHctNVFtWnFxQzl1NlBpRFZucm1BOTdIazNjV3h1dw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">tumor</span>
@@ -502,36 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOU
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMijgFBVV95cUxQMW91WC1VRW0tOW5ZdVB3WnBvUXEtOFJaSmNrYVItRFNRbzRiVS1oS0NRUUkxMHNqSWNEbkl6bXhSZUFWMDhIbWlwc1hJWlZiVDRMVlRyMjZSU3ExOFJ4SGVNMzdBdUNoNDMtZ2VuREJScmQ3WGE4OGVNWk9CUzJTVldSa1NwcERLbVphZGlR0gGOAUFVX3lxTFAxb3VYLVVFbS05bll1UHdacG9RcS04UlpKY2thUi1EU1FvNGJVLWhLQ1FRSTEwc2pJY0RuSXpteFJlQVYwOEhtaXBzWElaVmJUNExWVHIyNlJTcTE4UnhIZU0zN0F1Q2g0My1nZW5EQlJyZDdYYTg4ZU1aT0JTMlNWV1JrU3BwREttWmFkaVE?oc=5)
-
----
-
-### [Updated 2026 guidelines map infection prevention for patients with cancer](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXE1Wnc4cWFzN0FDX1FEZHlZc241UFpLN2d6c2dCMnNsdlRLVzhPal8zUzJpWGdrVVBla3dFRGJLcHY5SDd3LXVKRGFLa3FuWlVhVnNsdjN1VVBwb3ZzdlgwNzBOdXVnRFh6TjhzdER3MDFKalZ5Vjhmb1dhaEtvQkIxLXRDeWxmWHpsT0FrV0Ewbzlib2RPdVlRTWtqc28?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXE1Wnc4cWFzN0FDX1FEZHlZc241UFpLN2d6c2dCMnNsdlRLVzhPal8zUzJpWGdrVVBla3dFRGJLcHY5SDd3LXVKRGFLa3FuWlVhVnNsdjN1VVBwb3ZzdlgwNzBOdXVnRFh6TjhzdER3MDFKalZ5Vjhmb1dhaEtvQkIxLXRDeWxmWHpsT0FrV0Ewbzlib2RPdVlRTWtqc28?oc=5)
-
----
-
-### [Mayo Clinic Develops Machine Learning Method With 84% Accuracy For Bile Duct Cancer Molecular Subtyping - Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
-
----
-
-### [Breast Metastasis From High-Grade Serous Ovarian Carcinoma Presenting With Lower Limb Lymphedema: A Diagnostic Pitfall Resolved by Immunohistochemistry](https://news.google.com/rss/articles/CBMimAJBVV95cUxOdTN1YXRMdHpNcEdSSVBoX1hXN3FLZHJhNlhuVWZjV3A1b3VjcGdnN25Qc3lPSUdQdW9md1R4aUNqdExYNXFxTVlMS3dfR1A4V3RMQ3RmNzAtUGZrTVJidmJOemhVbDZaVXdoYUZndEMxd2RsakxXS282NV9TMTRpb3Z3ZzFNd1JBbzBUSHkwWlh2WmNHdlJ6bVVwNFEwb3FUZFhFUDdPYzJrbko3T0txeDBaTkloN2lEVjZQOFhkZ01lc2NjODl3QllMYTZmSWtqLWtOZjhIalpkem1EUEdTd3VDVExMX1FGaEg0VmUxRXI0Q1NhLVpCODFLREJwZ2M0STA5ei1XWDZMek1ZM3c1ZjVEdHVxS0pO?oc=5)
-
-2026-12-10 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOdTN1YXRMdHpNcEdSSVBoX1hXN3FLZHJhNlhuVWZjV3A1b3VjcGdnN25Qc3lPSUdQdW9md1R4aUNqdExYNXFxTVlMS3dfR1A4V3RMQ3RmNzAtUGZrTVJidmJOemhVbDZaVXdoYUZndEMxd2RsakxXS282NV9TMTRpb3Z3ZzFNd1JBbzBUSHkwWlh2WmNHdlJ6bVVwNFEwb3FUZFhFUDdPYzJrbko3T0txeDBaTkloN2lEVjZQOFhkZ01lc2NjODl3QllMYTZmSWtqLWtOZjhIalpkem1EUEdTd3VDVExMX1FGaEg0VmUxRXI0Q1NhLVpCODFLREJwZ2M0STA5ei1XWDZMek1ZM3c1ZjVEdHVxS0pO?oc=5)
 
 ---
 

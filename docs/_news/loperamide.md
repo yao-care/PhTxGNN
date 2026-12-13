@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Loperamide. 10 predicted indications."
 permalink: /news/loperamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Loperamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Loperamide?">
-<strong>Loperamide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Loperamide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Loperamide with the latest h
 <p><a href="{{ '/drugs/loperamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
 
 ### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QmxuQUFRMk9OUmhHeUJPSDVONDJtMkh0cE5FM1NpbG9DMUlDa1VvbEdRSFZtTUg2T1dsTmhkakVYNDVGWi04a1F0ZGJ3YzRmcFlWWUJmYmtRSjZBd1c40gFcQVVfeXFMT3VXdUk0VnMzNXlmWnhYdXFfSFUzNTZSeXVhX1NJTE41Und4Z3V2bXVnYjZwQ2lTMjNXbXVaZzM3YW1YWFBscDE3a0ZQYVdLNnEteENXOVA3ZmRjeGY?oc=5)
 

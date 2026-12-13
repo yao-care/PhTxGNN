@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Strabane woman raises £1,000 for alopecia awareness - We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
 
@@ -118,6 +118,16 @@ Source: [The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Ringside News](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWg3bTNDQWZUT2hldjYtZXRnSzFIQm4yYWd2OGJIRzZnQTIzbmNkZWZhajdWVE9pVm9ZZjVEWnhLNGRKN2NzMlROZWtQUWUxbEs4XzhEeHRoUjg4NEZ0TTNWNlktZlpoanJIdFVYY2FTR01jdDh4d1dXbE5Qc1ZFcFZFd3FRMG10WUE4dFdEbzY1VUg3dFlJd3B5RFBFdw?oc=5)
+
+---
+
+### [Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5)
 
 ---
 

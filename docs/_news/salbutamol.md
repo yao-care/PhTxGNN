@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Rhinovirus causes the common cold: Even healthy children are not immune to the risk of getting sick.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0ljWl9sUnlmYWc5LWdjTFhvUXM2cnpqekhETEZLOERsamtETFlUa3U1U0JOME1tbF91VzAwQS1kYUVZbXF3MHhCMjdEZ2FpRk5RRDduSk5jUG4zTjRHdFhCS1NVRExKTWxFVVYxeUVRaHNwd3FrV1VCdFRBaUFmZzM0LUM0Y1ZUNXdPLXhycFhJdTNwVUlzMllmMVRYMjFFMk1tUA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0ljWl9sUnlmYWc5LWdjTFhvUXM2cnpqekhETEZLOERsamtETFlUa3U1U0JOME1tbF91VzAwQS1kYUVZbXF3MHhCMjdEZ2FpRk5RRDduSk5jUG4zTjRHdFhCS1NVRExKTWxFVVYxeUVRaHNwd3FrV1VCdFRBaUFmZzM0LUM0Y1ZUNXdPLXhycFhJdTNwVUlzMllmMVRYMjFFMk1tUA?oc=5)
+
+---
 
 ### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZTNyMFhic0hyTm5QTHlKeVpCUmg4bzNhS21nVHlOUEdEbFFUUFZ3aWtqSGJCYk1Sb25WOElTTXF4dGRsYzNkTnpZcVNYRVc3OXdVQ0t2TTZRVDhsUGVYdTVoZGJrX3VsQURyaXZhYzBhdFZGaUZKb0RaU1NaT2lncTdKeFRpMVJsRmgxQUctM2gxSmQyUy1sdVVCWW9pV21KWXFqVmhHeFhldkV3S0M4WnZOaUJQdjFIYW1DWEFJSEtPNXI4OGhTZi12dlhlQVEyZEY0bS1mSFg1Tk1SRmhlcTNpMGFoMUdUd2xROUpnWllpdlljQ2RNUDlrWGZqQVh5ZnBRR0NyX0hVS21JMDY3YWNFdkl0U2pJZjBYWXFOVFlfUnhaYm54bjdNZVl3NThDNFY4X1N4WEJ1WUNOcTIybVZrZ0lvZjY1WnhUaTlwaGRKS3QwZm9jeVFFTlNQaWt3?oc=5)
 
@@ -59,6 +69,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZTNyMFhic0
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
+
+---
+
+### [How you can tell the difference between 'Perijove' Covid and common cold or flu as cases surge](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Tyla](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
 
 ---
 

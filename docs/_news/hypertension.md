@@ -3,9 +3,9 @@ layout: default
 title: "high blood (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood (hypertension). 23 articles, 5 related drugs."
+description: "Health news about high blood (hypertension). 25 articles, 5 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # high blood (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about high blood (hypertension)?">
-<strong>high blood (hypertension)</strong> currently has <strong>23 news articles</strong> and 5 related drugs.
+<strong>high blood (hypertension)</strong> currently has <strong>25 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “high blood” and list
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+---
+
+### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+2026-12-11
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+---
 
 ### [Dr Benjamin Woolf awarded BHF Discovery Research Early Career Fellowship to advance pulmonary hypertension research - Imperial College London](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5)
 

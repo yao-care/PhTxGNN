@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 11 articles, 2 related drugs."
+description: "Health news about COPD (obstructive lung disease). 13 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
+
+2026-12-12
+
+Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
+
+---
+
+### [For Mildly Obstructed COPD, Report Offers Treatment Algorithm - MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
+
+2026-12-11
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
+
+---
 
 ### [Persistent cough? 5 early signs of COPD you should never ignore - India Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORjhCNC1OcG9ublNIM2Z2SlpDelpEdmF1aDNjaG9UTVNCT2s2aEQ0U2pQNUJidERvNGVkUlRlX2VUYk5TaHFaYzhSRWNaNm9yU3dvRGNMQjlzSGpGRjNxNG5iYy02aG9USE5ERmtQdUltb3BMWlJfVmRIUnlISEZpT29VM0RWVjU1elZQQWUwRVV5UUlpa2QxQ3Z5UGFha2pDdndRLXdNRkdOWmx1U05Ka3pCYnFYMnB6UFE40gHAAUFVX3lxTE1PbnZEaTlzYjcwQlRQRFVlUmJfNWo4MXJra3h6RkdsZWFoeTc2QmpUMUpLcWNLYXk2aUIyQUFCMVlCaUYzLTZ1TzRUdXVvUjJoOWpLRC1kZmRRcjd0MzQ2YmVTTWhsYmxkRDV3WlNhQzNNS244cGp3eDlLSDFqZktGLW9VTWtIeDkwM0c1MXFET3V6QzNsTE1fbWFpd1hXaEhiUFNuMEI2NHQyZ0JxWktKQmFVVS1yVzFZTUhZMU03Wg?oc=5)
 

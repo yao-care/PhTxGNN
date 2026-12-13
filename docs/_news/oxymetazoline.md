@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxymetazoline. 2 predicted indications."
 permalink: /news/oxymetazoline/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Oxymetazoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Oxymetazoline?">
-<strong>Oxymetazoline</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Oxymetazoline</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Oxymetazoline with the lates
 <p><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Rhinovirus causes the common cold: Even healthy children are not immune to the risk of getting sick.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0ljWl9sUnlmYWc5LWdjTFhvUXM2cnpqekhETEZLOERsamtETFlUa3U1U0JOME1tbF91VzAwQS1kYUVZbXF3MHhCMjdEZ2FpRk5RRDduSk5jUG4zTjRHdFhCS1NVRExKTWxFVVYxeUVRaHNwd3FrV1VCdFRBaUFmZzM0LUM0Y1ZUNXdPLXhycFhJdTNwVUlzMllmMVRYMjFFMk1tUA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0ljWl9sUnlmYWc5LWdjTFhvUXM2cnpqekhETEZLOERsamtETFlUa3U1U0JOME1tbF91VzAwQS1kYUVZbXF3MHhCMjdEZ2FpRk5RRDduSk5jUG4zTjRHdFhCS1NVRExKTWxFVVYxeUVRaHNwd3FrV1VCdFRBaUFmZzM0LUM0Y1ZUNXdPLXhycFhJdTNwVUlzMllmMVRYMjFFMk1tUA?oc=5)
+
+---
+
+### [How you can tell the difference between 'Perijove' Covid and common cold or flu as cases surge](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → original (approved) indication</span>
+
+Source: [Tyla](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
+
+---
 
 ### [Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5)
 

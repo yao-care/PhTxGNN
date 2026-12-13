@@ -3,9 +3,9 @@ layout: default
 title: "sinusitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinusitis. 5 articles, 1 related drugs."
+description: "Health news about sinusitis. 7 articles, 1 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # sinusitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>sinusitis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
+
+---
+
+### [Sinusitis Treatment Market: Innovations and Developments from Leading Companies Driving Industry Expansion](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
+
+---
 
 ### [Sinus Dilation Devices Market To 2035: Chronic Sinusitis Burden Supports Growth - News and Statistics](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
 

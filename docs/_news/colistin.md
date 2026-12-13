@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colistin. 10 predicted indications."
 permalink: /news/colistin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Colistin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
+
+2026-12-12 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
+
+---
 
 ### [Tulane University researchers assist in development of vaccine that may help dogs combat Chagas disease](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [louisianaradionetwork.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
+
+---
+
+### [Sinusitis Treatment Market: Innovations and Developments from Leading Companies Driving Industry Expansion](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
 
 ---
 
