@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Morphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
+
+---
 
 ### [Overview of the Tourette Syndrome Market: Key Industry Trends and Future Prospects](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UUVnMGRfcjVCX3JiZ0ZpaHhzYURtNDlwR2VDdXQ4RGVTR2hWVHNiUjZlSll2UWprMjNIWGdLYVFTNXJnQ1JRUk9JSEZDUnNLclBPMWdyem5PNFdsOVVmeV9zQm9ZdXNkdXZJa0FLdmliZHZ5SHRNZUdwTXpvR3luT2V2eUxyRU9mWDl1YkQzemd3bXdzbzlRZGU?oc=5)
 

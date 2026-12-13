@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifapentine. 10 predicted indications."
 permalink: /news/rifapentine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Rifapentine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Rifapentine?">
-<strong>Rifapentine</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Rifapentine</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 <p><a href="{{ '/drugs/rifapentine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (40)
+
+### [Leprosy GWAS Analysis Finds Enrichment of NOD1/2 Immune Signaling](https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5)
+
+---
 
 ### [Why Adjuvant Pembrolizumab Fell Short in Triple-Negative Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
+
+---
+
+### [‘Together with Dignity’ Leprosy Symposium held in Galle - Daily Mirror - Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFl0cWg2TEtUSGU2bTMwNGwybWF6UmQ0YjhrUWZ6R1pBTU52Qy1nWkNJU2JVUTg1eTNsSmdCSVNGVzdPMkdlQzlPQmlpRUNrSjdCYVpfTnJpc3VmZkhJb0k3ekxuM3VCYk9JR0kxU3o4RnVRRXBfY21iMXRFMmVOUTYxZ0cyTWxTMS1PcDJTQzBUWldjMDQ3X0JjS0dlYTFNZHF2aWt5Q0o?oc=5)
+
+2026-12-12 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
+
+Source: [Daily Mirror - Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFl0cWg2TEtUSGU2bTMwNGwybWF6UmQ0YjhrUWZ6R1pBTU52Qy1nWkNJU2JVUTg1eTNsSmdCSVNGVzdPMkdlQzlPQmlpRUNrSjdCYVpfTnJpc3VmZkhJb0k3ekxuM3VCYk9JR0kxU3o4RnVRRXBfY21iMXRFMmVOUTYxZ0cyTWxTMS1PcDJTQzBUWldjMDQ3X0JjS0dlYTFNZHF2aWt5Q0o?oc=5)
 
 ---
 
@@ -164,6 +184,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDR
 
 ---
 
+### [Pneumonic-Type Lung Adenocarcinoma Mimicking Tuberculosis and Organising Pneumonia: A Case of Persistent Bilateral Consolidation in a Never-Smoker](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5)
+
+---
+
 ### [Review Finds TRPV4 Plays Dual Role in Tuberculosis, Remains Unproven Target](https://news.google.com/rss/articles/CBMioAFBVV95cUxORXVzMmpmUUpVNEdSOHpCR01fMVV1czFDR191VDd1czNJNG9lbDNaQVp0YTNqcmhraklDVkppYmJKZjF4WlpOSmZTUTFwY1YydFJDUk1aeHpYdXNqVTBfdVl5bWhXSTBfMThyLTBKbmw5ZF9BTDZOVDRxb2RXN1FSRmRaaW5PMWxXcVdmMW03YzlORHpKOGtfSjhDVjlXTGxh?oc=5)
 
 2026-12-09 <span class="news-indication-tag">tuberculosis</span>
@@ -201,6 +231,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVpUVHU0NTVpMVBCaC1OQ05jTUNjYXNqTGl0V3pTcEZCbGNTaFBsWlhrOFNMNDFZdERGb1ptQlBuRnBPdGstNFlUb3pNZmh2RWRzSUhtYU45MW9kdVdJYXVkX1d1eFI1YmpaUEdVb3dwUk5mVjczTEhBQlRJbjdMMTFuOFotbFBQeGpjTktQM2pVWl9Ma3YyMTZTOFgza1RhRUZpdFhIV0k1ZkRQeTdwOWxnOA?oc=5)
+
+---
+
+### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
 
 ---
 

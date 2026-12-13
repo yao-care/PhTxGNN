@@ -1,7 +1,2221 @@
 {
-  "generated": "2026-12-13T00:33:42.407513+00:00",
-  "count": 685,
+  "generated": "2026-12-13T04:58:18.757916+00:00",
+  "count": 742,
   "news": [
+    {
+      "id": "e4c903ba1b52",
+      "title": "In One Case, Dermatomyositis Screening Found Cancer Most Consistent With Tubal Origin",
+      "published": "2026-12-13T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNVWJ4NDM0SGtWSGtMbXM0NDg1X0Q3WDVYZlJZaEx3U1RrbWs1YjB1X3p1M1Q0UXVwVzJkckpKMDc4SXd5U2VSWlM2TE1FWEF0M2pnMWRmNmFqTlYtcTZ3d0pVc0pBa3V4S1BuNXFWeVBkNzR5QmlOMmprbmxVYVZfSktCVXlveVVhbXZGd1d0RndGdy0xdXBHQlNQaHIxSUw4Y2QtczlaMHF4MEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be8a9181683b",
+      "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases - Kenya News Agency",
+      "published": "2026-12-12T21:58:44+00:00",
+      "sources": [
+        {
+          "name": "Kenya News Agency",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhOUlZITG1JNGU3a0doSnpERHpULXNmQkVRMWRFS2xoZ041UFVBR2hVOW1WaEwwTkRxN0hxdkFhblU3WldVN19SSFZhUHVDVXdXUnpFWURGbHFIbnBvdElRZTZrakwzbEhvUzFISlR1RzBqTTBwd3owUGRJZjA0VXM3ODJmNTJnT1RpMFo2Si1FU2lnZ0RBMEhubFZSYW1EWGRqc2pR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7e5c03578cc",
+      "title": "Malaria expert wants more support for women in science",
+      "published": "2026-12-12T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "aapnews.aap.com.au",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGNJOTJSWWlZVjE3cEV5d2c5RzlRLUZYcEZGWHVqckt1T2EwWktSVHlJMS0tYjhjMk9sQlJDajRUZlpIdktWZi1qVENuYUdFTTRJVll0NlZmakRUeV9JYlA2RWNvZXVWdHpRWmEyNjB2c2UyZXpLSGliNGJRdURpTkI0SWczSkp4dmltQ1BuNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd6e00b0c42d",
+      "title": "Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis",
+      "published": "2026-12-12T16:31:42+00:00",
+      "sources": [
+        {
+          "name": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7da52166add2",
+      "title": "Kidney Stone Microbiome Review Finds Gut Evidence Strongest, Local Links Uncertain",
+      "published": "2026-12-12T15:59:20+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRFlqc0U4T3k4Qnh6V2w1UnM5M0Y5RFFWZ1hqUFhxeE1MSVAxeVJlYmo3UHNjaXh2LXI0ME9raWVnV3hCMWRSeHZxbEFYUGRWS3FiM09ZVmZEOUc2N3hVTkNsUHlyZEdhMTRTQk5yTExfb05CekdENHBoQTZ5RTlkRWM4ZWZGVVBQRXJDZDcxTDA5NjlZN2xYNG1WUnJycEpHRGwwQzhwRUs0UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd353eaf618f",
+      "title": "BioVie targets 2027 launches of Phase 3 trials for Bezisterim in Parkinson’s disease and long COVID.",
+      "published": "2026-12-12T15:03:37+00:00",
+      "sources": [
+        {
+          "name": "Pluang",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "902edd6e55e9",
+      "title": "Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy",
+      "published": "2026-12-12T13:42:55+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0FJb0JyLTJ0b2tDVmpSTU55ZjJyNmFIUlc5anAyVEUzd0xaalg5SjBCR1dJdjJsNzNZX21IMF9SWDdDVDFKVDVJeE45b3F0UUlvZVlOUjFUcW92bEtuaUpBY1lLb1gtTk5MT1dmQjlQZzZ5T0hHVFFESXh5bUVuR2l1a0RxTW5ONVhBdXRLeFRyS2pld2YyNnNwMzhBX0h1a0Q5cnhXMmpsYkJ1RUt1ZTVqUGw2UkdDdHhZQlRhWjhzYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "027cdad9f384",
+      "title": "Leprosy GWAS Analysis Finds Enrichment of NOD1/2 Immune Signaling",
+      "published": "2026-12-12T12:38:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43b51c3e9273",
+      "title": "Meng Zi Yi responds to health concerns after Zhang Meng's liver fluke infection - MyDramaList News",
+      "published": "2026-12-12T12:28:34+00:00",
+      "sources": [
+        {
+          "name": "MyDramaList News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnlOX0tiV25yb3lKejhLU3pLNDRxNFY4cUhocGR2emdFXzgzN1hDUXMxZkMtYnlQXzFoVlktTXBGWTdyRVB3Z0JLTHlmSG5DOEw4ZFhTNVJZY2hIWW9jMHI0RHlOOWE1RkhxSm5Mb3ppNkZoSDZNVU5kQmtBWnhxLTdUODFXT0lmVHFGOHdqbGVQZ3g2bjRCTzRZWk5NOWJ0dEZaYUVPTjFyQW5lQk84UUhJVG1sZE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fascioliasis",
+          "keyword": "liver fluke",
+          "related_drugs": [
+            {
+              "slug": "bedaquiline",
+              "name": "Bedaquiline",
+              "url": "/drugs/bedaquiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4766e5f225fa",
+      "title": "Facebook billionaire Dustin Moskovitz and wife pledge $3.5 billion, mostly to fight malaria",
+      "published": "2026-12-12T10:34:48+00:00",
+      "sources": [
+        {
+          "name": "Billionaires.Africa",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWNHUmUyS05DUWgzNTdEQnlqa3VlWEFTcTdrS19SQ0liOEJJZTA0ajA4RGNqeTFKUXRFSk5MRk9jcWFsbGdCZGlydFNMTmR2UEY4M0wwVS1BbVUxNVVPZ0hPR1h0OUtaVmxXQWZwSVBqZ2dvSFF6V20tT0o1Y3VpUkVMajUyM01UcllLVW9oS3RuUDg2bGlfdENtWkc2WTMxMzI3V19ZY1ZEY3Q2Y2ZKWHkydkpPdzFEd1RjYzF0LWtIZWZCMEFYUXppeG1zZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27c46b3b391b",
+      "title": "The Best Way to Prevent Kidney Stones, According to Urologists",
+      "published": "2026-12-11T13:32:56+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmRQRnZReVhEcTRRRTJrbzM1ZnZMcGlDMTRlYXVuQ20zU0ExTUo4MTN4WFZWRVAyVmhHWW0yZ05uN0lEUHZCRi0xMHZNM1V2dC1lWE9zR0w4VXNxYzdNTl9fdjhINFhWamg2dS1MeFhka1VqNEhHRlM3akREUzBoRnJXQWpsbjQ0Z3hkel9VMFVtZw?oc=5"
+        },
+        {
+          "name": "Prevention",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEVLT1hNWU9kdFVqeUJSUGVDa3JzZlZxMW5KQWVHcUhpTHBMenFXbGY0M2U5NHBhd0hrUjl4Zl81MXlCZkdMZWdNMjNkejQyZ2xGODljamFibVZkaHBON0JtX0NuZUJZWFNYaTVHNk9IWWdUWUkyeW1uSlFldTJTdVdySEVoNWp6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2422e1b38815",
+      "title": "Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-12T08:14:30+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "manic episode",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "fluphenazine",
+              "name": "Fluphenazine",
+              "url": "/drugs/fluphenazine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4759b4588320",
+      "title": "Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations",
+      "published": "2026-12-12T08:08:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4633beb409e4",
+      "title": "‘Together with Dignity’ Leprosy Symposium held in Galle - Daily Mirror - Sri Lanka",
+      "published": "2026-12-12T07:48:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Mirror - Sri Lanka",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFl0cWg2TEtUSGU2bTMwNGwybWF6UmQ0YjhrUWZ6R1pBTU52Qy1nWkNJU2JVUTg1eTNsSmdCSVNGVzdPMkdlQzlPQmlpRUNrSjdCYVpfTnJpc3VmZkhJb0k3ekxuM3VCYk9JR0kxU3o4RnVRRXBfY21iMXRFMmVOUTYxZ0cyTWxTMS1PcDJTQzBUWldjMDQ3X0JjS0dlYTFNZHF2aWt5Q0o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bda94050ffc",
+      "title": "Volunteers sought in Weston for dementia hallucination drug trial",
+      "published": "2026-12-12T07:40:16+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PUE4yQm5LeElacC03MTJUVW9Ed3lSaC11dzZzM2lJcDVCZnJyUGREX3Z0eHo3c3Y0X1lHWEJzRGdpcjRGSUFOR3k2eVVyd1pFaThCSFJIV1lVY1U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "db6862b1b189",
+      "title": "MD Anderson Blood Cancer Studies at 2026 ASH Meeting",
+      "published": "2026-12-12T04:58:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c74b833e240",
+      "title": "WHO: Nigeria, others miss 2025 malaria targets as global deaths hit 634,000 - The Guardian Nigeria News",
+      "published": "2026-12-12T03:33:20+00:00",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30cbb0c3ca61",
+      "title": "One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection",
+      "published": "2026-12-12T02:28:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "plasmodium falciparum malaria",
+          "keyword": "falciparum malaria",
+          "related_drugs": [
+            {
+              "slug": "colchicine",
+              "name": "Colchicine",
+              "url": "/drugs/colchicine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c5b0762d202",
+      "title": "District-level insecticide susceptibility and resistance intensity of malaria vectors in India.",
+      "published": "2026-12-12T00:42:14+00:00",
+      "sources": [
+        {
+          "name": "PLOS",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzhnRU40R0d1ZHlZR2d5TE15WVdfelZqaVhieFo2ZWY4eGh2OXVlUl90a0c1OWREVlRpbmQ4WkxsRk43OERfM0JRelFMcjdXV196V21KT2lzOU5CMjZvWGdvOHpiQVA0VWRJMFlEdXZhcnBUMENpU3lzSUZjdU9IRHVRdnBiUEp2U3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ac61927d515",
+      "title": "Thirteen Psittacosis Pneumonia Cases Lacked Reported Bird Contact",
+      "published": "2026-12-12T00:13:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2xnRHk5aFBrTW9xOHIxaGlqcnNVMkVEb1I0SjV5TVpLaG5sZXkzcDgxVm5Ta1c2UVpkME9XOGNPVkhwV0l1d2pnUGxlaGFrWTZqSUN0YWRXOU5QbTdiMWd3ZWtlVkdGdWpnYWpZTmFxSHhoRENSSklRSmJNZUkzazJqNXpXZkp3b1BiOHNITC1JeHVz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "62b1e8ba8534",
+      "title": "SonoMotion closes $76 million funding round for its kidney stone platform - NewsBreak: Local News & Alerts",
+      "published": "2026-12-11T21:46:57+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0NBMllQd1RXbVd4WThvQzJFWFROaHVtZ1FNbFBFb1lTWmx4S1MxNFV1VmpUYTUzaWRod2Zwd1JpREExU0dqY0RkU1otTVhEVzBKcnJpdHAtVVJuaXNfM2NiMGo1ZW1mM2Y0RFBkWXVnTlRmcDkxM1puX1UxYU4za0RkcEZ1UXJReUpvRmFkQXdvZXZaTWV3a3JZVVR3VEVrZEpLc2wxbXlaQVZTZF9WTDg1anpjcXhm?oc=5"
+        },
+        {
+          "name": "MassDevice",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk5OMEh3UFZKeUNXbkVuelVHcjUwbHpiakZPbG1aRVVtNmJxV0xNQ0VoemdROHB4cjZEWDMyNEV6NkdVSWhUU1hiTFVkRm5GczVlWW9laVVvNWJLTGdJWHFTcWE5Y2d2cEg2cWNLTmdzR0hRUlplb2RPV2VZWmxUY3Vic2xZclF6TVYwckFqekEyX0lqWmdqU3NzUllUemZtQ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1157fb996f7f",
+      "title": "Two extra cups of water? Kidney stone risk lowered without daily 3L fluid intake: JAMA study",
+      "published": "2026-12-11T23:03:24+00:00",
+      "sources": [
+        {
+          "name": "AusDoc",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORVl1ekVheTk1S3RET2dUVEJZWnR3eE5YcE1LY1RObF9mN1dvT2hlalFtZkVOcUE4UXNHeTNCaVUzVGc0N0NOclU3bjdXUUZhaGNBdXNjNHJ5VGUwSnlkODdZNDVoaUtTZlRVdUtlY0RvNnlhdmhydHVWemdyVmx3aFZBYXplR09oRGhKYmZTd25wWTFRMTNrR2RVMXFReFdHUWVLRk1SY2U0c0N5U1lZNXJyWWk0U3dUd3lpaEdGRHFCRjho?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91bea09b7059",
+      "title": "Malaria Methyltransferases Extend Beyond Histone Regulation",
+      "published": "2026-12-11T22:48:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0ZOSjJwbVBkM0FDOGlqWGoyaXlpTmJNbXJydm9NQkNPSWhFVndYM3ZCb2VHQW5hVXlPdFhQVUFDdl9KVldBY01HSV9LSFJSWnUtSUZCbHlsb3htbmVtZnJvOUcxVjlyLUNhSmk0RTlVaGo3VnoyYWJ5NU4zQUJLaTh3UHBpQkVZSTVkQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8f181607994",
+      "title": "Man with kidney stones transported to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-11T22:47:06+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcWwyVUIyejMtTFlueVhfR3hPR3lkVEJyLUJMTElSdENTT3RiUU9GRWx6WUhndGRKQTdFcTFZVS1PdmF4UmpZUWd4UU9TQllZZkJEZGpNNnlyeGs3MkU3MG9ISXJKekhvS1pmWGc4MDQwZkU2aTlybzBlallnSmJhd2NFbTJ5cFk0cGVBY0NRZEQxUVdQSWhSNFZCa0dSVHpuZEFLOXhDREJrUmRna0h4U0s2M3BsNENzZWNnWVZUYXBnLV84aVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91181c7072de",
+      "title": "Weight loss drugs may help with long COVID",
+      "published": "2026-12-11T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "WXOW",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmFPMWJnT19RRWtHbDMtUTQ1d0tHLUFJNUc2U3BaUExTandMeDZGcXR5alJFVzdROFFfUWxmc01xdXk2QnRQeURENEJxZjMwLU5MRm5FUDJaR0FKTVN2ZkhmQUMtbEJsaVhaT3FlSEpMMlhPc00xVXlLZzVvYUJreE1naHNKbG9ORUVEcXdIMGhiaXVVcEMyRXJFTTdGcDY2Ym1aSnlVekpHM1Y1WUMwTUN3eWdtQTRJeVhVMU92TDhjWmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11f9cb730cf8",
+      "title": "TRANSPORT trial stopped early found no mortality benefit from liberal transfusion in septic shock with cancer",
+      "published": "2026-12-11T21:43:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlFsaHFTa0pjVXZxUDM2OHJNOEhwN2hLOGdDZ3JReDNjTkJ6OHRtakFBaWVxdDRjeVVOT3EyeFBSSG9KU0FDYVNYU21mQjctR1JCRnVSbHc4RXdyOHdLcktHWFhZODR0NUFjVUNyTHctYTk5c2ZYMTlzYjd2dk94QjZnVjdqcUVoMW10QlVtUVc1VkJaOXZTTjYyblRKcndJbmp6ZEM2bUp2LW9KWkIwczF1cGlta3dQdWhMRmhDaW1IdHU3S1VnRVR0Z0ROdEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "362bb12eb437",
+      "title": "Woman tests positive for 'monkey fever', shifted to Manipal Hospital - Deccan Herald",
+      "published": "2026-12-11T21:10:48+00:00",
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTVlMM185dmdpRnNZejg4MC1OV3I4SEMwbnl1Z1FMM0c0c0RNT1BnM0REV21WWWx6RlcxeEFBeWdiNHRqSHFPeXpiUHRjYTNQS2lscHFwNkhCeXpqLUxmZzJra3JnU1M0SjhoMlpsQllvcU5ZTDU1REFiSTVKVHRBLWtHc0pIdXFmZTZ4Um9ONEsxTXdzMlB1OV9ZQ1V4RWJ3ZlQ2Z09mckRIMVBZV0lsbzhCOHQzY3JzSGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b341ed5eee4",
+      "title": "Beloved Host Considering Assisted Death After Rare Cancer Diagnosis",
+      "published": "2026-12-11T21:09:07+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQW95ZVdQMjlXTmtfaG9mR29hT0lKYTU5TWhkdUNUVnROQkw5SmtPUlJqMXBaTmNXNEg0VndmWlRSTWhEQjUwaHdweVdCOElUdkdWMUVXQ2UyTFRWRzBSc2hjZjNiMGw4NkVmY190X2E0R0pSVDZ6SF8yS29fVHl3akVNU3cwdmdIUjdkSlNac01xdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c00a031f13a",
+      "title": "Cancer Itself Is a Better-Established Stroke Risk Than Its Treatments",
+      "published": "2026-12-11T20:58:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUJYb2VVTkI0NGhmUjcxV2tRTkpPcVg2NWNQc3dYcmQtSzdIWWQzTU9hU2hpaElBSndPTmhEMW9kR0pDMnRUd0h2SUxDMUVWNlQ2V2hzUEZSNEUtTXd4QXQwZEtnMkJlQzJLZ3ZkZjJkXzZSVXFmaEdtNmF3UXE5QjNHVi1TTzlWWnNvTXVlcm1UVkZTMm00R1pR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e90fbbd260e0",
+      "title": "New study looks at GLP-1s as possible long COVID treatment - Modern Ghana",
+      "published": "2026-12-11T20:20:00+00:00",
+      "sources": [
+        {
+          "name": "Modern Ghana",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1SlMwbjJ3MjFCSHRlT295YzVhOXhkazM2Tk1TS2l4MVg3eVh4NjhJTkVmX25STDNHUVA2ZGJUblIxcmt3bmRCNDVtbkpnQmlJNnBMY0VvZ2FGc0Vn0gFcQVVfeXFMUGl4X1BzNEZ5Tl8zbWF5ZlZlaXh3OXBzbjZjZURTbUZubERwbTVvQnQtc1o0dWRLbkhOaFBHWWRfZjRYVUs5LTN0eEZmdWtBbjRZQUtMNHlKS0JiMks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cde0fc0dd9d",
+      "title": "Why Lewy body dementia is more difficult to diagnose in women - Medical Xpress",
+      "published": "2026-12-11T19:30:01+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUxpMUkyM2E3Y3FCcXEzRHBXRFNYNmFpU1Z6TnBtWjFZUmtlWnJOalJTeV9ZQzNGMDJ6QWhqby1lank3akxVckJkUzZKM1pNZjdRUU9ZdHZTR0pYTjVGLWFOOUFUdm9mX2FZa0wyVmw0ZXFTT3dLSkJvdUpzMnBTMzFQRlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cf4ec785a56",
+      "title": "Monkey fever (KFD) scare in Uttara Kannada : Health department begins precautionary measures",
+      "published": "2026-12-11T16:24:38+00:00",
+      "sources": [
+        {
+          "name": "Udayavani",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGFNbDZqSW5sWThrbkt0OE1ZRjRXVHltZlFsM0g2QTQ1azE5NFRvSWs0UXF3cUc1OGFLYjkwV2IyVTJYX000dThKajBmQ1RQUXJ5VjVyU1RkSEVyNHJyTm9hSzNIaDZ2U2k0UDRmM3JET0d6czVpWmZnS25RSDUtdE5CRTdyLTdmZE0teFBhaDUwWmduYnF2T2JVMG1yR2Q4UjFpTElSWXBfSlRrdDB6NEtKdk5OVVNOcFdaN193TERyeTJjbzRLZUxvUlJaQlNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "118ba8412f01",
+      "title": "Cancer-Stricken Radio Legend Diane Rehm Reveals to MSNOW’s Mika Brzezinski She Will End Her Life ‘On My Own Terms’",
+      "published": "2026-12-11T16:12:00+00:00",
+      "sources": [
+        {
+          "name": "Mediaite",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNGV5SDBLcVFrU1NLbGR4ME1RVTN3VGhRRkdkWnQ4RTVCLU1PRDJpc2V6NHJGOXlRbGlvUzY5amhFTkdMSEFvbHJFbGFDcWRId01sNVZQRnQwVUVJMkkyMkJaZ0xYSFg0VHJsRGJQZWREdjhmY1ZWT3NELTRxU2F5NzkwSm16a0Foancza1NELVhXdTJrRU54enFJbDZaOVVaS2s3YW1xNFZ3d25tY1ExYlpubG80aVdILWVtZzlwUkVNQXJhcXI2QkFvc2xyR0ZJZFh4ZmZZZHdSd2ZGZHlVNlhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6843138f8867",
+      "title": "Intrarenal Pressure, Safety, and the Future of Kidney Stone Surgery - Urology Times",
+      "published": "2026-12-11T15:27:52+00:00",
+      "sources": [
+        {
+          "name": "Urology Times",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVhSQ1UwOGhZbnJkc1BRZjYwNFpyWGUxS3MzWFZ2TDV2RGZleFMxSGN4a3dJZDNBNVFzSEhGUHlYbE5uakFHMFRZbWM2OEtwTlZ4YzFKdkw3SW1EYXJJXzdLVExGSGoxZllzNndQTHUwRXowZExwNURrUnlENVBWb0RQLW9HSnJkVFAtbzdORFU5dzRmWVpDMVVFdjFUOUk1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cabf7ff2c53f",
+      "title": "Laser Dusting and Outflow Pearls for Kidney Stone Aspiration - Urology Times",
+      "published": "2026-12-11T15:22:52+00:00",
+      "sources": [
+        {
+          "name": "Urology Times",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcThoZXVTRWJ2bzVwb1MxMXFCTXVXZ1J0eGJZLTdVb01WOGdpbm5ubGxGTDl2cElxN2hhVE1vYlZ4VnFhaFVIdGMxY2RnNzRwZHpWdFJuVDF6bUp6dlpSdlBBWEQzVm5Rb0ZORjMxejMwUXpxbFpnVzIxMUZ3VnJOTkVrQjRWM3N0T19MRFptRldKZEd0VUMta0Fn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d3d945d9d15",
+      "title": "Urologists Reveal the Number-1 Way to Prevent Painful Kidney Stones - شبكة تواصل الإخبارية",
+      "published": "2026-12-11T14:46:36+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zT3lCMmFOS016X3BtNThVYlloLUVadVVPdTZBMEg3dmhZdzIxVndoakd2dDlWcm1IZFU5NUtPYUtaR1dWZXU0QkNXeVQ2RTJDXzV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a15668fa414",
+      "title": "What happened to Diane Rehm? The radio host, 90, has a rare cancer and plans to use medical aid in dying",
+      "published": "2026-12-11T14:32:49+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFTTzNzMEwxOHRGaERWNU44ZnhhNUtxTl9EUkh3YkhEZG9QNmdhMWVTWEhVemNPSjV5ZlVRMy1oeHRaWUhweDQ3dkRpMWRZbU0wU0FoZkhURVl1NHlBaUE2WTBJNkoyOEFjN3U5Y0c4M19MM2JJWHZQR0p1T1ZiSGFOS2NseGRuWjBMZ2Rzdnh3NnRYRWx0VGdtOWxSRzJURno2cDVR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7717ab8e2b8f",
+      "title": "How Lyme disease evades the immune system — and why it matters - Waco Tribune",
+      "published": "2026-12-11T14:05:49+00:00",
+      "sources": [
+        {
+          "name": "Waco Tribune-Herald",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f94f3de12b14",
+      "title": "Ureteral Access Strategies for Aspiration-Based Kidney Stone Surgery - Urology Times",
+      "published": "2026-12-11T13:17:52+00:00",
+      "sources": [
+        {
+          "name": "Urology Times",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2NYM2lDSmptOGJRQTh0UExXcFp3OGdTRWZud3NtTHJTQ3gtbjlQVjdvR1pJQmJ5Mk5uWWVreHg5QzV2bmpRWDJrRW9HejZfWXhCRDI2bjlBa1UxX3JOajR0cUp1RFZrTUFDazNyWm9QekNZOGVhdV9kNTZkWDMtZVktM2wzR2NXSjB6OVBOUGw2d1ItMkNtSmM5RG5wTDRRUmZKYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da11fa388421",
+      "title": "Getting Started With Aspiration Ureteroscopy for Kidney Stones - Urology Times",
+      "published": "2026-12-11T13:12:52+00:00",
+      "sources": [
+        {
+          "name": "Urology Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmtBVXZyUzk1X0ZPcklVTzk3MzdER2p6Mlgwal9zTDFleVM1bDc0TTRIRWRpaXhteC1Yd1N0eGF4N1NkbFp3OURTQWIyRVdSVVd2TlBPZzdxVGN2SmRkUGY3TnZidlRSZTNVbE0telhtR0Q0X2l0QU9PRUVLVExCZC03eUJvc0RIQTRZcE9BR1E1enpxNEt3VjAwM0c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ef5c7d02bee",
+      "title": "Going keto works well in diabetic mice—with a risk of kidney stones, however - Medical Xpress",
+      "published": "2026-12-11T12:00:01+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "079d698345bb",
+      "title": "SonoMotion raises $76m to advance kidney stone platform’s US commercialisation - Medical Device Network",
+      "published": "2026-12-11T11:48:12+00:00",
+      "sources": [
+        {
+          "name": "Medical Device Network",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnZZUVR4cndBSVlpTGFjZ0Y2VkQ3ZXJUaWJNZU9nTUV0TFRfN21UbnhLV21BbHRsel85TzR2d3NsU2NZcmNpOVU1LWxQay03dmg1MDRuajVPNkEyVEtoUXFwRF9fb09aNWNZNGQ0VGxkTE1QY2NIMXp5QVZCTUdIMlo5Tms5Z20wN0JuLUwzcVRfclVFUjlieFZueTYwQXBjR2dUSUZwYUVTdWp1bUJob1F1OUdMNWhvWGlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c58d5ed75e3",
+      "title": "Pneumonic-Type Lung Adenocarcinoma Mimicking Tuberculosis and Organising Pneumonia: A Case of Persistent Bilateral Consolidation in a Never-Smoker",
+      "published": "2026-12-11T08:17:41+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tuberculosis",
+          "keyword": "tuberculosis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "66c8572cb3d9",
+      "title": "Taking on the challenge of developing oral cancer vaccines - Kobe University",
+      "published": "2026-12-11T07:18:15+00:00",
+      "sources": [
+        {
+          "name": "Kobe University",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBT3NWbkZacFdkbzUtZ3pCR1Rjc0hSZVZaYVhqRVA1aDQ2djhGTWRUWnN4ZExHVXdMdUQ2ZDBlMjNWem1EU3NYTTBkS2ZPTUFSdm5MdnYtMWt2VVJJVDJyVWRrTTdIUDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "031bf8f5ba3c",
+      "title": "First Kyasanur Forest disease case of the year detected in Shivamogga - GK Today",
+      "published": "2026-12-11T06:54:37+00:00",
+      "sources": [
+        {
+          "name": "GK Today",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUndDX1plYUhqOFlIcHNLNlpsc1BuczFpTnNQYUtqNDA5SVQtRGwtaWtmVHE4SV91Ri1SdnhRcGNaVXRVN21veGZpRGNwNU1lRU5ZMkp4eWY3NElEZ2REWEFzMFEtaVlYaDZDXzlZTzBvTHl2UzRjT0ZRYlptSldkZERSN1BwTzBrdUR1RUZuemxyM2psVTJKMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "kyasanur forest disease",
+          "related_drugs": [
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54890e85c90e",
+      "title": "Japanese Plastic Surgeon Spends 50 Million Yen on Cosmetic Surgery and Suffers Nerve Damage and Lagophthalmos",
+      "published": "2026-12-11T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVTRBUklqZ1hvYWJ4VTk4NEM3UVo4ZU91STJvTS15UTVPbGVROVVlblBGNUxMSnZ5WDR1Vm5iU3RnRjJSMk5zUzVzYUNaczhwQTVvYk1jVTV1VHZNeWNfTzdFU2JYdnoyUXBaYUtMYlRmUHMyZ2tJRU1CbjVXMWdHRkU4NVZaampGZnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lagophthalmos",
+          "keyword": "lagophthalmos",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5aa7b2896e2",
+      "title": "KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)",
+      "published": "2026-12-11T02:55:00+00:00",
+      "sources": [
+        {
+          "name": "มหาวิทยาลัยขอนแก่น (KKU)",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "fascioliasis",
+          "keyword": "liver fluke",
+          "related_drugs": [
+            {
+              "slug": "bedaquiline",
+              "name": "Bedaquiline",
+              "url": "/drugs/bedaquiline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "561c60cc8ab7",
+      "title": "Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times",
+      "published": "2026-12-10T20:22:48+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "bipolar mania",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "fluphenazine",
+              "name": "Fluphenazine",
+              "url": "/drugs/fluphenazine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3618841a230",
+      "title": "Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care",
+      "published": "2026-12-10T19:53:14+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liposarcoma",
+          "keyword": "liposarcoma",
+          "related_drugs": [
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "sirolimus",
+              "name": "Sirolimus",
+              "url": "/drugs/sirolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "939291a98497",
+      "title": "'Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-10T10:52:30+00:00",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1933c0c31a5",
+      "title": "Agitation, Hallucinations, and Psychosis: What Dementia Caregivers Need to Know - Being Patient",
+      "published": "2026-12-10T06:02:12+00:00",
+      "sources": [
+        {
+          "name": "Being Patient",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c67622353e26",
+      "title": "Cancer’s electrical signals may open new possibilities for detection and treatment",
+      "published": "2026-12-10T02:33:35+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ld1hQOTV3a2RZcU9rcWNDRWNlUEc0RnBRc3paNHNYZFgzc3FqUXlsd2lXaGV5VzcxOS1OU05IOU56UlF1ei1YeFJRaEgxRVJOUlhGcC1SZ3VTWVc3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8ac1da34a73",
+      "title": "The tough year of 1976 when George Harrison was effectively sued for catching hepatitis - Far Out Magazine",
+      "published": "2026-12-09T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Far Out Magazine",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHNPR0oyYVhXTWstdkhGWWVaQ05oc2luZUo0SkJfNzNlZUVobkZYRU9jMHdrMDR0NURyUGgtZ2szdDNSLXE1VHl5Mkl6bC12SWhaNjVRYlk4QWwtT2RIQTM3RWhJalBESjFaazlZcGIwaDY5NXFUOHRKUk9sdVAwLUxxc3ZCMVQ4SGYySFhFVXdKUFM2NmZOTkd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1fda6835f020",
+      "title": "With over 300 people requiring prophylactic antibiotics to prevent meningococcal disease, what do experts recommend?",
+      "published": "2026-12-09T16:41:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococcal disease",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f8f2062f9c0",
+      "title": "Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center",
+      "published": "2026-12-08T17:21:24+00:00",
+      "sources": [
+        {
+          "name": "Fred Hutchinson Cancer Center",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "breast cancer",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "irinotecan",
+              "name": "Irinotecan",
+              "url": "/drugs/irinotecan/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e033d1a5d072",
+      "title": "Growth in the Meningococcal Disease Vaccine Market Fueled by Shifts in Industry Demand",
+      "published": "2026-12-08T16:01:16+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococcal disease",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e56b7278e927",
+      "title": "Nine organizations will march in Salamis for children undergoing cancer treatment. - Bugün Kıbrıs",
+      "published": "2026-12-08T12:38:27+00:00",
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEpUZDZLb1htalh1S3k0TFIxZTVkMWFoOWxzZlVfTGRKVU5xM2VfWjJscnBHXzNOWE5iTHFlSnczLXVjbU1KaWNOUkYwZGNxbTJvRTVjX0ZqdmtoaFNqdVhlRmlWcmVCczhFQjNUYVAzalgwT1hVOU9FY1F5M0pQOTR0QTlFZ19Ub3BRZkNqd2lmNnIxaWZNbjg0MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52e4359f3c07",
+      "title": "Proactively prevent the spread of meningococcal disease in the community.",
+      "published": "2026-12-08T07:28:04+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RFektXdzgtZTBYTnpHN2xoc20xRWlhbk9Lby01a0wtMGF0LXE4dmFXdk5ObkVvUU1mRWgtdEVBQ3d1dl93VTJVaFdKSC1wN3pDaGctemxLWkVtUDkxM3BwckpXNlRvbHQwc3BpNW12bXExNl9Zc0VkNzhaWElKbURwLVctdzBBVEZUbFNoRktSU2Ex?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococcal disease",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25b371e2a30f",
+      "title": "Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting",
+      "published": "2026-12-08T07:24:43+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malignant pleural mesothelioma",
+          "keyword": "malignant pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "658080eae347",
+      "title": "Median Arcuate Ligament Syndrome: Diagnostic Challenges, Vascular Complications and Management",
+      "published": "2026-12-07T22:46:15+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHJKWGFGbFBfSEZqdEJKb1lzc1otVHMtWVdkQ1JMNXdEcklNZzFOSXFmakhteUU0LWV2NmdoeVB0c2J3RExFYjczQ3BLbHJGQ3BGa1lyOVhzcFNMR1ZNc1pxT3Q1MUsyX18wV3RleGRFT0JfbGJuRWdSamQyakhuVnR3bi1NYWVnZTVWZzNLVmFEWUFuOUE4el8xV1VZT2VNZ2xCSkJ2N3VDSFBlVWxJZjFoR0dnR0UySDFxdjJuRWNqN2cxd2s1Vkl2bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "median arcuate ligament syndrome",
+          "related_drugs": [
+            {
+              "slug": "spectinomycin",
+              "name": "Spectinomycin",
+              "url": "/drugs/spectinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bc888350045",
+      "title": "Former NPR Host Diane Rehm Reveals Rare Cancer Diagnosis and Plans for Medical Aid in Dying",
+      "published": "2026-12-07T18:39:47+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90aHlmbE1VYXpVX3p2Zmw3Tl9IMUpYamVFT0dsdG5kWi1Cd2dtdjVFU0VHN3lfaWdhTEc3Q01HOHpnbTVtVERESmFOb2FWRGJlc3dJNnJCckZXWjBoZ2cwNnBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3f426079185",
+      "title": "First Patient with Dedifferentiated Liposarcoma (DDLPS) Treated in SARATOGA Registrational Trial of Lifileucel - Yahoo Finance",
+      "published": "2026-12-07T12:05:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnFadkx0dmJZUk1lc1Q3dW1ybHIxMGtkQ1BkLXBQbDFnUDlIWnlibUJjVXhSUFpvS0h3ZWRhelJvOW1HU0NUQWNOclA4X2dCNjJQbTg1c0tOUzhUV2JyWU9kVmdKSTVucHNVQ21Hcy1BVURRT1M2QzhHS2E2a3VvaU1KOTdyaXdXRzRqa1haRnVTM0tRRHZSTTc2VUdMUzhsNFRMMDN3TF8xTGFqUFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liposarcoma",
+          "keyword": "liposarcoma",
+          "related_drugs": [
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "sirolimus",
+              "name": "Sirolimus",
+              "url": "/drugs/sirolimus/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e8bdf3463279",
       "title": "Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam",
@@ -2263,73 +4477,6 @@
       ]
     },
     {
-      "id": "db6862b1b189",
-      "title": "MD Anderson Blood Cancer Studies at 2026 ASH Meeting",
-      "published": "2026-12-12T04:58:00+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hematopoietic and lymphoid system neoplasm",
-          "keyword": "blood cancer",
-          "related_drugs": [
-            {
-              "slug": "moxifloxacin",
-              "name": "Moxifloxacin",
-              "url": "/drugs/moxifloxacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "deed9aaf27ce",
       "title": "Ovarian Cancer Review Links Tumor Histotypes to Targeted Therapy Evidence",
       "published": "2026-12-12T04:53:42+00:00",
@@ -4365,83 +6512,6 @@
       ]
     },
     {
-      "id": "561c60cc8ab7",
-      "title": "Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times",
-      "published": "2026-12-10T20:22:48+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "manic bipolar affective disorder",
-          "keyword": "bipolar mania",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "fluphenazine",
-              "name": "Fluphenazine",
-              "url": "/drugs/fluphenazine/"
-            },
-            {
-              "slug": "halothane",
-              "name": "Halothane",
-              "url": "/drugs/halothane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "halothane",
-              "name": "Halothane",
-              "url": "/drugs/halothane/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5956b5c5410f",
       "title": "Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times",
       "published": "2026-12-10T18:27:48+00:00",
@@ -6341,85 +8411,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c5aa7b2896e2",
-      "title": "KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)",
-      "published": "2026-12-11T02:55:00+00:00",
-      "sources": [
-        {
-          "name": "มหาวิทยาลัยขอนแก่น (KKU)",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "fascioliasis",
-          "keyword": "liver fluke",
-          "related_drugs": [
-            {
-              "slug": "bedaquiline",
-              "name": "Bedaquiline",
-              "url": "/drugs/bedaquiline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "bile duct neoplasm",
-          "keyword": "bile duct cancer",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
             }
           ]
         }
@@ -9757,31 +11748,6 @@
           "name": "pneumonia",
           "keyword": "pneumonia",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "25b371e2a30f",
-      "title": "Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting",
-      "published": "2026-12-08T07:24:43+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malignant pleural mesothelioma",
-          "keyword": "malignant pleural mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
         }
       ]
     },
@@ -14552,41 +16518,6 @@
               "slug": "diazepam",
               "name": "Diazepam",
               "url": "/drugs/diazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cd6e00b0c42d",
-      "title": "Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis",
-      "published": "2026-12-07T16:53:51+00:00",
-      "sources": [
-        {
-          "name": "Digg",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "lyme disease",
-          "related_drugs": [
-            {
-              "slug": "meropenem",
-              "name": "Meropenem",
-              "url": "/drugs/meropenem/"
-            },
-            {
-              "slug": "pyrazinamide",
-              "name": "Pyrazinamide",
-              "url": "/drugs/pyrazinamide/"
-            },
-            {
-              "slug": "streptomycin",
-              "name": "Streptomycin",
-              "url": "/drugs/streptomycin/"
             }
           ]
         }

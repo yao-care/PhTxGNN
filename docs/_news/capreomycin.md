@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Capreomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (29)
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 
@@ -53,6 +53,26 @@ Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZX
 
 ---
 
+### [Pneumonic-Type Lung Adenocarcinoma Mimicking Tuberculosis and Organising Pneumonia: A Case of Persistent Bilateral Consolidation in a Never-Smoker](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5)
+
+---
+
+### [With over 300 people requiring prophylactic antibiotics to prevent meningococcal disease, what do experts recommend?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
+
+2026-12-09 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
+
+---
+
 ### [Review Finds TRPV4 Plays Dual Role in Tuberculosis, Remains Unproven Target](https://news.google.com/rss/articles/CBMioAFBVV95cUxORXVzMmpmUUpVNEdSOHpCR01fMVV1czFDR191VDd1czNJNG9lbDNaQVp0YTNqcmhraklDVkppYmJKZjF4WlpOSmZTUTFwY1YydFJDUk1aeHpYdXNqVTBfdVl5bWhXSTBfMThyLTBKbmw5ZF9BTDZOVDRxb2RXN1FSRmRaaW5PMWxXcVdmMW03YzlORHpKOGtfSjhDVjlXTGxh?oc=5)
 
 2026-12-09 <span class="news-indication-tag">tuberculosis</span>
@@ -60,6 +80,26 @@ Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZX
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxORXVzMmpmUUpVNEdSOHpCR01fMVV1czFDR191VDd1czNJNG9lbDNaQVp0YTNqcmhraklDVkppYmJKZjF4WlpOSmZTUTFwY1YydFJDUk1aeHpYdXNqVTBfdVl5bWhXSTBfMThyLTBKbmw5ZF9BTDZOVDRxb2RXN1FSRmRaaW5PMWxXcVdmMW03YzlORHpKOGtfSjhDVjlXTGxh?oc=5)
+
+---
+
+### [Growth in the Meningococcal Disease Vaccine Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+---
+
+### [Proactively prevent the spread of meningococcal disease in the community.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RFektXdzgtZTBYTnpHN2xoc20xRWlhbk9Lby01a0wtMGF0LXE4dmFXdk5ObkVvUU1mRWgtdEVBQ3d1dl93VTJVaFdKSC1wN3pDaGctemxLWkVtUDkxM3BwckpXNlRvbHQwc3BpNW12bXExNl9Zc0VkNzhaWElKbURwLVctdzBBVEZUbFNoRktSU2Ex?oc=5)
+
+2026-12-08 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RFektXdzgtZTBYTnpHN2xoc20xRWlhbk9Lby01a0wtMGF0LXE4dmFXdk5ObkVvUU1mRWgtdEVBQ3d1dl93VTJVaFdKSC1wN3pDaGctemxLWkVtUDkxM3BwckpXNlRvbHQwc3BpNW12bXExNl9Zc0VkNzhaWElKbURwLVctdzBBVEZUbFNoRktSU2Ex?oc=5)
 
 ---
 

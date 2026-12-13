@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Tenofovir?">
-<strong>Tenofovir</strong> currently has <strong>49 news articles</strong>, with 3 predicted indications.
+<strong>Tenofovir</strong> currently has <strong>50 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Small Study Tests Cytokine Profiles for Hepatitis B Fibrosis Stratification](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG1LV285aFR2dmZEN2RCbDYzcHJjelhrazJUQXc3TTRDYTVvaXQtUlZNaE44MUFHaW9nZWdIWEFzU1RsRDV6VzlwNmxVSm9ma1JyOEp3cGt1cFhsWTRuVnBuMkVXTjNHUHpXX1NzS25tS05aNEN4X2ZSbHQxLWdWX1ZtYjlRY0JCQkM5YzdrcDNaaDRycXRMeDhxRG43eHBaUFE?oc=5)
 
@@ -154,6 +154,16 @@ Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiswFBVV95cUx
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5)
+
+---
+
+### [The tough year of 1976 when George Harrison was effectively sued for catching hepatitis - Far Out Magazine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHNPR0oyYVhXTWstdkhGWWVaQ05oc2luZUo0SkJfNzNlZUVobkZYRU9jMHdrMDR0NURyUGgtZ2szdDNSLXE1VHl5Mkl6bC12SWhaNjVRYlk4QWwtT2RIQTM3RWhJalBESjFaazlZcGIwaDY5NXFUOHRKUk9sdVAwLUxxc3ZCMVQ4SGYySFhFVXdKUFM2NmZOTkd3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Far Out Magazine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHNPR0oyYVhXTWstdkhGWWVaQ05oc2luZUo0SkJfNzNlZUVobkZYRU9jMHdrMDR0NURyUGgtZ2szdDNSLXE1VHl5Mkl6bC12SWhaNjVRYlk4QWwtT2RIQTM3RWhJalBESjFaazlZcGIwaDY5NXFUOHRKUk9sdVAwLUxxc3ZCMVQ4SGYySFhFVXdKUFM2NmZOTkd3?oc=5)
 
 ---
 

@@ -157,6 +157,16 @@ Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWn
 
 ---
 
+### [The tough year of 1976 when George Harrison was effectively sued for catching hepatitis - Far Out Magazine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHNPR0oyYVhXTWstdkhGWWVaQ05oc2luZUo0SkJfNzNlZUVobkZYRU9jMHdrMDR0NURyUGgtZ2szdDNSLXE1VHl5Mkl6bC12SWhaNjVRYlk4QWwtT2RIQTM3RWhJalBESjFaazlZcGIwaDY5NXFUOHRKUk9sdVAwLUxxc3ZCMVQ4SGYySFhFVXdKUFM2NmZOTkd3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Far Out Magazine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHNPR0oyYVhXTWstdkhGWWVaQ05oc2luZUo0SkJfNzNlZUVobkZYRU9jMHdrMDR0NURyUGgtZ2szdDNSLXE1VHl5Mkl6bC12SWhaNjVRYlk4QWwtT2RIQTM3RWhJalBESjFaazlZcGIwaDY5NXFUOHRKUk9sdVAwLUxxc3ZCMVQ4SGYySFhFVXdKUFM2NmZOTkd3?oc=5)
+
+---
+
 ### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
 
 2026-12-09 <span class="news-indication-tag">AIDS</span>
@@ -524,16 +534,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhOc
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
----
-
-### [Hepatitis B Vaccine Rate Drops in Newborns Following CDC Changes - Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5)
 
 ---
 

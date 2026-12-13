@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Leprosy GWAS Analysis Finds Enrichment of NOD1/2 Immune Signaling](https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5)
+
+---
+
+### [‘Together with Dignity’ Leprosy Symposium held in Galle - Daily Mirror - Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFl0cWg2TEtUSGU2bTMwNGwybWF6UmQ0YjhrUWZ6R1pBTU52Qy1nWkNJU2JVUTg1eTNsSmdCSVNGVzdPMkdlQzlPQmlpRUNrSjdCYVpfTnJpc3VmZkhJb0k3ekxuM3VCYk9JR0kxU3o4RnVRRXBfY21iMXRFMmVOUTYxZ0cyTWxTMS1PcDJTQzBUWldjMDQ3X0JjS0dlYTFNZHF2aWt5Q0o?oc=5)
+
+2026-12-12 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Daily Mirror - Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFl0cWg2TEtUSGU2bTMwNGwybWF6UmQ0YjhrUWZ6R1pBTU52Qy1nWkNJU2JVUTg1eTNsSmdCSVNGVzdPMkdlQzlPQmlpRUNrSjdCYVpfTnJpc3VmZkhJb0k3ekxuM3VCYk9JR0kxU3o4RnVRRXBfY21iMXRFMmVOUTYxZ0cyTWxTMS1PcDJTQzBUWldjMDQ3X0JjS0dlYTFNZHF2aWt5Q0o?oc=5)
+
+---
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 

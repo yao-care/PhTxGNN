@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <li>von Hippel anomaly</li>
 <li>congenital hypotrichosis milia</li>
 <li>mcpherson robertson cammarano syndrome</li>
-<li>lagophthalmos</li>
+<li class="indication-matched">lagophthalmos<span class="indication-tag">📰 lagophthalmos</span></li>
 <li>vulvar inverted follicular keratosis</li>
 <li>vitreous detachment</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Japanese Plastic Surgeon Spends 50 Million Yen on Cosmetic Surgery and Suffers Nerve Damage and Lagophthalmos](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVTRBUklqZ1hvYWJ4VTk4NEM3UVo4ZU91STJvTS15UTVPbGVROVVlblBGNUxMSnZ5WDR1Vm5iU3RnRjJSMk5zUzVzYUNaczhwQTVvYk1jVTV1VHZNeWNfTzdFU2JYdnoyUXBaYUtMYlRmUHMyZ2tJRU1CbjVXMWdHRkU4NVZaampGZnc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lagophthalmos</span>
+
+<span class="news-basis">Link: “lagophthalmos” → predicted indication “lagophthalmos” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVTRBUklqZ1hvYWJ4VTk4NEM3UVo4ZU91STJvTS15UTVPbGVROVVlblBGNUxMSnZ5WDR1Vm5iU3RnRjJSMk5zUzVzYUNaczhwQTVvYk1jVTV1VHZNeWNfTzdFU2JYdnoyUXBaYUtMYlRmUHMyZ2tJRU1CbjVXMWdHRkU4NVZaampGZnc?oc=5)
+
+---
 
 ### [DWP lists 46 eye conditions that have led to successful PIP claims - Derbyshire Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5)
 

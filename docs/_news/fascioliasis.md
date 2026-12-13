@@ -3,9 +3,9 @@ layout: default
 title: "liver fluke (fascioliasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver fluke (fascioliasis). 1 articles, 1 related drugs."
+description: "Health news about liver fluke (fascioliasis). 2 articles, 1 related drugs."
 permalink: /news/fascioliasis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # liver fluke (fascioliasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about liver fluke (fascioliasis)?">
-<strong>liver fluke (fascioliasis)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>liver fluke (fascioliasis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “liver fluke” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Meng Zi Yi responds to health concerns after Zhang Meng's liver fluke infection - MyDramaList News](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnlOX0tiV25yb3lKejhLU3pLNDRxNFY4cUhocGR2emdFXzgzN1hDUXMxZkMtYnlQXzFoVlktTXBGWTdyRVB3Z0JLTHlmSG5DOEw4ZFhTNVJZY2hIWW9jMHI0RHlOOWE1RkhxSm5Mb3ppNkZoSDZNVU5kQmtBWnhxLTdUODFXT0lmVHFGOHdqbGVQZ3g2bjRCTzRZWk5NOWJ0dEZaYUVPTjFyQW5lQk84UUhJVG1sZE0?oc=5)
+
+2026-12-12
+
+Source: [MyDramaList News](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnlOX0tiV25yb3lKejhLU3pLNDRxNFY4cUhocGR2emdFXzgzN1hDUXMxZkMtYnlQXzFoVlktTXBGWTdyRVB3Z0JLTHlmSG5DOEw4ZFhTNVJZY2hIWW9jMHI0RHlOOWE1RkhxSm5Mb3ppNkZoSDZNVU5kQmtBWnhxLTdUODFXT0lmVHFGOHdqbGVQZ3g2bjRCTzRZWk5NOWJ0dEZaYUVPTjFyQW5lQk84UUhJVG1sZE0?oc=5)
+
+---
 
 ### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
 

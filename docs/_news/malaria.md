@@ -3,9 +3,9 @@ layout: default
 title: "malarya (malaria) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malarya (malaria). 13 articles, 1 related drugs."
+description: "Health news about malarya (malaria). 21 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # malarya (malaria) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about malarya (malaria)?">
-<strong>malarya (malaria)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>malarya (malaria)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “malarya” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (21)
+
+### [Busia Governor lauds Community Health Promoters for reducing malaria cases - Kenya News Agency](https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhOUlZITG1JNGU3a0doSnpERHpULXNmQkVRMWRFS2xoZ041UFVBR2hVOW1WaEwwTkRxN0hxdkFhblU3WldVN19SSFZhUHVDVXdXUnpFWURGbHFIbnBvdElRZTZrakwzbEhvUzFISlR1RzBqTTBwd3owUGRJZjA0VXM3ODJmNTJnT1RpMFo2Si1FU2lnZ0RBMEhubFZSYW1EWGRqc2pR?oc=5)
+
+2026-12-12
+
+Source: [Kenya News Agency](https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhOUlZITG1JNGU3a0doSnpERHpULXNmQkVRMWRFS2xoZ041UFVBR2hVOW1WaEwwTkRxN0hxdkFhblU3WldVN19SSFZhUHVDVXdXUnpFWURGbHFIbnBvdElRZTZrakwzbEhvUzFISlR1RzBqTTBwd3owUGRJZjA0VXM3ODJmNTJnT1RpMFo2Si1FU2lnZ0RBMEhubFZSYW1EWGRqc2pR?oc=5)
+
+---
+
+### [Malaria expert wants more support for women in science](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGNJOTJSWWlZVjE3cEV5d2c5RzlRLUZYcEZGWHVqckt1T2EwWktSVHlJMS0tYjhjMk9sQlJDajRUZlpIdktWZi1qVENuYUdFTTRJVll0NlZmakRUeV9JYlA2RWNvZXVWdHpRWmEyNjB2c2UyZXpLSGliNGJRdURpTkI0SWczSkp4dmltQ1BuNA?oc=5)
+
+2026-12-12
+
+Source: [aapnews.aap.com.au](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGNJOTJSWWlZVjE3cEV5d2c5RzlRLUZYcEZGWHVqckt1T2EwWktSVHlJMS0tYjhjMk9sQlJDajRUZlpIdktWZi1qVENuYUdFTTRJVll0NlZmakRUeV9JYlA2RWNvZXVWdHpRWmEyNjB2c2UyZXpLSGliNGJRdURpTkI0SWczSkp4dmltQ1BuNA?oc=5)
+
+---
+
+### [Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0FJb0JyLTJ0b2tDVmpSTU55ZjJyNmFIUlc5anAyVEUzd0xaalg5SjBCR1dJdjJsNzNZX21IMF9SWDdDVDFKVDVJeE45b3F0UUlvZVlOUjFUcW92bEtuaUpBY1lLb1gtTk5MT1dmQjlQZzZ5T0hHVFFESXh5bUVuR2l1a0RxTW5ONVhBdXRLeFRyS2pld2YyNnNwMzhBX0h1a0Q5cnhXMmpsYkJ1RUt1ZTVqUGw2UkdDdHhZQlRhWjhzYg?oc=5)
+
+2026-12-12
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0FJb0JyLTJ0b2tDVmpSTU55ZjJyNmFIUlc5anAyVEUzd0xaalg5SjBCR1dJdjJsNzNZX21IMF9SWDdDVDFKVDVJeE45b3F0UUlvZVlOUjFUcW92bEtuaUpBY1lLb1gtTk5MT1dmQjlQZzZ5T0hHVFFESXh5bUVuR2l1a0RxTW5ONVhBdXRLeFRyS2pld2YyNnNwMzhBX0h1a0Q5cnhXMmpsYkJ1RUt1ZTVqUGw2UkdDdHhZQlRhWjhzYg?oc=5)
+
+---
+
+### [Facebook billionaire Dustin Moskovitz and wife pledge $3.5 billion, mostly to fight malaria](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWNHUmUyS05DUWgzNTdEQnlqa3VlWEFTcTdrS19SQ0liOEJJZTA0ajA4RGNqeTFKUXRFSk5MRk9jcWFsbGdCZGlydFNMTmR2UEY4M0wwVS1BbVUxNVVPZ0hPR1h0OUtaVmxXQWZwSVBqZ2dvSFF6V20tT0o1Y3VpUkVMajUyM01UcllLVW9oS3RuUDg2bGlfdENtWkc2WTMxMzI3V19ZY1ZEY3Q2Y2ZKWHkydkpPdzFEd1RjYzF0LWtIZWZCMEFYUXppeG1zZw?oc=5)
+
+2026-12-12
+
+Source: [Billionaires.Africa](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWNHUmUyS05DUWgzNTdEQnlqa3VlWEFTcTdrS19SQ0liOEJJZTA0ajA4RGNqeTFKUXRFSk5MRk9jcWFsbGdCZGlydFNMTmR2UEY4M0wwVS1BbVUxNVVPZ0hPR1h0OUtaVmxXQWZwSVBqZ2dvSFF6V20tT0o1Y3VpUkVMajUyM01UcllLVW9oS3RuUDg2bGlfdENtWkc2WTMxMzI3V19ZY1ZEY3Q2Y2ZKWHkydkpPdzFEd1RjYzF0LWtIZWZCMEFYUXppeG1zZw?oc=5)
+
+---
+
+### [WHO: Nigeria, others miss 2025 malaria targets as global deaths hit 634,000 - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5)
+
+2026-12-12
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5)
+
+---
+
+### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+---
+
+### [District-level insecticide susceptibility and resistance intensity of malaria vectors in India.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzhnRU40R0d1ZHlZR2d5TE15WVdfelZqaVhieFo2ZWY4eGh2OXVlUl90a0c1OWREVlRpbmQ4WkxsRk43OERfM0JRelFMcjdXV196V21KT2lzOU5CMjZvWGdvOHpiQVA0VWRJMFlEdXZhcnBUMENpU3lzSUZjdU9IRHVRdnBiUEp2U3c?oc=5)
+
+2026-12-12
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzhnRU40R0d1ZHlZR2d5TE15WVdfelZqaVhieFo2ZWY4eGh2OXVlUl90a0c1OWREVlRpbmQ4WkxsRk43OERfM0JRelFMcjdXV196V21KT2lzOU5CMjZvWGdvOHpiQVA0VWRJMFlEdXZhcnBUMENpU3lzSUZjdU9IRHVRdnBiUEp2U3c?oc=5)
+
+---
+
+### [Malaria Methyltransferases Extend Beyond Histone Regulation](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0ZOSjJwbVBkM0FDOGlqWGoyaXlpTmJNbXJydm9NQkNPSWhFVndYM3ZCb2VHQW5hVXlPdFhQVUFDdl9KVldBY01HSV9LSFJSWnUtSUZCbHlsb3htbmVtZnJvOUcxVjlyLUNhSmk0RTlVaGo3VnoyYWJ5NU4zQUJLaTh3UHBpQkVZSTVkQg?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0ZOSjJwbVBkM0FDOGlqWGoyaXlpTmJNbXJydm9NQkNPSWhFVndYM3ZCb2VHQW5hVXlPdFhQVUFDdl9KVldBY01HSV9LSFJSWnUtSUZCbHlsb3htbmVtZnJvOUcxVjlyLUNhSmk0RTlVaGo3VnoyYWJ5NU4zQUJLaTh3UHBpQkVZSTVkQg?oc=5)
+
+---
 
 ### [Extreme weather could undo decades of progress against malaria](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTjVRR1RsY3JBbHhxN0ptUXRLM1VvZHlEbFNxYTNNYnI1d3BmejFZaXUwNExvVkZ3T2N3Qm9Ub0xfN2tSVTd6aGg4ekthV1dSdWdGaTRraUUzZ0FjU1NQVXlId21zTEliXzZ1VFg4RTNWLXY0bWZoUDVZTTQyTFVMSFFlTjc?oc=5)
 

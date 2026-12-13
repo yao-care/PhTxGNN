@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Spectinomycin. 10 predicted indications."
 permalink: /news/spectinomycin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Spectinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Spectinomycin?">
-<strong>Spectinomycin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Spectinomycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Spectinomycin with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>disease of uterine broad ligament</li>
-<li>celiac trunk compression syndrome</li>
+<li class="indication-matched">celiac trunk compression syndrome<span class="indication-tag">📰 median arcuate ligament syndrome</span></li>
 <li>abdominal ectopic pregnancy</li>
 <li>abdominal cystic lymphangioma</li>
 <li>lymph node palisaded myofibroblastoma</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Spectinomycin with the lates
 <p><a href="{{ '/drugs/spectinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Median Arcuate Ligament Syndrome: Diagnostic Challenges, Vascular Complications and Management](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHJKWGFGbFBfSEZqdEJKb1lzc1otVHMtWVdkQ1JMNXdEcklNZzFOSXFmakhteUU0LWV2NmdoeVB0c2J3RExFYjczQ3BLbHJGQ3BGa1lyOVhzcFNMR1ZNc1pxT3Q1MUsyX18wV3RleGRFT0JfbGJuRWdSamQyakhuVnR3bi1NYWVnZTVWZzNLVmFEWUFuOUE4el8xV1VZT2VNZ2xCSkJ2N3VDSFBlVWxJZjFoR0dnR0UySDFxdjJuRWNqN2cxd2s1Vkl2bw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">median arcuate ligament syndrome</span>
+
+<span class="news-basis">Link: “median arcuate ligament syndrome” → predicted indication “celiac trunk compression syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHJKWGFGbFBfSEZqdEJKb1lzc1otVHMtWVdkQ1JMNXdEcklNZzFOSXFmakhteUU0LWV2NmdoeVB0c2J3RExFYjczQ3BLbHJGQ3BGa1lyOVhzcFNMR1ZNc1pxT3Q1MUsyX18wV3RleGRFT0JfbGJuRWdSamQyakhuVnR3bi1NYWVnZTVWZzNLVmFEWUFuOUE4el8xV1VZT2VNZ2xCSkJ2N3VDSFBlVWxJZjFoR0dnR0UySDFxdjJuRWNqN2cxd2s1Vkl2bw?oc=5)
+
+---
 
 ### [EMA accepts Innoviva's zoliflodacin application for gonorrhea as WHO issues conditional recommendation](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
 
