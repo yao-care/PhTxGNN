@@ -67,49 +67,28 @@ Reports by evidence level:
 
 <!-- local-home:end -->
 
-## Overview
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most PNF entries in these data
 
-PhTxGNN analyzes drugs from the Philippine National Formulary (PNF) using the TxGNN graph neural network to identify potential new therapeutic uses for existing medications.
+| Medicine | PNF entries | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.recent_licence_reviews.size > 0 %}
+### Latest corrections in the review logs
 
-### Key Statistics
+Facts on a report page that were checked against the Philippine National Formulary (PNF) and corrected; each page lists its corrections in its Review Log.
 
-| Metric | Value |
-|--------|-------|
-| PNF Drugs Analyzed | 529 |
-| DrugBank Mapping Rate | 88.7% |
-| Predicted New Indications (known uses excluded) | {{ site.data.site_stats.indications }} |
-| Drug Reports | {{ site.data.drug_stats.total_drugs }} |
-| Unique Diseases | {% assign dz = "" | split: "" %}{% for d in site.drugs %}{% unless d.noindex or d.layout == "id_redirect" %}{% if d.predicted_indications %}{% assign dz = dz | concat: d.predicted_indications %}{% endif %}{% endunless %}{% endfor %}{{ dz | uniq | size }} |
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}{% endif %}
+<!-- home-lists:end -->
 
-## Data Sources
+## More about this site
 
-- **Philippine National Formulary (PNF)**: Essential Medicines List, 8th Edition (2022)
-- **TxGNN**: Graph neural network trained on a knowledge graph; predicts drug-disease relationships (known uses already in the graph are excluded)
-- **DrugBank**: Drug identifier mapping
-
-## Quick Links
-
-- [FHIR API](/fhir/metadata) - Access predictions via FHIR R4 API
-- [SMART App](/smart/launch.html) - Launch SMART on FHIR application
-
-## How It Works
-
-1. **Drug Extraction**: Extract drug names from PNF-EML 2022
-2. **DrugBank Mapping**: Map drug names to standard DrugBank identifiers
-3. **TxGNN Prediction**: Use the TxGNN graph neural network (score ≥ 0.99) to find potential new indications, excluding known uses
-4. **FHIR Export**: Generate FHIR R4 resources for interoperability
-
-## Contact
-
-For questions or feedback, please open an issue on GitHub.
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
 
 ---
 
 *Last updated: {{ page.last_modified_at | date: "%Y-%m-%d" }}*
-
----
-
-## About the Developer
-
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See the
-<a href="{{ '/about/' | relative_url }}">About</a> page for the full company and methodology background.
