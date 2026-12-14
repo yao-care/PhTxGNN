@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 13 articles, 2 related drugs."
+description: "Health news about COPD (obstructive lung disease). 18 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,55 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (18)
+
+### [“A 6-Minute Walk Can Predict Mortality Risk”... ‘STEP Index’ Developed to Determine Prognosis in COPD Patients](https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3RjUGF0NUl1bGNOckxaVkZ4RjFDUUJ1bi1aOWtfcE5ZSHRMTnl1RHY0ejlZeHRFWVU0M0ZGQTRvUi00UW50MzUyZF9TVzhWNjVCTmN3WndISDJ2bHZnXzYybmdITThaMnZZTFFISG1IRGdfQmxwWWhSc1ZqX0hraQ?oc=5)
+
+2026-12-14
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3RjUGF0NUl1bGNOckxaVkZ4RjFDUUJ1bi1aOWtfcE5ZSHRMTnl1RHY0ejlZeHRFWVU0M0ZGQTRvUi00UW50MzUyZF9TVzhWNjVCTmN3WndISDJ2bHZnXzYybmdITThaMnZZTFFISG1IRGdfQmxwWWhSc1ZqX0hraQ?oc=5)
+
+---
+
+### [WATCH: Lung Center of the Philippines (LCP) Executive Director Dr. Jubert Benedicto urges the public to avoid firecrackers and smoke, check air quality, tend gardens and quit vaping and smoking as LCP launches its “Check BAGA” holiday campaign during a press briefing at the LCP Audio Visual Room in Quezon City on Monday (Dec. 14, 2026). 
+
+Benedicto said a rise in respiratory consultations among adults and children in the months leading up to Christmas prompted the campaign. 
+
+Patients aged 19 and above with diagnosed asthma, chronic obstructive pulmonary disease or both may call the new 24-hour respiratory hotline at (02) 8924-6101, local 1338, when symptoms worsen, while those seeking help to quit smoking or vaping may call the nationwide toll-free Quitline at 1558 on weekdays. | PNA video by Ma. Teresa Montemayor](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXlhcElTUDMxOExneWttdFo0VU9LbHZzTmhyNVA2UFE4T1hDSy16aDBiemxudnRYT2Voem1UWm81TEozLTg3S0R1UzFnbjNmbkxWYjYyS3ZsYU1CZTNHakVTcFhiYXBJaEtfWklrRlBPamFSbDZtcjdySkpWVGU0NlJPNVFZYkk3LS1yVkQ4LVRqSGlZcENOb0tkWGJTd3ZxNnFDSFNHbjFFLTg5Njk1eEJ2cUJuX2dMVTVuRWNkYk9kUk5ubExUdnVZc2FnS3hWY25r?oc=5)
+
+2026-12-14
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXlhcElTUDMxOExneWttdFo0VU9LbHZzTmhyNVA2UFE4T1hDSy16aDBiemxudnRYT2Voem1UWm81TEozLTg3S0R1UzFnbjNmbkxWYjYyS3ZsYU1CZTNHakVTcFhiYXBJaEtfWklrRlBPamFSbDZtcjdySkpWVGU0NlJPNVFZYkk3LS1yVkQ4LVRqSGlZcENOb0tkWGJTd3ZxNnFDSFNHbjFFLTg5Njk1eEJ2cUJuX2dMVTVuRWNkYk9kUk5ubExUdnVZc2FnS3hWY25r?oc=5)
+
+---
+
+### [Philippine News Agency. . WATCH: Lung Center of the Philippines (LCP) Emergency Room-Outpatient Department Manager Dr. Randy Joseph Castillo reports that nearly 49 percent of emergency room consultations for asthma, chronic obstructive pulmonary disease and bronchiectasis in 2024 and 2025 occurred from September to December during a press briefing at the LCP Audio Visual Room in Quezon City on Monday (Dec. 14, 2026).
+
+Castillo noted that monthly consultations averaged 67 from February to September and 86 from October to December, a 28.4 percent increase in 2024. 
+
+The monthly average rose from 105 to about 154 over the same periods in 2025, an increase of about 46 percent, he said. (PNA Video by Ma. Teresa Montemayor)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRpbXlLVm9OaDN5SVhkcmJIRHRvcWpPV0xuQzg5R1pUaFZ1dHBESXFQZ1B4ZkFiajE3LV82TklMUHFfdzBqSHVFajlqV183R05WazlpNlNZalV6M2NsNm1EbzJxVmJNeGxENnVoTWhZbGdWWHVPckxJNzd6MllDb3VqRFlBTFVMVS1ZTEtlOEU4aGd4NUhwbkZtRm5VcmZXeUZyeFgyWkhibzdSazhoRmZjc2djZzVHUzNyR19HdmhOUFkyb0JiMklBX25ON3lrR1pn?oc=5)
+
+2026-12-14
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRpbXlLVm9OaDN5SVhkcmJIRHRvcWpPV0xuQzg5R1pUaFZ1dHBESXFQZ1B4ZkFiajE3LV82TklMUHFfdzBqSHVFajlqV183R05WazlpNlNZalV6M2NsNm1EbzJxVmJNeGxENnVoTWhZbGdWWHVPckxJNzd6MllDb3VqRFlBTFVMVS1ZTEtlOEU4aGd4NUhwbkZtRm5VcmZXeUZyeFgyWkhibzdSazhoRmZjc2djZzVHUzNyR19HdmhOUFkyb0JiMklBX25ON3lrR1pn?oc=5)
+
+---
+
+### [72-year-old man with COPD has difficulty breathing, Shelton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWotQjF4cEFENFprRC1QN3ItNnVfRWM0OXA4UjVDeGU4TDdvZEloSWpwS18zaG9PTkpqLVhnY1VIWkttMzFSMWxrSkh3MDlvS05JaVJpY0ZxNDVuUTJvR2FYd3FvSmxsb0N5blV6T0hKQ2hQVU0tdmpoMUN5dTFtQmNHbmVmU1NhSDlXY1dCVndpMnpfak1KOW5mSnliTldqUlRZaGdiUnJRUWR5VzRUcXhENklDU003c0V3?oc=5)
+
+2026-12-14
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWotQjF4cEFENFprRC1QN3ItNnVfRWM0OXA4UjVDeGU4TDdvZEloSWpwS18zaG9PTkpqLVhnY1VIWkttMzFSMWxrSkh3MDlvS05JaVJpY0ZxNDVuUTJvR2FYd3FvSmxsb0N5blV6T0hKQ2hQVU0tdmpoMUN5dTFtQmNHbmVmU1NhSDlXY1dCVndpMnpfak1KOW5mSnliTldqUlRZaGdiUnJRUWR5VzRUcXhENklDU003c0V3?oc=5)
+
+---
+
+### [Promoting policies for managing chronic obstructive pulmonary disease (COPD) and expanding early treatment to reduce the burden of 2.6 trillion VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFBMbkF0VFJqclVKS3JRS1Z4dENXaDRLejFWcWp3RE5VNnlDbHRzYm1LdmJteFkwczZ4YmtNWFM5emJzT1pha1JySFZTRFMwVGZRWnA4RHRlcU41cWhpbjBxTEJPX2dSNXJ0LTB6V1ZCamZ2YkZrVG5RT1JacFBKTHphdWl1QnJpWmhtMXl6VTZiT2wxYnU2aGtNUFZSVmUzWEkyTVdvY0RiXzVfZ0tiMGdEd0Mzd2draEZ6TGhmVU8zRFZGUlRyZ294UGdCYWJGOWVUNERB?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFBMbkF0VFJqclVKS3JRS1Z4dENXaDRLejFWcWp3RE5VNnlDbHRzYm1LdmJteFkwczZ4YmtNWFM5emJzT1pha1JySFZTRFMwVGZRWnA4RHRlcU41cWhpbjBxTEJPX2dSNXJ0LTB6V1ZCamZ2YkZrVG5RT1JacFBKTHphdWl1QnJpWmhtMXl6VTZiT2wxYnU2aGtNUFZSVmUzWEkyTVdvY0RiXzVfZ0tiMGdEd0Mzd2draEZ6TGhmVU8zRFZGUlRyZ294UGdCYWJGOWVUNERB?oc=5)
+
+---
 
 ### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
 

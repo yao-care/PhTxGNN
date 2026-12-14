@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>vulvovaginal candidiasis</li>
+<li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
 <li>esophageal candidiasis</li>
 <li>anogenital human papillomavirus infection</li>
 <li>vulvovaginitis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vulvovaginal candidiasis</span> <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinblastine. 10 predicted indications."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # Vinblastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Vinblastine?">
-<strong>Vinblastine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Vinblastine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Vinblastine Sulfate Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YjBmazlGM3pDNzBWV3dZN3kwNHNMNWhaYWJuTzhJNU4yc1dkVFZEempMaVI5cVduVm1YbEhfaWZsMXM4dXlSMjRIQy1IOWNaT2N0b3JXb2FLZFpKQktxS3JvODYxUHc?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Vinblastine</span>
+
+<span class="news-basis">Link: “vinblastine” → the news mentions this drug</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YjBmazlGM3pDNzBWV3dZN3kwNHNMNWhaYWJuTzhJNU4yc1dkVFZEempMaVI5cVduVm1YbEhfaWZsMXM4dXlSMjRIQy1IOWNaT2N0b3JXb2FLZFpKQktxS3JvODYxUHc?oc=5)
+
+---
 
 ### [Community rallies for Allie (6) in neuroblastoma battle as GoFundMe nears €65k - Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVtY3F2TC1qUlg1dmdQcl9Ec21abDlKZDNYSVlLT3EzNEgwUXJPXzktc21EUW5SRTl0VkFfWEZsMlQtVUtPWE1UVC1hR3lrdFQ1RFA5TnR3TGltZ0VQUFdzcGJXSEh4ekdGTW1lUkR5dzV0Ni1ZWG14THUyVFlJUUdyX1FpRlFUeFp6UTNR?oc=5)
 

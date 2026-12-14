@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 5 articles, 8 related drugs."
+description: "Health news about tuberculosis. 6 articles, 8 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>5 news articles</strong> and 8 related drugs.
+<strong>tuberculosis</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+---
 
 ### [Pneumonic-Type Lung Adenocarcinoma Mimicking Tuberculosis and Organising Pneumonia: A Case of Persistent Bilateral Consolidation in a Never-Smoker](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5)
 

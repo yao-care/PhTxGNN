@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 4 articles, 1 related drugs."
+description: "Health news about asthma. 7 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [WATCH: Lung Center of the Philippines (LCP) Executive Director Dr. Jubert Benedicto urges the public to avoid firecrackers and smoke, check air quality, tend gardens and quit vaping and smoking as LCP launches its “Check BAGA” holiday campaign during a press briefing at the LCP Audio Visual Room in Quezon City on Monday (Dec. 14, 2026). 
+
+Benedicto said a rise in respiratory consultations among adults and children in the months leading up to Christmas prompted the campaign. 
+
+Patients aged 19 and above with diagnosed asthma, chronic obstructive pulmonary disease or both may call the new 24-hour respiratory hotline at (02) 8924-6101, local 1338, when symptoms worsen, while those seeking help to quit smoking or vaping may call the nationwide toll-free Quitline at 1558 on weekdays. | PNA video by Ma. Teresa Montemayor](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXlhcElTUDMxOExneWttdFo0VU9LbHZzTmhyNVA2UFE4T1hDSy16aDBiemxudnRYT2Voem1UWm81TEozLTg3S0R1UzFnbjNmbkxWYjYyS3ZsYU1CZTNHakVTcFhiYXBJaEtfWklrRlBPamFSbDZtcjdySkpWVGU0NlJPNVFZYkk3LS1yVkQ4LVRqSGlZcENOb0tkWGJTd3ZxNnFDSFNHbjFFLTg5Njk1eEJ2cUJuX2dMVTVuRWNkYk9kUk5ubExUdnVZc2FnS3hWY25r?oc=5)
+
+2026-12-14
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXlhcElTUDMxOExneWttdFo0VU9LbHZzTmhyNVA2UFE4T1hDSy16aDBiemxudnRYT2Voem1UWm81TEozLTg3S0R1UzFnbjNmbkxWYjYyS3ZsYU1CZTNHakVTcFhiYXBJaEtfWklrRlBPamFSbDZtcjdySkpWVGU0NlJPNVFZYkk3LS1yVkQ4LVRqSGlZcENOb0tkWGJTd3ZxNnFDSFNHbjFFLTg5Njk1eEJ2cUJuX2dMVTVuRWNkYk9kUk5ubExUdnVZc2FnS3hWY25r?oc=5)
+
+---
+
+### [Philippine News Agency. . WATCH: Lung Center of the Philippines (LCP) Emergency Room-Outpatient Department Manager Dr. Randy Joseph Castillo reports that nearly 49 percent of emergency room consultations for asthma, chronic obstructive pulmonary disease and bronchiectasis in 2024 and 2025 occurred from September to December during a press briefing at the LCP Audio Visual Room in Quezon City on Monday (Dec. 14, 2026).
+
+Castillo noted that monthly consultations averaged 67 from February to September and 86 from October to December, a 28.4 percent increase in 2024. 
+
+The monthly average rose from 105 to about 154 over the same periods in 2025, an increase of about 46 percent, he said. (PNA Video by Ma. Teresa Montemayor)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRpbXlLVm9OaDN5SVhkcmJIRHRvcWpPV0xuQzg5R1pUaFZ1dHBESXFQZ1B4ZkFiajE3LV82TklMUHFfdzBqSHVFajlqV183R05WazlpNlNZalV6M2NsNm1EbzJxVmJNeGxENnVoTWhZbGdWWHVPckxJNzd6MllDb3VqRFlBTFVMVS1ZTEtlOEU4aGd4NUhwbkZtRm5VcmZXeUZyeFgyWkhibzdSazhoRmZjc2djZzVHUzNyR19HdmhOUFkyb0JiMklBX25ON3lrR1pn?oc=5)
+
+2026-12-14
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRpbXlLVm9OaDN5SVhkcmJIRHRvcWpPV0xuQzg5R1pUaFZ1dHBESXFQZ1B4ZkFiajE3LV82TklMUHFfdzBqSHVFajlqV183R05WazlpNlNZalV6M2NsNm1EbzJxVmJNeGxENnVoTWhZbGdWWHVPckxJNzd6MllDb3VqRFlBTFVMVS1ZTEtlOEU4aGd4NUhwbkZtRm5VcmZXeUZyeFgyWkhibzdSazhoRmZjc2djZzVHUzNyR19HdmhOUFkyb0JiMklBX25ON3lrR1pn?oc=5)
+
+---
+
+### [Generate Biomedicines: Initiating 'Hold' GB-0895 Asthma Development And AI Expansion Development - Seeking Alpha](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWZEU1Z6Vm5rQjR6cU9FS01zYWtudHVhSkJjUFlTY3YyUG1QU2NHOGZZSW53Rjl0dGN6SDYzSkRpbzgydWJLU1RETGhmQkVzc3FfU1d3RUxWT0FfNVIyVVE0M0pZSTJpdmxCTlNWRHR4S1FXZ2dtNm44Q2N1NHNKMlhDbXdtVEVDMUhOellpamF1b0xTYWVraHpHQ1V6SENnSThtWjNRQmZXVTN6b0JmM3hhWHNqamVCYkU1bktB?oc=5)
+
+2026-12-14
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWZEU1Z6Vm5rQjR6cU9FS01zYWtudHVhSkJjUFlTY3YyUG1QU2NHOGZZSW53Rjl0dGN6SDYzSkRpbzgydWJLU1RETGhmQkVzc3FfU1d3RUxWT0FfNVIyVVE0M0pZSTJpdmxCTlNWRHR4S1FXZ2dtNm44Q2N1NHNKMlhDbXdtVEVDMUhOellpamF1b0xTYWVraHpHQ1V6SENnSThtWjNRQmZXVTN6b0JmM3hhWHNqamVCYkU1bktB?oc=5)
+
+---
 
 ### [Everyday Health Talk: Nighttime Cough After a Cold Can Signal Asthma in Children](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yY2lFamtrOVRvYXRFNmp0Ni1uejVwcV9GbEdGeVBxNU1oZWZ0Z2Nsb0M0cHB3QWM5cWRCdXVYOFNqMEpjWUo1eV9sd0hyZkM4Z1E?oc=5)
 

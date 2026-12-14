@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifapentine. 10 predicted indications."
 permalink: /news/rifapentine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Rifapentine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Rifapentine?">
-<strong>Rifapentine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Rifapentine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 <p><a href="{{ '/drugs/rifapentine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [BFAR aids fishermen, farmers in Quezon - The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
+
+---
+
+### [DMW-Davao Region aids illegal recruitment, trafficking victims - Philippine News Agency](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmxLdDNsc3hWcDl0cG9iQlZrUFl4UFEyWF9Hb3M2LXZVcTJ5eXN3RVB2ZWtvRm1iWmpLRzFkVng1enRLQ2JhRVZJanFKd1NMS2ZiajU2SDJFc1pJWk9kYzJuNmw0X0ROc0kyb01WR1FnRjdSMkczM2cwaTVrTGVoVF9IYWUya2pKci1QaHRJQUoyZDlCQ1Qw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Philippine News Agency](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmxLdDNsc3hWcDl0cG9iQlZrUFl4UFEyWF9Hb3M2LXZVcTJ5eXN3RVB2ZWtvRm1iWmpLRzFkVng1enRLQ2JhRVZJanFKd1NMS2ZiajU2SDJFc1pJWk9kYzJuNmw0X0ROc0kyb01WR1FnRjdSMkczM2cwaTVrTGVoVF9IYWUya2pKci1QaHRJQUoyZDlCQ1Qw?oc=5)
+
+---
+
+### [Knowledge, attitudes, and practices toward HIV/AIDS and associated factors among Debark University students: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53U1JuUEVHYmhZQ2hITXdhTHJydVlOZWMxRk1hb3BqU1BSMFhCemMwalFyLXdxYk1yUmk4VFRwM1V5SGZ5bDlkWkk4S09NZFdnczZTbGFHX056b0k5bG5F?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53U1JuUEVHYmhZQ2hITXdhTHJydVlOZWMxRk1hb3BqU1BSMFhCemMwalFyLXdxYk1yUmk4VFRwM1V5SGZ5bDlkWkk4S09NZFdnczZTbGFHX056b0k5bG5F?oc=5)
+
+---
+
+### [World AIDS Day - ASEAN Main Portal](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [ASEAN Main Portal](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">genitourinary tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+---
+
+### [LOOKING BACK – HIV/AIDS: Pause for thought](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sT3ZCX19sR3BwU0JKZXZGYUNoZndmQlFQRTJkNjJJWmJNTWRTeEk2Qjc4TWhUME9MaFRRMHBuQ0FheXQ2ZUtCVF9kLXREa0Y5b3hXdDFmVGpnbWVfaktSWE1GMkt0bVBrQ3NmY3hyam5hMTRDZFE3c3hETQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sT3ZCX19sR3BwU0JKZXZGYUNoZndmQlFQRTJkNjJJWmJNTWRTeEk2Qjc4TWhUME9MaFRRMHBuQ0FheXQ2ZUtCVF9kLXREa0Y5b3hXdDFmVGpnbWVfaktSWE1GMkt0bVBrQ3NmY3hyam5hMTRDZFE3c3hETQ?oc=5)
+
+---
+
+### [Dublin’s AIDS Memorial Windows Honor Lives Lost and Caregivers](https://news.google.com/rss/articles/CBMid0FVX3lxTFByWGlsamRkNm1LeWlOT3hmdmlqSTVHTjlid1JqZmpaM0xzNlZqWEJVOW5xelBfNnNVUnB6VVo4bF8zaXNqNUpSMDN5aVkzMFBqVWI0N1VmUVJ2Rm5DWlRCZGtkRktUWXVNM3JfUGNJYUFMTkJaWWFr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Gayety](https://news.google.com/rss/articles/CBMid0FVX3lxTFByWGlsamRkNm1LeWlOT3hmdmlqSTVHTjlid1JqZmpaM0xzNlZqWEJVOW5xelBfNnNVUnB6VVo4bF8zaXNqNUpSMDN5aVkzMFBqVWI0N1VmUVJ2Rm5DWlRCZGtkRktUWXVNM3JfUGNJYUFMTkJaWWFr?oc=5)
+
+---
+
+### [PROVINCIAL LOCAL AIDS COUNCIL CONVENES TO STRENGTHEN HIV PROGRAM IMPLEMENTATION IN LAGUNA - Provincial Government of Laguna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEdTSFBwUU5qWG1aNWxoQS00LXFZOUZSUG9BX2N4enNXMmt2NVEzRGVpd3NLVEUtLUUxUExDN3hkQXUzdVAyNWVjX0RYbFdzRm9QVlN1R0dhR2U1NzdPclRTYWlXZnE4c2M5Tk1yMWxHWFp2SXJPUnpidTBZMld2dnNPcGpUM1Zqa25PNzl1b3dqNmIxSDFMa3hXM2Y5aGpwdFluQW10WE11UHZFU2dhWW91UHl6aVU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Provincial Government of Laguna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEdTSFBwUU5qWG1aNWxoQS00LXFZOUZSUG9BX2N4enNXMmt2NVEzRGVpd3NLVEUtLUUxUExDN3hkQXUzdVAyNWVjX0RYbFdzRm9QVlN1R0dhR2U1NzdPclRTYWlXZnE4c2M5Tk1yMWxHWFp2SXJPUnpidTBZMld2dnNPcGpUM1Zqa25PNzl1b3dqNmIxSDFMa3hXM2Y5aGpwdFluQW10WE11UHZFU2dhWW91UHl6aVU?oc=5)
+
+---
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
@@ -214,6 +294,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMjM4NDR
 
 ---
 
+### [What breast cancer in the family means for men and prostate cancer screening - Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxhUHBzVjRseGlSRno0MUJoT2FIeHZ0Nm1OSnZNYlJqOFotV2l3TmRTVFM1MHhMTjdHZVl0blNabVQ4REFaQTRfcXE3UTVhdXV1c0ZoRmQzMEliMDNodEtHTmRUTzdFWUlvSnRIQWdHV2JwcVRsc29aSUotZHZyWU9rU2kxQUpXeHF0MVl3MW9FbC1TY29WTzFwWkFUWDRLczdpUDhoWGQtMHQzbWMxNE9KV2Z5VEZGVF9kZWZBcVh1dEUtRzVKdEU4VDQ2cHJYUkpoWDdnb0s5dEl4RjNldFVBVktrdnBaRVYweGYzUC1QcThCdUtSUlZpZDRSNXBVTVpiazNscTQ2UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxhUHBzVjRseGlSRno0MUJoT2FIeHZ0Nm1OSnZNYlJqOFotV2l3TmRTVFM1MHhMTjdHZVl0blNabVQ4REFaQTRfcXE3UTVhdXV1c0ZoRmQzMEliMDNodEtHTmRUTzdFWUlvSnRIQWdHV2JwcVRsc29aSUotZHZyWU9rU2kxQUpXeHF0MVl3MW9FbC1TY29WTzFwWkFUWDRLczdpUDhoWGQtMHQzbWMxNE9KV2Z5VEZGVF9kZWZBcVh1dEUtRzVKdEU4VDQ2cHJYUkpoWDdnb0s5dEl4RjNldFVBVktrdnBaRVYweGYzUC1QcThCdUtSUlZpZDRSNXBVTVpiazNscTQ2UQ?oc=5)
+
+---
+
 ### [Pneumonic-Type Lung Adenocarcinoma Mimicking Tuberculosis and Organising Pneumonia: A Case of Persistent Bilateral Consolidation in a Never-Smoker](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5)
 
 2026-12-11 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">pneumonia</span>
@@ -231,6 +321,36 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVl
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5)
+
+---
+
+### [Key Breast Cancer Research Takeaways From the 2025 ASCO Annual Meeting - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
+
+---
+
+### [LS&Co. Honored for Four Decades of Leadership in the Fight Against HIV/AIDS - Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+2026-12-10 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+---
+
+### [Biodesix Gains New York Approval for ESR1 Breast Cancer Test - Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
 
 ---
 
@@ -421,66 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8x
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
-
----
-
-### [A Doctor Says Skin Thickening, Not a Lump, Can Be the First Sign of Lobular Breast Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSNTNmci1SaWRCUXVOS3Q4U19ZdkFPZDlNU0FaMUFIemt3bmw2clNkWS1XUWdCeHBUR2dtNERGNlJNOGFPNEtXdnRDSUkxeml6djRRS2NvQ29tM21MTnJTRTY0cDk0OU1adTV6ajliR0NXbHhlbjZRYXZhUE1ORlFoNUd4emMzazNRWWpHR1AzYm5TUlJwOEZUckxPVi1XMXc?oc=5)
-
----
-
-### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
----
-
-### [World AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
-
----
-
-### [Access to Tuberculosis Treatment Remains a Priority for People with HIV | Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
 
 ---
 

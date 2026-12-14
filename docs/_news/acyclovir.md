@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
 <li>sequela of COVID-19</li>
-<li>vulvovaginal candidiasis</li>
+<li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
 <li>papular urticaria</li>
 <li>disease of orbital region</li>
 <li>epidemic keratoconjunctivitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vulvovaginal candidiasis</span> <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+---
 
 ### [BioVie targets 2027 launches of Phase 3 trials for Bezisterim in Parkinson’s disease and long COVID.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
 
@@ -64,6 +74,16 @@ Source: [WXOW](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmFPMWJnT19R
 
 ---
 
+### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA1V3ZVeGgweTlCbzNKQkgtSUhpYzFIVHZWT05FZEZfRzhSb2FQZEpxS2NfWlNYellxbHVfS0xOaUlNaXJSQnoyMUNoUWs0LW9oYzhSb3EzN0N2VTQ4WFRMYzBtQTktWlpFbEZGWUplbTI2TktmaDMya1ZZZnRVX3prUFlhNWFuaG9TYWhHOGo1RlY5TE51eEFVaU9qVFlF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Farms.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA1V3ZVeGgweTlCbzNKQkgtSUhpYzFIVHZWT05FZEZfRzhSb2FQZEpxS2NfWlNYellxbHVfS0xOaUlNaXJSQnoyMUNoUWs0LW9oYzhSb3EzN0N2VTQ4WFRMYzBtQTktWlpFbEZGWUplbTI2TktmaDMya1ZZZnRVX3prUFlhNWFuaG9TYWhHOGo1RlY5TE51eEFVaU9qVFlF?oc=5)
+
+---
+
 ### [New study looks at GLP-1s as possible long COVID treatment - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1SlMwbjJ3MjFCSHRlT295YzVhOXhkazM2Tk1TS2l4MVg3eVh4NjhJTkVmX25STDNHUVA2ZGJUblIxcmt3bmRCNDVtbkpnQmlJNnBMY0VvZ2FGc0Vn0gFcQVVfeXFMUGl4X1BzNEZ5Tl8zbWF5ZlZlaXh3OXBzbjZjZURTbUZubERwbTVvQnQtc1o0dWRLbkhOaFBHWWRfZjRYVUs5LTN0eEZmdWtBbjRZQUtMNHlKS0JiMks?oc=5)
 
 2026-12-11 <span class="news-indication-tag">long COVID</span>
@@ -71,6 +91,26 @@ Source: [WXOW](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmFPMWJnT19R
 <span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1SlMwbjJ3MjFCSHRlT295YzVhOXhkazM2Tk1TS2l4MVg3eVh4NjhJTkVmX25STDNHUVA2ZGJUblIxcmt3bmRCNDVtbkpnQmlJNnBMY0VvZ2FGc0Vn0gFcQVVfeXFMUGl4X1BzNEZ5Tl8zbWF5ZlZlaXh3OXBzbjZjZURTbUZubERwbTVvQnQtc1o0dWRLbkhOaFBHWWRfZjRYVUs5LTN0eEZmdWtBbjRZQUtMNHlKS0JiMks?oc=5)
+
+---
+
+### [Potato wart findings bring 20-year growing bans to five Dutch plots - Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+---
+
+### [Potato wart fungus found on five farms in northern provinces](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [DutchNews.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
 
 ---
 

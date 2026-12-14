@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Clozapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Clozapine?">
-<strong>Clozapine</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Clozapine</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,97 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (35)
+
+### [Does Maternal Antidepressant Use Increase a Child's Risk of ADHD or Autism? - Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
+
+---
+
+### [Beyond grades: Dubai initiatives shine a light on ADHD and dyslexia - Gulf Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVENBUGlISktjbzQ0eU0teVV2OHRORURpR0h1b2o0V1dMZUlQVzB5YkVHdk04Y0tPQXpzRk01b1ZEbS1XTnRRM1JXVmxfTXBOYS1xemNRYkNYZzg2SEJENmFzN1g0X09WdEJXV0ZZSEEtbG1hRTNPbHpsY3FFdThHVUItbzg3YllsU0ZpSV9LTjZMMFZMVm55UHJ4Yk5hdDFaSjhna19XdF9tOTRrdTc0UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Gulf Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVENBUGlISktjbzQ0eU0teVV2OHRORURpR0h1b2o0V1dMZUlQVzB5YkVHdk04Y0tPQXpzRk01b1ZEbS1XTnRRM1JXVmxfTXBOYS1xemNRYkNYZzg2SEJENmFzN1g0X09WdEJXV0ZZSEEtbG1hRTNPbHpsY3FFdThHVUItbzg3YllsU0ZpSV9LTjZMMFZMVm55UHJ4Yk5hdDFaSjhna19XdF9tOTRrdTc0UQ?oc=5)
+
+---
+
+### [DEA puts concentrated 7-OH in Schedule I; ADHD review leans on primary care; local AI matches cloud models at inbox triage — Morning Medical Update - Medical Economics](https://news.google.com/rss/articles/CBMijgJBVV95cUxPaC04ek1YREIwZkVyU0JrNGg1cm95Y3JfVlY3R0FvZ1FNZmo2RENLZjV3YkRVcWwwTzloZTFUc1JaWTJtNlJwV05DTnVnajF1anVsYk9hcGxIbXZfOFk4ejdlbDZUemkwcFpTYVFOUHMxRW9saENYcHFLOTJTME1MNkhXVFc4Mng0bllDUGhNbUJDVWhLY291a05BZFQ1Rk45NUxsS3NVN2c3NWNNYkJITlJQSmZWeDZlT3NXalJBQkdWNy1GaU1NYW5PaVJWbDhnUlcwYmRhVGU0TVpaV0VYNDVQcUc5R3l4VWRZQmo4UVdMMFZaNGN0UWRIRGxzS1lLal9tOXZ1UDktMUc5SVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Economics](https://news.google.com/rss/articles/CBMijgJBVV95cUxPaC04ek1YREIwZkVyU0JrNGg1cm95Y3JfVlY3R0FvZ1FNZmo2RENLZjV3YkRVcWwwTzloZTFUc1JaWTJtNlJwV05DTnVnajF1anVsYk9hcGxIbXZfOFk4ejdlbDZUemkwcFpTYVFOUHMxRW9saENYcHFLOTJTME1MNkhXVFc4Mng0bllDUGhNbUJDVWhLY291a05BZFQ1Rk45NUxsS3NVN2c3NWNNYkJITlJQSmZWeDZlT3NXalJBQkdWNy1GaU1NYW5PaVJWbDhnUlcwYmRhVGU0TVpaV0VYNDVQcUc5R3l4VWRZQmo4UVdMMFZaNGN0UWRIRGxzS1lLal9tOXZ1UDktMUc5SVE?oc=5)
+
+---
+
+### [Can I treat my ADHD without medication? - Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
+
+---
+
+### [Specific Movement Patterns Linked to ADHD Symptoms in Children - Optometry Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUtqZU9Seng5QWlOMEZWbXNGcHFFdXlxT2RBVkh1bXRCLVg1bHdSS3cxUDhpYUdsNEFkZ01HMVlvM3pRYklmaERpNGFaaEdickpUVUNaT2JFWm11aGkzN0ozWjd0c19FUFVfNjkwam4zbDc0alhrZUJqeWZDVzVMdDE1bC0wUDY1MDZ1V0x4dEZ1ZVo4ZjZkUGpjTjlzM3kzRmxZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUtqZU9Seng5QWlOMEZWbXNGcHFFdXlxT2RBVkh1bXRCLVg1bHdSS3cxUDhpYUdsNEFkZ01HMVlvM3pRYklmaERpNGFaaEdickpUVUNaT2JFWm11aGkzN0ozWjd0c19FUFVfNjkwam4zbDc0alhrZUJqeWZDVzVMdDE1bC0wUDY1MDZ1V0x4dEZ1ZVo4ZjZkUGpjTjlzM3kzRmxZ?oc=5)
+
+---
+
+### [newsGP - Extra 90 WA GPs begin ADHD training](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzZVbGtJanBNSnhqUHp4bjd0VDZXMUJ5S0pkTTNPMHBiRlhDTFlELTBJUWpmdXFvcGk2ekk5dnZOZWJ4RTR2UU9xQU5MNnBvblp1V3JEdnJMNmpYMnFMaVJEMkhiazdiZkp2QnVzVjNwSXNWUWJuS01MUWRwVnVSVnp5UVRvZW1o?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [RACGP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzZVbGtJanBNSnhqUHp4bjd0VDZXMUJ5S0pkTTNPMHBiRlhDTFlELTBJUWpmdXFvcGk2ekk5dnZOZWJ4RTR2UU9xQU5MNnBvblp1V3JEdnJMNmpYMnFMaVJEMkhiazdiZkp2QnVzVjNwSXNWUWJuS01MUWRwVnVSVnp5UVRvZW1o?oc=5)
+
+---
+
+### [WA could receive 90 more ADHD-trained GPs - Medical Republic](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1pPQnJCQnNNOXFxWEZ1bWtZRXhIWFZjZTY2ekNRdEZHbThHei1zLXVRWGpGZlQySlIwakVZdUM4YlliSHB6bnZhTVowZTNrajNkeWh5Y29vejdaLV9RSjJsbTdNT1Z5VmJIOHJDWG1MazBzZHF2MV9fVFR3UXZtTldkVXBWMmpOR01v?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Medical Republic](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1pPQnJCQnNNOXFxWEZ1bWtZRXhIWFZjZTY2ekNRdEZHbThHei1zLXVRWGpGZlQySlIwakVZdUM4YlliSHB6bnZhTVowZTNrajNkeWh5Y29vejdaLV9RSjJsbTdNT1Z5VmJIOHJDWG1MazBzZHF2MV9fVFR3UXZtTldkVXBWMmpOR01v?oc=5)
+
+---
+
+### [WA to expand ADHD training for GPs - Inside State Government](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQVpFblJnLUd4UHJGa3ZCem5fcEVLTmU0WTZYMVRsWW81WThzelhHQTFmZUk0eUpocVZQWEVGc1R5eTBObU5OMS05OHhkNVZIWnFteU9rRTVCUmJaYWt3eHpGVmNGUUhWN25NanMtTHl6WFNBWDVGZ2lYUEtkUHE5Mkln?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Inside State Government](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQVpFblJnLUd4UHJGa3ZCem5fcEVLTmU0WTZYMVRsWW81WThzelhHQTFmZUk0eUpocVZQWEVGc1R5eTBObU5OMS05OHhkNVZIWnFteU9rRTVCUmJaYWt3eHpGVmNGUUhWN25NanMtTHl6WFNBWDVGZ2lYUEtkUHE5Mkln?oc=5)
+
+---
+
+### [More WA GPs Train to Deliver ADHD Care - Mirage News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYmNrSlhtZlVTVElubTB5elhNa2dadTVpTm9nZjhacTVFbzVmVkIySi0tVDJDazlEOEx5ckVSZHRFbl8tRWMwWUt1UEFHak5IU013Mnpla3FRQ2s5ekVheUhldDROSjhlZm5oNTdyTVZsMzk1Nzd1aTc0dk9kbXM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYmNrSlhtZlVTVElubTB5elhNa2dadTVpTm9nZjhacTVFbzVmVkIySi0tVDJDazlEOEx5ckVSZHRFbl8tRWMwWUt1UEFHak5IU013Mnpla3FRQ2s5ekVheUhldDROSjhlZm5oNTdyTVZsMzk1Nzd1aTc0dk9kbXM?oc=5)
+
+---
 
 ### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 

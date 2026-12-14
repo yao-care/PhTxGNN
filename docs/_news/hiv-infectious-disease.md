@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 10 articles, 19 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 18 articles, 19 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # AIDS (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>10 news articles</strong> and 19 related drugs.
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>18 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -54,13 +54,77 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (18)
+
+### [BFAR aids fishermen, farmers in Quezon - The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
+
+2026-12-14
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
+
+---
+
+### [DMW-Davao Region aids illegal recruitment, trafficking victims - Philippine News Agency](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmxLdDNsc3hWcDl0cG9iQlZrUFl4UFEyWF9Hb3M2LXZVcTJ5eXN3RVB2ZWtvRm1iWmpLRzFkVng1enRLQ2JhRVZJanFKd1NMS2ZiajU2SDJFc1pJWk9kYzJuNmw0X0ROc0kyb01WR1FnRjdSMkczM2cwaTVrTGVoVF9IYWUya2pKci1QaHRJQUoyZDlCQ1Qw?oc=5)
+
+2026-12-14
+
+Source: [Philippine News Agency](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmxLdDNsc3hWcDl0cG9iQlZrUFl4UFEyWF9Hb3M2LXZVcTJ5eXN3RVB2ZWtvRm1iWmpLRzFkVng1enRLQ2JhRVZJanFKd1NMS2ZiajU2SDJFc1pJWk9kYzJuNmw0X0ROc0kyb01WR1FnRjdSMkczM2cwaTVrTGVoVF9IYWUya2pKci1QaHRJQUoyZDlCQ1Qw?oc=5)
+
+---
+
+### [Knowledge, attitudes, and practices toward HIV/AIDS and associated factors among Debark University students: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53U1JuUEVHYmhZQ2hITXdhTHJydVlOZWMxRk1hb3BqU1BSMFhCemMwalFyLXdxYk1yUmk4VFRwM1V5SGZ5bDlkWkk4S09NZFdnczZTbGFHX056b0k5bG5F?oc=5)
+
+2026-12-14
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53U1JuUEVHYmhZQ2hITXdhTHJydVlOZWMxRk1hb3BqU1BSMFhCemMwalFyLXdxYk1yUmk4VFRwM1V5SGZ5bDlkWkk4S09NZFdnczZTbGFHX056b0k5bG5F?oc=5)
+
+---
+
+### [World AIDS Day - ASEAN Main Portal](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5)
+
+2026-12-14
+
+Source: [ASEAN Main Portal](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5)
+
+---
+
+### [LOOKING BACK – HIV/AIDS: Pause for thought](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sT3ZCX19sR3BwU0JKZXZGYUNoZndmQlFQRTJkNjJJWmJNTWRTeEk2Qjc4TWhUME9MaFRRMHBuQ0FheXQ2ZUtCVF9kLXREa0Y5b3hXdDFmVGpnbWVfaktSWE1GMkt0bVBrQ3NmY3hyam5hMTRDZFE3c3hETQ?oc=5)
+
+2026-12-14
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sT3ZCX19sR3BwU0JKZXZGYUNoZndmQlFQRTJkNjJJWmJNTWRTeEk2Qjc4TWhUME9MaFRRMHBuQ0FheXQ2ZUtCVF9kLXREa0Y5b3hXdDFmVGpnbWVfaktSWE1GMkt0bVBrQ3NmY3hyam5hMTRDZFE3c3hETQ?oc=5)
+
+---
+
+### [Dublin’s AIDS Memorial Windows Honor Lives Lost and Caregivers](https://news.google.com/rss/articles/CBMid0FVX3lxTFByWGlsamRkNm1LeWlOT3hmdmlqSTVHTjlid1JqZmpaM0xzNlZqWEJVOW5xelBfNnNVUnB6VVo4bF8zaXNqNUpSMDN5aVkzMFBqVWI0N1VmUVJ2Rm5DWlRCZGtkRktUWXVNM3JfUGNJYUFMTkJaWWFr?oc=5)
+
+2026-12-13
+
+Source: [Gayety](https://news.google.com/rss/articles/CBMid0FVX3lxTFByWGlsamRkNm1LeWlOT3hmdmlqSTVHTjlid1JqZmpaM0xzNlZqWEJVOW5xelBfNnNVUnB6VVo4bF8zaXNqNUpSMDN5aVkzMFBqVWI0N1VmUVJ2Rm5DWlRCZGtkRktUWXVNM3JfUGNJYUFMTkJaWWFr?oc=5)
+
+---
+
+### [PROVINCIAL LOCAL AIDS COUNCIL CONVENES TO STRENGTHEN HIV PROGRAM IMPLEMENTATION IN LAGUNA - Provincial Government of Laguna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEdTSFBwUU5qWG1aNWxoQS00LXFZOUZSUG9BX2N4enNXMmt2NVEzRGVpd3NLVEUtLUUxUExDN3hkQXUzdVAyNWVjX0RYbFdzRm9QVlN1R0dhR2U1NzdPclRTYWlXZnE4c2M5Tk1yMWxHWFp2SXJPUnpidTBZMld2dnNPcGpUM1Zqa25PNzl1b3dqNmIxSDFMa3hXM2Y5aGpwdFluQW10WE11UHZFU2dhWW91UHl6aVU?oc=5)
+
+2026-12-13
+
+Source: [Provincial Government of Laguna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEdTSFBwUU5qWG1aNWxoQS00LXFZOUZSUG9BX2N4enNXMmt2NVEzRGVpd3NLVEUtLUUxUExDN3hkQXUzdVAyNWVjX0RYbFdzRm9QVlN1R0dhR2U1NzdPclRTYWlXZnE4c2M5Tk1yMWxHWFp2SXJPUnpidTBZMld2dnNPcGpUM1Zqa25PNzl1b3dqNmIxSDFMa3hXM2Y5aGpwdFluQW10WE11UHZFU2dhWW91UHl6aVU?oc=5)
+
+---
 
 ### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
 
 2026-12-12
 
 Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
+
+### [LS&Co. Honored for Four Decades of Leadership in the Fight Against HIV/AIDS - Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+2026-12-10
+
+Source: [Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
 
 ---
 

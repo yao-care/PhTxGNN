@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "warts (common wart) News"
+title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 2 articles, 1 related drugs."
+description: "Health news about wart (common wart). 5 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
-# warts (common wart) News
+# wart (common wart) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about wart (common wart)?">
+<strong>wart (common wart)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “warts” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “wart” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA1V3ZVeGgweTlCbzNKQkgtSUhpYzFIVHZWT05FZEZfRzhSb2FQZEpxS2NfWlNYellxbHVfS0xOaUlNaXJSQnoyMUNoUWs0LW9oYzhSb3EzN0N2VTQ4WFRMYzBtQTktWlpFbEZGWUplbTI2TktmaDMya1ZZZnRVX3prUFlhNWFuaG9TYWhHOGo1RlY5TE51eEFVaU9qVFlF?oc=5)
+
+2026-12-11
+
+Source: [Farms.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA1V3ZVeGgweTlCbzNKQkgtSUhpYzFIVHZWT05FZEZfRzhSb2FQZEpxS2NfWlNYellxbHVfS0xOaUlNaXJSQnoyMUNoUWs0LW9oYzhSb3EzN0N2VTQ4WFRMYzBtQTktWlpFbEZGWUplbTI2TktmaDMya1ZZZnRVX3prUFlhNWFuaG9TYWhHOGo1RlY5TE51eEFVaU9qVFlF?oc=5)
+
+---
+
+### [Potato wart findings bring 20-year growing bans to five Dutch plots - Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+2026-12-09
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+---
+
+### [Potato wart fungus found on five farms in northern provinces](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
+
+2026-12-09
+
+Source: [DutchNews.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
+
+---
 
 ### [Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
 
