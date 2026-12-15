@@ -1,7 +1,1741 @@
 {
-  "generated": "2026-12-14T14:58:58.637874+00:00",
-  "count": 824,
+  "generated": "2026-12-15T14:29:50.955099+00:00",
+  "count": 869,
   "news": [
+    {
+      "id": "3b8d937b5392",
+      "title": "Future Directions in Platinum-Resistant Ovarian Cancer",
+      "published": "2026-12-15T14:26:52+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e8795062dbc8",
+      "title": "Study finds brain differences in autistic children with specific phobia, a common form of anxiety - Medical Xpress",
+      "published": "2026-12-15T14:20:04+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb01HbzVkYjlCVDl1X1ppR043VENCWkVleDh0ZFlXUzN1dU9aVDVRWnpHWkxuVmVCYWh3N0MzeEFlU1hHaUcxNzlndWZidk45T0xUSkd6bWRoTjN0V3JRaDAzMmxOajFPN1JiYXlhZFBEMFI0R2d4WVllMnd3eFNMUkZqX1ZiZXUzNE9ZZkNqWF9sdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e0f0b6c2678",
+      "title": "Two provinces open public coverage for ovarian cancer drug - Benefits and Pensions Monitor",
+      "published": "2026-12-15T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Benefits and Pensions Monitor",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFd3ZUNyZi1JMU5mSE9PQ3hCTFk1bUM4NWxhUkt3ZFN6d05CLUFjMmdXRDluR2ZtbTYxcG5NaDNBak00dFFfeTdjRlRPek16ZUZRYjFnRGw2cHl5TjRfQ3BsN0pfWk84MEljZU9qUC1yeXIxMkd1cXpSbzhJbzU5eXB0amlwWG84a2ZlTF9QRm5hWVlBNXZLclpwbURQWDU1VWRBSTFxeDVqV3Blb0RfV0JKTExmS3plZHRIV0htUkhSQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b80928f6894a",
+      "title": "Whoever masters AI phobia will succeed Trump - Financial Times",
+      "published": "2026-12-15T12:03:27+00:00",
+      "sources": [
+        {
+          "name": "Financial Times",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVpnMHdNclBZd3FsOWVRVDNHLVlSV2IxRVp3ZU5Gd1FjQlVXWlNNQk5JTGFHenVJQjc4YmpUSC1OTUh0YWpHMHlkSGlmLXkwM2FtV3FTdDl5U0tBaUQ3cFg0a3dEOGJQbEVYcEFnM25HZVR6QXNvVFpyTzJqako0RnhCbWU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40c9884bea20",
+      "title": "Trimethylamine-N-oxide is associated with peritonitis and adverse outcomes in peritoneal dialysis patients",
+      "published": "2026-12-15T11:44:58+00:00",
+      "sources": [
+        {
+          "name": "springermedicine.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTB4by0welRIcWxVSDFaWl83Wkc4NDJHTk9ucTZOTE9NbFpEWXc5Qjgwemh1VUJxUjV0V3Jnbk5jcGNqdVJwejJ3RHFtN2ptcVhoTHM4SUZ5anY4bjdPXzNVWDVqWWxwVEVaVWRjQTI2ZTEyakRYZWVOa0w3TjdkVTZUYUJ1NzJUUVQyLXNwMEEyV0hJZ1l1TDJuMHVFVldBeGh1WDRwdVZlZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "677388c7d54b",
+      "title": "In one ovarian cancer case, ascites organoids signaled platinum resistance early",
+      "published": "2026-12-15T09:22:45+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdKMTVLQXo0Y1poenVEQUJwTTZYQzZ3SkVNZUZqTnFlLUFQbmlhclNpelB5MXJ2c0RNaEYwN0JDZW1mdzQxNWFUU01Fc0p6M251QklQNFE1NnhHRk1OaU12R3RZUE1udkRqYktocHFoTHdlRmNVX2tFZVl5Uk90MTVDeUJBRnlqM2tLQnZrNGJaZ2NBZG5oT0Jka19kUm9zbkxyZ1IwVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cae53313836b",
+      "title": "Osteoarthritis Treatments Still Lack Consistent Evidence of Slowing Joint Damage",
+      "published": "2026-12-15T09:08:52+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnJUam1CZnBVRFZNSnc3RWwyT1Q1QVJSSXhUSWlFdmotY0J0UXpBUU5vemlJSERNRUlTVVl0RDVCc0ZJaWlSb2NYU3hPSERrYTJVNmtCZWVDWjk3YklURFlMMlBSelozRjhEQlhDSEQ5c3NYME5wdjBid1Z0c2R4dHlIZlQ4OC1rX2h6YlNKUm8wZ1RkcDhKZ0RIZGpLeXo5Y2RXRUpFVFc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a634b12e72f",
+      "title": "Computational Study Maps Herbal Compounds and Ovarian Cancer Targets",
+      "published": "2026-12-15T08:38:32+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPczBFazFDY1otU3BxZ3dQSmpXVTFnMjRjSW5KT1A0cmZIQll4ckt1bGtCeURIVUdrd1AwOFd3cVU5alIxbEZXTGZNcm1DZ01ESGpvWVdja05rcG1oNGFNY3NpY0F4cnVVa3NOS3JKbnhPQnFVVGJwc2NnVTdReHgwTWFGVkhJNzVLdjd6Y0ZnU3lHOVZVNDRMNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "813c48959be8",
+      "title": "Research Finds Brain Differences in Autistic Children With Phobias - Mirage News",
+      "published": "2026-12-15T08:24:00+00:00",
+      "sources": [
+        {
+          "name": "Mirage News",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0U1M244eHFmaWw5NEJRUTlaY3hWLTUyTHI1T0xvZG9vbVZzYnd0eXhUSEh4WnlqR2VzR3ZrR3JpT3RmTXZiZzR0Q3BOc19hUzg2dmFydU5SZm5TTEpfMk1jRzVnZnJDbXo4azNtNHIxUWV4bGdhVF81OC1nM1BxWFREem5iNGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "150961a2347d",
+      "title": "What Does Cleo Diagnostics' US Pivotal Trial Mean for Its Ovarian Cancer Test (ASX:COV)?",
+      "published": "2026-12-15T07:37:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGI4UDNXR1AtTkZpXzQ5VlI1emY5RlZwNEhuWjducDYtQjVTNUVNRVh6QUxwRjBPZ1N2clVsNzFCUE5CblYyR2txWGZMRENsVG9XZEFMQm9MV2RPN1NqM09uRmZNa1F3cU1teDd5Nk9TamFKSUQ0TWlRNXl0YlcwQkdPMWR3b2ppSU42MzNhd3RMZXBfeG1mNnJZcWRuRGZNeGpiX3V6b3JQVWJaUG9YYWFZT0tKdW8ydVZ0bnh5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fce432265934",
+      "title": "Review Finds Five Trials Met Endpoints in Resistant Ovarian Cancer",
+      "published": "2026-12-15T06:43:50+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHRndldxd3BEMERPNE53MGVFZzhlcE1NU1hOdGpNSXBYM3FkMmx6cU4xMkx3bGRwN0lZNWdWc01tYmJLMm9KSHpIb2xJQ2E4RllGVWh0WW45Z0tHSVRuYjlCQThWejBscHlnZ1RyUlRFOE5VZHBIWFQteG9qR3VBaFB1NmlTdFFmWEtEU0ZRSXI3V2c5bXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c8358d92723a",
+      "title": "The Year In Glaucoma: 150 Rapid-fire Tips - Review of Optometry",
+      "published": "2026-12-15T05:03:18+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73d9e4b36527",
+      "title": "Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry",
+      "published": "2026-12-15T05:03:18+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "734976c6e715",
+      "title": "PMV Pharma reports 46% response rate for rezatapopt in ovarian cancer trial",
+      "published": "2026-12-15T01:23:01+00:00",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnVNTWRGNjkwOVdZbWw2cjMzLWVfeF83bzVubHRmTU0ybWhCQWlVUWUtWkdVVlVIZzZwcS15cWJSdEtXUVhIOFd0S0hCamJxLUxmYTFmVjNzb2Nxa2JqR0VURldjTGRaUnlLQXZvR3gzcVFnMDRib2p5cklSam5FcWxXVHlXWVZNQVIyaGV6VWlEZU1qOEszMVpkRjNnaXlOMU9pQktBOEk1MlMwd19OVFA4N1VNRzAtQTVsc2dtdEhEZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "238eafc65e28",
+      "title": "Recognizing Peripheral Artery Disease in Wound Care: Doppler Assessment and Team Coordination - HMP Global Learning Network",
+      "published": "2026-12-15T01:12:26+00:00",
+      "sources": [
+        {
+          "name": "HMP Global Learning Network",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEYwTzJ4UnZqODdrQkRsUTladHRpTGhNb0M2MDlOaVlIMkljWXUyUk5BSzhJRmtRbTB1bjRvanBPSW41SlJobTJTNEZFMExYaXN2WlJ5U0lJUW5oVk1Nd0Z1UEktUGxlejFhc3hfMTY0bG1QblJRaVZaSUJnOGtKVVFZXy02RE5KVHU0WF9jZmZzQjZZRUJzelhJcFFwcVY0QnJUbUpObXNpV25rekFvcEVIZkt5MEhxcmRNRU5LMmlKYlk5eEQydGhZNDJ0ckJuMmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peripheral arterial disease",
+          "keyword": "peripheral artery disease",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08ba8a74fbde",
+      "title": "PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data",
+      "published": "2026-12-15T01:08:44+00:00",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e9b3a98fe7f1",
+      "title": "Two contacts of Sirsa villagers who died test positive for malaria - The Times of India",
+      "published": "2026-12-14T23:32:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b282a7a1af83",
+      "title": "Osteoarthritis Cartilage Shows Distinct Degeneration Patterns Across Its Zones",
+      "published": "2026-12-14T22:59:56+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDZwSkdBay1tOVRocmk0a1RidF9STzNQWmg3UVVRSkl6bUQ3OXdzVWJXYTRQcGtmbHprY1JGbTNxb2ZtUC1jS3gzTXd6ZlZUdFFtRHBtMjRZZndSangwXzg3ZmpISmstOV9WRUpXOXhLSVAxVzQtYjlRelpUbUpnVmN6Ni1Xc0gxRDdiZl9sQWIzT2tFSjR1eHM0bGI4MHF6SDhMZ3BR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fba97e599fdc",
+      "title": "Are Orthotics for Foot Osteoarthritis Just a Placebo? - MedPage Today",
+      "published": "2026-12-14T22:02:10+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvZWYyNGZaQTc3Wkx4UGZjTDdtb19WbTNXNFpBVTEySXdVY0F4azNrNTBpcGh2OVR0U0hZM2FSb2ZhNVYzamo3cEx5bmVVUHRYaWNiMWFwOE5TV3JacmdpYnlGZXo2cERJdGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e626ec38794f",
+      "title": "Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds - Medical Xpress",
+      "published": "2026-12-14T22:00:05+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQS01bFVwUVl5aE96MW9iY2dCV2JSa2V1ZkotN25CbGxfR1lWd0ZueUZQUXFGWGVVMkc1WEwwd1I1c1gxeHZyZHY2dVNoMDJwVjBOVVR1V0ZjeUFjVDJqbS1fQ0RvejVoRERPRFVHOVJtX1NMS2haTG4xN0lHd21yeW9kaVY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5a065fb6201",
+      "title": "Egypt becomes first country in Middle East and Africa to offer pioneering, non-invasive treatment for knee osteoarthritis - Egyptian Gazette",
+      "published": "2026-12-14T20:57:18+00:00",
+      "sources": [
+        {
+          "name": "Egyptian Gazette",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0ViQkNuWU9YVmRmVnFYSjBGbHloVFZKalgxUko4aVFMZlY2TUJaUXkwWWlDRGV1LUpsdUlrQVZtVko5V1lfZGZQOE1IMDBoaHFEQVJlQ0dacmFIWW4xcjZzV1M5VnYwLVEtcVo1STI2RS1Pdmg4eWhJaTlhWmZaS05HY3cxbE9aUWhTc0xvdzU2ZFlOVGhHY09rMm9MeGxWVDg4S21jV3lSaFF6WkQyUmFuVk5raEFmTUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd9a5cd205b2",
+      "title": "Cancer patient forced to chase rare heated chemotherapy after specialist unaware it existed",
+      "published": "2026-12-14T19:40:11+00:00",
+      "sources": [
+        {
+          "name": "Stuff",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdUhBekJzRnZDT3dJR0xjY3VXUmVydGQtY3hpVXRlYWR3MExDZDA1YzlKNzBIYUw3RVNvb3E4Qmx2RG52UjZQYVVidnZnOEJ0SER0UnBCMzNLdUZuNWxLaHlRM2traEsxeWtaR25MSG1JeHNOSEJBeVV6Y2J0Yzc1Z1Z0Rnp3bk80U2d2U2JhUlM3X24yNEpTa2UybXhuN1hHbUJtMktxZC1VUVVyQ2NwTUhVcVVjb3k1MDlWZjF4NXdTMkNiNDJEV3Vn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5be9593b4800",
+      "title": "Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry",
+      "published": "2026-12-14T17:54:27+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ac2b9196757",
+      "title": "Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026",
+      "published": "2026-12-14T16:08:11+00:00",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5"
+        },
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "cirrhosis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "003505ae03b1",
+      "title": "Inflammation Index Tracks Ultrasound-Detected Arterial Disease in Hospitalized Diabetes Patients",
+      "published": "2026-12-14T13:39:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd3hSRmZnVUk0TGQ0QUItaXBkUGlfVzRkb2FzcWs3ZEdsblowenh1WmVDNXhtRHBHWnNpcWZoN21SblhTcEl0Tk1UWlF0N2VkS1JrTjhHRVJHOE5zNDJSSU1mNnUxSHliLXV5bnhnS1R0elRkX3g2eWsxOHA3eDA4WG9XSXpwa1hIUjZRdGdoeXpWb0VlZ0hMZkozbWwwa0ZTR2p3c0R3cFIta29Uek0xOE1Ub0JMUk1KT3VpajNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "485745ff91cd",
+      "title": "These are most common phobias passed down to children",
+      "published": "2026-12-14T13:05:18+00:00",
+      "sources": [
+        {
+          "name": "rollercoaster.ie",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODU2a2lrWEZ1MUc5MzRrMlJZejc4YVVVYjd1aHFzbXNRbEQyTHBPMTlkZy1Ddk5KbGsxd2VqSl9uWEZjMDRlcGNNWEpZZnd0RUxQOERyWkNVVy1NMW4yc0RsUjhwOHhyN2t1eW9WQ3dRMmZ6NDBMV1NxdVVzaVg1dHJZZE4yTHNDV2RPbXFfcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6288752c4d6e",
+      "title": "Lower Kt/V Linked to Peritonitis in a Cross-Sectional Dialysis Study",
+      "published": "2026-12-14T06:54:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTE4aHFoZ0dnTHlRaUN5UnpwVi04MVhoM29SVmRETGdBMjVIaEpNUVhabDFqTTFJNWFuZVpPQnNHenoxUzZGQ0s1YVpreTcyUXJydWlUUHZUdmlpOVVQRTNsa3Q5Y0FXUWlIeHRZcEt4RUNJM2JoUEwwS0ozZ1I3aWlTRDhldHVIa1M5ek1IdnJQOWMzem92Mw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efef8c1eccc4",
+      "title": "A child with abdominal pain was found to have a string of magnets that had perforated the small intestine and caused peritonitis.",
+      "published": "2026-12-14T04:57:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHRQSFNNQzNJRWQxUEowN2lrenB3MXZZR252OURhTm4tVGdjdFc1cEtsbl9TWEdrTWtrclExUXlMU051emJmLTZySFFTY21hZ2x3WXZoaWxPU3RlcWpIaG54RlhtWEhad0RoOTNyajFtNlhTeHVRTF8yUDIyemZBelhBM29VS0ZmUE1KNU1LU0RhcEY0RW5mTjZsOEc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2325779d35ea",
+      "title": "A phobia toward common sense - The Spectator Australia",
+      "published": "2026-12-13T14:44:08+00:00",
+      "sources": [
+        {
+          "name": "The Spectator Australia",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "694df2314166",
+      "title": "Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.",
+      "published": "2026-12-13T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "NOLA.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3BXbTR2enpZaHFDSjFlc1EwRWxQYU5kNXpkbVVVaW9qXy1SeU94U3ctUnNaUm5OS0hTb0VtX3QycU1hQjdmWHQ2Wjd0aUxBVUpCaExkNzdHMjF3dDBQOG1uVlpLbXBzckdXT2YyQ1ZlSklyU2pLclVoUkdnQ2hkenlzM2d6QjRWRUx6OVcxR1VVYW9KQ2MwOEg1TDZVbE5tQXZ0WFp3dVZVbFZld1JqS2Z30gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "778deec85305",
+      "title": "Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy",
+      "published": "2026-12-12T13:38:14+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2dc2fa952e70",
+      "title": "Otitis externa ear drop suspension back in stock - Vet Times",
+      "published": "2026-12-12T09:43:47+00:00",
+      "sources": [
+        {
+          "name": "Vet Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "otitis externa",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            },
+            {
+              "slug": "sulfacetamide",
+              "name": "Sulfacetamide",
+              "url": "/drugs/sulfacetamide/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30cbb0c3ca61",
+      "title": "One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection",
+      "published": "2026-12-12T02:28:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "plasmodium falciparum malaria",
+          "keyword": "falciparum malaria",
+          "related_drugs": [
+            {
+              "slug": "colchicine",
+              "name": "Colchicine",
+              "url": "/drugs/colchicine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb3cf781bc49",
+      "title": "Home of Phobia (2004)",
+      "published": "2026-12-12T02:00:08+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91bea09b7059",
+      "title": "Malaria Methyltransferases Extend Beyond Histone Regulation",
+      "published": "2026-12-11T22:48:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0ZOSjJwbVBkM0FDOGlqWGoyaXlpTmJNbXJydm9NQkNPSWhFVndYM3ZCb2VHQW5hVXlPdFhQVUFDdl9KVldBY01HSV9LSFJSWnUtSUZCbHlsb3htbmVtZnJvOUcxVjlyLUNhSmk0RTlVaGo3VnoyYWJ5NU4zQUJLaTh3UHBpQkVZSTVkQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7ca69780bfa",
+      "title": "Peripheral Artery Disease Care at UVA Health: Expanding Access Through the Cath Lab - UVA Health",
+      "published": "2026-12-11T19:26:45+00:00",
+      "sources": [
+        {
+          "name": "UVA Health",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzBmQk9iWjBJa1hsdDdITk1PVjR0aGM0MFgzeXJ6Vm5WaWd1YTE1Vm1JUTF5YUFlNzJlUHlFX2tIYnJuYWZwUUhENjJMU2Z3Z2FpVmRoNGtOa2VZUWh5UGhuc19qWlktYjg2anpMaTRHTFBac0lrZDUzRkloU3hnZWMybw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peripheral arterial disease",
+          "keyword": "peripheral artery disease",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6da0c570806",
+      "title": "Santen’s DE-117B Glaucoma Study Reaches a Key Milestone in China",
+      "published": "2026-12-11T16:30:36+00:00",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c0b1a81f360",
+      "title": "Nurse-Led Hypertension Care Improves Blood Pressure in People With HIV - Mirage News",
+      "published": "2026-12-11T16:04:00+00:00",
+      "sources": [
+        {
+          "name": "Mirage News",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGdoaEU4U01TRldxX2JJWXlPZzBVREEyM2lkZ2ltdktQdE1zQ1RXY0VDY2ZPMUxRSUYxMTdINWpMUEswQ2NoWDhySDk1QUV0MEV6dkl0TnFZeDNuWFVuUDJpUkhEY3VCaGxIZEpxUWhRZGVTY3VzQk9oQl82SDRJUEdkdUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bf6310f89f2e",
+      "title": "Pharmacists Hold the Key in Getting Pediatric Amoxicillin Doses Right | ASHP Midyear 2026 - Drug Topics",
+      "published": "2026-12-11T15:09:04+00:00",
+      "sources": [
+        {
+          "name": "Drug Topics",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnlxLS14eFo4dm5DVllJVEpPUUhSdk9PV3VROGlBb0NMY0kwS1c0aFBuc1Y3dTNyMjRYUHFEakdIM1FKaE0zLTAxTlR6UFZMSEZtRG5jdjRHbVBoMkdsSktjLXBTRVlvUWtlcjFFX3VCMk5KUlFHa0dnWE54Q2QxLXVLUjR6ZWdhd0hWT25hbnEzUHpxQ2E3ZWU5Y1B3NHFlQVY4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "amoxicillin",
+          "name": "Amoxicillin",
+          "slug": "amoxicillin",
+          "url": "/drugs/amoxicillin/"
+        }
+      ]
+    },
+    {
+      "id": "77f5ec627c8e",
+      "title": "Kim Woo-bin Confesses Attention Phobia During Filming",
+      "published": "2026-12-11T10:37:06+00:00",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9e2faf33d1b",
+      "title": "Peritonitis | Abdominal Infection, Inflammation & Treatment",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ1Q4OVhjeml5a2FIdUFSQ3gzUlhiS21jUmZfbHUtcXB0NXZGS29ZQmxzb1F1ellLQ0VhOE9CVm0wRjZhd0ZHRl9nWHVVRmV3dy1xRWoyVThtUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd1cd2ec90a8",
+      "title": "Regeneron Advances Early Test of New Glaucoma Drug",
+      "published": "2026-12-10T16:31:22+00:00",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "236b86754195",
+      "title": "Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health - Hindustan Times",
+      "published": "2026-12-10T08:41:25+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "755ca7f9f6f0",
+      "title": "Phelan-McDermid Syndrome: What Parents Should Know About Regression",
+      "published": "2026-12-09T22:56:01+00:00",
+      "sources": [
+        {
+          "name": "www.autism360.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemhMMm9DdzdvUEJkY0oxUEYzLVdyX29hODB3TWhPZTlxejNaU1ZwSFNvU0xQUG1GNlpFOUVWcDktb0FKaGlROUczZzJBMk9KRjJuUFViNmUyTThTOFJvSUViT0dnTUdXSUZNSzNFR1RBZHhnUTB2LWFodVBzejNJXzRCYXhuZ2RUWkJ1MFlJTXdZd2UxRGFCcEJyODc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc713a0b1dfe",
+      "title": "ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times",
+      "published": "2026-12-09T14:29:53+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "open-angle glaucoma",
+          "keyword": "open-angle glaucoma",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "thiamine",
+              "name": "Thiamine",
+              "url": "/drugs/thiamine/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e77a9a005f48",
+      "title": "malaria",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0330085e6f5f",
+      "title": "Lower-Limb and Carotid Ultrasound Grades Linked in Hospitalised Type 2 Diabetes",
+      "published": "2026-12-08T14:44:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOU9tMkRfX2JnYWVKWkpNOWJSc2IxWDhaS0lBZHRuNzhieFNEYV9selprQjVNQ1dwZXYtcC10SU1VbUZFRmk2cXBMZ2MtTXcwLTVsVVZrUEM2dHZxNUgzQzdjTS1JYmtmQS1FWko5RTJsMWYxZUxHZWJDS0dLdEtVTHNiaVhhclRFS3dLaXYzRjBjUVlhYXlzTWlkcUNWWEpaS0ZGRlFKQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "e97a522e6fad",
       "title": "Does Maternal Antidepressant Use Increase a Child's Risk of ADHD or Autism? - Technology Networks",
@@ -4773,43 +6507,6 @@
       ]
     },
     {
-      "id": "30cbb0c3ca61",
-      "title": "One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection",
-      "published": "2026-12-12T02:28:42+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "plasmodium falciparum malaria",
-          "keyword": "falciparum malaria",
-          "related_drugs": [
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6c5b0762d202",
       "title": "District-level insecticide susceptibility and resistance intensity of malaria vectors in India.",
       "published": "2026-12-12T00:42:14+00:00",
@@ -4902,31 +6599,6 @@
               "slug": "lactulose",
               "name": "Lactulose",
               "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91bea09b7059",
-      "title": "Malaria Methyltransferases Extend Beyond Histone Regulation",
-      "published": "2026-12-11T22:48:41+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0ZOSjJwbVBkM0FDOGlqWGoyaXlpTmJNbXJydm9NQkNPSWhFVndYM3ZCb2VHQW5hVXlPdFhQVUFDdl9KVldBY01HSV9LSFJSWnUtSUZCbHlsb3htbmVtZnJvOUcxVjlyLUNhSmk0RTlVaGo3VnoyYWJ5NU4zQUJLaTh3UHBpQkVZSTVkQg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,54 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <li>epiglottitis</li>
 <li>laryngitis</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal infection</span></li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li>infectious otitis media</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (22)
+
+### [Trimethylamine-N-oxide is associated with peritonitis and adverse outcomes in peritoneal dialysis patients](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTB4by0welRIcWxVSDFaWl83Wkc4NDJHTk9ucTZOTE9NbFpEWXc5Qjgwemh1VUJxUjV0V3Jnbk5jcGNqdVJwejJ3RHFtN2ptcVhoTHM4SUZ5anY4bjdPXzNVWDVqWWxwVEVaVWRjQTI2ZTEyakRYZWVOa0w3TjdkVTZUYUJ1NzJUUVQyLXNwMEEyV0hJZ1l1TDJuMHVFVldBeGh1WDRwdVZlZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTB4by0welRIcWxVSDFaWl83Wkc4NDJHTk9ucTZOTE9NbFpEWXc5Qjgwemh1VUJxUjV0V3Jnbk5jcGNqdVJwejJ3RHFtN2ptcVhoTHM4SUZ5anY4bjdPXzNVWDVqWWxwVEVaVWRjQTI2ZTEyakRYZWVOa0w3TjdkVTZUYUJ1NzJUUVQyLXNwMEEyV0hJZ1l1TDJuMHVFVldBeGh1WDRwdVZlZw?oc=5)
+
+---
+
+### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cirrhosis</span> <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+---
+
+### [Lower Kt/V Linked to Peritonitis in a Cross-Sectional Dialysis Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTE4aHFoZ0dnTHlRaUN5UnpwVi04MVhoM29SVmRETGdBMjVIaEpNUVhabDFqTTFJNWFuZVpPQnNHenoxUzZGQ0s1YVpreTcyUXJydWlUUHZUdmlpOVVQRTNsa3Q5Y0FXUWlIeHRZcEt4RUNJM2JoUEwwS0ozZ1I3aWlTRDhldHVIa1M5ek1IdnJQOWMzem92Mw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTE4aHFoZ0dnTHlRaUN5UnpwVi04MVhoM29SVmRETGdBMjVIaEpNUVhabDFqTTFJNWFuZVpPQnNHenoxUzZGQ0s1YVpreTcyUXJydWlUUHZUdmlpOVVQRTNsa3Q5Y0FXUWlIeHRZcEt4RUNJM2JoUEwwS0ozZ1I3aWlTRDhldHVIa1M5ek1IdnJQOWMzem92Mw?oc=5)
+
+---
+
+### [A child with abdominal pain was found to have a string of magnets that had perforated the small intestine and caused peritonitis.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHRQSFNNQzNJRWQxUEowN2lrenB3MXZZR252OURhTm4tVGdjdFc1cEtsbl9TWEdrTWtrclExUXlMU051emJmLTZySFFTY21hZ2x3WXZoaWxPU3RlcWpIaG54RlhtWEhad0RoOTNyajFtNlhTeHVRTF8yUDIyemZBelhBM29VS0ZmUE1KNU1LU0RhcEY0RW5mTjZsOEc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHRQSFNNQzNJRWQxUEowN2lrenB3MXZZR252OURhTm4tVGdjdFc1cEtsbl9TWEdrTWtrclExUXlMU051emJmLTZySFFTY21hZ2x3WXZoaWxPU3RlcWpIaG54RlhtWEhad0RoOTNyajFtNlhTeHVRTF8yUDIyemZBelhBM29VS0ZmUE1KNU1LU0RhcEY0RW5mTjZsOEc?oc=5)
+
+---
 
 ### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
@@ -56,6 +96,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVX
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxNU29xa3NaVlI1Vm9iM0d5clV4R2o2Vm5DeVJ6bGtWaWRPMl9mSTNOcTV6Vk1tNENqX3puUTBNWFVwdlB4S2NSV3M0cHlUYU1tMnlUaXBEejM1c0xXSTljVS1oT3poVmNRekVUWWFKTG8yWjNLQkZrNUNDUldzNTZwNEstSVB3OHJXRmc2ZUg4eW54UmF2X1kyeU9DQnN5b3oyVnBHU09Ha0QzNkN6cFZDN1BmV0Y2RVJfSGJSc21XTEpfWFV1S3pRUm1PdVhzRmpDZ2t0NUZJWm5NUF9GYzBXMFZTRXA5WU9nZkxuN1VrenBoZzBLYWxJTFRRaXo5dDYxODFyWUZ6aFBPVmxuSkZQczFB?oc=5)
+
+---
+
+### [Peritonitis | Abdominal Infection, Inflammation & Treatment](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ1Q4OVhjeml5a2FIdUFSQ3gzUlhiS21jUmZfbHUtcXB0NXZGS29ZQmxzb1F1ellLQ0VhOE9CVm0wRjZhd0ZHRl9nWHVVRmV3dy1xRWoyVThtUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ1Q4OVhjeml5a2FIdUFSQ3gzUlhiS21jUmZfbHUtcXB0NXZGS29ZQmxzb1F1ellLQ0VhOE9CVm0wRjZhd0ZHRl9nWHVVRmV3dy1xRWoyVThtUQ?oc=5)
 
 ---
 

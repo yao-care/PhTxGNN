@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+---
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 

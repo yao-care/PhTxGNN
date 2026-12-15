@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 9 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 17 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (17)
+
+### [Future Directions in Platinum-Resistant Ovarian Cancer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5)
+
+2026-12-15
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5)
+
+---
+
+### [Two provinces open public coverage for ovarian cancer drug - Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFd3ZUNyZi1JMU5mSE9PQ3hCTFk1bUM4NWxhUkt3ZFN6d05CLUFjMmdXRDluR2ZtbTYxcG5NaDNBak00dFFfeTdjRlRPek16ZUZRYjFnRGw2cHl5TjRfQ3BsN0pfWk84MEljZU9qUC1yeXIxMkd1cXpSbzhJbzU5eXB0amlwWG84a2ZlTF9QRm5hWVlBNXZLclpwbURQWDU1VWRBSTFxeDVqV3Blb0RfV0JKTExmS3plZHRIV0htUkhSQQ?oc=5)
+
+2026-12-15
+
+Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFd3ZUNyZi1JMU5mSE9PQ3hCTFk1bUM4NWxhUkt3ZFN6d05CLUFjMmdXRDluR2ZtbTYxcG5NaDNBak00dFFfeTdjRlRPek16ZUZRYjFnRGw2cHl5TjRfQ3BsN0pfWk84MEljZU9qUC1yeXIxMkd1cXpSbzhJbzU5eXB0amlwWG84a2ZlTF9QRm5hWVlBNXZLclpwbURQWDU1VWRBSTFxeDVqV3Blb0RfV0JKTExmS3plZHRIV0htUkhSQQ?oc=5)
+
+---
+
+### [In one ovarian cancer case, ascites organoids signaled platinum resistance early](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdKMTVLQXo0Y1poenVEQUJwTTZYQzZ3SkVNZUZqTnFlLUFQbmlhclNpelB5MXJ2c0RNaEYwN0JDZW1mdzQxNWFUU01Fc0p6M251QklQNFE1NnhHRk1OaU12R3RZUE1udkRqYktocHFoTHdlRmNVX2tFZVl5Uk90MTVDeUJBRnlqM2tLQnZrNGJaZ2NBZG5oT0Jka19kUm9zbkxyZ1IwVQ?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdKMTVLQXo0Y1poenVEQUJwTTZYQzZ3SkVNZUZqTnFlLUFQbmlhclNpelB5MXJ2c0RNaEYwN0JDZW1mdzQxNWFUU01Fc0p6M251QklQNFE1NnhHRk1OaU12R3RZUE1udkRqYktocHFoTHdlRmNVX2tFZVl5Uk90MTVDeUJBRnlqM2tLQnZrNGJaZ2NBZG5oT0Jka19kUm9zbkxyZ1IwVQ?oc=5)
+
+---
+
+### [Computational Study Maps Herbal Compounds and Ovarian Cancer Targets](https://news.google.com/rss/articles/CBMimAFBVV95cUxPczBFazFDY1otU3BxZ3dQSmpXVTFnMjRjSW5KT1A0cmZIQll4ckt1bGtCeURIVUdrd1AwOFd3cVU5alIxbEZXTGZNcm1DZ01ESGpvWVdja05rcG1oNGFNY3NpY0F4cnVVa3NOS3JKbnhPQnFVVGJwc2NnVTdReHgwTWFGVkhJNzVLdjd6Y0ZnU3lHOVZVNDRMNQ?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPczBFazFDY1otU3BxZ3dQSmpXVTFnMjRjSW5KT1A0cmZIQll4ckt1bGtCeURIVUdrd1AwOFd3cVU5alIxbEZXTGZNcm1DZ01ESGpvWVdja05rcG1oNGFNY3NpY0F4cnVVa3NOS3JKbnhPQnFVVGJwc2NnVTdReHgwTWFGVkhJNzVLdjd6Y0ZnU3lHOVZVNDRMNQ?oc=5)
+
+---
+
+### [What Does Cleo Diagnostics' US Pivotal Trial Mean for Its Ovarian Cancer Test (ASX:COV)?](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGI4UDNXR1AtTkZpXzQ5VlI1emY5RlZwNEhuWjducDYtQjVTNUVNRVh6QUxwRjBPZ1N2clVsNzFCUE5CblYyR2txWGZMRENsVG9XZEFMQm9MV2RPN1NqM09uRmZNa1F3cU1teDd5Nk9TamFKSUQ0TWlRNXl0YlcwQkdPMWR3b2ppSU42MzNhd3RMZXBfeG1mNnJZcWRuRGZNeGpiX3V6b3JQVWJaUG9YYWFZT0tKdW8ydVZ0bnh5QQ?oc=5)
+
+2026-12-15
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGI4UDNXR1AtTkZpXzQ5VlI1emY5RlZwNEhuWjducDYtQjVTNUVNRVh6QUxwRjBPZ1N2clVsNzFCUE5CblYyR2txWGZMRENsVG9XZEFMQm9MV2RPN1NqM09uRmZNa1F3cU1teDd5Nk9TamFKSUQ0TWlRNXl0YlcwQkdPMWR3b2ppSU42MzNhd3RMZXBfeG1mNnJZcWRuRGZNeGpiX3V6b3JQVWJaUG9YYWFZT0tKdW8ydVZ0bnh5QQ?oc=5)
+
+---
+
+### [Review Finds Five Trials Met Endpoints in Resistant Ovarian Cancer](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHRndldxd3BEMERPNE53MGVFZzhlcE1NU1hOdGpNSXBYM3FkMmx6cU4xMkx3bGRwN0lZNWdWc01tYmJLMm9KSHpIb2xJQ2E4RllGVWh0WW45Z0tHSVRuYjlCQThWejBscHlnZ1RyUlRFOE5VZHBIWFQteG9qR3VBaFB1NmlTdFFmWEtEU0ZRSXI3V2c5bXc?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHRndldxd3BEMERPNE53MGVFZzhlcE1NU1hOdGpNSXBYM3FkMmx6cU4xMkx3bGRwN0lZNWdWc01tYmJLMm9KSHpIb2xJQ2E4RllGVWh0WW45Z0tHSVRuYjlCQThWejBscHlnZ1RyUlRFOE5VZHBIWFQteG9qR3VBaFB1NmlTdFFmWEtEU0ZRSXI3V2c5bXc?oc=5)
+
+---
+
+### [PMV Pharma reports 46% response rate for rezatapopt in ovarian cancer trial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnVNTWRGNjkwOVdZbWw2cjMzLWVfeF83bzVubHRmTU0ybWhCQWlVUWUtWkdVVlVIZzZwcS15cWJSdEtXUVhIOFd0S0hCamJxLUxmYTFmVjNzb2Nxa2JqR0VURldjTGRaUnlLQXZvR3gzcVFnMDRib2p5cklSam5FcWxXVHlXWVZNQVIyaGV6VWlEZU1qOEszMVpkRjNnaXlOMU9pQktBOEk1MlMwd19OVFA4N1VNRzAtQTVsc2dtdEhEZw?oc=5)
+
+2026-12-15
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnVNTWRGNjkwOVdZbWw2cjMzLWVfeF83bzVubHRmTU0ybWhCQWlVUWUtWkdVVlVIZzZwcS15cWJSdEtXUVhIOFd0S0hCamJxLUxmYTFmVjNzb2Nxa2JqR0VURldjTGRaUnlLQXZvR3gzcVFnMDRib2p5cklSam5FcWxXVHlXWVZNQVIyaGV6VWlEZU1qOEszMVpkRjNnaXlOMU9pQktBOEk1MlMwd19OVFA4N1VNRzAtQTVsc2dtdEhEZw?oc=5)
+
+---
+
+### [PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+2026-12-15
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+---
 
 ### [Ovarian Cancer Review Links Tumor Histotypes to Targeted Therapy Evidence](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0E1M2s3aEZqYTBQM3RoY25CNDZKT1lnbFJuSFNoTkpnM3lXQ3FmYUFZY2lHZndHZEx5ajFWNWVwTjFBWnZQSTBud094cVJaSTBwLTU3QTZWQjBGcUZZbE1VcGc4Qmg1MEp5em1seFVSX2tmbFBiUVFKRnNNMldTMTFsQWhNRDVaTjB3UDdNXzB0NnBRdmNNOGtmdy1XOUk?oc=5)
 

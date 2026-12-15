@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daclatasvir. 10 predicted indications."
 permalink: /news/daclatasvir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Daclatasvir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 </div>
 
 ## Related News (50)
+
+### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cirrhosis</span> <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+---
 
 ### [BFAR aids fishermen, farmers in Quezon - The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2F
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Qazinform](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UdIBjwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UQ?oc=5)
-
----
-
-### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Ritonavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cirrhosis</span> <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+---
 
 ### [BFAR aids fishermen, farmers in Quezon - The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
 
@@ -524,16 +534,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNV
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1naHlmc1Z1TElGcXFTdEVuUGpQMlRKb1hLVUpOMHdlYVo1ZmxLNlhJV1FCWFZSLV96dEVibERKUXB1UUM5X2Z4TjJqNXVGV2JtbDB4V1NIMFNHR3NKLV9nYzItSW1Qbnc4?oc=5)
-
----
-
-### [Chronic Hepatitis B Virus Pipeline Insights 2026: Novel](https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2JyZ0g3Q3dqX3ViZjVtNHB4dEoyYVpSQng3RXhMOXF6SWQyTDRqZHFxT0M4Q3NBd1lqQzd2Zko0YTNnc3A2Nk5DMl8xTlIycmVLcDQ2RjVBZmNKUFFiYnhfMm5jLUwxZURnQTVKSXYtWEhqNWpUM0V3NGQ4c1FNOWZuZ29sRnVOSFUzanp0VUs0Tnhi?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2JyZ0g3Q3dqX3ViZjVtNHB4dEoyYVpSQng3RXhMOXF6SWQyTDRqZHFxT0M4Q3NBd1lqQzd2Zko0YTNnc3A2Nk5DMl8xTlIycmVLcDQ2RjVBZmNKUFFiYnhfMm5jLUwxZURnQTVKSXYtWEhqNWpUM0V3NGQ4c1FNOWZuZ29sRnVOSFUzanp0VUs0Tnhi?oc=5)
 
 ---
 

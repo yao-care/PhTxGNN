@@ -3,9 +3,9 @@ layout: default
 title: "malarya (malaria) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malarya (malaria). 21 articles, 1 related drugs."
+description: "Health news about malarya (malaria). 24 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # malarya (malaria) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about malarya (malaria)?">
-<strong>malarya (malaria)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>malarya (malaria)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “malarya” and lists t
 </ul>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [Two contacts of Sirsa villagers who died test positive for malaria - The Times of India](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5)
+
+2026-12-14
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5)
+
+---
 
 ### [Busia Governor lauds Community Health Promoters for reducing malaria cases - Kenya News Agency](https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhOUlZITG1JNGU3a0doSnpERHpULXNmQkVRMWRFS2xoZ041UFVBR2hVOW1WaEwwTkRxN0hxdkFhblU3WldVN19SSFZhUHVDVXdXUnpFWURGbHFIbnBvdElRZTZrakwzbEhvUzFISlR1RzBqTTBwd3owUGRJZjA0VXM3ODJmNTJnT1RpMFo2Si1FU2lnZ0RBMEhubFZSYW1EWGRqc2pR?oc=5)
 
@@ -53,6 +61,14 @@ Source: [aapnews.aap.com.au](https://news.google.com/rss/articles/CBMijwFBVV95cU
 2026-12-12
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0FJb0JyLTJ0b2tDVmpSTU55ZjJyNmFIUlc5anAyVEUzd0xaalg5SjBCR1dJdjJsNzNZX21IMF9SWDdDVDFKVDVJeE45b3F0UUlvZVlOUjFUcW92bEtuaUpBY1lLb1gtTk5MT1dmQjlQZzZ5T0hHVFFESXh5bUVuR2l1a0RxTW5ONVhBdXRLeFRyS2pld2YyNnNwMzhBX0h1a0Q5cnhXMmpsYkJ1RUt1ZTVqUGw2UkdDdHhZQlRhWjhzYg?oc=5)
+
+---
+
+### [Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
+
+2026-12-12
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODBzeC1aZVVqRGUzdlBFU0ZuNHIxdDM3V1hqWGFUZWhTcnlJbWl4WDdFNzNpRHZGUG04NUZQVkZUTDUxLUFqUi10UjhnYkJxNnRveWpzUmJlTzNMZk9taWJtcmktLWNkckx4VFRfWGs4UFBlRmRHNFBBQVRndEJicm1oaXZsMzczR2plZUNXMW5hNHNsSldpTkRaR2tYNWY2NExmbjhIRElGTmdqWUFDLU15SGJ1al9xV1FMVFotOWhkZ2tYcXcwOXFvb0c2QU9IR3NJSFozS0liaEZNMWVscGZ3?oc=5)
 
 ---
 
@@ -93,6 +109,14 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzhnRU40R0d1
 2026-12-11
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0ZOSjJwbVBkM0FDOGlqWGoyaXlpTmJNbXJydm9NQkNPSWhFVndYM3ZCb2VHQW5hVXlPdFhQVUFDdl9KVldBY01HSV9LSFJSWnUtSUZCbHlsb3htbmVtZnJvOUcxVjlyLUNhSmk0RTlVaGo3VnoyYWJ5NU4zQUJLaTh3UHBpQkVZSTVkQg?oc=5)
+
+---
+
+### [malaria](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
+
+2026-12-09
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
 
 ---
 

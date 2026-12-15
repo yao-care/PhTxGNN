@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bisoprolol. 4 predicted indications."
 permalink: /news/bisoprolol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Bisoprolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Bisoprolol?">
-<strong>Bisoprolol</strong> currently has <strong>26 news articles</strong>, with 4 predicted indications.
+<strong>Bisoprolol</strong> currently has <strong>27 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Bisoprolol with the latest h
 <p><a href="{{ '/drugs/bisoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
 
@@ -45,6 +45,16 @@ This page combines the AI-predicted indications for Bisoprolol with the latest h
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+---
+
+### [Nurse-Led Hypertension Care Improves Blood Pressure in People With HIV - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGdoaEU4U01TRldxX2JJWXlPZzBVREEyM2lkZ2ltdktQdE1zQ1RXY0VDY2ZPMUxRSUYxMTdINWpMUEswQ2NoWDhySDk1QUV0MEV6dkl0TnFZeDNuWFVuUDJpUkhEY3VCaGxIZEpxUWhRZGVTY3VzQk9oQl82SDRJUEdkdUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGdoaEU4U01TRldxX2JJWXlPZzBVREEyM2lkZ2ltdktQdE1zQ1RXY0VDY2ZPMUxRSUYxMTdINWpMUEswQ2NoWDhySDk1QUV0MEV6dkl0TnFZeDNuWFVuUDJpUkhEY3VCaGxIZEpxUWhRZGVTY3VzQk9oQl82SDRJUEdkdUQ?oc=5)
 
 ---
 

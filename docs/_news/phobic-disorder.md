@@ -3,9 +3,9 @@ layout: default
 title: "phobia (phobic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phobia (phobic disorder). 6 articles, 1 related drugs."
+description: "Health news about phobia (phobic disorder). 13 articles, 1 related drugs."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # phobia (phobic disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about phobia (phobic disorder)?">
-<strong>phobia (phobic disorder)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>phobia (phobic disorder)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “phobia” and lists th
 </ul>
 </div>
 
-## Related News (6)
+## Related News (13)
+
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxOb01HbzVkYjlCVDl1X1ppR043VENCWkVleDh0ZFlXUzN1dU9aVDVRWnpHWkxuVmVCYWh3N0MzeEFlU1hHaUcxNzlndWZidk45T0xUSkd6bWRoTjN0V3JRaDAzMmxOajFPN1JiYXlhZFBEMFI0R2d4WVllMnd3eFNMUkZqX1ZiZXUzNE9ZZkNqWF9sdw?oc=5)
+
+2026-12-15
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxOb01HbzVkYjlCVDl1X1ppR043VENCWkVleDh0ZFlXUzN1dU9aVDVRWnpHWkxuVmVCYWh3N0MzeEFlU1hHaUcxNzlndWZidk45T0xUSkd6bWRoTjN0V3JRaDAzMmxOajFPN1JiYXlhZFBEMFI0R2d4WVllMnd3eFNMUkZqX1ZiZXUzNE9ZZkNqWF9sdw?oc=5)
+
+---
+
+### [Whoever masters AI phobia will succeed Trump - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVpnMHdNclBZd3FsOWVRVDNHLVlSV2IxRVp3ZU5Gd1FjQlVXWlNNQk5JTGFHenVJQjc4YmpUSC1OTUh0YWpHMHlkSGlmLXkwM2FtV3FTdDl5U0tBaUQ3cFg0a3dEOGJQbEVYcEFnM25HZVR6QXNvVFpyTzJqako0RnhCbWU?oc=5)
+
+2026-12-15
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVpnMHdNclBZd3FsOWVRVDNHLVlSV2IxRVp3ZU5Gd1FjQlVXWlNNQk5JTGFHenVJQjc4YmpUSC1OTUh0YWpHMHlkSGlmLXkwM2FtV3FTdDl5U0tBaUQ3cFg0a3dEOGJQbEVYcEFnM25HZVR6QXNvVFpyTzJqako0RnhCbWU?oc=5)
+
+---
+
+### [Research Finds Brain Differences in Autistic Children With Phobias - Mirage News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0U1M244eHFmaWw5NEJRUTlaY3hWLTUyTHI1T0xvZG9vbVZzYnd0eXhUSEh4WnlqR2VzR3ZrR3JpT3RmTXZiZzR0Q3BOc19hUzg2dmFydU5SZm5TTEpfMk1jRzVnZnJDbXo4azNtNHIxUWV4bGdhVF81OC1nM1BxWFREem5iNGs?oc=5)
+
+2026-12-15
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0U1M244eHFmaWw5NEJRUTlaY3hWLTUyTHI1T0xvZG9vbVZzYnd0eXhUSEh4WnlqR2VzR3ZrR3JpT3RmTXZiZzR0Q3BOc19hUzg2dmFydU5SZm5TTEpfMk1jRzVnZnJDbXo4azNtNHIxUWV4bGdhVF81OC1nM1BxWFREem5iNGs?oc=5)
+
+---
+
+### [These are most common phobias passed down to children](https://news.google.com/rss/articles/CBMijwFBVV95cUxQODU2a2lrWEZ1MUc5MzRrMlJZejc4YVVVYjd1aHFzbXNRbEQyTHBPMTlkZy1Ddk5KbGsxd2VqSl9uWEZjMDRlcGNNWEpZZnd0RUxQOERyWkNVVy1NMW4yc0RsUjhwOHhyN2t1eW9WQ3dRMmZ6NDBMV1NxdVVzaVg1dHJZZE4yTHNDV2RPbXFfcw?oc=5)
+
+2026-12-14
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMijwFBVV95cUxQODU2a2lrWEZ1MUc5MzRrMlJZejc4YVVVYjd1aHFzbXNRbEQyTHBPMTlkZy1Ddk5KbGsxd2VqSl9uWEZjMDRlcGNNWEpZZnd0RUxQOERyWkNVVy1NMW4yc0RsUjhwOHhyN2t1eW9WQ3dRMmZ6NDBMV1NxdVVzaVg1dHJZZE4yTHNDV2RPbXFfcw?oc=5)
+
+---
+
+### [A phobia toward common sense - The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+2026-12-13
+
+Source: [The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+---
+
+### [Home of Phobia (2004)](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+2026-12-12
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+---
+
+### [Kim Woo-bin Confesses Attention Phobia During Filming](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+2026-12-11
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+---
 
 ### [Opinion: Judges buy into the state’s Krampus-phobia - The Gazette](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5)
 

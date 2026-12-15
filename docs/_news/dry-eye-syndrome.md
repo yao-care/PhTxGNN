@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 4 articles, 1 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 5 articles, 1 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+---
 
 ### [What Oculis's Cash Pile and Year-End Dry Eye Readout Could Mean for Its Pipeline (NASDAQ:OCS)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVdfM3l4V1VtTTROdS1pQTZwTGk3MFlxWGRyQ3FNUlh0WU5KVllXVGVLT1EtZlAycFlFNlZyVVcxM3RVMHBlZEpnREhHTEVzTFZ2bjFIRF9hSTdiWTdRVkZMX1BsSW00blZUZ1cwX3NaNzFLNHJIVTVHMW8zaHJob0dpZE5qbHBFLWQ1aTY2N21OcE1zWGFoMTFnNVBxX3V2aXp4QW9lbHZOUTNGTTFLUXlPRlN2Umk0dGFrWVBhS2FEalU?oc=5)
 

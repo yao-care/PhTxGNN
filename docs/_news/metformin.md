@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Inflammation Index Tracks Ultrasound-Detected Arterial Disease in Hospitalized Diabetes Patients](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd3hSRmZnVUk0TGQ0QUItaXBkUGlfVzRkb2FzcWs3ZEdsblowenh1WmVDNXhtRHBHWnNpcWZoN21SblhTcEl0Tk1UWlF0N2VkS1JrTjhHRVJHOE5zNDJSSU1mNnUxSHliLXV5bnhnS1R0elRkX3g2eWsxOHA3eDA4WG9XSXpwa1hIUjZRdGdoeXpWb0VlZ0hMZkozbWwwa0ZTR2p3c0R3cFIta29Uek0xOE1Ub0JMUk1KT3VpajNB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd3hSRmZnVUk0TGQ0QUItaXBkUGlfVzRkb2FzcWs3ZEdsblowenh1WmVDNXhtRHBHWnNpcWZoN21SblhTcEl0Tk1UWlF0N2VkS1JrTjhHRVJHOE5zNDJSSU1mNnUxSHliLXV5bnhnS1R0elRkX3g2eWsxOHA3eDA4WG9XSXpwa1hIUjZRdGdoeXpWb0VlZ0hMZkozbWwwa0ZTR2p3c0R3cFIta29Uek0xOE1Ub0JMUk1KT3VpajNB?oc=5)
+
+---
 
 ### [Ten Genetic Clusters Span Type 2 Diabetes and Coronary Artery Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkJRNVBiU0IxRXNxYWswU01XME9VWmxmbXNYZVI0SE53aHU4bnpDcWl5WDhYalE4dG40THVsX3Z4ZlFrcGFiaXo0Wi1Nd2dQbldERTlNVm5HeDZ2Mm51TTBFZGNOOHpCc3V3UHN5UkVDSXlGRTUxVmdJYVg4NkdJaHc4RXdRc1E1eG5WRkY2WnNMdXdjLXRRODd3?oc=5)
 
@@ -116,6 +126,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JH
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
+
+---
+
+### [Lower-Limb and Carotid Ultrasound Grades Linked in Hospitalised Type 2 Diabetes](https://news.google.com/rss/articles/CBMipwFBVV95cUxPOU9tMkRfX2JnYWVKWkpNOWJSc2IxWDhaS0lBZHRuNzhieFNEYV9selprQjVNQ1dwZXYtcC10SU1VbUZFRmk2cXBMZ2MtTXcwLTVsVVZrUEM2dHZxNUgzQzdjTS1JYmtmQS1FWko5RTJsMWYxZUxHZWJDS0dLdEtVTHNiaVhhclRFS3dLaXYzRjBjUVlhYXlzTWlkcUNWWEpaS0ZGRlFKQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPOU9tMkRfX2JnYWVKWkpNOWJSc2IxWDhaS0lBZHRuNzhieFNEYV9selprQjVNQ1dwZXYtcC10SU1VbUZFRmk2cXBMZ2MtTXcwLTVsVVZrUEM2dHZxNUgzQzdjTS1JYmtmQS1FWko5RTJsMWYxZUxHZWJDS0dLdEtVTHNiaVhhclRFS3dLaXYzRjBjUVlhYXlzTWlkcUNWWEpaS0ZGRlFKQQ?oc=5)
 
 ---
 
