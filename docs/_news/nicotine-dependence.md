@@ -3,9 +3,9 @@ layout: default
 title: "nicotine addiction (nicotine dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nicotine addiction (nicotine dependence). 3 articles, 1 related drugs."
+description: "Health news about nicotine addiction (nicotine dependence). 4 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # nicotine addiction (nicotine dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about nicotine addiction (nicotine dependence)?">
-<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “nicotine addiction” 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow at a 10.1% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+2026-12-16
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+---
 
 ### [John Dicey Launches ‘That Quit Smoking Guy’ to Help People Break Free From Nicotine Addiction - The Des Moines Register](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkFIWW42cmZYUFg4bVJ1YUdnbFJhRm0ySFFjVkEyU1k4MGttRS1ueDB4WHFQMlBMaHctbGhiVENSRU9sUVROV0ZKaGNnZWNIUGpvM2tLbDFpbXZiYW5RcHB6SmU3WDhQWmwySlpZNHNuaVV0SEhRdVZKSzRCZnBuQWhiUkh2cW5DVllER1lmZkZxNmRNTnFXOVA3ak5UMl9OVzZvaGduSGR4QUg0ZE5CS2haZmROUV9YN1ZXSm1rSHk5aFpLclpZUHlXdFlhQUNBOHlvODVoclp5eFB5RGJvNmZ0WDlma0lj?oc=5)
 

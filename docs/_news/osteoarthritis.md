@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 10 articles, 7 related drugs."
+description: "Health news about osteoarthritis. 11 articles, 7 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>10 news articles</strong> and 7 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>11 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Osteoarthritis Treatments Still Lack Consistent Evidence of Slowing Joint Damage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnJUam1CZnBVRFZNSnc3RWwyT1Q1QVJSSXhUSWlFdmotY0J0UXpBUU5vemlJSERNRUlTVVl0RDVCc0ZJaWlSb2NYU3hPSERrYTJVNmtCZWVDWjk3YklURFlMMlBSelozRjhEQlhDSEQ5c3NYME5wdjBid1Z0c2R4dHlIZlQ4OC1rX2h6YlNKUm8wZ1RkcDhKZ0RIZGpLeXo5Y2RXRUpFVFc?oc=5)
 
@@ -75,6 +75,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQS
 2026-12-14
 
 Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0ViQkNuWU9YVmRmVnFYSjBGbHloVFZKalgxUko4aVFMZlY2TUJaUXkwWWlDRGV1LUpsdUlrQVZtVko5V1lfZGZQOE1IMDBoaHFEQVJlQ0dacmFIWW4xcjZzV1M5VnYwLVEtcVo1STI2RS1Pdmg4eWhJaTlhWmZaS05HY3cxbE9aUWhTc0xvdzU2ZFlOVGhHY09rMm9MeGxWVDg4S21jV3lSaFF6WkQyUmFuVk5raEFmTUE?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Varenicline. 10 predicted indications."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Varenicline News
@@ -27,12 +27,12 @@ This page combines the AI-predicted indications for Varenicline with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
 <li>congenital hypotrichosis milia</li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>primary hereditary glaucoma</li>
 <li>headache disorder</li>
@@ -164,6 +164,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ---
 
+### [GLP-1 hair loss: Causes, treatment, and how to prevent it - Bryan Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREZUWDFLVTB2SXR0TnpHTkdlcVREeFVvMEpGaGpUenNhdDROQVkyZ1BOVVB1djFFR0ZGNzJLNHNzVTJpa21seTVQNUN0VWlhM1gwdnpLVEZOT05abkRDZnhsRlBFQTNnMzNXdTlrRU5FSW5UbTlaOWZYR0ctVWZsVEdYYVdWUEcwR2dId2k4VWJ5S0pwTDIzbHJHbE1tbm5CX1FILWRqb213eWRUV2hXSFk1VVgwdVpkdWI0aE1pSnR3RHlwTXJtTW9kaklaQlNoLXdqeVphUHhwdjg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Bryan Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREZUWDFLVTB2SXR0TnpHTkdlcVREeFVvMEpGaGpUenNhdDROQVkyZ1BOVVB1djFFR0ZGNzJLNHNzVTJpa21seTVQNUN0VWlhM1gwdnpLVEZOT05abkRDZnhsRlBFQTNnMzNXdTlrRU5FSW5UbTlaOWZYR0ctVWZsVEdYYVdWUEcwR2dId2k4VWJ5S0pwTDIzbHJHbE1tbm5CX1FILWRqb213eWRUV2hXSFk1VVgwdVpkdWI0aE1pSnR3RHlwTXJtTW9kaklaQlNoLXdqeVphUHhwdjg?oc=5)
+
+---
+
 ### [GLP-1 hair loss: Causes, treatment, and how to prevent it](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5)
 
 2026-12-10 <span class="news-indication-tag">hair loss</span>
@@ -171,6 +181,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Northwest Signal](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpaa2VYaXBwYWdMalg1VF9uandNamdrenZxS1AtZFlLLUhuZjE5TjlZWmxoUXN2Tl9CY3NBRDR5enpxVEJEZ2VOcEdoamZQYXJXT0owUERGVGR0VXRjem1FYVBmV1lXSnJYT1ZISFcyWTNaY08ySkNyNm9QSTdfTjRtd0FubkJpbm5FV2dkRHd2UVdMM2xhRw?oc=5) · [swiowanewssource.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdlQ4QW9ReDg4NVFJUTY1eE9CdElBMGFRdDFIdVRGbG9hTWozcXlKbi11T2k4alRUbmVIT0k2WHJsLTJaMW50NThXXzdhWDJCYjdHZDM1SlpPU2tXSWlTazNwdTZaNnphbHVMS3NkNzJ1bERXbGx5RG9sSk1LeGVxT2NBa0doSFdxbFE?oc=5) · [Indiana Gazette Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY2RiQUgxUzQ1LWVVVC16dUtYY01lcUJuV2c4dUQ1SXl2TWdRTE9xRG1OUUoxSV9oTEpFN2lRelhDV2h2eVJRd2N5VlJjQlpTbEE2TFNIQ0FlWGRUT2c5REdUSXNZeVRGQ1RoRXJ6TDV1UmJJaEdfN1YxUEJLajdIY2pscG5uY1hJMWJyOTRuS3JnNW1kZTJVdld1QXdZUF9jdUlIZDdYSTI4WEp4aElVNDAwMTcyOXh3YXlCS1UzRmlqd2VqNG5iMFRlQnYxRzFMMUtuMkJ1S1lxZWpNV0tmV3R2WHUyRWRJ?oc=5)
+
+---
+
+### [My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
 
 ---
 
@@ -535,26 +555,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtU
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Pfizer Shares Climb as FDA Reviews New Use for Blockbuster Hair Loss Drug](https://news.google.com/rss/articles/CBMivwJBVV95cUxOa1dHUWJObGg0ZXFnZlpUazN2eDc0RjdNTl9ibjdfUk1TNlNPZ3psbHQySmdpMHdBYkwtNjVwbVdrajdsMkJyZnR1Mk1aQXM1RzJNNk9lX2ZCSEZoUGNWWnBZYVo1Q3JxTXo4VG8xMEJESFdENkkzS19FRk85M1NmQ01ZWUJhUldDcjJVQjNvU21mbktfMzBnNlpTTE0weEJlY0p3UnlhT1NHSU1CbVdUdkRGYkVFTVlnTTJ6eG5CNWhPc0pFZEFXTElFZE9ONzg3MS0taTN3S2d5dzJsSmgzRWRQMjBXUXVNaVNHTDNPMGl0anAxMXJBQ1hrRlhRNHEzODJjNkRfekNiWS02ZUNwUEZ6VnBjXzhBZ3NobnNIUTgzOTNHYVdDWldyXzBScW82OXlEbUptbHZub01mcUU4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwJBVV95cUxOa1dHUWJObGg0ZXFnZlpUazN2eDc0RjdNTl9ibjdfUk1TNlNPZ3psbHQySmdpMHdBYkwtNjVwbVdrajdsMkJyZnR1Mk1aQXM1RzJNNk9lX2ZCSEZoUGNWWnBZYVo1Q3JxTXo4VG8xMEJESFdENkkzS19FRk85M1NmQ01ZWUJhUldDcjJVQjNvU21mbktfMzBnNlpTTE0weEJlY0p3UnlhT1NHSU1CbVdUdkRGYkVFTVlnTTJ6eG5CNWhPc0pFZEFXTElFZE9ONzg3MS0taTN3S2d5dzJsSmgzRWRQMjBXUXVNaVNHTDNPMGl0anAxMXJBQ1hrRlhRNHEzODJjNkRfekNiWS02ZUNwUEZ6VnBjXzhBZ3NobnNIUTgzOTNHYVdDWldyXzBScW82OXlEbUptbHZub01mcUU4?oc=5)
 
 ---
 

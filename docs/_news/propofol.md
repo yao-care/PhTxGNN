@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propofol. 5 predicted indications."
 permalink: /news/propofol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Propofol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Propofol?">
-<strong>Propofol</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
+<strong>Propofol</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Propofol with the latest hea
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
+
+Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+---
+
+### [A 31-Year-Old Illinois Man With Severe Tourette Syndrome Says Humana Denied Deep Brain Stimulation as Experimental, and a Judge Upheld the Denial After 30 Medications Failed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
+
+---
 
 ### [Overview of the Tourette Syndrome Market: Key Industry Trends and Future Prospects](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UUVnMGRfcjVCX3JiZ0ZpaHhzYURtNDlwR2VDdXQ4RGVTR2hWVHNiUjZlSll2UWprMjNIWGdLYVFTNXJnQ1JRUk9JSEZDUnNLclBPMWdyem5PNFdsOVVmeV9zQm9ZdXNkdXZJa0FLdmliZHZ5SHRNZUdwTXpvR3luT2V2eUxyRU9mWDl1YkQzemd3bXdzbzlRZGU?oc=5)
 

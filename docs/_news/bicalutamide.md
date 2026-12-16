@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Bicalutamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Bicalutamide?">
-<strong>Bicalutamide</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Bicalutamide</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Herbal Extract Reduced Tumor Growth in a Diabetic Breast Cancer Mouse Model](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
+
+---
 
 ### [Leprosy GWAS Analysis Finds Enrichment of NOD1/2 Immune Signaling](https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5)
 

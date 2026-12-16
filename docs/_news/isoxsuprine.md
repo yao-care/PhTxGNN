@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Sexual Health Issues Serve as Early Indicators for Systemic Vascular Disease - Azat TV](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdE5RcnJCd2VwRm1vaG1GalFZSlBCQXlJUmowLWV0cHVlWGlBcFNPWXdFcW9YUkVRWXowNzRfaDlRYlNyR3NRcVo2REV5X2VnMlFkNU92d0g1VUdEQmRndGVGMG1UdGhWQ2pXWk5R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → original (approved) indication</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdE5RcnJCd2VwRm1vaG1GalFZSlBCQXlJUmowLWV0cHVlWGlBcFNPWXdFcW9YUkVRWXowNzRfaDlRYlNyR3NRcVo2REV5X2VnMlFkNU92d0g1VUdEQmRndGVGMG1UdGhWQ2pXWk5R?oc=5)
+
+---
 
 ### [A 63-year-old woman is in critical condition due to respiratory failure after coming into contact with her grandchild who had influenza A.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlh0T1lGR1dHOWdTRGsxUUZhZlp4ZmxTWE5mU0JhVFNKZDVETXpCajJKSkpUT1B0YlQ0LXZBc0Jqc2JISDBxeHVtYkpIQzlJdzBKaTk4X290Q3dVQnRRel8ySVhuYjMyV0FranAtYlRyalFRc0c1M2NSanRaeVhGVTJqcDlGU0tqUTBERVpmWDJkRjBrUlIwNDhLck1DajQ?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlh0T1lGR1dHOWdTRGsxUUZhZlp4ZmxTWE5mU0JhVFNKZDVETXpCajJKSkpUT1B0YlQ0LXZBc0Jqc2JISDBxeHVtYkpIQzlJdzBKaTk4X290Q3dVQnRRel8ySVhuYjMyV0FranAtYlRyalFRc0c1M2NSanRaeVhGVTJqcDlGU0tqUTBERVpmWDJkRjBrUlIwNDhLck1DajQ?oc=5)
+
+---
+
+### [Review Finds Uneven Evidence for Senescent Macrophages Across Vascular Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
 
 ---
 

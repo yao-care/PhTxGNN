@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biperiden. 10 predicted indications."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Biperiden News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Biperiden?">
-<strong>Biperiden</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Biperiden</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Biperiden with the latest he
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
+
+---
 
 ### [Does Maternal Antidepressant Use Increase a Child's Risk of ADHD or Autism? - Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
 

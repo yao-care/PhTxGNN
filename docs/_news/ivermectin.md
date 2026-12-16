@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
 <li>esophageal candidiasis</li>
 <li>anogenital human papillomavirus infection</li>
-<li>vulvovaginitis</li>
+<li class="indication-matched">vulvovaginitis<span class="indication-tag">📰 vaginitis</span></li>
 <li>candida glabrata</li>
 <li>neonatal candidiasis</li>
 <li>congenital candidiasis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “vaginitis” → predicted indication “vulvovaginitis” (L5)</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
+
+---
 
 ### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
 

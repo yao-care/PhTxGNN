@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (48)
+
+### [Sexual Health Issues Serve as Early Indicators for Systemic Vascular Disease - Azat TV](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdE5RcnJCd2VwRm1vaG1GalFZSlBCQXlJUmowLWV0cHVlWGlBcFNPWXdFcW9YUkVRWXowNzRfaDlRYlNyR3NRcVo2REV5X2VnMlFkNU92d0g1VUdEQmRndGVGMG1UdGhWQ2pXWk5R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdE5RcnJCd2VwRm1vaG1GalFZSlBCQXlJUmowLWV0cHVlWGlBcFNPWXdFcW9YUkVRWXowNzRfaDlRYlNyR3NRcVo2REV5X2VnMlFkNU92d0g1VUdEQmRndGVGMG1UdGhWQ2pXWk5R?oc=5)
+
+---
 
 ### [The Year In Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
 
@@ -61,6 +71,26 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95c
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
+
+---
+
+### [Review Finds Uneven Evidence for Senescent Macrophages Across Vascular Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 

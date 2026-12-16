@@ -3,9 +3,9 @@ layout: default
 title: "eye conditions (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye conditions (eye disease). 8 articles, 1 related drugs."
+description: "Health news about eye conditions (eye disease). 9 articles, 1 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # eye conditions (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about eye conditions (eye disease)?">
-<strong>eye conditions (eye disease)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>eye conditions (eye disease)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “eye conditions” and 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [DWP confirms 46 eye conditions that could qualify for up to £778 - Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
 
 2026-12-12
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
+
+---
+
+### [DWP lists 46 eye conditions that have led to successful PIP claims - Nottingham Post](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEh5V0p2ZC10UWtUR0piZUkzUWVIeTQyR0Q3emFveUZFWW5GV2hYNFJRYmtqenY0UGtiR3RGNHpWN0FQM1hFMWJSU05yYUlNSEtDbXd0UUpIUDRwMkpabVZJb3VkcXUwOTBSLWttSmprNHFicE5fMzhGVDM2R0RPUTBhVjJZcGd2akZ2NFFPRdIBlAFBVV95cUxOS0dYYXFaTVB3elB6c21ldXRSODJVdFZ5bHVCeEdGRENvUVBjdzROTlE5VFFfdnpvZnBwdWZETGx5OGM3U2JKaFRJM3QyS3FRWVE2eVNMU0c3SUtJR1hCb2Zhb3pyUkZjNUZKTUI3bUE0UzBpMU9mbUp3cjRELUE5NWdXcVZYbnBZQXpGc0xURUw1MDM2?oc=5)
+
+2026-12-10
+
+Source: [Nottingham Post](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEh5V0p2ZC10UWtUR0piZUkzUWVIeTQyR0Q3emFveUZFWW5GV2hYNFJRYmtqenY0UGtiR3RGNHpWN0FQM1hFMWJSU05yYUlNSEtDbXd0UUpIUDRwMkpabVZJb3VkcXUwOTBSLWttSmprNHFicE5fMzhGVDM2R0RPUTBhVjJZcGd2akZ2NFFPRdIBlAFBVV95cUxOS0dYYXFaTVB3elB6c21ldXRSODJVdFZ5bHVCeEdGRENvUVBjdzROTlE5VFFfdnpvZnBwdWZETGx5OGM3U2JKaFRJM3QyS3FRWVE2eVNMU0c3SUtJR1hCb2Zhb3pyUkZjNUZKTUI3bUE0UzBpMU9mbUp3cjRELUE5NWdXcVZYbnBZQXpGc0xURUw1MDM2?oc=5)
 
 ---
 
