@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mometasone. 1 predicted indications."
 permalink: /news/mometasone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Mometasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Mometasone?">
-<strong>Mometasone</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Mometasone</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 <p><a href="{{ '/drugs/mometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Review Finds Limited Evidence for Mometasone in Patchy Alopecia Areata](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Mometasone</span> <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “mometasone” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
+
+---
 
 ### [Folliculotropic Mycosis Fungoides and Other CTCL Variants - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHQtTDZBNmszbk00NXhYU2xyZjV3Vk5ESXEtUDc5bHAzRDY1LVdtdmxuRnVyanpJWlhyQ21MQWU1R2l4emhiVUdpQ3ZWOFdtck1zeFRQRXFwbGd1eGJfTWdSeGN5V2tRYUZRelJ1RnlmcUhGandPSFRNNkY0ODBlbFZXVVZIVGcxMG5GVnFZeUtyN3BfcXVQLUZfdw?oc=5)
 

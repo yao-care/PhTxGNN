@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tenofovir. 3 predicted indications."
 permalink: /news/tenofovir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Tenofovir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+---
 
 ### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
 
@@ -524,16 +534,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [KTTN](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOTA1aTFqZDBhSHhONWU1N0RZazZROC0zRHFPaHdMVlhuNXgwSElWTjE2QWFHaXJGb1htcXBMR2ZWWTRXMC1LX3lfUkFIRjhWelhySFI3Mjl5VmU5NWQ2VGh6c05sNm4xQ09JV3BHZlRQR1JNeVVmYk5La0g3SWJva0djQXRkek1LRndnM1VNcw?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
 
 ---
 

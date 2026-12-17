@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Ritonavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+---
 
 ### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
 
@@ -524,16 +534,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcD
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [England Records 15287 Hepatitis B Diagnoses in 2025](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1naHlmc1Z1TElGcXFTdEVuUGpQMlRKb1hLVUpOMHdlYVo1ZmxLNlhJV1FCWFZSLV96dEVibERKUXB1UUM5X2Z4TjJqNXVGV2JtbDB4V1NIMFNHR3NKLV9nYzItSW1Qbnc4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1naHlmc1Z1TElGcXFTdEVuUGpQMlRKb1hLVUpOMHdlYVo1ZmxLNlhJV1FCWFZSLV96dEVibERKUXB1UUM5X2Z4TjJqNXVGV2JtbDB4V1NIMFNHR3NKLV9nYzItSW1Qbnc4?oc=5)
 
 ---
 

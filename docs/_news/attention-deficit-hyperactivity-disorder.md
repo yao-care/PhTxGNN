@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 17 articles, 5 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 18 articles, 5 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+2026-12-17
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+---
 
 ### [Does Maternal Antidepressant Use Increase a Child's Risk of ADHD or Autism? - Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
 

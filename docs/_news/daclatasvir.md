@@ -54,6 +54,16 @@ Source: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDF
 
 ---
 
+### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
+
+---
+
 ### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cirrhosis</span> <span class="news-indication-tag">peritonitis</span>
@@ -531,16 +541,6 @@ Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxO
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
-
----
-
-### [Vivent Health + TPAN commemorates World AIDS Day with community gathering - Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
 
 ---
 

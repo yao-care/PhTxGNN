@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (22)
+
+### [Damage to the protective layer of blood vessels opens pathways against anaphylaxis](https://news.google.com/rss/articles/CBMiugFBVV95cUxOck11MHhWb0J4WVhGd1BFSzZxQlpSNUZmckdpMWIwOEpVcVk1cWRzekVBOE40RlJlNy1CV2MtTFJOYUR4cVg1X09oZGFrUVdJdzBNTnlHdmZITzZPUDd3ZXR6WnF1bC1VQWVpYTZ5aG5JdFRnRXh6ZUpTWkM0Z0FRZWEyWnB4SWZyRVlzSnFwdHh2ZXBLLUFPZ2dYODJVcVJCMTQ3UTJvSkYza01OUURuOTlzTEhDMHlkR3fSAb8BQVVfeXFMTXQ0dlh6ekpDOXlKYm14dnNmMHdyc3J1STNLSHNGVVBwcXEzdHhhVXhDeFdiUWVyQ0tkSDY5NnVlWmRrejFtQ1g1VEs3LVVKaU9vZGtzUFY2UjQ5NkpuTEs5QW1VQm1KVnN5dWNFNHhlZmY0ZGN3d3R0TllVcGpFdFUwTzNaa1QtdE1FWDdBRmstZFRacTZ4Q2RBM1U4c3ZXUTJNbUVna1ZLNUxFV0IyVFBpeGNBMzBJTXhzbDgxaWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiugFBVV95cUxOck11MHhWb0J4WVhGd1BFSzZxQlpSNUZmckdpMWIwOEpVcVk1cWRzekVBOE40RlJlNy1CV2MtTFJOYUR4cVg1X09oZGFrUVdJdzBNTnlHdmZITzZPUDd3ZXR6WnF1bC1VQWVpYTZ5aG5JdFRnRXh6ZUpTWkM0Z0FRZWEyWnB4SWZyRVlzSnFwdHh2ZXBLLUFPZ2dYODJVcVJCMTQ3UTJvSkYza01OUURuOTlzTEhDMHlkR3fSAb8BQVVfeXFMTXQ0dlh6ekpDOXlKYm14dnNmMHdyc3J1STNLSHNGVVBwcXEzdHhhVXhDeFdiUWVyQ0tkSDY5NnVlWmRrejFtQ1g1VEs3LVVKaU9vZGtzUFY2UjQ5NkpuTEs5QW1VQm1KVnN5dWNFNHhlZmY0ZGN3d3R0TllVcGpFdFUwTzNaa1QtdE1FWDdBRmstZFRacTZ4Q2RBM1U4c3ZXUTJNbUVna1ZLNUxFV0IyVFBpeGNBMzBJTXhzbDgxaWc?oc=5)
+
+---
+
+### [Female, 26, with anaphylaxis at Excelsior Blvd, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUJyNVAyT09sVEV5X0lqWHF0Y05PVVJZcFVtbVhrYVgweFRVckhWZVhUQTlFWElOcU15V2NrQmtCdVZqa0Fobm1QNmJpRU9XcTJhN1BpVURKMllUYXJHRzhqQmhsNG1RNXY0eHdxSU9TX0ltTXBjNWRLRVRpSmxVQzB2S1dFOHgtVzBZal9Xa0VzU0FmdjBzSTgteVJsLVE5NHlGOTd6WHZLTVRPVzlELXMtaHhtbHBLSkxJeEJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUJyNVAyT09sVEV5X0lqWHF0Y05PVVJZcFVtbVhrYVgweFRVckhWZVhUQTlFWElOcU15V2NrQmtCdVZqa0Fobm1QNmJpRU9XcTJhN1BpVURKMllUYXJHRzhqQmhsNG1RNXY0eHdxSU9TX0ltTXBjNWRLRVRpSmxVQzB2S1dFOHgtVzBZal9Xa0VzU0FmdjBzSTgteVJsLVE5NHlGOTd6WHZLTVRPVzlELXMtaHhtbHBLSkxJeEJR?oc=5)
+
+---
+
+### [Penicillin Anaphylaxis in the Past Year Can Predict Allergy](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHNBY09KdjdOc2RMVHdyeWNTNGFYdmxhNDU1ajJ2NXNSMmwzOE1XWVV4RzRvTkVhX3VWQVdWVmlpWHJCS29pQlNYaFctaGZSUHVsVFlzaS1idFZSMVlVZVdROGZMREJhWVVwVzJNZ1R2RTJlUWppNVhDUkZzZnhtaVNrWThLbEZKdG8yM3lVX0RWcUFwYUtCMUQxTFIxTEVPcUJiNg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHNBY09KdjdOc2RMVHdyeWNTNGFYdmxhNDU1ajJ2NXNSMmwzOE1XWVV4RzRvTkVhX3VWQVdWVmlpWHJCS29pQlNYaFctaGZSUHVsVFlzaS1idFZSMVlVZVdROGZMREJhWVVwVzJNZ1R2RTJlUWppNVhDUkZzZnhtaVNrWThLbEZKdG8yM3lVX0RWcUFwYUtCMUQxTFIxTEVPcUJiNg?oc=5)
+
+---
+
+### [A bee sting caused anaphylactic shock in a 91-year-old man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+---
+
+### [Richland County deputies complete anaphylaxis training - Civic Media](https://news.google.com/rss/articles/CBMilwFBVV95cUxOM1haU2dtUzU2NXhYNTNxVlJQdjk2YUkxbWxSX3NEZWp5MGJ1WGhRRFdxSU9YTVBSamxOWkNkN0d0cGEtZjF6bmdpRkwySXdJMGRCd0c0VmQxWHdLUl9kaWpNR1lHTndYVDNQb21saXV3eFpYVHV0S2prUzFsdlhzZUlXZjYzbUlPeDdkSlpSOTFBREVQWmY0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Civic Media](https://news.google.com/rss/articles/CBMilwFBVV95cUxOM1haU2dtUzU2NXhYNTNxVlJQdjk2YUkxbWxSX3NEZWp5MGJ1WGhRRFdxSU9YTVBSamxOWkNkN0d0cGEtZjF6bmdpRkwySXdJMGRCd0c0VmQxWHdLUl9kaWpNR1lHTndYVDNQb21saXV3eFpYVHV0S2prUzFsdlhzZUlXZjYzbUlPeDdkSlpSOTFBREVQWmY0?oc=5)
+
+---
+
+### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+---
+
+### [Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+---
+
+### [Person suffering anaphylactic reaction in Sylvania apartment, Sylvania OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
+
+---
 
 ### [Common cold: What actually works for a stuffy nose, scratchy throat and sneezing? Doctors expose popular remedies that may not help - The Times of India](https://news.google.com/rss/articles/CBMiogJBVV95cUxPem5VcnBWc2RGWTB3T3o5aG5yZnN6emhwY2E2bXlqMGdBNzd5a2kycFZsR3djMjc4RlUzanAzTVhrMXFCaDNSRGgtWkxSUThpZ3JaQkM0NjdCMDZaOXBiY28xa1lCMEtjclFNM3JsNDBIYXVTbFg1N3lUcHNpUjliSVl4aElPb2xmbl9mSzZwREl0dlMySGdWRTFSM0IyR0cweGZBaFJTemtJYVpOLWozREVsLVloZEd2dzNxSG52SzFjV0w0NFNBdFR0dFRuTTB5NWE1S2tOU1RreGVHM1RUMXdPMGp3NFJTenlXS3AzZ00zcEpfZk0tQTlKc2dqNHZ1UWRCMXhyb0ZSeU5zaFRZSkhrUTFFampvTXMxVlN1R3VkUdIBqgJBVV95cUxNSnVGTjI4Z0xkbEo1MktNU0Qyd1I3NEZNRE9WSUlJajNoaWs1SnZDZVhxNGd4SVNmeTQ1bFo0dnNSeGx4bFZUaHRudXFUb3RVRVNLVm5QLU9mNzRQSkl6SVFWMDM4aFN6YXl2T0tGa3ZoX0tSU0dBNGx5MGQ1ZEsxRjE5NjhzUmo5ZXp0djY4aE8wbUJId25QaG9ic2piZjdSaTRkYjIzcHhpMVk1azBlNmZzV3JKUm8zRjVDU1U4VGpDcW5BcFk1ckhFazJtbmNpMlVzRW9UeU1ZYUxFcGRuRmpuU0JBcHNpN21aXzY1QkJHdURtZEsyWTFoYUtQeXJkQ2ZST3VId3FCNTlIdHd0alNybTg1WFJ0YkhUUXBfTzk1akUzY29rTDN3?oc=5)
 

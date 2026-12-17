@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <li>Tourette syndrome</li>
 <li>migraine with brainstem aura</li>
 <li>obsolete bundle branch block</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 drug abuse</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 substance abuse</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 </ul></li>
 </ul>
@@ -89,6 +89,16 @@ Source: [Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
+
+---
+
+### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
 
 ---
 
@@ -543,16 +553,6 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMixwFBVV95cUx
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
-
----
-
-### [Chakali chiefs and Wa East DCE call for action against drug abuse, demand completion of Bulenga-Wa road](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUUlUaklCY2JBUWhuNTVRd1VPYjBKNkJvYS1VdEdUaVJxRnI5T09zb2RDT3ZlQ3dtSHNOc05tdWd5MDZ1UXBvSm8yYmRJOFZ2Y2lYRlNaTC14eng4RFZIZzgxTU5NOXJjRk9vYmRaUkhWR1lJMHVHSUxKUjZoN3k5MjdwUW81MDA3REhUQ21XMFRBUEFJbHVwdmRZR0RKWmpWM1JYZ2pLN3dWS19ST29OTC1YS1REUDNxUjFXQW5Fa3FTZGVyTGl3NFJPOA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">drug abuse</span>
-
-<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
-
-Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUUlUaklCY2JBUWhuNTVRd1VPYjBKNkJvYS1VdEdUaVJxRnI5T09zb2RDT3ZlQ3dtSHNOc05tdWd5MDZ1UXBvSm8yYmRJOFZ2Y2lYRlNaTC14eng4RFZIZzgxTU5NOXJjRk9vYmRaUkhWR1lJMHVHSUxKUjZoN3k5MjdwUW81MDA3REhUQ21XMFRBUEFJbHVwdmRZR0RKWmpWM1JYZ2pLN3dWS19ST29OTC1YS1REUDNxUjFXQW5Fa3FTZGVyTGl3NFJPOA?oc=5)
 
 ---
 
