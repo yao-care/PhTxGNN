@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -42,6 +42,66 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 </div>
 
 ## Related News (50)
+
+### [Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+---
+
+### [Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
+
+---
+
+### [Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
+
+---
+
+### [Grapefruit-based targeted nanoparticles realize effective gene therapy for osteoarthritis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
+
+---
+
+### [Erosive Hand Osteoarthritis Market Outlook 2034: Growth](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
+
+---
+
+### [AI Model Classifies Early Knee Osteoarthritis in Two-Center X-Ray Tests](https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5)
+
+---
 
 ### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
 
@@ -480,66 +540,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
-
----
-
-### [Terumo BCT & Taiwan Bio expand collaboration to automate manufacturing of knee osteoarthritis cell therapy - Indian Pharma Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXdkX1FzZTdoNDBNRXBoa01LdUNwZTlXM1BiWHUtS1g3b3ZMbUpra0h2VUhsd2tpcEhPMjZ3RGh1eUR3QVBRZnZvR002ZTBFUHZHbnVKNzhRT2MxbEN1LWhfOWJMSGJqX2pwTTJmLVAyNkNqaUxuSzBwX3l1UzVtelphakNwRmRLWGtFVTBBeDNfaVZHVEs1QW5EWFZqZVFoX0t0TFlKNWxjOTZWRk1vRFhhSGF2eXZPdUFFX0pCQ2hiaExJYnBla0h2aENWSG43V19MelkwcUNyQ1RKTFI2QjhR0gHoAUFVX3lxTE1sTTVOOVVrYUE3ZG0wQzhzaFlmaVRmZ0FmTHRmbDJiOF9aT3hSZjNmNGJIem56azU5MHZvOXd2V1RBeWE5bS1xTXRoLWJpMkQ3b2JsS3NSVl9vRjVFWVd4UjBlM3ZkOGFoNXZ0LU1UQTFlSnBJM3FpQW5GT2xicldXSmNIUDd0bjVENlo3ajhPZ0VEYkU4ZjJEcUdlenlNTTRQb2tuS21nRU1Nb3BqUzZSMUxFUHZHMGR0aTV4bDNZandkU0hSZDdYcFlBR0FCUURBV3ZEdjhUM2ZXT1ZmSkpuSUhUeExIa3o?oc=5)
-
-2026-12-06 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXdkX1FzZTdoNDBNRXBoa01LdUNwZTlXM1BiWHUtS1g3b3ZMbUpra0h2VUhsd2tpcEhPMjZ3RGh1eUR3QVBRZnZvR002ZTBFUHZHbnVKNzhRT2MxbEN1LWhfOWJMSGJqX2pwTTJmLVAyNkNqaUxuSzBwX3l1UzVtelphakNwRmRLWGtFVTBBeDNfaVZHVEs1QW5EWFZqZVFoX0t0TFlKNWxjOTZWRk1vRFhhSGF2eXZPdUFFX0pCQ2hiaExJYnBla0h2aENWSG43V19MelkwcUNyQ1RKTFI2QjhR0gHoAUFVX3lxTE1sTTVOOVVrYUE3ZG0wQzhzaFlmaVRmZ0FmTHRmbDJiOF9aT3hSZjNmNGJIem56azU5MHZvOXd2V1RBeWE5bS1xTXRoLWJpMkQ3b2JsS3NSVl9vRjVFWVd4UjBlM3ZkOGFoNXZ0LU1UQTFlSnBJM3FpQW5GT2xicldXSmNIUDd0bjVENlo3ajhPZ0VEYkU4ZjJEcUdlenlNTTRQb2tuS21nRU1Nb3BqUzZSMUxFUHZHMGR0aTV4bDNZandkU0hSZDdYcFlBR0FCUURBV3ZEdjhUM2ZXT1ZmSkpuSUhUeExIa3o?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [Analysis names braces, hydrotherapy and exercise as most promising for knee osteoarthritis — ScienceDaily](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
-
----
-
-### [Knee Braces, Hydrotherapy and Exercise Lead Drug-Free Treatments for Knee Osteoarthritis](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
-
----
-
-### [Pfizer Shares Climb as FDA Reviews New Use for Blockbuster Hair Loss Drug](https://news.google.com/rss/articles/CBMivwJBVV95cUxOa1dHUWJObGg0ZXFnZlpUazN2eDc0RjdNTl9ibjdfUk1TNlNPZ3psbHQySmdpMHdBYkwtNjVwbVdrajdsMkJyZnR1Mk1aQXM1RzJNNk9lX2ZCSEZoUGNWWnBZYVo1Q3JxTXo4VG8xMEJESFdENkkzS19FRk85M1NmQ01ZWUJhUldDcjJVQjNvU21mbktfMzBnNlpTTE0weEJlY0p3UnlhT1NHSU1CbVdUdkRGYkVFTVlnTTJ6eG5CNWhPc0pFZEFXTElFZE9ONzg3MS0taTN3S2d5dzJsSmgzRWRQMjBXUXVNaVNHTDNPMGl0anAxMXJBQ1hrRlhRNHEzODJjNkRfekNiWS02ZUNwUEZ6VnBjXzhBZ3NobnNIUTgzOTNHYVdDWldyXzBScW82OXlEbUptbHZub01mcUU4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwJBVV95cUxOa1dHUWJObGg0ZXFnZlpUazN2eDc0RjdNTl9ibjdfUk1TNlNPZ3psbHQySmdpMHdBYkwtNjVwbVdrajdsMkJyZnR1Mk1aQXM1RzJNNk9lX2ZCSEZoUGNWWnBZYVo1Q3JxTXo4VG8xMEJESFdENkkzS19FRk85M1NmQ01ZWUJhUldDcjJVQjNvU21mbktfMzBnNlpTTE0weEJlY0p3UnlhT1NHSU1CbVdUdkRGYkVFTVlnTTJ6eG5CNWhPc0pFZEFXTElFZE9ONzg3MS0taTN3S2d5dzJsSmgzRWRQMjBXUXVNaVNHTDNPMGl0anAxMXJBQ1hrRlhRNHEzODJjNkRfekNiWS02ZUNwUEZ6VnBjXzhBZ3NobnNIUTgzOTNHYVdDWldyXzBScW82OXlEbUptbHZub01mcUU4?oc=5)
-
----
-
-### [Milton Keynes mum battling cancer celebrates hair loss journey with heart-warming Christmas hat fundraiser - Milton Keynes Citizen](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1IxQVphLW44NTY3MGxRRXdsMmZNbTBLalRFWVB2NFBpam5JSFozVFd6OE5xaU1VNy1FVjFNdVhTajBCbzVlaVJ5ZkFybDVDTENSRGZBUnRQWnBMRURUUlVlV2FlRjUyNzRMWUJwUW8wWVRXM0cyN0dQMzMzbzVFNTN5cUxsa0pRZDZPUkkwSG1FQXlPTE1Kak8tUklTLWsxMmxaMVBnWGZRcHNzOVowTXk4cGR4WFVXVGZlSW5uOXJYVU9VeDA5ZjFTb2xiVVFkdW5NN3dQWFJLaGZaZFJONEZIM2U?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Milton Keynes Citizen](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1IxQVphLW44NTY3MGxRRXdsMmZNbTBLalRFWVB2NFBpam5JSFozVFd6OE5xaU1VNy1FVjFNdVhTajBCbzVlaVJ5ZkFybDVDTENSRGZBUnRQWnBMRURUUlVlV2FlRjUyNzRMWUJwUW8wWVRXM0cyN0dQMzMzbzVFNTN5cUxsa0pRZDZPUkkwSG1FQXlPTE1Kak8tUklTLWsxMmxaMVBnWGZRcHNzOVowTXk4cGR4WFVXVGZlSW5uOXJYVU9VeDA5ZjFTb2xiVVFkdW5NN3dQWFJLaGZaZFJONEZIM2U?oc=5)
 
 ---
 

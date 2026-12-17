@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (22)
+
+### [Giriraj Singh Calls Rahul Gandhi 'Psycho-Political Child', Says He Has 'Modi Phobia' - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUXZSRHNXaUJQY0tpMkxVMTlDcFZ6OUpkQnhOc0xQR216LURvTFE5UHhwQTJFVmJsZXZBN2dTdl9ENWRxSnI4SzNmc1hXeEtSSUZvRF9zZzJWVEQtbWs4cGtsWTVaT3FSV2F2OTI3b3RDbEQ0U3hoa2VUUmxyMFozUWk2a05iZmpNUGhVeURNaDZYa2FHbEtPb2R1R3VCZVQxNFducTNORm0xdXNuTXcwVlJTZlNQXzFvbjB0N1lha25LdGZ5RDhQRzZDYV9IcUVOMUNHcHhFd1FvTk5JbzlPX29RZ3F2eDVMVzJXM29QZDVqQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUXZSRHNXaUJQY0tpMkxVMTlDcFZ6OUpkQnhOc0xQR216LURvTFE5UHhwQTJFVmJsZXZBN2dTdl9ENWRxSnI4SzNmc1hXeEtSSUZvRF9zZzJWVEQtbWs4cGtsWTVaT3FSV2F2OTI3b3RDbEQ0U3hoa2VUUmxyMFozUWk2a05iZmpNUGhVeURNaDZYa2FHbEtPb2R1R3VCZVQxNFducTNORm0xdXNuTXcwVlJTZlNQXzFvbjB0N1lha25LdGZ5RDhQRzZDYV9IcUVOMUNHcHhFd1FvTk5JbzlPX29RZ3F2eDVMVzJXM29QZDVqQQ?oc=5)
+
+---
+
+### [‘Psycho-political child’ suffering from ‘Modi phobia’: Giriraj Singh targets Rahul Gandhi - The Economic Times](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVU1GTVRGZnFUNU1fTUVSNnFjSVlLTUpPQlh3dnRaX2dteHpjVTRjdllkQXllRHpuZUJVZGtZNGRkb2tBQUF0ckZPbThtNkZ2VWJHYk9EeGZvNzZOQWNobTJxbE5pRng3Mzg1bzNqVUs4ZmlrRHpiY0NFZ25rUUV3NHY5TG5HTzFJd1BHSlQ5VXNSanlqX1RfeGtxU1pPd0tvcFdpUnZmSTZua2dOOTBTcGE2VVJ0MkVXTmxSVUJXdkRGMmVaLTlrMXlNUE1vZTk4aFFjU19Zb25BSzlGOFNYcWpRMTFBTUEyQ2ExR3l3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVU1GTVRGZnFUNU1fTUVSNnFjSVlLTUpPQlh3dnRaX2dteHpjVTRjdllkQXllRHpuZUJVZGtZNGRkb2tBQUF0ckZPbThtNkZ2VWJHYk9EeGZvNzZOQWNobTJxbE5pRng3Mzg1bzNqVUs4ZmlrRHpiY0NFZ25rUUV3NHY5TG5HTzFJd1BHSlQ5VXNSanlqX1RfeGtxU1pPd0tvcFdpUnZmSTZua2dOOTBTcGE2VVJ0MkVXTmxSVUJXdkRGMmVaLTlrMXlNUE1vZTk4aFFjU19Zb25BSzlGOFNYcWpRMTFBTUEyQ2ExR3l3?oc=5)
+
+---
+
+### [Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
+
+---
+
+### [Whoever masters AI phobia will succeed Trump - The Straits Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGtVRFRsWGFTZlhBWk9HdXV1YlhDN1pnb2RlWHB1ZUlzZmN0Vmc2MmVMNVJxUDZ0ZHNYeUw1TTBtbFIweXlTTDJlSFRLY1k3VmMxRDF2Z2pWQlRTYllnOUw5QllaZFhIRnU5ZDlYSV9zSFA3TWVLaFZxcHdyZzJPNzlScF9odVdCbHA5S0ZkLXlOMjA1OEgzamdTLUtfOXpoMlRHVA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [The Straits Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGtVRFRsWGFTZlhBWk9HdXV1YlhDN1pnb2RlWHB1ZUlzZmN0Vmc2MmVMNVJxUDZ0ZHNYeUw1TTBtbFIweXlTTDJlSFRLY1k3VmMxRDF2Z2pWQlRTYllnOUw5QllaZFhIRnU5ZDlYSV9zSFA3TWVLaFZxcHdyZzJPNzlScF9odVdCbHA5S0ZkLXlOMjA1OEgzamdTLUtfOXpoMlRHVA?oc=5)
+
+---
 
 ### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Epinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>35 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>36 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
 
 ### [The Year In Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
 
@@ -122,6 +122,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFBMbk
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

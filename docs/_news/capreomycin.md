@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal infection</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 </ul></li>
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+---
+
+### [Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
+
+---
+
+### [Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
+
+---
+
+### [Grapefruit-based targeted nanoparticles realize effective gene therapy for osteoarthritis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
+
+---
+
+### [Erosive Hand Osteoarthritis Market Outlook 2034: Growth](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
+
+---
+
+### [AI Model Classifies Early Knee Osteoarthritis in Two-Center X-Ray Tests](https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5)
+
+---
 
 ### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
 
@@ -488,26 +548,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJy
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [WABI](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
-
----
-
-### [High school student diagnosed with meningococcal infection - Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningococcal infection</span>
-
-<span class="news-basis">Link: “meningococcal infection” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
-
----
-
-### [Can proteinmaxxing give you gout? Here’s what doctors say - British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
-
-2026-11-29 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
 
 ---
 

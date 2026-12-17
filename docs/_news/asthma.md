@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 7 articles, 1 related drugs."
+description: "Health news about asthma. 8 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [WATCH: Lung Center of the Philippines (LCP) Executive Director Dr. Jubert Benedicto urges the public to avoid firecrackers and smoke, check air quality, tend gardens and quit vaping and smoking as LCP launches its “Check BAGA” holiday campaign during a press briefing at the LCP Audio Visual Room in Quezon City on Monday (Dec. 14, 2026). 
 
@@ -61,6 +61,14 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRp
 2026-12-14
 
 Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWZEU1Z6Vm5rQjR6cU9FS01zYWtudHVhSkJjUFlTY3YyUG1QU2NHOGZZSW53Rjl0dGN6SDYzSkRpbzgydWJLU1RETGhmQkVzc3FfU1d3RUxWT0FfNVIyVVE0M0pZSTJpdmxCTlNWRHR4S1FXZ2dtNm44Q2N1NHNKMlhDbXdtVEVDMUhOellpamF1b0xTYWVraHpHQ1V6SENnSThtWjNRQmZXVTN6b0JmM3hhWHNqamVCYkU1bktB?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

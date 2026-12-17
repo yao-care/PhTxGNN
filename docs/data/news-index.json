@@ -1,7 +1,1089 @@
 {
-  "generated": "2026-12-17T13:51:27.262835+00:00",
-  "count": 989,
+  "generated": "2026-12-17T22:33:10.692164+00:00",
+  "count": 1008,
   "news": [
+    {
+      "id": "09e9a065cffe",
+      "title": "Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom",
+      "published": "2026-12-17T21:39:10+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Newsroom",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e23eaf2a8030",
+      "title": "Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News",
+      "published": "2026-12-17T17:07:25+00:00",
+      "sources": [
+        {
+          "name": "The Detroit News",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14621ffe5932",
+      "title": "Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T15:46:37+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee34cda32784",
+      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
+      "published": "2026-12-17T15:31:00+00:00",
+      "sources": [
+        {
+          "name": "SciTechDaily",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c39b7ee1032",
+      "title": "Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine",
+      "published": "2026-12-17T15:20:49+00:00",
+      "sources": [
+        {
+          "name": "Safety+Health Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54c77663ace4",
+      "title": "Grapefruit-based targeted nanoparticles realize effective gene therapy for osteoarthritis",
+      "published": "2026-12-17T13:13:15+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fd338a3ed2c",
+      "title": "Giriraj Singh Calls Rahul Gandhi 'Psycho-Political Child', Says He Has 'Modi Phobia' - The Times of India",
+      "published": "2026-12-17T10:27:02+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUXZSRHNXaUJQY0tpMkxVMTlDcFZ6OUpkQnhOc0xQR216LURvTFE5UHhwQTJFVmJsZXZBN2dTdl9ENWRxSnI4SzNmc1hXeEtSSUZvRF9zZzJWVEQtbWs4cGtsWTVaT3FSV2F2OTI3b3RDbEQ0U3hoa2VUUmxyMFozUWk2a05iZmpNUGhVeURNaDZYa2FHbEtPb2R1R3VCZVQxNFducTNORm0xdXNuTXcwVlJTZlNQXzFvbjB0N1lha25LdGZ5RDhQRzZDYV9IcUVOMUNHcHhFd1FvTk5JbzlPX29RZ3F2eDVMVzJXM29QZDVqQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b92b22022c9e",
+      "title": "Erosive Hand Osteoarthritis Market Outlook 2034: Growth",
+      "published": "2026-12-17T10:19:47+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "060407abd0ea",
+      "title": "AI Model Classifies Early Knee Osteoarthritis in Two-Center X-Ray Tests",
+      "published": "2026-12-17T09:11:36+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7bab806fef6",
+      "title": "‘Psycho-political child’ suffering from ‘Modi phobia’: Giriraj Singh targets Rahul Gandhi - The Economic Times",
+      "published": "2026-12-17T08:23:00+00:00",
+      "sources": [
+        {
+          "name": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVU1GTVRGZnFUNU1fTUVSNnFjSVlLTUpPQlh3dnRaX2dteHpjVTRjdllkQXllRHpuZUJVZGtZNGRkb2tBQUF0ckZPbThtNkZ2VWJHYk9EeGZvNzZOQWNobTJxbE5pRng3Mzg1bzNqVUs4ZmlrRHpiY0NFZ25rUUV3NHY5TG5HTzFJd1BHSlQ5VXNSanlqX1RfeGtxU1pPd0tvcFdpUnZmSTZua2dOOTBTcGE2VVJ0MkVXTmxSVUJXdkRGMmVaLTlrMXlNUE1vZTk4aFFjU19Zb25BSzlGOFNYcWpRMTFBTUEyQ2ExR3l3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce6f3a7a3685",
+      "title": "People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent",
+      "published": "2026-12-16T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5648cd8b7148",
+      "title": "Bacteriological Profile and Antimicrobial Susceptibility Pattern of Chronic Otitis Media in a Tertiary Care Hospital of Northeast India: A Three-Year Retrospective Study",
+      "published": "2026-12-16T13:54:50+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic otitis media",
+          "keyword": "chronic otitis media",
+          "related_drugs": [
+            {
+              "slug": "cefazolin",
+              "name": "Cefazolin",
+              "url": "/drugs/cefazolin/"
+            },
+            {
+              "slug": "cefoxitin",
+              "name": "Cefoxitin",
+              "url": "/drugs/cefoxitin/"
+            },
+            {
+              "slug": "ceftriaxone",
+              "name": "Ceftriaxone",
+              "url": "/drugs/ceftriaxone/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5000c06bdc4d",
+      "title": "Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK",
+      "published": "2026-12-16T11:57:16+00:00",
+      "sources": [
+        {
+          "name": "HuffPost UK",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f358e4e06e41",
+      "title": "Whoever masters AI phobia will succeed Trump - The Straits Times",
+      "published": "2026-12-16T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGtVRFRsWGFTZlhBWk9HdXV1YlhDN1pnb2RlWHB1ZUlzZmN0Vmc2MmVMNVJxUDZ0ZHNYeUw1TTBtbFIweXlTTDJlSFRLY1k3VmMxRDF2Z2pWQlRTYllnOUw5QllaZFhIRnU5ZDlYSV9zSFA3TWVLaFZxcHdyZzJPNzlScF9odVdCbHA5S0ZkLXlOMjA1OEgzamdTLUtfOXpoMlRHVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54e3f65f72cf",
+      "title": "Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission",
+      "published": "2026-12-16T06:26:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "cirrhosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "731a38471485",
+      "title": "Sadness, anxiety lead 1.84 lakh Tele-MANAS calls in J&K",
+      "published": "2026-12-15T23:15:45+00:00",
+      "sources": [
+        {
+          "name": "Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaU05OUpZV1EyOENhS2RXN01fRTg1ZWhzV3ducGs4dllJMHdQdmtjbkZOVEVIbUl5WVoyQ092aWRUYkc0clJyRC1SVU5iMTdIUnhXeHlITExXamVKc0xXZ2w1YTAtUWM0UUQtblB0MTgtSllyZnFpZ2xraXNxTlEwZTNtVTI3Z3pJWUZQU3FWejZHQU8zSE1lSG43VkdSaE1xNjdnRjk2ZVNkMkVDaWdmMDlVTHpLRTFyYUU3YjdXQWJaSFNLTmlwaDNxQ2xjdmo1WXl2aC00dkxyRWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "16f5da1d6ab4",
+      "title": "Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP",
+      "published": "2026-12-15T15:19:39+00:00",
+      "sources": [
+        {
+          "name": "American Academy Of Family Physicians | AAFP",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3f0d53559ea5",
+      "title": "History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "AIDS",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73d9e4b36527",
+      "title": "Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry",
+      "published": "2026-12-15T05:03:18+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9b3a98fe7f1",
+      "title": "Two contacts of Sirsa villagers who died test positive for malaria - The Times of India",
+      "published": "2026-12-14T23:32:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ac2b9196757",
+      "title": "Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026",
+      "published": "2026-12-14T16:08:11+00:00",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5"
+        },
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "cirrhosis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d89b58fefc50",
+      "title": "What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor",
+      "published": "2026-12-13T18:51:28+00:00",
+      "sources": [
+        {
+          "name": "Fulton Neighbor",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "streptococcal pneumonia",
+          "keyword": "pneumococcal pneumonia",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2dc2fa952e70",
+      "title": "Otitis externa ear drop suspension back in stock - Vet Times",
+      "published": "2026-12-12T09:43:47+00:00",
+      "sources": [
+        {
+          "name": "Vet Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "otitis externa",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            },
+            {
+              "slug": "sulfacetamide",
+              "name": "Sulfacetamide",
+              "url": "/drugs/sulfacetamide/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4a817c2eb84",
+      "title": "Respiratory disease - Asthma, COPD, Pneumonia",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30cbb0c3ca61",
+      "title": "One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection",
+      "published": "2026-12-12T02:28:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "plasmodium falciparum malaria",
+          "keyword": "falciparum malaria",
+          "related_drugs": [
+            {
+              "slug": "colchicine",
+              "name": "Colchicine",
+              "url": "/drugs/colchicine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7ca69780bfa",
+      "title": "Peripheral Artery Disease Care at UVA Health: Expanding Access Through the Cath Lab - UVA Health",
+      "published": "2026-12-11T19:26:45+00:00",
+      "sources": [
+        {
+          "name": "UVA Health",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzBmQk9iWjBJa1hsdDdITk1PVjR0aGM0MFgzeXJ6Vm5WaWd1YTE1Vm1JUTF5YUFlNzJlUHlFX2tIYnJuYWZwUUhENjJMU2Z3Z2FpVmRoNGtOa2VZUWh5UGhuc19qWlktYjg2anpMaTRHTFBac0lrZDUzRkloU3hnZWMybw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peripheral arterial disease",
+          "keyword": "peripheral artery disease",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf6310f89f2e",
+      "title": "Pharmacists Hold the Key in Getting Pediatric Amoxicillin Doses Right | ASHP Midyear 2026 - Drug Topics",
+      "published": "2026-12-11T15:09:04+00:00",
+      "sources": [
+        {
+          "name": "Drug Topics",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnlxLS14eFo4dm5DVllJVEpPUUhSdk9PV3VROGlBb0NMY0kwS1c0aFBuc1Y3dTNyMjRYUHFEakdIM1FKaE0zLTAxTlR6UFZMSEZtRG5jdjRHbVBoMkdsSktjLXBTRVlvUWtlcjFFX3VCMk5KUlFHa0dnWE54Q2QxLXVLUjR6ZWdhd0hWT25hbnEzUHpxQ2E3ZWU5Y1B3NHFlQVY4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "amoxicillin",
+          "name": "Amoxicillin",
+          "slug": "amoxicillin",
+          "url": "/drugs/amoxicillin/"
+        }
+      ]
+    },
+    {
+      "id": "e9e2faf33d1b",
+      "title": "Peritonitis | Abdominal Infection, Inflammation & Treatment",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ1Q4OVhjeml5a2FIdUFSQ3gzUlhiS21jUmZfbHUtcXB0NXZGS29ZQmxzb1F1ellLQ0VhOE9CVm0wRjZhd0ZHRl9nWHVVRmV3dy1xRWoyVThtUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b2cadf1d9bf0",
       "title": "Damage to the protective layer of blood vessels opens pathways against anaphylaxis",
@@ -1169,31 +2251,6 @@
               "slug": "prednisone",
               "name": "Prednisone",
               "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "73d9e4b36527",
-      "title": "Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry",
-      "published": "2026-12-15T05:03:18+00:00",
-      "sources": [
-        {
-          "name": "Review of Optometry",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
             }
           ]
         }
@@ -2616,46 +3673,6 @@
           "name": "infectious otitis media",
           "keyword": "ear infection",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5648cd8b7148",
-      "title": "Bacteriological Profile and Antimicrobial Susceptibility Pattern of Chronic Otitis Media in a Tertiary Care Hospital of Northeast India: A Three-Year Retrospective Study",
-      "published": "2026-12-16T13:54:50+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic otitis media",
-          "keyword": "chronic otitis media",
-          "related_drugs": [
-            {
-              "slug": "cefazolin",
-              "name": "Cefazolin",
-              "url": "/drugs/cefazolin/"
-            },
-            {
-              "slug": "cefoxitin",
-              "name": "Cefoxitin",
-              "url": "/drugs/cefoxitin/"
-            },
-            {
-              "slug": "ceftriaxone",
-              "name": "Ceftriaxone",
-              "url": "/drugs/ceftriaxone/"
-            },
-            {
-              "slug": "pyrazinamide",
-              "name": "Pyrazinamide",
-              "url": "/drugs/pyrazinamide/"
-            }
-          ]
         }
       ]
     },
@@ -7507,31 +8524,6 @@
       ]
     },
     {
-      "id": "e9b3a98fe7f1",
-      "title": "Two contacts of Sirsa villagers who died test positive for malaria - The Times of India",
-      "published": "2026-12-14T23:32:00+00:00",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b282a7a1af83",
       "title": "Osteoarthritis Cartilage Shows Distinct Degeneration Patterns Across Its Zones",
       "published": "2026-12-14T22:59:56+00:00",
@@ -7832,41 +8824,6 @@
       ]
     },
     {
-      "id": "6ac2b9196757",
-      "title": "Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026",
-      "published": "2026-12-14T16:08:11+00:00",
-      "sources": [
-        {
-          "name": "Termedia",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5"
-        },
-        {
-          "name": "Termedia",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver disease",
-          "keyword": "cirrhosis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "peritonitis",
-          "keyword": "peritonitis",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "003505ae03b1",
       "title": "Inflammation Index Tracks Ultrasound-Detected Arterial Disease in Hospitalized Diabetes Patients",
       "published": "2026-12-14T13:39:01+00:00",
@@ -8030,88 +8987,6 @@
       ]
     },
     {
-      "id": "2dc2fa952e70",
-      "title": "Otitis externa ear drop suspension back in stock - Vet Times",
-      "published": "2026-12-12T09:43:47+00:00",
-      "sources": [
-        {
-          "name": "Vet Times",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "otitis externa",
-          "keyword": "otitis externa",
-          "related_drugs": [
-            {
-              "slug": "bacitracin",
-              "name": "Bacitracin",
-              "url": "/drugs/bacitracin/"
-            },
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
-            },
-            {
-              "slug": "streptomycin",
-              "name": "Streptomycin",
-              "url": "/drugs/streptomycin/"
-            },
-            {
-              "slug": "sulfacetamide",
-              "name": "Sulfacetamide",
-              "url": "/drugs/sulfacetamide/"
-            },
-            {
-              "slug": "tobramycin",
-              "name": "Tobramycin",
-              "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "30cbb0c3ca61",
-      "title": "One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection",
-      "published": "2026-12-12T02:28:42+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "plasmodium falciparum malaria",
-          "keyword": "falciparum malaria",
-          "related_drugs": [
-            {
-              "slug": "colchicine",
-              "name": "Colchicine",
-              "url": "/drugs/colchicine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cb3cf781bc49",
       "title": "Home of Phobia (2004)",
       "published": "2026-12-12T02:00:08+00:00",
@@ -8162,31 +9037,6 @@
       ]
     },
     {
-      "id": "f7ca69780bfa",
-      "title": "Peripheral Artery Disease Care at UVA Health: Expanding Access Through the Cath Lab - UVA Health",
-      "published": "2026-12-11T19:26:45+00:00",
-      "sources": [
-        {
-          "name": "UVA Health",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzBmQk9iWjBJa1hsdDdITk1PVjR0aGM0MFgzeXJ6Vm5WaWd1YTE1Vm1JUTF5YUFlNzJlUHlFX2tIYnJuYWZwUUhENjJMU2Z3Z2FpVmRoNGtOa2VZUWh5UGhuc19qWlktYjg2anpMaTRHTFBac0lrZDUzRkloU3hnZWMybw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peripheral arterial disease",
-          "keyword": "peripheral artery disease",
-          "related_drugs": [
-            {
-              "slug": "streptokinase",
-              "name": "Streptokinase",
-              "url": "/drugs/streptokinase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a6da0c570806",
       "title": "Santen’s DE-117B Glaucoma Study Reaches a Key Milestone in China",
       "published": "2026-12-11T16:30:36+00:00",
@@ -8231,26 +9081,6 @@
       ]
     },
     {
-      "id": "bf6310f89f2e",
-      "title": "Pharmacists Hold the Key in Getting Pediatric Amoxicillin Doses Right | ASHP Midyear 2026 - Drug Topics",
-      "published": "2026-12-11T15:09:04+00:00",
-      "sources": [
-        {
-          "name": "Drug Topics",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnlxLS14eFo4dm5DVllJVEpPUUhSdk9PV3VROGlBb0NMY0kwS1c0aFBuc1Y3dTNyMjRYUHFEakdIM1FKaE0zLTAxTlR6UFZMSEZtRG5jdjRHbVBoMkdsSktjLXBTRVlvUWtlcjFFX3VCMk5KUlFHa0dnWE54Q2QxLXVLUjR6ZWdhd0hWT25hbnEzUHpxQ2E3ZWU5Y1B3NHFlQVY4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "amoxicillin",
-          "name": "Amoxicillin",
-          "slug": "amoxicillin",
-          "url": "/drugs/amoxicillin/"
-        }
-      ]
-    },
-    {
       "id": "77f5ec627c8e",
       "title": "Kim Woo-bin Confesses Attention Phobia During Filming",
       "published": "2026-12-11T10:37:06+00:00",
@@ -8270,31 +9100,6 @@
               "slug": "fluoxetine",
               "name": "Fluoxetine",
               "url": "/drugs/fluoxetine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e9e2faf33d1b",
-      "title": "Peritonitis | Abdominal Infection, Inflammation & Treatment",
-      "published": "2026-12-11T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZ1Q4OVhjeml5a2FIdUFSQ3gzUlhiS21jUmZfbHUtcXB0NXZGS29ZQmxzb1F1ellLQ0VhOE9CVm0wRjZhd0ZHRl9nWHVVRmV3dy1xRWoyVThtUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peritonitis",
-          "keyword": "peritonitis",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
             }
           ]
         }

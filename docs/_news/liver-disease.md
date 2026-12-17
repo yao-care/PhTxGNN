@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hepatitis (liver disease) News"
+title: "cirrhosis (liver disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis (liver disease). 50 articles, 4 related drugs."
+description: "Health news about cirrhosis (liver disease). 50 articles, 4 related drugs."
 permalink: /news/liver-disease/
 last_modified_at: 2026-12-17
 ---
 
-# hepatitis (liver disease) News
+# cirrhosis (liver disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hepatitis (liver disease)?">
-<strong>hepatitis (liver disease)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about cirrhosis (liver disease)?">
+<strong>cirrhosis (liver disease)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hepatitis” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cirrhosis” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,14 @@ This page brings together the latest health news about “hepatitis” and lists
 </div>
 
 ## Related News (50)
+
+### [Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
+
+---
 
 ### [Autoimmune Hepatitis Followed by Cholestatic Liver Injury in an Older Adult: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bjkybHBUWWZ5YjNWVFVISG5RR3FtZks5NDhmYi1rb0tpemdkQkI3b3RTWlJCTWoxRWdGbTc3eHVyWDQxNmVzUnpaaFdMSkxwcG1lTGloWVRIdU9KN2ZHbHR3ZmhpX041X2hjZk9pd2RnMlJLZDdoSVBlSnZNd2RvQklzZzRDWHJRaXBlZHcwWV9WUFAtRGc0SlV1YnFFRFB4SE5rWnNJb2xBQnJLYzNqLXFJUG5WM3lvdUNUWWw1Vk9CVXY4ZVljRjlXN2prRUdxQ2Jtckh2UHZ2Y250VzBnNERscmdZMA?oc=5)
 
@@ -424,14 +432,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm
 2026-11-30
 
 Source: [KTTN](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOTA1aTFqZDBhSHhONWU1N0RZazZROC0zRHFPaHdMVlhuNXgwSElWTjE2QWFHaXJGb1htcXBMR2ZWWTRXMC1LX3lfUkFIRjhWelhySFI3Mjl5VmU5NWQ2VGh6c05sNm4xQ09JV3BHZlRQR1JNeVVmYk5La0g3SWJva0djQXRkek1LRndnM1VNcw?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
-
-2026-11-30
-
-Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
 
 ---
 

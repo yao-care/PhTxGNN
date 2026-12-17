@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <li>polyclonal hyperviscosity syndrome</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid fever</span></li>
 <li>blood group incompatibility</li>
-<li>streptococcal pneumonia</li>
+<li class="indication-matched">streptococcal pneumonia<span class="indication-tag">📰 pneumococcal pneumonia</span></li>
 <li>premalignant hematological system disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Free typhoid jabs for Nairobi food handlers: 3 days left to visit City Hall](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
 
@@ -81,6 +81,16 @@ Source: [www.biofarma.co.id](https://news.google.com/rss/articles/CBMixwFBVV95cU
 <span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxNVlVfbXF6cmlTME1vLVZIQWFkdHMwSXNlUk9HcnJZLUYwSzI5U0tmQTdmMm9uYzc5ZGhEZWZuQy0tb2JBLS1IYVc5ZjI5RFhYcThad1ZvTnNIem5wc09ZcnIzTWhGdFhXVnJlZVFXM1VfYXYtUVZGZnFNSndzNkxFSGtyY0FCa1FsMXNhcjNEYmJIYW5FV1hoNmxlaDJQZw?oc=5)
+
+---
+
+### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumococcal pneumonia” → predicted indication “streptococcal pneumonia” (L5)</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 
 ---
 

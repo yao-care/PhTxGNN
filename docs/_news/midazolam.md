@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Sadness, anxiety lead 1.84 lakh Tele-MANAS calls in J&K](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaU05OUpZV1EyOENhS2RXN01fRTg1ZWhzV3ducGs4dllJMHdQdmtjbkZOVEVIbUl5WVoyQ092aWRUYkc0clJyRC1SVU5iMTdIUnhXeHlITExXamVKc0xXZ2w1YTAtUWM0UUQtblB0MTgtSllyZnFpZ2xraXNxTlEwZTNtVTI3Z3pJWUZQU3FWejZHQU8zSE1lSG43VkdSaE1xNjdnRjk2ZVNkMkVDaWdmMDlVTHpLRTFyYUU3YjdXQWJaSFNLTmlwaDNxQ2xjdmo1WXl2aC00dkxyRWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaU05OUpZV1EyOENhS2RXN01fRTg1ZWhzV3ducGs4dllJMHdQdmtjbkZOVEVIbUl5WVoyQ092aWRUYkc0clJyRC1SVU5iMTdIUnhXeHlITExXamVKc0xXZ2w1YTAtUWM0UUQtblB0MTgtSllyZnFpZ2xraXNxTlEwZTNtVTI3Z3pJWUZQU3FWejZHQU8zSE1lSG43VkdSaE1xNjdnRjk2ZVNkMkVDaWdmMDlVTHpLRTFyYUU3YjdXQWJaSFNLTmlwaDNxQ2xjdmo1WXl2aC00dkxyRWc?oc=5)
+
+---
+
+### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+---
 
 ### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxOb01HbzVkYjlCVDl1X1ppR043VENCWkVleDh0ZFlXUzN1dU9aVDVRWnpHWkxuVmVCYWh3N0MzeEFlU1hHaUcxNzlndWZidk45T0xUSkd6bWRoTjN0V3JRaDAzMmxOajFPN1JiYXlhZFBEMFI0R2d4WVllMnd3eFNMUkZqX1ZiZXUzNE9ZZkNqWF9sdw?oc=5)
 
