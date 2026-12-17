@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Morphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,117 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (48)
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span> <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+---
+
+### [Woman who fell off horse sues for £200k over migraines - The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGpiMlBmWkczSTlFZjdTNGEtTDM4U3lJNFJlaTVmbXBfMUFwWGNyaE1RUEpmWE05dkRnZDFQeDhfX0pKZ1NNZnU5M1dKdlp6M3MtLWpxUmgweGdwTm1fdjRVdEU2ZVk1OGZGemtTejdreEE2Y1gzdTJIc3B5X2lHSGptb0ZJSjRBaHUyd3dhRjdkMzJoRVZkLUJBQUYxMTA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGpiMlBmWkczSTlFZjdTNGEtTDM4U3lJNFJlaTVmbXBfMUFwWGNyaE1RUEpmWE05dkRnZDFQeDhfX0pKZ1NNZnU5M1dKdlp6M3MtLWpxUmgweGdwTm1fdjRVdEU2ZVk1OGZGemtTejdreEE2Y1gzdTJIc3B5X2lHSGptb0ZJSjRBaHUyd3dhRjdkMzJoRVZkLUJBQUYxMTA?oc=5)
+
+---
+
+### [Migraine Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWdIOTRENXFlS2lSMjI3aEIxLTAyN21MQnotZlFiT1ZENkFTWUtLN3BYZkJlZVRHb2dwQlp1MXg3MTlsZ3l3ZFF4UnhfTUdoZGVMSWp5NmpWZThUc2RPa0tTd3hoWFZRNFJ5bUozQVM0bUYtZ2xiUXdobkJLeWFrM3hTUHA2MzJ2ald4VDNMdkZSQ0Ux?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWdIOTRENXFlS2lSMjI3aEIxLTAyN21MQnotZlFiT1ZENkFTWUtLN3BYZkJlZVRHb2dwQlp1MXg3MTlsZ3l3ZFF4UnhfTUdoZGVMSWp5NmpWZThUc2RPa0tTd3hoWFZRNFJ5bUozQVM0bUYtZ2xiUXdobkJLeWFrM3hTUHA2MzJ2ald4VDNMdkZSQ0Ux?oc=5)
+
+---
+
+### [Charmless, sloppy and convoluted — Avengers: Doomsday is about as fun as a migraine - Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOUVLQ0RiNk9mOUdsTzJtY0QxSzJhcFpaNjRIRXRzdFk2YlI1cDhGNEJJbEVFdFBkblBOaUZ5Ykw2dlpGT0ZIUUdPSGFoWHI4QVBBRGVTbjNKbE93Q3ZxSmU0d0s1Uld1TG5tZTRRMTRKa3piUVdMaVNfYUVEQUlOeTk5X0ZkZjN6Y193RTBveGVLUmRYY1FUcGZDZ25lM0k3aXkzVHFCX3oyUXlNNVJKeDItUy1nWFdZSEc4c0hRbUQ4U2xkU0RnbEdEWWhhWFZHUHlqYW0xUnUteDEwSkhLZnBXMndtOE9yUkhkS0syOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOUVLQ0RiNk9mOUdsTzJtY0QxSzJhcFpaNjRIRXRzdFk2YlI1cDhGNEJJbEVFdFBkblBOaUZ5Ykw2dlpGT0ZIUUdPSGFoWHI4QVBBRGVTbjNKbE93Q3ZxSmU0d0s1Uld1TG5tZTRRMTRKa3piUVdMaVNfYUVEQUlOeTk5X0ZkZjN6Y193RTBveGVLUmRYY1FUcGZDZ25lM0k3aXkzVHFCX3oyUXlNNVJKeDItUy1nWFdZSEc4c0hRbUQ4U2xkU0RnbEdEWWhhWFZHUHlqYW0xUnUteDEwSkhLZnBXMndtOE9yUkhkS0syOA?oc=5)
+
+---
+
+### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
+
+---
+
+### [Slate Medicines Completes Merger With Fulcrum, Raises $245 Million To Advance Migraine Pipeline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
+
+---
+
+### [From Cortical Spreading Depression to CGRP: Reconnecting Aristides Leao’s Discovery with Modern Migraine Therapeutics (P8-20.12) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTE8yRXQ2aXpqWjJ0elFxTl9MbnZGOC1pZzJ0bERPUnJrWHZHeHllYU5mdGZoRUNiRVZ3UVlhMjd3aFA5NTlHOUJSQVFtaEtkU0VCdndOYlM2U1pJeXByTzRXTUJ5T1dCRkwwbHhkenpvWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTE8yRXQ2aXpqWjJ0elFxTl9MbnZGOC1pZzJ0bERPUnJrWHZHeHllYU5mdGZoRUNiRVZ3UVlhMjd3aFA5NTlHOUJSQVFtaEtkU0VCdndOYlM2U1pJeXByTzRXTUJ5T1dCRkwwbHhkenpvWQ?oc=5)
+
+---
+
+### [Elderly woman transported for severe migraine headache, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmtpMlNIaFVJQXNkUkxhcW9xWkg4eDZVazkzdzdBQ2prUm5wcXR4VGFralp5d184R3lCaUR3Mjg5ZjRzNS12aU5YRklSZnd3QTFXSFdXWEFLb3Y3M19YVHI1eTdMMVdzRFZ3WTc3TVdXdzV1MC1pUUxUenM5cUh1cFR6N3FIQlliaDJvUWlMY1hPbmdMT1dobzdyREs2ZU9pQVVoZlVaam9vMENCTWJ3M21ZaW53eWZEZzhQT0pZeTBIc2V4eHhnZVBtMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmtpMlNIaFVJQXNkUkxhcW9xWkg4eDZVazkzdzdBQ2prUm5wcXR4VGFralp5d184R3lCaUR3Mjg5ZjRzNS12aU5YRklSZnd3QTFXSFdXWEFLb3Y3M19YVHI1eTdMMVdzRFZ3WTc3TVdXdzV1MC1pUUxUenM5cUh1cFR6N3FIQlliaDJvUWlMY1hPbmdMT1dobzdyREs2ZU9pQVVoZlVaam9vMENCTWJ3M21ZaW53eWZEZzhQT0pZeTBIc2V4eHhnZVBtMA?oc=5)
+
+---
+
+### [Migraine Drugs Market Report Analyzes Market Trends, Segment Details, and Corporate Strategies - EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpwU1FuXzFYNlRTTG1RX2h2Z3JnZl93SUU2R2Y4NWJURjg1Q3hVS2c0ZTM5c2p6WnNxQjFmLWpaVlJFeXpudURHejV3NTFxVHZSLXRwM1h4UmwwcGZsTUFGcmM4R083ZjBIX1BIa0VKSmszSUR4bEdVdUZkNTdmNEp5NXIxdnVCVVlULUZGRDYtQjkxNjhsbW1mS1hibDRPWHNHRzZmdEVHTzBzVk1kMV8zVHRTY1YtRy0zcWxpaTVBUlRPdUJVdTZ0MFZrd0k?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpwU1FuXzFYNlRTTG1RX2h2Z3JnZl93SUU2R2Y4NWJURjg1Q3hVS2c0ZTM5c2p6WnNxQjFmLWpaVlJFeXpudURHejV3NTFxVHZSLXRwM1h4UmwwcGZsTUFGcmM4R083ZjBIX1BIa0VKSmszSUR4bEdVdUZkNTdmNEp5NXIxdnVCVVlULUZGRDYtQjkxNjhsbW1mS1hibDRPWHNHRzZmdEVHTzBzVk1kMV8zVHRTY1YtRy0zcWxpaTVBUlRPdUJVdTZ0MFZrd0k?oc=5)
+
+---
+
+### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+---
+
+### [Woman having manic episode during welfare check, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
+
+---
 
 ### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 
@@ -91,6 +201,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UU
 <span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,75 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (34)
+
+### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
+
+---
+
+### [𝐏𝐫𝐢𝐬𝐨𝐧𝐬 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐮𝐧𝐯𝐞𝐢𝐥𝐬 𝟏𝟎-𝐲𝐞𝐚𝐫, 𝐥𝐞𝐩𝐫𝐨𝐬𝐲 𝐚𝐧𝐝 𝐥𝐮𝐧𝐠 𝐡𝐞𝐚𝐥𝐭𝐡 𝐩𝐨𝐥𝐢𝐜𝐲
+
+Efforts to control tuberculosis (TB), leprosy and other lung diseases in correctional facilities have received a major boost following the launch of the Kenya Prisons Service Tuberculosis, Leprosy and Lung Health Policy (2026–2036).
+
+The 10-year policy seeks to strengthen disease prevention, early screening, timely diagnosis and treatment among inmates and prison staff.
+
+Commissioner General of Prisons Patrick M. Aranduh, who presided over the launch at the Prisons Staff Training College (PSTC) in Ruiru, Wednesday, described the policy as a significant milestone in safeguarding the health, dignity and well-being of persons in custody, prison personnel and the wider community.
+
+Aranduh noted that tuberculosis remained a major public health challenge in correctional facilities, with infection levels among inmates slightly higher than those recorded in the general population, highlighting the need for targeted interventions.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+---
+
+### [Leprosy](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NYOTByTWNrYWkxdTRqMllscUk4RnE0cG4wN2w5d2tMUWJRY00zcVlDTlhpMld1c0xGVk5ZMk0zdy1mckpJS0lrSVBCbjVGWUtETkhnVWs0YnJkZC1mTmJyVUtqS05yelZHaGh5NjR6WUdNekJmX0QxeGhBV252U0dLV0hsMG5VYktWMk9KMGNsSTVSazNMR2szRko2T2dQSGI5MHh6ZVozdWdfN0xDR3Q2bEJWbExFZVFIb3Nn0gHDAUFVX3lxTE82LUtHMVhQTktWcFUyQVdEa0FYRUlGZUw4UW9vd05Cd1VHYldtc1VjZXNNLTlzU2EtOEcyOEFHQnNCOXZlT3Nzd3FjanFfZW5pelN0djJ2bmY3VjZCR3RyZ1I1MnQzOGVWRDhMcEI4SVhRZGlHdFJPMkdRSHJjV0x5dEZKVFNvaTFJb3Nrc0lHOXQtYlBkdHZmbTE3ZVNXZW93SnRVdUh0akIxY0JUc1dOTG8wdDNjd2VBTk5BS1RJazBsZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [CILISOS](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NYOTByTWNrYWkxdTRqMllscUk4RnE0cG4wN2w5d2tMUWJRY00zcVlDTlhpMld1c0xGVk5ZMk0zdy1mckpJS0lrSVBCbjVGWUtETkhnVWs0YnJkZC1mTmJyVUtqS05yelZHaGh5NjR6WUdNekJmX0QxeGhBV252U0dLV0hsMG5VYktWMk9KMGNsSTVSazNMR2szRko2T2dQSGI5MHh6ZVozdWdfN0xDR3Q2bEJWbExFZVFIb3Nn0gHDAUFVX3lxTE82LUtHMVhQTktWcFUyQVdEa0FYRUlGZUw4UW9vd05Cd1VHYldtc1VjZXNNLTlzU2EtOEcyOEFHQnNCOXZlT3Nzd3FjanFfZW5pelN0djJ2bmY3VjZCR3RyZ1I1MnQzOGVWRDhMcEI4SVhRZGlHdFJPMkdRSHJjV0x5dEZKVFNvaTFJb3Nrc0lHOXQtYlBkdHZmbTE3ZVNXZW93SnRVdUh0akIxY0JUc1dOTG8wdDNjd2VBTk5BS1RJazBsZw?oc=5)
+
+---
+
+### [6 Leprosy Facts That Explain Why India Still Records New Cases Each Year](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVF4eDZHR1VvdllhSTFiZmhOeU9qRUpEbWk4Qmw3QWwyWnVOaWRnSHJheUNaOERPLWZFVjBXZFZrWU5PenJ5QUk4ZVZSSl9VQi1RVVdGM0NxTC12ZnZjMVRXbW1sZlFTS1pyVXN1RmpvTndGMW1VWkVrcE9OcjNfUFlnMkNzTlhmZ1lqQmlubllJVUVaOE5ZMEVzal9yRnM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVF4eDZHR1VvdllhSTFiZmhOeU9qRUpEbWk4Qmw3QWwyWnVOaWRnSHJheUNaOERPLWZFVjBXZFZrWU5PenJ5QUk4ZVZSSl9VQi1RVVdGM0NxTC12ZnZjMVRXbW1sZlFTS1pyVXN1RmpvTndGMW1VWkVrcE9OcjNfUFlnMkNzTlhmZ1lqQmlubllJVUVaOE5ZMEVzal9yRnM?oc=5)
+
+---
+
+### [Chuadanga marked as ‘yellow zone’ with 267 leprosy patients registered - New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
+
+---
 
 ### [BFAR aids fishermen, farmers in Quezon - The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
 

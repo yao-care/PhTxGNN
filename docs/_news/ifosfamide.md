@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Ifosfamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ifosfamide?">
-<strong>Ifosfamide</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Ifosfamide</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
 
 ### [Herbal Extract Reduced Tumor Growth in a Diabetic Breast Cancer Mouse Model](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
+
+---
+
+### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
+
+---
+
+### [Male Breast Cancer: Man in His 50s Diagnosed With Stage 2 Disease After Mistaking Lump for Piercing-Related Tissue](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
 
 ---
 

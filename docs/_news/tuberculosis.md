@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 6 articles, 8 related drugs."
+description: "Health news about tuberculosis. 9 articles, 8 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
+<strong>tuberculosis</strong> currently has <strong>9 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,39 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
+
+2026-12-17
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
+
+---
+
+### [GHIT Fund Invests Approximately USD 11.7 Million in R&D for Pediatric Tuberculosis Treatment and Diagnostics for Malaria and Ebola Virus Disease - The Manila Times](https://news.google.com/rss/articles/CBMiugJBVV95cUxOdWxId1QwRTFHWjRnNWhqVEF3dVZ3NlJCbXV0SXBTWVBCZi1lNXkyY0dRM1pFazIxMjJxQ0xuOWNBSmp0LVI1RHJvNHdUWHcxM2Y5MGdmR190bkM0TzJYbEl5NlpBVU1nMnoweU5BN1h6bmdiSUI0NmV6eFYzbXhGRUVsZ0xwejJVcWJEWEFqWkowUkRpRU9CMk5VamR3YXlXV3hPZl83NVRsa1Z6TmRfaWJGdG1icXIzdGtHem5WUHlaOFVlTDdfdUVoY2VtSUVaYW1oYVNvVGxoam9UMWpoWE5SZzVwNm0ycWd0aW95YXBKLV9MZXNncXlnRU4tbG9mWWE4c2ZsbFVyLU5fWkxMRExLVzRndHJpeVdsRXlEWWdqbURXTDFFOTczcFg0NV9yRFIwNm5idzFBZ9IBvwJBVV95cUxPZ25VRnR1cU1lM1VwQk1yS1Q3Ynl0Sjl2YlVERURLcHVoT2hEck5mdHhsNmlXbFpDbHFMOEE1WDItUF9RQzlPMXlTSGRMVDYwVm5vSTdYRUdpY2VsOFc5cXA3bzBDVGV1eUpnbTRpSERMeDRlbm1fWlRBRWF1NG9JYkNJZWp4SVJTeHpOR01EU2VVNGpBSWNfeDdybk1Uc2VtUmdFY3VORE9xekZJaHloM0NFQW9BUWs0OVAwVHlCeFdBZktnWFBOZFU1V0FnaDBXbFpxcXlDaFBIZDBVdFZPOTFpSkVsWnFHOUVWSWdQbGNrY2VQTXRnQ1dXSURIaDRjZnhBTHhfdDlPdXhfamZmWkdFbFJ1YS1WTmoxc3lFczhKa29sa01DZ1JsUXdpaEh5OERJZUNDYXJnVWJzaW5r?oc=5)
+
+2026-12-17
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiugJBVV95cUxOdWxId1QwRTFHWjRnNWhqVEF3dVZ3NlJCbXV0SXBTWVBCZi1lNXkyY0dRM1pFazIxMjJxQ0xuOWNBSmp0LVI1RHJvNHdUWHcxM2Y5MGdmR190bkM0TzJYbEl5NlpBVU1nMnoweU5BN1h6bmdiSUI0NmV6eFYzbXhGRUVsZ0xwejJVcWJEWEFqWkowUkRpRU9CMk5VamR3YXlXV3hPZl83NVRsa1Z6TmRfaWJGdG1icXIzdGtHem5WUHlaOFVlTDdfdUVoY2VtSUVaYW1oYVNvVGxoam9UMWpoWE5SZzVwNm0ycWd0aW95YXBKLV9MZXNncXlnRU4tbG9mWWE4c2ZsbFVyLU5fWkxMRExLVzRndHJpeVdsRXlEWWdqbURXTDFFOTczcFg0NV9yRFIwNm5idzFBZ9IBvwJBVV95cUxPZ25VRnR1cU1lM1VwQk1yS1Q3Ynl0Sjl2YlVERURLcHVoT2hEck5mdHhsNmlXbFpDbHFMOEE1WDItUF9RQzlPMXlTSGRMVDYwVm5vSTdYRUdpY2VsOFc5cXA3bzBDVGV1eUpnbTRpSERMeDRlbm1fWlRBRWF1NG9JYkNJZWp4SVJTeHpOR01EU2VVNGpBSWNfeDdybk1Uc2VtUmdFY3VORE9xekZJaHloM0NFQW9BUWs0OVAwVHlCeFdBZktnWFBOZFU1V0FnaDBXbFpxcXlDaFBIZDBVdFZPOTFpSkVsWnFHOUVWSWdQbGNrY2VQTXRnQ1dXSURIaDRjZnhBTHhfdDlPdXhfamZmWkdFbFJ1YS1WTmoxc3lFczhKa29sa01DZ1JsUXdpaEh5OERJZUNDYXJnVWJzaW5r?oc=5)
+
+---
+
+### [𝐏𝐫𝐢𝐬𝐨𝐧𝐬 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐮𝐧𝐯𝐞𝐢𝐥𝐬 𝟏𝟎-𝐲𝐞𝐚𝐫, 𝐥𝐞𝐩𝐫𝐨𝐬𝐲 𝐚𝐧𝐝 𝐥𝐮𝐧𝐠 𝐡𝐞𝐚𝐥𝐭𝐡 𝐩𝐨𝐥𝐢𝐜𝐲
+
+Efforts to control tuberculosis (TB), leprosy and other lung diseases in correctional facilities have received a major boost following the launch of the Kenya Prisons Service Tuberculosis, Leprosy and Lung Health Policy (2026–2036).
+
+The 10-year policy seeks to strengthen disease prevention, early screening, timely diagnosis and treatment among inmates and prison staff.
+
+Commissioner General of Prisons Patrick M. Aranduh, who presided over the launch at the Prisons Staff Training College (PSTC) in Ruiru, Wednesday, described the policy as a significant milestone in safeguarding the health, dignity and well-being of persons in custody, prison personnel and the wider community.
+
+Aranduh noted that tuberculosis remained a major public health challenge in correctional facilities, with infection levels among inmates slightly higher than those recorded in the general population, highlighting the need for targeted interventions.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+2026-12-16
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+---
 
 ### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 

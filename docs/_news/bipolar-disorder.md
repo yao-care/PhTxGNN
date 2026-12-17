@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 9 articles, 2 related drugs."
+description: "Health news about bipolar (bipolar disorder). 11 articles, 2 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Bipolar Depression Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXdmM1pGMHJYMThlVHlZM3M0VklEU0o1VDJLalJyRzB5TTVkMzFPY01QbkFGLXF6OE01c01zSXVXMXhXbEo5REU4eFBiTFZYdEp3TGcyRlljTWhPMWtGdkJTaXlPV1dzRmh3cG9HVFl0ZWQyWWJHNjIwcGdFczFDNC1vV3RjM0Y0X2pFTzVHU2R6QQ?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXdmM1pGMHJYMThlVHlZM3M0VklEU0o1VDJLalJyRzB5TTVkMzFPY01QbkFGLXF6OE01c01zSXVXMXhXbEo5REU4eFBiTFZYdEp3TGcyRlljTWhPMWtGdkJTaXlPV1dzRmh3cG9HVFl0ZWQyWWJHNjIwcGdFczFDNC1vV3RjM0Y0X2pFTzVHU2R6QQ?oc=5)
+
+---
 
 ### [TNI WhatsApp Group Poll: Bipolar Political System in India - The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
 
@@ -62,6 +70,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-11
 
 Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVUjZLeENqWkxOclJzSGc0cUtUT0FFVFJkUHJvNGdySjUzSkR2OTlfZzZhUGczZFRveF9wekpYM2VxTkVPNGxiY01EckQ3cHQ3STE0cEU3MXpOeGdrR1dzRmxNUmkzcG1lYWFLS3ZIVQ?oc=5)
+
+---
+
+### [Bipolar and Autism Together: How to Tell Episodes From Traits](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbXBBU0FrZ1NReGEzSUNoZUlRcWRvN0EzTnF0ZVhyeFR3ek5MNlZDaE5Kd2EtR3B0SWl4LWJsMk5uY1BXSGlMU1FwVVpHM2U4bnhKdHlSX0RKQm5GeHUxRXZZRUo?oc=5)
+
+2026-12-11
+
+Source: [www.autism360.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbXBBU0FrZ1NReGEzSUNoZUlRcWRvN0EzTnF0ZVhyeFR3ek5MNlZDaE5Kd2EtR3B0SWl4LWJsMk5uY1BXSGlMU1FwVVpHM2U4bnhKdHlSX0RKQm5GeHUxRXZZRUo?oc=5)
 
 ---
 

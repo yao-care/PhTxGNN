@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Capreomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,65 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (46)
+
+### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
+
+---
+
+### [GHIT Fund Invests Approximately USD 11.7 Million in R&D for Pediatric Tuberculosis Treatment and Diagnostics for Malaria and Ebola Virus Disease - The Manila Times](https://news.google.com/rss/articles/CBMiugJBVV95cUxOdWxId1QwRTFHWjRnNWhqVEF3dVZ3NlJCbXV0SXBTWVBCZi1lNXkyY0dRM1pFazIxMjJxQ0xuOWNBSmp0LVI1RHJvNHdUWHcxM2Y5MGdmR190bkM0TzJYbEl5NlpBVU1nMnoweU5BN1h6bmdiSUI0NmV6eFYzbXhGRUVsZ0xwejJVcWJEWEFqWkowUkRpRU9CMk5VamR3YXlXV3hPZl83NVRsa1Z6TmRfaWJGdG1icXIzdGtHem5WUHlaOFVlTDdfdUVoY2VtSUVaYW1oYVNvVGxoam9UMWpoWE5SZzVwNm0ycWd0aW95YXBKLV9MZXNncXlnRU4tbG9mWWE4c2ZsbFVyLU5fWkxMRExLVzRndHJpeVdsRXlEWWdqbURXTDFFOTczcFg0NV9yRFIwNm5idzFBZ9IBvwJBVV95cUxPZ25VRnR1cU1lM1VwQk1yS1Q3Ynl0Sjl2YlVERURLcHVoT2hEck5mdHhsNmlXbFpDbHFMOEE1WDItUF9RQzlPMXlTSGRMVDYwVm5vSTdYRUdpY2VsOFc5cXA3bzBDVGV1eUpnbTRpSERMeDRlbm1fWlRBRWF1NG9JYkNJZWp4SVJTeHpOR01EU2VVNGpBSWNfeDdybk1Uc2VtUmdFY3VORE9xekZJaHloM0NFQW9BUWs0OVAwVHlCeFdBZktnWFBOZFU1V0FnaDBXbFpxcXlDaFBIZDBVdFZPOTFpSkVsWnFHOUVWSWdQbGNrY2VQTXRnQ1dXSURIaDRjZnhBTHhfdDlPdXhfamZmWkdFbFJ1YS1WTmoxc3lFczhKa29sa01DZ1JsUXdpaEh5OERJZUNDYXJnVWJzaW5r?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiugJBVV95cUxOdWxId1QwRTFHWjRnNWhqVEF3dVZ3NlJCbXV0SXBTWVBCZi1lNXkyY0dRM1pFazIxMjJxQ0xuOWNBSmp0LVI1RHJvNHdUWHcxM2Y5MGdmR190bkM0TzJYbEl5NlpBVU1nMnoweU5BN1h6bmdiSUI0NmV6eFYzbXhGRUVsZ0xwejJVcWJEWEFqWkowUkRpRU9CMk5VamR3YXlXV3hPZl83NVRsa1Z6TmRfaWJGdG1icXIzdGtHem5WUHlaOFVlTDdfdUVoY2VtSUVaYW1oYVNvVGxoam9UMWpoWE5SZzVwNm0ycWd0aW95YXBKLV9MZXNncXlnRU4tbG9mWWE4c2ZsbFVyLU5fWkxMRExLVzRndHJpeVdsRXlEWWdqbURXTDFFOTczcFg0NV9yRFIwNm5idzFBZ9IBvwJBVV95cUxPZ25VRnR1cU1lM1VwQk1yS1Q3Ynl0Sjl2YlVERURLcHVoT2hEck5mdHhsNmlXbFpDbHFMOEE1WDItUF9RQzlPMXlTSGRMVDYwVm5vSTdYRUdpY2VsOFc5cXA3bzBDVGV1eUpnbTRpSERMeDRlbm1fWlRBRWF1NG9JYkNJZWp4SVJTeHpOR01EU2VVNGpBSWNfeDdybk1Uc2VtUmdFY3VORE9xekZJaHloM0NFQW9BUWs0OVAwVHlCeFdBZktnWFBOZFU1V0FnaDBXbFpxcXlDaFBIZDBVdFZPOTFpSkVsWnFHOUVWSWdQbGNrY2VQTXRnQ1dXSURIaDRjZnhBTHhfdDlPdXhfamZmWkdFbFJ1YS1WTmoxc3lFczhKa29sa01DZ1JsUXdpaEh5OERJZUNDYXJnVWJzaW5r?oc=5)
+
+---
+
+### [𝐏𝐫𝐢𝐬𝐨𝐧𝐬 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐮𝐧𝐯𝐞𝐢𝐥𝐬 𝟏𝟎-𝐲𝐞𝐚𝐫, 𝐥𝐞𝐩𝐫𝐨𝐬𝐲 𝐚𝐧𝐝 𝐥𝐮𝐧𝐠 𝐡𝐞𝐚𝐥𝐭𝐡 𝐩𝐨𝐥𝐢𝐜𝐲
+
+Efforts to control tuberculosis (TB), leprosy and other lung diseases in correctional facilities have received a major boost following the launch of the Kenya Prisons Service Tuberculosis, Leprosy and Lung Health Policy (2026–2036).
+
+The 10-year policy seeks to strengthen disease prevention, early screening, timely diagnosis and treatment among inmates and prison staff.
+
+Commissioner General of Prisons Patrick M. Aranduh, who presided over the launch at the Prisons Staff Training College (PSTC) in Ruiru, Wednesday, described the policy as a significant milestone in safeguarding the health, dignity and well-being of persons in custody, prison personnel and the wider community.
+
+Aranduh noted that tuberculosis remained a major public health challenge in correctional facilities, with infection levels among inmates slightly higher than those recorded in the general population, highlighting the need for targeted interventions.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+---
+
+### [Proactively protect children from the risk of meningococcal disease.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
+
+---
+
+### [Proactive vaccination expands the protective shield against meningococcal disease.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
+
+---
 
 ### [Osteoarthritis Treatments Still Lack Consistent Evidence of Slowing Joint Damage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnJUam1CZnBVRFZNSnc3RWwyT1Q1QVJSSXhUSWlFdmotY0J0UXpBUU5vemlJSERNRUlTVVl0RDVCc0ZJaWlSb2NYU3hPSERrYTJVNmtCZWVDWjk3YklURFlMMlBSelozRjhEQlhDSEQ5c3NYME5wdjBid1Z0c2R4dHlIZlQ4OC1rX2h6YlNKUm8wZ1RkcDhKZ0RIZGpLeXo5Y2RXRUpFVFc?oc=5)
 
@@ -50,6 +108,16 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnJUam1CZnBVRFZNSnc3RWwyT1Q1QVJSSXhUSWlFdmotY0J0UXpBUU5vemlJSERNRUlTVVl0RDVCc0ZJaWlSb2NYU3hPSERrYTJVNmtCZWVDWjk3YklURFlMMlBSelozRjhEQlhDSEQ5c3NYME5wdjBid1Z0c2R4dHlIZlQ4OC1rX2h6YlNKUm8wZ1RkcDhKZ0RIZGpLeXo5Y2RXRUpFVFc?oc=5)
+
+---
+
+### [Why do experts warn that 'even one case of meningococcal disease is too many'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
 
 ---
 
@@ -100,6 +168,16 @@ Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMiugFBVV95cUxO
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+---
+
+### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+2026-12-13 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
 
 ---
 

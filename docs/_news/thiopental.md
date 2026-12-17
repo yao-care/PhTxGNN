@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Thiopental News
@@ -27,13 +27,13 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
+<li>trichotillomania</li>
 <li>Prinzmetal angina</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>Tourette syndrome</li>
 <li>migraine with brainstem aura</li>
 <li>obsolete bundle branch block</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 substance abuse</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 drug abuse</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 </ul></li>
 </ul>
@@ -41,6 +41,86 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 </div>
 
 ## Related News (50)
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span> <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+---
+
+### [Woman who fell off horse sues for £200k over migraines - The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGpiMlBmWkczSTlFZjdTNGEtTDM4U3lJNFJlaTVmbXBfMUFwWGNyaE1RUEpmWE05dkRnZDFQeDhfX0pKZ1NNZnU5M1dKdlp6M3MtLWpxUmgweGdwTm1fdjRVdEU2ZVk1OGZGemtTejdreEE2Y1gzdTJIc3B5X2lHSGptb0ZJSjRBaHUyd3dhRjdkMzJoRVZkLUJBQUYxMTA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGpiMlBmWkczSTlFZjdTNGEtTDM4U3lJNFJlaTVmbXBfMUFwWGNyaE1RUEpmWE05dkRnZDFQeDhfX0pKZ1NNZnU5M1dKdlp6M3MtLWpxUmgweGdwTm1fdjRVdEU2ZVk1OGZGemtTejdreEE2Y1gzdTJIc3B5X2lHSGptb0ZJSjRBaHUyd3dhRjdkMzJoRVZkLUJBQUYxMTA?oc=5)
+
+---
+
+### [Migraine Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWdIOTRENXFlS2lSMjI3aEIxLTAyN21MQnotZlFiT1ZENkFTWUtLN3BYZkJlZVRHb2dwQlp1MXg3MTlsZ3l3ZFF4UnhfTUdoZGVMSWp5NmpWZThUc2RPa0tTd3hoWFZRNFJ5bUozQVM0bUYtZ2xiUXdobkJLeWFrM3hTUHA2MzJ2ald4VDNMdkZSQ0Ux?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWdIOTRENXFlS2lSMjI3aEIxLTAyN21MQnotZlFiT1ZENkFTWUtLN3BYZkJlZVRHb2dwQlp1MXg3MTlsZ3l3ZFF4UnhfTUdoZGVMSWp5NmpWZThUc2RPa0tTd3hoWFZRNFJ5bUozQVM0bUYtZ2xiUXdobkJLeWFrM3hTUHA2MzJ2ald4VDNMdkZSQ0Ux?oc=5)
+
+---
+
+### [Charmless, sloppy and convoluted — Avengers: Doomsday is about as fun as a migraine - Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOUVLQ0RiNk9mOUdsTzJtY0QxSzJhcFpaNjRIRXRzdFk2YlI1cDhGNEJJbEVFdFBkblBOaUZ5Ykw2dlpGT0ZIUUdPSGFoWHI4QVBBRGVTbjNKbE93Q3ZxSmU0d0s1Uld1TG5tZTRRMTRKa3piUVdMaVNfYUVEQUlOeTk5X0ZkZjN6Y193RTBveGVLUmRYY1FUcGZDZ25lM0k3aXkzVHFCX3oyUXlNNVJKeDItUy1nWFdZSEc4c0hRbUQ4U2xkU0RnbEdEWWhhWFZHUHlqYW0xUnUteDEwSkhLZnBXMndtOE9yUkhkS0syOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOUVLQ0RiNk9mOUdsTzJtY0QxSzJhcFpaNjRIRXRzdFk2YlI1cDhGNEJJbEVFdFBkblBOaUZ5Ykw2dlpGT0ZIUUdPSGFoWHI4QVBBRGVTbjNKbE93Q3ZxSmU0d0s1Uld1TG5tZTRRMTRKa3piUVdMaVNfYUVEQUlOeTk5X0ZkZjN6Y193RTBveGVLUmRYY1FUcGZDZ25lM0k3aXkzVHFCX3oyUXlNNVJKeDItUy1nWFdZSEc4c0hRbUQ4U2xkU0RnbEdEWWhhWFZHUHlqYW0xUnUteDEwSkhLZnBXMndtOE9yUkhkS0syOA?oc=5)
+
+---
+
+### [Slate Medicines Completes Merger With Fulcrum, Raises $245 Million To Advance Migraine Pipeline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
+
+---
+
+### [From Cortical Spreading Depression to CGRP: Reconnecting Aristides Leao’s Discovery with Modern Migraine Therapeutics (P8-20.12) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTE8yRXQ2aXpqWjJ0elFxTl9MbnZGOC1pZzJ0bERPUnJrWHZHeHllYU5mdGZoRUNiRVZ3UVlhMjd3aFA5NTlHOUJSQVFtaEtkU0VCdndOYlM2U1pJeXByTzRXTUJ5T1dCRkwwbHhkenpvWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTE8yRXQ2aXpqWjJ0elFxTl9MbnZGOC1pZzJ0bERPUnJrWHZHeHllYU5mdGZoRUNiRVZ3UVlhMjd3aFA5NTlHOUJSQVFtaEtkU0VCdndOYlM2U1pJeXByTzRXTUJ5T1dCRkwwbHhkenpvWQ?oc=5)
+
+---
+
+### [Elderly woman transported for severe migraine headache, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmtpMlNIaFVJQXNkUkxhcW9xWkg4eDZVazkzdzdBQ2prUm5wcXR4VGFralp5d184R3lCaUR3Mjg5ZjRzNS12aU5YRklSZnd3QTFXSFdXWEFLb3Y3M19YVHI1eTdMMVdzRFZ3WTc3TVdXdzV1MC1pUUxUenM5cUh1cFR6N3FIQlliaDJvUWlMY1hPbmdMT1dobzdyREs2ZU9pQVVoZlVaam9vMENCTWJ3M21ZaW53eWZEZzhQT0pZeTBIc2V4eHhnZVBtMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmtpMlNIaFVJQXNkUkxhcW9xWkg4eDZVazkzdzdBQ2prUm5wcXR4VGFralp5d184R3lCaUR3Mjg5ZjRzNS12aU5YRklSZnd3QTFXSFdXWEFLb3Y3M19YVHI1eTdMMVdzRFZ3WTc3TVdXdzV1MC1pUUxUenM5cUh1cFR6N3FIQlliaDJvUWlMY1hPbmdMT1dobzdyREs2ZU9pQVVoZlVaam9vMENCTWJ3M21ZaW53eWZEZzhQT0pZeTBIc2V4eHhnZVBtMA?oc=5)
+
+---
+
+### [Migraine Drugs Market Report Analyzes Market Trends, Segment Details, and Corporate Strategies - EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpwU1FuXzFYNlRTTG1RX2h2Z3JnZl93SUU2R2Y4NWJURjg1Q3hVS2c0ZTM5c2p6WnNxQjFmLWpaVlJFeXpudURHejV3NTFxVHZSLXRwM1h4UmwwcGZsTUFGcmM4R083ZjBIX1BIa0VKSmszSUR4bEdVdUZkNTdmNEp5NXIxdnVCVVlULUZGRDYtQjkxNjhsbW1mS1hibDRPWHNHRzZmdEVHTzBzVk1kMV8zVHRTY1YtRy0zcWxpaTVBUlRPdUJVdTZ0MFZrd0k?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpwU1FuXzFYNlRTTG1RX2h2Z3JnZl93SUU2R2Y4NWJURjg1Q3hVS2c0ZTM5c2p6WnNxQjFmLWpaVlJFeXpudURHejV3NTFxVHZSLXRwM1h4UmwwcGZsTUFGcmM4R083ZjBIX1BIa0VKSmszSUR4bEdVdUZkNTdmNEp5NXIxdnVCVVlULUZGRDYtQjkxNjhsbW1mS1hibDRPWHNHRzZmdEVHTzBzVk1kMV8zVHRTY1YtRy0zcWxpaTVBUlRPdUJVdTZ0MFZrd0k?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 
@@ -139,6 +219,16 @@ Source: [BW Education](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzlW
 <span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
 
 Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMijwFBVV95cUxObXVZeEkwMHJyWm51X3ZyQlQ0YnROX29DYWlOWkdLMnE5LUREYnRNTGdpUVRvb0pVS29FOF8tTkNNVXBQS2t4b1hzRVFZektDSVBBclhXbktYZXJodzZiLTE0NEtURjZLX19jYXFrU25pb2JPYUdwcVFqUHJTU3E1UWY4QjlaS185UTBjaEFCcw?oc=5)
+
+---
+
+### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
 
 ---
 
@@ -463,96 +553,6 @@ Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8t
 <span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
 
 Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUUlUaklCY2JBUWhuNTVRd1VPYjBKNkJvYS1VdEdUaVJxRnI5T09zb2RDT3ZlQ3dtSHNOc05tdWd5MDZ1UXBvSm8yYmRJOFZ2Y2lYRlNaTC14eng4RFZIZzgxTU5NOXJjRk9vYmRaUkhWR1lJMHVHSUxKUjZoN3k5MjdwUW81MDA3REhUQ21XMFRBUEFJbHVwdmRZR0RKWmpWM1JYZ2pLN3dWS19ST29OTC1YS1REUDNxUjFXQW5Fa3FTZGVyTGl3NFJPOA?oc=5)
-
----
-
-### [Why cold weather makes joint pain, muscle aches and migraines feel worse - India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNtUzlqS1RpZ3JlQlBoZnhVVnlJZEEzWnN3eUVjMGZRZE1fNTk4VnZfWVRtcU9TVnd4S2d4dkR5eDQwTXhEbHYzSlRIUzZlUUNvSzI2ekQtWkw4MmRMR2ZvV2xCV3UwOUVNVHV5cGZIWnlpSWZ6eThEdTdxMGVTeXR3WG8yTUxYUDNZaXRWYVZnWmlFbnlGSVRWWjc3NzNnSXRSQW9vXzJIRldJYnhZN05ieFpEbjNrZmVIRnphaHpDQVFNRXluUtIBzgFBVV95cUxQbGZXSl9FS0dHLXF6YTVScF9RTWEySDFMRUt5Rnd5RG02MXp6ZTFYTGNDNW1oT1Z2S0dFc0NTc3pKb3Zibl91ZGZ2V2xIQmZiR3NBRDdIWjVRNEk1TnRKSENhUmNlVFVqbktnUjNRSE93ZDFOV0phT1FWWjRrdk0wb1JQNUY5REZDSW1XTHI2ekZORDVBR2dkNWIxLTJPN3diNzR6dlpjdlgwY195UHBDRDVhWFBDME05dllXVHU5ZjVYeFdGeFM0RlRvb1lUQQ?oc=5)
-
----
-
-### [HCFI seeks stronger drug abuse prevention - The Nation Newspaper](https://news.google.com/rss/articles/CBMifEFVX3lxTE9yQkdreXBhYWoyWFNGdVFpMDVkdFQxbGhkSFRXRk1Fa3ktTDhlU3R3enVTTG1NbGRLd0N5YmlvU1ZjQTlvUjFiY1FtVi1sdDBwUUtMcVk1VWFBaUY2QW5UcWRrQXVRX1pUeDVXbVI2Q2J6Z1ZNOGdzT0NwU1LSAYIBQVVfeXFMTkxmcGJfeWMwdXNpcTBocnIzcm5wUG0yeXRnZzhZVklObW5MdzVJQUk5UUliZGtWZ3pjMjNLQWxHNlRjdW5wMHF1dUd6N1NPYWV2aXY2YWVpRFFSeWJ4MFVkM1BwYV94bFFMRjhvZ1BzVXl4VERodkN2NUdkN2pnYkY3QQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">drug abuse</span>
-
-<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
-
-Source: [The Nation Newspaper](https://news.google.com/rss/articles/CBMifEFVX3lxTE9yQkdreXBhYWoyWFNGdVFpMDVkdFQxbGhkSFRXRk1Fa3ktTDhlU3R3enVTTG1NbGRLd0N5YmlvU1ZjQTlvUjFiY1FtVi1sdDBwUUtMcVk1VWFBaUY2QW5UcWRrQXVRX1pUeDVXbVI2Q2J6Z1ZNOGdzT0NwU1LSAYIBQVVfeXFMTkxmcGJfeWMwdXNpcTBocnIzcm5wUG0yeXRnZzhZVklObW5MdzVJQUk5UUliZGtWZ3pjMjNLQWxHNlRjdW5wMHF1dUd6N1NPYWV2aXY2YWVpRFFSeWJ4MFVkM1BwYV94bFFMRjhvZ1BzVXl4VERodkN2NUdkN2pnYkY3QQ?oc=5)
-
----
-
-### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
-
----
-
-### [Drug Abuse: Psychiatrists, Religious Leaders, Advocacy Groups Seek Stronger Prevention, Counselling, Rehabilitation - Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWtyR2JXZzhsQS1tNTUwUTR6Ul9oTFRnYlFXUHlfNzhvZktZaW9yZFk1VTVJZHVpaEhIZlJ1Y3JpaHZwRjllRXYxanNhYWNOenJnTENXS0J0d3czR0liRnNGS19MWnZTT1ppX3BJdlA5cmtWZDNmSjU2QWdZc2JMalFnaGpEZWpGalVieVNhRUhyVHZjWXkySzlmYXpJMG9ZN3BVV0JtekJDLUwtSnplSnh4YkNiWDVpVVdKd1lpWnBnNTdsX180ZnZtMjdPc00?oc=5)
-
-2026-12-04 <span class="news-indication-tag">drug abuse</span>
-
-<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
-
-Source: [Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWtyR2JXZzhsQS1tNTUwUTR6Ul9oTFRnYlFXUHlfNzhvZktZaW9yZFk1VTVJZHVpaEhIZlJ1Y3JpaHZwRjllRXYxanNhYWNOenJnTENXS0J0d3czR0liRnNGS19MWnZTT1ppX3BJdlA5cmtWZDNmSjU2QWdZc2JMalFnaGpEZWpGalVieVNhRUhyVHZjWXkySzlmYXpJMG9ZN3BVV0JtekJDLUwtSnplSnh4YkNiWDVpVVdKd1lpWnBnNTdsX180ZnZtMjdPc00?oc=5)
-
----
-
-### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
-2026-12-03 <span class="news-indication-tag">trichotillomania</span>
-
-<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [Former Celtics Player Talks at MHS about Substance Abuse Prevention - Newport This Week](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFg2SUppQXViVHV4aWtxXzNhUU8zVEdORHhITXFXM0QwRVphRkI5cXNMYjZCbTR1bElXOGJ5T09sRFBrME9leEQwTWhQWDREeVJVNlNPc0lGNlg3Z2E5Sk52YUlQdHpYNktkWmRwUzVsTXhwM1dnbGtsZXJzT2R0Q1hBRUkzNE1tYkVyVU5sc3JTVnI5WkFGQ2h0QWtNYzNQYjBuWnM4clNQbE95Ymc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">substance abuse</span>
-
-<span class="news-basis">Link: “substance abuse” → predicted indication “substance abuse/dependence” (L5)</span>
-
-Source: [Newport This Week](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFg2SUppQXViVHV4aWtxXzNhUU8zVEdORHhITXFXM0QwRVphRkI5cXNMYjZCbTR1bElXOGJ5T09sRFBrME9leEQwTWhQWDREeVJVNlNPc0lGNlg3Z2E5Sk52YUlQdHpYNktkWmRwUzVsTXhwM1dnbGtsZXJzT2R0Q1hBRUkzNE1tYkVyVU5sc3JTVnI5WkFGQ2h0QWtNYzNQYjBuWnM4clNQbE95Ymc?oc=5)
-
----
-
-### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [Calgary mayor apologizes to man with Tourette syndrome after interrupting him during budget session](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
 
 ---
 
