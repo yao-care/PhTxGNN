@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etoposide. 10 predicted indications."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Etoposide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Etoposide?">
-<strong>Etoposide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Etoposide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Etoposide with the latest he
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">small cell lung carcinoma</span>
+
+<span class="news-basis">Link: “small cell lung carcinoma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+---
 
 ### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Travoprost News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Natural Food Colorings Linked to 39% Higher Hypertension Risk, Including Paprika Extract and Beta-Carotene](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemlaUE5hb0pvZzlEWHd0U2tNMVg3Yl8yb0ZKQTNDbGNHODlqdTlTSkZQWDlUWUdqa1RPRk9tRlZOdzF1WXVoTEJ4bTBNRWQ4dm9IZGJ3enZLM2JvdWZ4Mkt6U0NGUGtGUkg2STNCbmlXcE1WQWJPbEpFcnlvUW4wcEEwRC1WWXAyRGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemlaUE5hb0pvZzlEWHd0U2tNMVg3Yl8yb0ZKQTNDbGNHODlqdTlTSkZQWDlUWUdqa1RPRk9tRlZOdzF1WXVoTEJ4bTBNRWQ4dm9IZGJ3enZLM2JvdWZ4Mkt6U0NGUGtGUkg2STNCbmlXcE1WQWJPbEpFcnlvUW4wcEEwRC1WWXAyRGc?oc=5)
+
+---
+
+### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+---
 
 ### [Sexual Health Issues Serve as Early Indicators for Systemic Vascular Disease - Azat TV](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdE5RcnJCd2VwRm1vaG1GalFZSlBCQXlJUmowLWV0cHVlWGlBcFNPWXdFcW9YUkVRWXowNzRfaDlRYlNyR3NRcVo2REV5X2VnMlFkNU92d0g1VUdEQmRndGVGMG1UdGhWQ2pXWk5R?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRazJSZ1V
 <span class="news-basis">Link: “hemangioendothelioma” → predicted indication “hemangioendothelioma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
-
----
-
-### [Ten-Year Retrospective Study Finds Sustained Glaucoma Pressure Control After Hydrus Microstent](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
-
----
-
-### [Beyond swollen feet: Understanding high blood pressure in pregnancy - The Standard Media Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjlqbnZEb0ZRWldxVHZab1RVN1ktdVRrNU1EN2tMYzRoYVJkVzZZOWIzM2ZhNFlKcUZFOVFub25IT3dwcGhqdWNCT0lneHhCZVk1dTI2Z1JHcFpDQzNJelUtTmh3YUd0Sng1TWt0Z0VzRzk2WndadUR4ZHBOMUt6eVlkdkpoaDM0akp1UDJlRk9MdDFhcFRnZjIyVGdpTUxFVk1vaktXM2pSNWtaeDlKcTJGcFJrTUtBWDg1dURTZ1kxM0VlNi1xWmJmV3ExcEtPOWFvSXF30gHbAUFVX3lxTE5wbmR0ck55X1E2cTh6NmR4YnoyWUhhOGJuQ2gtQzQ0RWx3SWQ0anNsWS16YkpYN2tVa1ZkOHBudWNyb0tKek5NS3VwY3RxSTVua29jaGM4MjJxQ2ZnRG5UNUZLZ0o1QlVfMDItUGhoLU43OU1rUi1nM2Y5WkN2NEFSYWVGQ3dkbGQyNVNQQWxDMFVBQVU0WkhrRlJCNGpPbkpYLVcyeFRLdXVYR3dKMmg5WW9STWY2aXJHQXQzb2NuUVE3RFZJeE5LV2lyaEFOX0FXanozYnA4dWZNYw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">high blood</span>
-
-<span class="news-basis">Link: “high blood” → original (approved) indication</span>
-
-Source: [The Standard Media Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjlqbnZEb0ZRWldxVHZab1RVN1ktdVRrNU1EN2tMYzRoYVJkVzZZOWIzM2ZhNFlKcUZFOVFub25IT3dwcGhqdWNCT0lneHhCZVk1dTI2Z1JHcFpDQzNJelUtTmh3YUd0Sng1TWt0Z0VzRzk2WndadUR4ZHBOMUt6eVlkdkpoaDM0akp1UDJlRk9MdDFhcFRnZjIyVGdpTUxFVk1vaktXM2pSNWtaeDlKcTJGcFJrTUtBWDg1dURTZ1kxM0VlNi1xWmJmV3ExcEtPOWFvSXF30gHbAUFVX3lxTE5wbmR0ck55X1E2cTh6NmR4YnoyWUhhOGJuQ2gtQzQ0RWx3SWQ0anNsWS16YkpYN2tVa1ZkOHBudWNyb0tKek5NS3VwY3RxSTVua29jaGM4MjJxQ2ZnRG5UNUZLZ0o1QlVfMDItUGhoLU43OU1rUi1nM2Y5WkN2NEFSYWVGQ3dkbGQyNVNQQWxDMFVBQVU0WkhrRlJCNGpPbkpYLVcyeFRLdXVYR3dKMmg5WW9STWY2aXJHQXQzb2NuUVE3RFZJeE5LV2lyaEFOX0FXanozYnA4dWZNYw?oc=5)
 
 ---
 

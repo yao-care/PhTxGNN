@@ -15,12 +15,17 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 18
+      "count": 26
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "enlarged heart (cardiomyopathy) News",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "bowel obstruction (intestinal obstruction) News",
+      "count": 8
     },
     {
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
@@ -35,11 +40,6 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "congestive heart failure News",
-      "count": 2
-    },
-    {
-      "url": "/news/intestinal-obstruction/",
-      "title": "bowel obstruction (intestinal obstruction) News",
       "count": 2
     }
   ],
@@ -89,6 +89,13 @@
     {
       "url": "/news/vulvovaginal-candidiasis/",
       "title": "vulvovaginal candidiasis News",
+      "count": 1
+    }
+  ],
+  "/drugs/adenosine/": [
+    {
+      "url": "/news/adenosine/",
+      "title": "Adenosine News",
       "count": 1
     }
   ],
@@ -169,12 +176,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 8
+      "count": 21
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 6
+      "count": 19
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -286,12 +293,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood (hypertension) News",
-      "count": 29
+      "count": 31
     }
   ],
   "/drugs/atorvastatin/": [
@@ -366,13 +373,13 @@
       "count": 6
     },
     {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 3
     },
     {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
       "count": 3
     }
   ],
@@ -414,12 +421,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -458,12 +465,12 @@
     {
       "url": "/news/bisoprolol/",
       "title": "Bisoprolol News",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood (hypertension) News",
-      "count": 29
+      "count": 31
     }
   ],
   "/drugs/bromazepam/": [
@@ -698,12 +705,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Chlorambucil News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/chloramphenicol/": [
@@ -738,7 +745,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -943,7 +950,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -954,7 +961,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/dacarbazine/": [
@@ -1110,7 +1117,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -1171,7 +1178,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     }
   ],
@@ -1182,13 +1189,13 @@
       "count": 6
     },
     {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 3
     },
     {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
       "count": 3
     }
   ],
@@ -1244,12 +1251,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/glaucoma/",
@@ -1271,7 +1278,7 @@
     {
       "url": "/news/epirubicin/",
       "title": "Epirubicin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1281,7 +1288,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ertapenem/": [
@@ -1327,12 +1334,12 @@
     {
       "url": "/news/etoposide/",
       "title": "Etoposide News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/everolimus/": [
@@ -1343,7 +1350,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1544,12 +1551,12 @@
     {
       "url": "/news/hydroxyurea/",
       "title": "Hydroxyurea News",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1563,12 +1570,12 @@
     {
       "url": "/news/ifosfamide/",
       "title": "Ifosfamide News",
-      "count": 31
+      "count": 40
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -1716,12 +1723,12 @@
     {
       "url": "/news/irinotecan/",
       "title": "Irinotecan News",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/isoflurane/": [
@@ -1845,12 +1852,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Lactulose News",
-      "count": 35
+      "count": 45
     },
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "cholangiocarcinoma (bile duct neoplasm) News",
-      "count": 20
+      "count": 30
     },
     {
       "url": "/news/nephrolithiasis/",
@@ -1963,12 +1970,12 @@
     {
       "url": "/news/melphalan/",
       "title": "Melphalan News",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/memantine/": [
@@ -1996,7 +2003,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2005,14 +2012,14 @@
       "count": 6
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
       "count": 3
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 2
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 3
     }
   ],
   "/drugs/meropenem/": [
@@ -2167,12 +2174,12 @@
     {
       "url": "/news/mitoxantrone/",
       "title": "Mitoxantrone News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mometasone/": [
@@ -2308,12 +2315,12 @@
     {
       "url": "/news/nicardipine/",
       "title": "Nicardipine News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood (hypertension) News",
-      "count": 29
+      "count": 31
     }
   ],
   "/drugs/nimodipine/": [
@@ -2398,12 +2405,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Norepinephrine News",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 19
+      "count": 22
     }
   ],
   "/drugs/octreotide/": [
@@ -2462,7 +2469,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -2752,7 +2759,7 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3080,13 +3087,13 @@
       "count": 9
     },
     {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 3
     },
     {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
       "count": 3
     },
     {
@@ -3102,13 +3109,13 @@
       "count": 6
     },
     {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 3
     },
     {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
       "count": 3
     }
   ],
@@ -3133,12 +3140,12 @@
     {
       "url": "/news/tamoxifen/",
       "title": "Tamoxifen News",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "breast cancer (female breast carcinoma) News",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/tamsulosin/": [
@@ -3157,12 +3164,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 7
+      "count": 20
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 6
+      "count": 19
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -3237,12 +3244,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3306,13 +3313,13 @@
       "count": 8
     },
     {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 3
     },
     {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
       "count": 3
     },
     {
@@ -3354,7 +3361,7 @@
     {
       "url": "/news/hypertension/",
       "title": "high blood (hypertension) News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/glaucoma/",
@@ -3386,12 +3393,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Valsartan News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood (hypertension) News",
-      "count": 29
+      "count": 31
     }
   ],
   "/drugs/vancomycin/": [

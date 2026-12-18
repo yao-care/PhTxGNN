@@ -3,9 +3,9 @@ layout: default
 title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 20 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 30 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # cholangiocarcinoma (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (30)
+
+### [Korean biotech HLB launches FGFR2-targeted cholangiocarcinoma drug in U.S.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHNLVktkU1JBUE4zNnAzM3E5V0t3UGVCNmpZeWd3N2pKM0tJdmRQeHJBaHVzdExEY1h2VzRYcy1UdVVNMFVRdGVWMURfSXBIRHg4WUZJYkxpeTJxaGNEaXg3dVdTTGZvVFM2S1IwWkNwZ2hGMWVTX3Y1OC12M3p4Ql85RQ?oc=5)
+
+2026-12-18
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHNLVktkU1JBUE4zNnAzM3E5V0t3UGVCNmpZeWd3N2pKM0tJdmRQeHJBaHVzdExEY1h2VzRYcy1UdVVNMFVRdGVWMURfSXBIRHg4WUZJYkxpeTJxaGNEaXg3dVdTTGZvVFM2S1IwWkNwZ2hGMWVTX3Y1OC12M3p4Ql85RQ?oc=5)
+
+---
+
+### [HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5)
+
+2026-12-18
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5)
+
+---
+
+### [HLB's Elevar Launches Cholangiocarcinoma Drug 'Rifyq' in U.S.](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCLUdablNzdGpUcW1HQUljMlJGQ0pqU1FJVi1YTjRsWG1UWkp1dnFhRklfaS1kR3VHVXQ5VXpWOUFzUjVUWERIMGVnM205TUdFS3BGUHZxRkJsendfRXlxQ3dSN04?oc=5)
+
+2026-12-17
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCLUdablNzdGpUcW1HQUljMlJGQ0pqU1FJVi1YTjRsWG1UWkp1dnFhRklfaS1kR3VHVXQ5VXpWOUFzUjVUWERIMGVnM205TUdFS3BGUHZxRkJsendfRXlxQ3dSN04?oc=5)
+
+---
+
+### [Cholangiocarcinoma Study Maps Mutation Selection Across 1,205 Tumors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclY4bmxIbnRlbnAzZFhSNjJ2aVZXTDVIX2Iybk1JUVRJVEQ5cmVQbFpFTVVsLUk4dVNxTmFNTmpKTlhPc2JVUTVFdnpQZENoVjNGSGFYTlFUOHNzODVHWE1NMGw5cGNKMGF4N3M3WXlrRWVWNjZUYkk4TTJzZFhmUzJlOHlWdnlLNGo4MHZGMWRLSG1JbnVN?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOclY4bmxIbnRlbnAzZFhSNjJ2aVZXTDVIX2Iybk1JUVRJVEQ5cmVQbFpFTVVsLUk4dVNxTmFNTmpKTlhPc2JVUTVFdnpQZENoVjNGSGFYTlFUOHNzODVHWE1NMGw5cGNKMGF4N3M3WXlrRWVWNjZUYkk4TTJzZFhmUzJlOHlWdnlLNGo4MHZGMWRLSG1JbnVN?oc=5)
+
+---
+
+### [Outsmarting Cholangiocarcinoma: Researchers Uncover Genetic Drivers - Yale School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkpTUmZVVDRTTU9Uc2JITmptYjVSN2lHcHlMNk5aUXY1UVM4ZEpDc2tnX2k0QWxiRm95Q2hlS2JrOWU4Mld0d0UzY0VwN3hETzhJSHNVcm9aa3ZBeVJFa0hNRmE3ODUwNVlmWGN4UnRvTHpzNkNmX1FnRmN3Yjg3dllOaw?oc=5)
+
+2026-12-17
+
+Source: [Yale School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkpTUmZVVDRTTU9Uc2JITmptYjVSN2lHcHlMNk5aUXY1UVM4ZEpDc2tnX2k0QWxiRm95Q2hlS2JrOWU4Mld0d0UzY0VwN3hETzhJSHNVcm9aa3ZBeVJFa0hNRmE3ODUwNVlmWGN4UnRvTHpzNkNmX1FnRmN3Yjg3dllOaw?oc=5)
+
+---
+
+### [Engineered Vesicles Carry BAY-876 in Preclinical Cholangiocarcinoma Models](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1RZWjVUcVlBSldTTEg2ZW93dUtfM3NXYXlnNV9mVEFHRGVsTHRTLXJUVTAzc3FURmRPT1Uxb1VIQjZlR2RHSno4WXlZTG1VZGVDcGp1LUN3NlczSkVmZ3lTWVdzRzRoOTN4UW9JYVFqa3hzb2NfVS1pT0lTcFVJWEZWeThxLUtKQWNqVUdWMU1QZWFDeE00LXRHQ0JKWHRT?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1RZWjVUcVlBSldTTEg2ZW93dUtfM3NXYXlnNV9mVEFHRGVsTHRTLXJUVTAzc3FURmRPT1Uxb1VIQjZlR2RHSno4WXlZTG1VZGVDcGp1LUN3NlczSkVmZ3lTWVdzRzRoOTN4UW9JYVFqa3hzb2NfVS1pT0lTcFVJWEZWeThxLUtKQWNqVUdWMU1QZWFDeE00LXRHQ0JKWHRT?oc=5)
+
+---
+
+### [Elevar Therapeutics Announces LYRFIGTU (lirafugratinib) Is Now Commercially Available in the U.S. for Patients With Previously Treated FGFR2-Altered Cholangiocarcinoma - The Manila Times](https://news.google.com/rss/articles/CBMi2AJBVV95cUxPQ25FTjlycW51aEQ2UHpZUVVJdGEyZUpHVjI5Nkk0Q2NSbmZaLWJOOEpBZTg4M1pVNlJ1eHhyT3JZNjRTMWhJMDVEMDFWVDNUX0cwX1VJOWVHbHhkMmE2dEM3bllXeng1Q0xyTXlwRGFwczBRV1R6Q242elhwTmVRZXowbjdNZzBuMGdLRXFzLXB6THBUbl9kWmJuV21IQVNfbzlmTWJjZUpFdTR2WXdpcDEwRWpvX2FFRVVCZUJkWThGYno0Y1piMWcwNGY3a3FPSFRuUldFUElwU0pkajJIOTRRUFpsSWNpaDJWOUU0ZUV4VXpDRmRib2ZxMFhnOTFZaTR6RWQ1RWxIMXNZcUxjbWpydWtaYXFVbDUtVGdFd2xTZk5FZUZrR2MzNXJqMTRveGJiWVZoMEptOU12NXpDR216U1c4N3hfOFAzdkJwaGVQSUNfWjlietIB3gJBVV95cUxPT2FxUzVGcDFhdXh0dTl3bG1WQ1ByZk96RFdkZ0JCQ2FSa1VTZENFQ0pqVjdXUjl1cTlvZWV6b0RGeVBxR3J2M3pqVHpjOVZmVVJXTWJVSkRNOFIxYl9IQ2hyNGJFZzg1Xy1aUTRrNjRXbVUtODhCa0FUYjVyY2JXLTV3Rk9VOWZFalNDblc0TjI1VFRUMjlHeXh6UUs3cXpHbjd0MHVWY0FLUnlqaHp3NW1OY2VSYS1aV3lZRElDRDJGeHFnZGRBczNSWlUtM0JRb1F5Um9fbFB5SjBTR1RpaS1McDBVT3pCLWdmYWZwbDVqYzVPNTY5M2M2a2tfN0JKZmlEZ205ZGMzTWh5ckdfNDllYnZiWWloRk1sSU1MNVdZTnQ0ODZUeWRpVENYSFFlNkZQd1NOckU5YnlrOS1MN1BtdjNncnVid1NpbFVYZmt6S3N6dHdOSVpkLWxDZw?oc=5)
+
+2026-12-17
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi2AJBVV95cUxPQ25FTjlycW51aEQ2UHpZUVVJdGEyZUpHVjI5Nkk0Q2NSbmZaLWJOOEpBZTg4M1pVNlJ1eHhyT3JZNjRTMWhJMDVEMDFWVDNUX0cwX1VJOWVHbHhkMmE2dEM3bllXeng1Q0xyTXlwRGFwczBRV1R6Q242elhwTmVRZXowbjdNZzBuMGdLRXFzLXB6THBUbl9kWmJuV21IQVNfbzlmTWJjZUpFdTR2WXdpcDEwRWpvX2FFRVVCZUJkWThGYno0Y1piMWcwNGY3a3FPSFRuUldFUElwU0pkajJIOTRRUFpsSWNpaDJWOUU0ZUV4VXpDRmRib2ZxMFhnOTFZaTR6RWQ1RWxIMXNZcUxjbWpydWtaYXFVbDUtVGdFd2xTZk5FZUZrR2MzNXJqMTRveGJiWVZoMEptOU12NXpDR216U1c4N3hfOFAzdkJwaGVQSUNfWjlietIB3gJBVV95cUxPT2FxUzVGcDFhdXh0dTl3bG1WQ1ByZk96RFdkZ0JCQ2FSa1VTZENFQ0pqVjdXUjl1cTlvZWV6b0RGeVBxR3J2M3pqVHpjOVZmVVJXTWJVSkRNOFIxYl9IQ2hyNGJFZzg1Xy1aUTRrNjRXbVUtODhCa0FUYjVyY2JXLTV3Rk9VOWZFalNDblc0TjI1VFRUMjlHeXh6UUs3cXpHbjd0MHVWY0FLUnlqaHp3NW1OY2VSYS1aV3lZRElDRDJGeHFnZGRBczNSWlUtM0JRb1F5Um9fbFB5SjBTR1RpaS1McDBVT3pCLWdmYWZwbDVqYzVPNTY5M2M2a2tfN0JKZmlEZ205ZGMzTWh5ckdfNDllYnZiWWloRk1sSU1MNVdZTnQ0ODZUeWRpVENYSFFlNkZQd1NOckU5YnlrOS1MN1BtdjNncnVid1NpbFVYZmt6S3N6dHdOSVpkLWxDZw?oc=5)
+
+---
+
+### [Jennifer Bailey-Lundberg: The Role of the CD73-Adenosine Axis in KRAS-Driven Cholangiocarcinoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMS2J0TzExZU9IT09mUjl1eDdScDU4ZDgtUDY4MXBObmlNb1VTV2t3MGxGMFZWUlhmVjFXRFB3cjlwWDBuLUhZRDhEYXJyV2xKU3hVVUhIY3lxbjRxUnJYWDd2SDhaZUNaZWl6dXBn?oc=5)
+
+2026-12-16
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBMS2J0TzExZU9IT09mUjl1eDdScDU4ZDgtUDY4MXBObmlNb1VTV2t3MGxGMFZWUlhmVjFXRFB3cjlwWDBuLUhZRDhEYXJyV2xKU3hVVUhIY3lxbjRxUnJYWDd2SDhaZUNaZWl6dXBn?oc=5)
+
+---
+
+### [Asymptomatic 52-Year-Old Woman Diagnosed With Stage 4 Intrahepatic Cholangiocarcinoma After Health Screening](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2lWVkt2eXU0elNtUV9GN0YxMi0xQ29jVHFHcW1oYmZtanlydmUwVFNsX2xJWWtBVnZXZ2ZjNG4wUV9iU1diaTlDakdwY3l6SE9SWi1zZEFuWWpfV1phYV9MQVhNWkM3cjhOUnZvTDBjaGFnSDB3b2xybjJ3WDVWZmU3VTZraWt2ZUE?oc=5)
+
+2026-12-15
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2lWVkt2eXU0elNtUV9GN0YxMi0xQ29jVHFHcW1oYmZtanlydmUwVFNsX2xJWWtBVnZXZ2ZjNG4wUV9iU1diaTlDakdwY3l6SE9SWi1zZEFuWWpfV1phYV9MQVhNWkM3cjhOUnZvTDBjaGFnSDB3b2xybjJ3WDVWZmU3VTZraWt2ZUE?oc=5)
+
+---
+
+### [Small Study Links Cholangiocarcinoma With Distinct Biliary Microbiome](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmFGQTQwYTc0dVZ6dk9fNlVrZ3E1WUk5Y0Q5VnN6MFZlV2Y5VGFDZU1pUzQ1ZGxYaGFPRUt4MVB0NktZQzg0WllmMWFTb3laLTkzVy1sYkRMd0RVTV94MU42QjBrM3Q4WHFOWGw4YnZ6YjJYQVNWckJDSktHMXZuWTF3cmVkdUFSZFcwbnE4QXc5eWRPd1ZvQ3F3?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmFGQTQwYTc0dVZ6dk9fNlVrZ3E1WUk5Y0Q5VnN6MFZlV2Y5VGFDZU1pUzQ1ZGxYaGFPRUt4MVB0NktZQzg0WllmMWFTb3laLTkzVy1sYkRMd0RVTV94MU42QjBrM3Q4WHFOWGw4YnZ6YjJYQVNWckJDSktHMXZuWTF3cmVkdUFSZFcwbnE4QXc5eWRPd1ZvQ3F3?oc=5)
+
+---
 
 ### [Cholangiocarcinoma Market to Reach US$5.24 Billion by 2035 as](https://news.google.com/rss/articles/CBMingFBVV95cUxNSkFJQlBwOGliZTRyY2lVOVVwOW9LMDFJdWo0Q0NvR3BqVmtKN21LLUY3QWQ0bVlWY3RCYVJhUDhLSEdOVl80a1A5aFllcF9iaVlZVEt6MlBkMUt1bVllNldFamVJOEtZUzNmck1pc1JCMGJVYmhNak1Bd3lJZ2hZVzVlR3dVUXNlYlJmVEt2dkNRZUpzeDV4a3UwQ0YtZw?oc=5)
 
