@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daclatasvir. 10 predicted indications."
 permalink: /news/daclatasvir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Daclatasvir News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 </div>
 
 ## Related News (50)
+
+### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House - Yahoo News Canada](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzZ1Ny1PWlJEemFlbGRSOVYya25GODBWcTBsRVQ4dzNCdVVjck93LWZKTmViZWN5NW1QUkpwYjlBc1NyLWlBUHJXYmJNa2F5ZUpsV0FkWUt3WTlkaUV4ZDktTEJkR21lbS1RV1lKcS04VFRMb2F6RlpJWU9RZF9zZVlyVWRmSUla?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “hepatitis A” → predicted indication “hepatitis A virus infection” (L5)</span>
+
+Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzZ1Ny1PWlJEemFlbGRSOVYya25GODBWcTBsRVQ4dzNCdVVjck93LWZKTmViZWN5NW1QUkpwYjlBc1NyLWlBUHJXYmJNa2F5ZUpsV0FkWUt3WTlkaUV4ZDktTEJkR21lbS1RV1lKcS04VFRMb2F6RlpJWU9RZF9zZVlyVWRmSUla?oc=5)
+
+---
+
+### [Primary Biliary Cholangitis-Autoimmune Hepatitis Variant Syndrome: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiaktKajhDcDFUV2JvQXM3TlA0c1hnUUtfZThvNG9yRndqMEVYR3lrNHVSV2FYdjVidkQxcGNVV1NXWHM3SFVteUd6VUtMMWl1aVBob3dudC0takVRMHJ0aGo0NE1hb1lrbVk5cXFCMGdlZkljX2JFNFpzOFBJZURmT29CWGtxNHd0Q3drOXhjcFNWb3ZnVUpaeUtJZXI2WkhjNHRTQmgyOWQxNzJId0ZFQW1RUkVKX0UyemFkVHJRX2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiaktKajhDcDFUV2JvQXM3TlA0c1hnUUtfZThvNG9yRndqMEVYR3lrNHVSV2FYdjVidkQxcGNVV1NXWHM3SFVteUd6VUtMMWl1aVBob3dudC0takVRMHJ0aGo0NE1hb1lrbVk5cXFCMGdlZkljX2JFNFpzOFBJZURmT29CWGtxNHd0Q3drOXhjcFNWb3ZnVUpaeUtJZXI2WkhjNHRTQmgyOWQxNzJId0ZFQW1RUkVKX0UyemFkVHJRX2c?oc=5)
+
+---
+
+### [New data on hepatitis B and C has been released, and the results are mixed](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [QNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
+
+---
 
 ### [Sagara Monkey Fever Response Targets Five Villages](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
 
@@ -84,6 +114,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmc5ZmZ4bj
 
 ---
 
+### [New York reports first decline in chronic hepatitis B cases in five years - De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+---
+
 ### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 
 2026-12-15 <span class="news-indication-tag">AIDS</span>
@@ -94,6 +134,26 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSG
 
 ---
 
+### [Maharashtra registers 96% rise in hepatitis B cases, second-highest in country after UP | Mumbai news - Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
+
+---
+
+### [Hepatitis E virus found in 2.37% of blood donors tested in MP, 23% pigs test positive for antibodies - The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTVIbnZwRzZXWENjVmZVdzVnd0xUNVBmUEFORW9HektnODJnSEdIYmFSQnFPYTczR29RN0s1UXpEWjBVMmk1N0o3Vk8tcklyU1J5T25fUzRnYVR0bFl2S1ViY2V2V0Q4bWVlUktjcVZlQjRjXzVSbmtfeFdPWDNCd1RGalY1ellpdEQxVTNsYkMtQ3o1NEx4YTJVdEVIOGoyUE9uTjBHSm5XekdFZkVteXlSRnY3M191VUV3VlVhU1NNMk0xQUJfRGg5MUQxSFF5YTBTREwwV1JmTjZjY3pCQUc1U1g0OUZrNlFXTmhOREI2WmRranRMQm16dlNuRFJQ0gGGAkFVX3lxTE9qcnZwQW1fbmt4dDdrdlo1SHdaUGd2T296SHpWQWVadXpvQ3FHQ19NMWVuOURoYk1OTFpORjhaZmpJREhkbFd6OWYtY2tkS0QxYTM0NmFvWHpwQ1YyeGduRjd1TktkUmREbFRFVEhTLWs2eGNONTU0dGVlZUtFWXBtUjR1dkJPQUM2TURLV2x5a3VtMnk5Y3pCbnpnYXZsc0RyY2c0TlNmZ3FKSUNmYkFVZWhyZkdtWFFsaDFIUDlNQUJWWUhKNlBJSUNoSXRJOEt5aGp2YlZYZTVEZWk5MmJOeTlQZ0V0UnJMemFhODI0WE1IYmVLbGEycGFZSEpHRUlVR0pidkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTVIbnZwRzZXWENjVmZVdzVnd0xUNVBmUEFORW9HektnODJnSEdIYmFSQnFPYTczR29RN0s1UXpEWjBVMmk1N0o3Vk8tcklyU1J5T25fUzRnYVR0bFl2S1ViY2V2V0Q4bWVlUktjcVZlQjRjXzVSbmtfeFdPWDNCd1RGalY1ellpdEQxVTNsYkMtQ3o1NEx4YTJVdEVIOGoyUE9uTjBHSm5XekdFZkVteXlSRnY3M191VUV3VlVhU1NNMk0xQUJfRGg5MUQxSFF5YTBTREwwV1JmTjZjY3pCQUc1U1g0OUZrNlFXTmhOREI2WmRranRMQm16dlNuRFJQ0gGGAkFVX3lxTE9qcnZwQW1fbmt4dDdrdlo1SHdaUGd2T296SHpWQWVadXpvQ3FHQ19NMWVuOURoYk1OTFpORjhaZmpJREhkbFd6OWYtY2tkS0QxYTM0NmFvWHpwQ1YyeGduRjd1TktkUmREbFRFVEhTLWs2eGNONTU0dGVlZUtFWXBtUjR1dkJPQUM2TURLV2x5a3VtMnk5Y3pCbnpnYXZsc0RyY2c0TlNmZ3FKSUNmYkFVZWhyZkdtWFFsaDFIUDlNQUJWWUhKNlBJSUNoSXRJOEt5aGp2YlZYZTVEZWk5MmJOeTlQZ0V0UnJMemFhODI0WE1IYmVLbGEycGFZSEpHRUlVR0pidkE?oc=5)
+
+---
+
 ### [Pre-discharge liver acoustic radiation force impulse elastography and 90-day recurrence of spontaneous bacterial peritonitis in cirrhosis, Minjia Zhu - Clinical and Experimental Hepatology 1/2026](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cirrhosis</span> <span class="news-indication-tag">peritonitis</span>
@@ -101,6 +161,16 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSG
 <span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
 
 Source: [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV1hvc3F3WTFmUnk0ZVpxN1NKQmFjMW1QMlpRRjdWUGpQbUlrSXUzR19OVU1XWGFtMkwyTkdyMk5xdkRDWW1kbEFmci0xSU4xWDdtQ29OeUtobVpWZ0RJZVF4TU52UkJsbnBxakEwYm9RQXh6Z0FWSDI1UE1NczQwenBBR2FyNXE4N0d1dWo0NUhlV0c5OGRlOUV0UzFQWlJ2enE1MEZ0dGJzQkxaNnNUVFZEal9xd2FvZnhZX0EzUGZ1M1o0YnA4cWhjNjdkYkJTY1NvUEwtRmloSmtDQ09HSTBZS3lWMTNsSmoxNTYtaEdFczRjSjhLVU8wZXNaWTJQSlFqRk9fUTFQV3c?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1FROHgyLVRFM2xRSXdMeWlVcVVzMktMTDl1UFJiZ0YwcjBrMG81Q1MxZ083UXV4Q3RBcnBYNlQwaXpFQmRfdGQ5d1k1Q2RTYVNTMHNPOVk5UDJQQlVTSFFYano1WUFSQk5vREwyOVpWbTRkMzAyVmVneFRYMDY2Q09KMHFnbmx6ZkJneUROV2Robnd3eWlFd3ZFbnp1QzRSbnR0M256Z0lqd0ZEdFhtYVc2Mk5XWDFWYU5EaG9FSExxWjAtSzBhWWdfWWtwZE1jWk10ODFVUWV4d2x2SXVpLUdBZXFkNHVNZHJLVXNlbzNKemREd0VSUGVfM2pjUHZnNnFyUHhWaDdoYjQ?oc=5)
+
+---
+
+### [HAV and HEV Show Clearest, Still Unproven Links to Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmwzTDF1UFdhd3ZZaXdBWDd3YUl6ZG4yYVZNYzZEWEFwTTJpTU5XdkZPbG1rR3M2ZEIxc1A1by1qQU5rTFlmMVZ6clRxRmM3WVZuYU5Bd2xfOGZKbjFfNTJIZFR2ZzZ4R25DVzRjY0RNSWMtZEtpV0tqVEZyb3lXMXA1WTB6eE94SmQ3dmFLZzVreWhubGFPTjRlMA?oc=5)
 
 ---
 
@@ -184,6 +254,26 @@ Source: [Provincial Government of Laguna](https://news.google.com/rss/articles/C
 
 ---
 
+### [10 restaurants in Hong Kong’s Chai Wan prosecuted amid rat hepatitis E fears - South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOW1PemF5M0lkQkZHS084N0d5clFWa192V1dEeGVDN2x4OFJvSU1OSzdfdzk0QnlfcHNkWG9NZnc4X0JGV1ZmcDBGRTI4Y1FWZl85N09zcHNzRGhpOXl1MXdLUHZSaW9DYXplVU1tNnFpMG05SUI5RWlRTzdhd3dTeTdGSnFSeExUSWRTYURScV90ZzNpQk9TaVNWNFJYNERCRV9neHJaT0VhSDJsTlQySGxteElZSUZjdkp6S3ZOdENELXRiQmtNcmFodGtOOFNLOGpyak5nbkhuem_SAdsBQVVfeXFMTzNld1hkWjhpejhfYU81RWZJU3ZfaThvMkR2ZUpWUTM5NERFNUFlTDQtY0k0eWtRUnNNcGhWVXRaeFRjc0FDOExSVm5PaDFCNHdLRndiakdRMjJ3OGJFdVRSZi05TnZyX2lyM0NIVHBuLTVaMUMzZHlIRHNTaTVMY284em43dkZJR1dXWnN4OGFEQnBpejRtMHFXMlc5VHhzXzVWaGVleW1FdDlTNDRtMlIwX1c5d1hrVWk3eEpvRXVTVWFkMUFHMjdVVG1wRFY4X3NxZVRYMDRRM2tr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hepatitis E</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “hepatitis E” → predicted indication “hepatitis E virus infection” (L5)</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOW1PemF5M0lkQkZHS084N0d5clFWa192V1dEeGVDN2x4OFJvSU1OSzdfdzk0QnlfcHNkWG9NZnc4X0JGV1ZmcDBGRTI4Y1FWZl85N09zcHNzRGhpOXl1MXdLUHZSaW9DYXplVU1tNnFpMG05SUI5RWlRTzdhd3dTeTdGSnFSeExUSWRTYURScV90ZzNpQk9TaVNWNFJYNERCRV9neHJaT0VhSDJsTlQySGxteElZSUZjdkp6S3ZOdENELXRiQmtNcmFodGtOOFNLOGpyak5nbkhuem_SAdsBQVVfeXFMTzNld1hkWjhpejhfYU81RWZJU3ZfaThvMkR2ZUpWUTM5NERFNUFlTDQtY0k0eWtRUnNNcGhWVXRaeFRjc0FDOExSVm5PaDFCNHdLRndiakdRMjJ3OGJFdVRSZi05TnZyX2lyM0NIVHBuLTVaMUMzZHlIRHNTaTVMY284em43dkZJR1dXWnN4OGFEQnBpejRtMHFXMlc5VHhzXzVWaGVleW1FdDlTNDRtMlIwX1c5d1hrVWk3eEpvRXVTVWFkMUFHMjdVVG1wRFY4X3NxZVRYMDRRM2tr?oc=5)
+
+---
+
+### [​FEHD highly concerned about case of human infection with rat Hepatitis E virus in Eastern District and immediately launches area-wide inspection and source control operations (with photos)](https://news.google.com/rss/articles/CBMickFVX3lxTE5nbzRMTU51QXVqR0JCUUNDaTdXYndjX2pDRUlQTWEtMFRHN2d6T19jMXlOTFdnc3NoWWtMZm9vMlpYSkJsRU9ZN3VkUjZxMVBFN1B5RjdWUGlwXzhJRnVNRXFoUHNoMi0wejNtRmJ3X185dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [www.info.gov.hk](https://news.google.com/rss/articles/CBMickFVX3lxTE5nbzRMTU51QXVqR0JCUUNDaTdXYndjX2pDRUlQTWEtMFRHN2d6T19jMXlOTFdnc3NoWWtMZm9vMlpYSkJsRU9ZN3VkUjZxMVBFN1B5RjdWUGlwXzhJRnVNRXFoUHNoMi0wejNtRmJ3X185dw?oc=5)
+
+---
+
 ### [EMA recommends Yorlivi for rare liver disease - Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
 
 2026-12-13 <span class="news-indication-tag">liver disease</span>
@@ -194,6 +284,16 @@ Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cU
 
 ---
 
+### [Hong Kong Reports Fifth Human Case Of Rat Hepatitis E Virus This Year; Here's What We Know - Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8tcWx4cUh3YzBCTE1kRms4emNBQ3ZCWXpSaGtFOWpRR3lud0FfT3JHaVBSMW5jYk1xS1RualhqWnAyN240NFcyWEdiUDR6enJINmpzWk9HMmRJUWtBYi14bDE2MENOeWJUSGtrX3liSmktaGJkTndWZ2xtME5jbVJfdmllV015dUVwM0dKVV85MXpvVDk2ajB0eVoxN2QxRmJUNjJRcnlEM3paQUdvaHVsYUZoTkdfYnRRRTlhX0M0MmZlbFhSeTNZamxlRWpZSS1XMWVHZ9IB3wFBVV95cUxPYThYYkFuUi1tYzNLQi1McDd1VHJwdGp1eGUxRnFvcm5FcmJyRUFTc25kSWJTWl9jdm5JNk9jZ25sS1BfZGpqdEd4eUlQU291d29CSVdXSWxLSUJ5c2w5WUZoektENlltSkUwaW9vb20wZHFRTkRnd1hOcUdjenA1bnVUcVAtQW9aYjdidVpkamJsX29yQnM5YVFtd2J1SGVIN0N3ZnF6QVpveVZhYXc1aEdqMGlmaGhSR19zbGQxNDhuT3ZfbDFuZlJNbWljVXNhQ3l4aFdWdDZLMDhyWFJN?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8tcWx4cUh3YzBCTE1kRms4emNBQ3ZCWXpSaGtFOWpRR3lud0FfT3JHaVBSMW5jYk1xS1RualhqWnAyN240NFcyWEdiUDR6enJINmpzWk9HMmRJUWtBYi14bDE2MENOeWJUSGtrX3liSmktaGJkTndWZ2xtME5jbVJfdmllV015dUVwM0dKVV85MXpvVDk2ajB0eVoxN2QxRmJUNjJRcnlEM3paQUdvaHVsYUZoTkdfYnRRRTlhX0M0MmZlbFhSeTNZamxlRWpZSS1XMWVHZ9IB3wFBVV95cUxPYThYYkFuUi1tYzNLQi1McDd1VHJwdGp1eGUxRnFvcm5FcmJyRUFTc25kSWJTWl9jdm5JNk9jZ25sS1BfZGpqdEd4eUlQU291d29CSVdXSWxLSUJ5c2w5WUZoektENlltSkUwaW9vb20wZHFRTkRnd1hOcUdjenA1bnVUcVAtQW9aYjdidVpkamJsX29yQnM5YVFtd2J1SGVIN0N3ZnF6QVpveVZhYXc1aEdqMGlmaGhSR19zbGQxNDhuT3ZfbDFuZlJNbWljVXNhQ3l4aFdWdDZLMDhyWFJN?oc=5)
+
+---
+
 ### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">AIDS</span>
@@ -201,6 +301,16 @@ Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cU
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
+
+### [CHP Investigates Case of Human Infection of Rat Hepatitis E Virus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2JvQkRXalN3N0RvakMzZHg2dkw2MTVNQ3JINW5vUy1EaEpJTndaUU1iZTdvYWNaWThTUVFMWWxsYkNVejJzc1ZzVk1WTy03em1LZE8xT284NUZmTExNc1F1bU9HcVM1eGVyWnZIR1lOMzZ2Rk9mWHBjSmRROWx6ZHNzc1RsU3o4Ul92TTM1SzJEelNES3Q4bEQ4SVdvSUxwZEV2YTl5cU9Oeks4M0ptQmFaUUFvRDdh?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [巴士的報](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2JvQkRXalN3N0RvakMzZHg2dkw2MTVNQ3JINW5vUy1EaEpJTndaUU1iZTdvYWNaWThTUVFMWWxsYkNVejJzc1ZzVk1WTy03em1LZE8xT284NUZmTExNc1F1bU9HcVM1eGVyWnZIR1lOMzZ2Rk9mWHBjSmRROWx6ZHNzc1RsU3o4Ul92TTM1SzJEelNES3Q4bEQ4SVdvSUxwZEV2YTl5cU9Oeks4M0ptQmFaUUFvRDdh?oc=5)
 
 ---
 
@@ -431,116 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUD
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
-
----
-
-### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
-
----
-
-### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [PIX11](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
-
----
-
-### [Quest Rolls Out Quantitative HBsAg Companion Diagnostic for Hepatitis B Treatment - Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDFUWmNFWW16YS1pUjJQbGFaTGQ0eHZ2c2xjemlGMXhiejlGM2tnMnRiWVFUa2o1UU5sSXdBUlhUZ0t0TmZIOE52cS1HZkFzQ0FuVDRqaXZYV0JxN0FlTzZTN3RmLVp1LUIzR01oQXVtZEszMVRESFNQWUNIRVQzdm9QcFFEaHBMZEtDcEhTVE1DLW4zWUF2OG1BbjMwMjE3b2prTUMzV3l0RnBnOUp6bTNFVEdMVzZITTgyLVdlYjBDSnRjTmhNejlPR2JkZDhKc3YwUm5nTlMxcXU5WkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDFUWmNFWW16YS1pUjJQbGFaTGQ0eHZ2c2xjemlGMXhiejlGM2tnMnRiWVFUa2o1UU5sSXdBUlhUZ0t0TmZIOE52cS1HZkFzQ0FuVDRqaXZYV0JxN0FlTzZTN3RmLVp1LUIzR01oQXVtZEszMVRESFNQWUNIRVQzdm9QcFFEaHBMZEtDcEhTVE1DLW4zWUF2OG1BbjMwMjE3b2prTUMzV3l0RnBnOUp6bTNFVEdMVzZITTgyLVdlYjBDSnRjTmhNejlPR2JkZDhKc3YwUm5nTlMxcXU5WkE?oc=5)
-
----
-
-### [Quest Diagnostics launches FDA-authorized diagnostic for chronic hepatitis B](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
-
----
-
-### [Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
-
----
-
-### [Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B - PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
-
----
-
-### [9 in 10 people living with HIV or hepatitis B report legal problems, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
-
----
-
-### [Woman investigated over claims of HIV infection, blood donations - Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McU9NRE5HWmh3WXVGQ0pNTFJDRHlOWFNmTEFaQWhUMUdsS2Y5WTBiQW1LRVljZ1d2LTJPNnRRbEpnY0lRdmJkVjVaeko0UG03TWhCVlpn?oc=5)
-
----
-
-### [A soldier was diagnosed twice with liver cirrhosis, but the military medical commission did not change the fitness conclusion: the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cirrhosis</span>
-
-<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
-
----
-
-### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
-
----
-
-### [Young Americans Have No Memory of AIDS at its Worst – They’re Still at Risk of Infection, Even When HIV Doesn’t Feel Like a Threat - CU Anschutz newsroom](https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZ9IBigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [CU Anschutz newsroom](https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZ9IBigJBVV95cUxNaGhCMk5Dek1xbFhzdmZRZlJzR2dWSnRSZW80azZxMFRkWW1ubVlEcTlwbzZmZFNhZFlFY05NS3hYRkdaNUJkdDk3RXF1cklmWjJiVTVfRUtLa2ZnV1pDTjJyWG0wVmN4WW5SVngybm8xVkh4WkVvamVndEQyQU92Tk44clhzdHo3eXcxSW9fbV93ekNSczlESEgtN1MybktxUEpxZElsZ3pkS2hyZHN2SVpyQlVMVE1US3dQaU4zTW16ZW1zbUxVbWxseXlhMDh2dDE2X0ZXbWZrMklKNjJ5YzFBR2RHQmpFbHZhSVhVUlZWU0dJOUVzUEh6SU9HOGJ4Q0JSRTlvOFJXZw?oc=5)
 
 ---
 

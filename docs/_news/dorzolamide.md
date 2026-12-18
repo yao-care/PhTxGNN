@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>44 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>50 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [What do dermatologists actually use for hair loss? Here are the 3 shampoos they start their routines with - Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
+
+---
+
+### [Dermatologist Shares Hair Loss Treatments for Men and Women](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJfVWpHYkRDRVRzVF9EZ0xQMFhuZGVjR3czbl8ta0w5RU5FQ3psM2I3WlpITmpUcnB5cVRlSGVIRmJQV051Z2lnSDNLR2NDYVVxZGFnV2xYNTN0TWlmNURGVUl2STFISGtFbTBVOWw3OWVZeTh0NnVTOXg3WGpxakdBT3VNcEttRGVpYVl6YXc3b1hLRmFR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJfVWpHYkRDRVRzVF9EZ0xQMFhuZGVjR3czbl8ta0w5RU5FQ3psM2I3WlpITmpUcnB5cVRlSGVIRmJQV051Z2lnSDNLR2NDYVVxZGFnV2xYNTN0TWlmNURGVUl2STFISGtFbTBVOWw3OWVZeTh0NnVTOXg3WGpxakdBT3VNcEttRGVpYVl6YXc3b1hLRmFR?oc=5)
+
+---
+
+### [I’m a Dermatologist and This Is My No. 1 Recommended Hair Loss Treatment](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXFvb0xTMVl5WEt2OEFrWUFHR09EYmVyU0ZqSWhINEQ5ZlZTd2ZnUjVNdGNOUzJ1amlaQ2hnX19wRzgycjVxdmMwZDktWFRMclFQQzE2djNLLVhUVGxKZld6X1NiVk1FdXNWTWFDLV8xX0ZTSHYwVnUyZjRJdGFadkNyUFlvZWhHY2xoOXRxTDZwMWtGeFJScy1GeUxnSnFkQjRJNHYtcVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXFvb0xTMVl5WEt2OEFrWUFHR09EYmVyU0ZqSWhINEQ5ZlZTd2ZnUjVNdGNOUzJ1amlaQ2hnX19wRzgycjVxdmMwZDktWFRMclFQQzE2djNLLVhUVGxKZld6X1NiVk1FdXNWTWFDLV8xX0ZTSHYwVnUyZjRJdGFadkNyUFlvZWhHY2xoOXRxTDZwMWtGeFJScy1GeUxnSnFkQjRJNHYtcVE?oc=5)
+
+---
+
+### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+---
+
+### [Why Absci (ABSI) Is Up 12.8% And What's Next After Hair Loss Trial Data - Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFRCX0k0NXlkVDZBdF9TMUwtdUFGcDFBNGNkcWZiSnljOFJGcWRwYkFpRF9nSUhQaXl0YzVqMGU2X0c0MTVvNFpfRVhUb2swUlhNaXlBRGIzNDBsYTBEbjVKU0U4Y2xRMkJ3bnBsSHY2ZEs0NkRiNkQxNVBKc2VFU2ZuQUg1S1U?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFRCX0k0NXlkVDZBdF9TMUwtdUFGcDFBNGNkcWZiSnljOFJGcWRwYkFpRF9nSUhQaXl0YzVqMGU2X0c0MTVvNFpfRVhUb2swUlhNaXlBRGIzNDBsYTBEbjVKU0U4Y2xRMkJ3bnBsSHY2ZEs0NkRiNkQxNVBKc2VFU2ZuQUg1S1U?oc=5)
+
+---
+
+### [Executive Insights: ABS-201 Blocks Prolactin Receptor in Pattern Hair Loss - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+---
 
 ### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
 

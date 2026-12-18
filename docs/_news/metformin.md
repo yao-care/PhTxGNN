@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [Fresh NCD funding signals hope for hypertension, diabetes care: CSOs - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV84bXVKVU93NUx0LWhEdW5KRlpfTXVwb2FhejUwVHZUUkVpWFFJTEZLUmhPdEdfcUFDZ0ljNUNRN3ZQS05mZjcyd1gxcDVRTlNNbFp2ZnJGRDRFZDhwRDRBWEVSTWx4dE9RSWdZT2EtUVNtYmhWRDJJWTR2N2Z6d1JWeGpyWXlHeGhwUzJRUlRXQzRw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV84bXVKVU93NUx0LWhEdW5KRlpfTXVwb2FhejUwVHZUUkVpWFFJTEZLUmhPdEdfcUFDZ0ljNUNRN3ZQS05mZjcyd1gxcDVRTlNNbFp2ZnJGRDRFZDhwRDRBWEVSTWx4dE9RSWdZT2EtUVNtYmhWRDJJWTR2N2Z6d1JWeGpyWXlHeGhwUzJRUlRXQzRw?oc=5)
+
+---
+
+### [UAB leads $11.45 million study to optimize telehealth care for rural adults with diabetes and hypertension - The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
+
+---
+
+### [FG Releases N4.1bn For Hypertension, Diabetes Care - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+---
 
 ### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
 

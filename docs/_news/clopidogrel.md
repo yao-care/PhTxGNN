@@ -61,6 +61,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxQS
 
 ---
 
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+---
+
 ### [Tiny nerve implant offers new option for some people with rheumatoid arthritis - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmJHR3dUVlRyYVptTmxTVms4MFpqSDczRmxkQWs4VnZkS3BvWXZseGdCUExmYS1aa2FweTJVa0RQeUxyZEdXNVQyUnhEMS1EOVRDWnVFVzFyMXlDM003VHVldG5XaE52R2tiang2OWpEc1l1N2FudmpOc2tqbjEwS29KbTQ2eHFNWU9CSk5GMnFHTzNfYWN5bVlVcWxqUUtjckRkenBMNm4tcjB2TVk0TEJQVXVBek9MNWp6LTVobWlrdjd2d0Nz?oc=5)
 
 2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -542,16 +552,6 @@ Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWj
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [kalkine.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM3N0eGhlN1E3cnpDZ29rbnJvcVg5S2xoX1p4dWNGWXB4bzcyQ1hFc3lCeVA2Y2FpWHNJTnlLQUlhNWczTldqTzlPc290c1lNeUhLYkwtME05aG5vQmpFVGFpRGN6S0xVa2hGbWV3LTlNWVp4QzBGMWhhQmNZYkJhTi1yVUowUXMwZkhfdE5WYXJ5WU9sTzlmanM2V1BFb0NZZ1NRanRvVC0wUUZHUkZKN3hKSDBubnA5YUFLaG9UUTRQZkFXMV9JQXplOHhZZnVWQTM0dnNWbFE?oc=5)
-
----
-
-### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - The Joplin Globe](https://news.google.com/rss/articles/CBMiswJBVV95cUxOSUdORGY1SWRCY0FoQkxMUWVWRk53SlM1dUJjbzVBNE1fZ1R3RGZvRkVMTkpadTVvcC1wb2FGblFmVVduVnVzdTBvdXlNdHBETzNVaHRtMWZFM0RpVVBLdlUwWWloOEF6TEpVRVZ6YXBJVXlSdlRJNHVrRWJ3NDBCSXItbnRHaFJpM1JpeXczUFlMYXBMWk5QczJQUGFUa3YwdWNYY3E1aUVtVjhDckxnblRYQlVTRUIyNEFLcDFLNzZtamRNcEg3eVp5OWpYcjNQTnB2UmRhdkNUMVl0VDljNXU1R2w4WmJFMHlNbWluOFpIY1B5aDFTMFAwNTByenpWUkhfM0twX2p0LWdILU03VWFtUVRFNDNhanRJazRCenp4N3RqeVJFX3BWVzJwMjB6QzFB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The Joplin Globe](https://news.google.com/rss/articles/CBMiswJBVV95cUxOSUdORGY1SWRCY0FoQkxMUWVWRk53SlM1dUJjbzVBNE1fZ1R3RGZvRkVMTkpadTVvcC1wb2FGblFmVVduVnVzdTBvdXlNdHBETzNVaHRtMWZFM0RpVVBLdlUwWWloOEF6TEpVRVZ6YXBJVXlSdlRJNHVrRWJ3NDBCSXItbnRHaFJpM1JpeXczUFlMYXBMWk5QczJQUGFUa3YwdWNYY3E1aUVtVjhDckxnblRYQlVTRUIyNEFLcDFLNzZtamRNcEg3eVp5OWpYcjNQTnB2UmRhdkNUMVl0VDljNXU1R2w4WmJFMHlNbWluOFpIY1B5aDFTMFAwNTByenpWUkhfM0twX2p0LWdILU03VWFtUVRFNDNhanRJazRCenp4N3RqeVJFX3BWVzJwMjB6QzFB?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
 
 ---
 

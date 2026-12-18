@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Spectinomycin. 10 predicted indications."
 permalink: /news/spectinomycin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Spectinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Spectinomycin?">
-<strong>Spectinomycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Spectinomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Spectinomycin with the lates
 <p><a href="{{ '/drugs/spectinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → original (approved) indication</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+---
+
+### [Men Saw Gonorrhoea Resistance as Serious but Distant](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+---
 
 ### [Median Arcuate Ligament Syndrome: Diagnostic Challenges, Vascular Complications and Management](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHJKWGFGbFBfSEZqdEJKb1lzc1otVHMtWVdkQ1JMNXdEcklNZzFOSXFmakhteUU0LWV2NmdoeVB0c2J3RExFYjczQ3BLbHJGQ3BGa1lyOVhzcFNMR1ZNc1pxT3Q1MUsyX18wV3RleGRFT0JfbGJuRWdSamQyakhuVnR3bi1NYWVnZTVWZzNLVmFEWUFuOUE4el8xV1VZT2VNZ2xCSkJ2N3VDSFBlVWxJZjFoR0dnR0UySDFxdjJuRWNqN2cxd2s1Vkl2bw?oc=5)
 

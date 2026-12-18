@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,97 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (47)
+
+### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
+### [Is it resistant hypertension or a case of primary aldosteronism? - New Zealand Doctor](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFdOamlGWlo4SzBPZHNPU0hBSy0yd2ZLZzF2UkVLUVpjdXJ3UHZCdGloS0RJeFVrWVdLQVIwZUVUM3Y0dEhCUm5KOHh4MkZRR1hKa0FWVzRCaVR6QzdXQUhpcHR1ZktyMzdJeklyZzRYZ0RkU29DVnBRbFF4V25sTjI5d3hQXzZxN0Z0VXA1T09EdDhEdGQ5QWRrSGpRbDBxYVJGdmc5ZlJ3RnJaWEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFdOamlGWlo4SzBPZHNPU0hBSy0yd2ZLZzF2UkVLUVpjdXJ3UHZCdGloS0RJeFVrWVdLQVIwZUVUM3Y0dEhCUm5KOHh4MkZRR1hKa0FWVzRCaVR6QzdXQUhpcHR1ZktyMzdJeklyZzRYZ0RkU29DVnBRbFF4V25sTjI5d3hQXzZxN0Z0VXA1T09EdDhEdGQ5QWRrSGpRbDBxYVJGdmc5ZlJ3RnJaWEE?oc=5)
+
+---
+
+### [Panax notoginseng found to ease PAH signs in lab, mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+---
+
+### [Beyond the Numbers: Individualizing Hypertension Treatment in the Era of New Guidelines - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSmstWU9rQWJNY1hhNzFUMzF1RnpZVUpzZ2d5eU1NRjU0alJDUllNMWZ6a0VOZVVLNVE0dWxMT0o2X3d1UTJRc1N6Vy1xZ1d2bVNSSkpiVnptQTVYS2pvaHdhR2xXVlBnZDJXTzFYUVhGR3I2eXVWWW9SRDJTSm84TGJmMGJoUmtaVkxCMWRPODl4U25xNUJScjRudHFJYmdiNHNwelNCc3lfRF9MaFZkOXJfVnlYTm5WcUVWRzRn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSmstWU9rQWJNY1hhNzFUMzF1RnpZVUpzZ2d5eU1NRjU0alJDUllNMWZ6a0VOZVVLNVE0dWxMT0o2X3d1UTJRc1N6Vy1xZ1d2bVNSSkpiVnptQTVYS2pvaHdhR2xXVlBnZDJXTzFYUVhGR3I2eXVWWW9SRDJTSm84TGJmMGJoUmtaVkxCMWRPODl4U25xNUJScjRudHFJYmdiNHNwelNCc3lfRF9MaFZkOXJfVnlYTm5WcUVWRzRn?oc=5)
+
+---
+
+### [Failure to identify elevated blood pressure in children is a critical barrier to pediatric hypertension care - Children's National](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYzRqY2otd2hxQ1draFhtTEprd2xqVEN4M1hHYWlHWkxiN0doY0NmUWM1eUw1MVBFcVFfV0ZkdFFFZ1pSMWF5WVVROGlGZmdrSFhHcE5pSkdXTFdidktXT2s4NVk0aHlvMG9FSVVnVTFEaHlCMVMxeWhtRUZTZTJzM0VpWDBCNXoyZU9pRTFuWFZGOGZXUVh3QXYwQVBadzh5R2pKUGJGNEpXeDBLUEQxdzd4VHM4aXd1NU42TU03U0ltal9seklGMVN0Q2RnQ1U3cFlwVjVqNDZJVmc0al9VMm5pV0UxVEliMVVuNUdEMA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Children's National](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYzRqY2otd2hxQ1draFhtTEprd2xqVEN4M1hHYWlHWkxiN0doY0NmUWM1eUw1MVBFcVFfV0ZkdFFFZ1pSMWF5WVVROGlGZmdrSFhHcE5pSkdXTFdidktXT2s4NVk0aHlvMG9FSVVnVTFEaHlCMVMxeWhtRUZTZTJzM0VpWDBCNXoyZU9pRTFuWFZGOGZXUVh3QXYwQVBadzh5R2pKUGJGNEpXeDBLUEQxdzd4VHM4aXd1NU42TU03U0ltal9seklGMVN0Q2RnQ1U3cFlwVjVqNDZJVmc0al9VMm5pV0UxVEliMVVuNUdEMA?oc=5)
+
+---
+
+### [Fresh NCD funding signals hope for hypertension, diabetes care: CSOs - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV84bXVKVU93NUx0LWhEdW5KRlpfTXVwb2FhejUwVHZUUkVpWFFJTEZLUmhPdEdfcUFDZ0ljNUNRN3ZQS05mZjcyd1gxcDVRTlNNbFp2ZnJGRDRFZDhwRDRBWEVSTWx4dE9RSWdZT2EtUVNtYmhWRDJJWTR2N2Z6d1JWeGpyWXlHeGhwUzJRUlRXQzRw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV84bXVKVU93NUx0LWhEdW5KRlpfTXVwb2FhejUwVHZUUkVpWFFJTEZLUmhPdEdfcUFDZ0ljNUNRN3ZQS05mZjcyd1gxcDVRTlNNbFp2ZnJGRDRFZDhwRDRBWEVSTWx4dE9RSWdZT2EtUVNtYmhWRDJJWTR2N2Z6d1JWeGpyWXlHeGhwUzJRUlRXQzRw?oc=5)
+
+---
+
+### [Knox County Community Health Center chosen 2026 Million Hearts Hypertension Control champion - Knox Pages](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSE5NNS1LMUZQcUVNeGNXT1R5NmpiTUEyMnA4OXA0YlJsRzBITjU1TW1OYTdvVmNyYWZsZnh5VHNqWWY1T1NiSElfbkZ4R3pscDhkVDFCX2pqdFpSWUdBclY2V3dIVmFudHp1SjduN1lYWWI0ZzZwRC1qUDNUMXNsYUxZSnNVbGduWmw1bTR4SjlSazRoQUtWT2ZQeGdIQUpobl9Ec1BRaHhZVEVib2xSUThaTTY3WUh2bTJBeG9CdHBSdkZZaUx6OHdR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Knox Pages](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSE5NNS1LMUZQcUVNeGNXT1R5NmpiTUEyMnA4OXA0YlJsRzBITjU1TW1OYTdvVmNyYWZsZnh5VHNqWWY1T1NiSElfbkZ4R3pscDhkVDFCX2pqdFpSWUdBclY2V3dIVmFudHp1SjduN1lYWWI0ZzZwRC1qUDNUMXNsYUxZSnNVbGduWmw1bTR4SjlSazRoQUtWT2ZQeGdIQUpobl9Ec1BRaHhZVEVib2xSUThaTTY3WUh2bTJBeG9CdHBSdkZZaUx6OHdR?oc=5)
+
+---
+
+### [UAB leads $11.45 million study to optimize telehealth care for rural adults with diabetes and hypertension - The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
+
+---
+
+### [FG Releases N4.1bn For Hypertension, Diabetes Care - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+---
 
 ### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
 

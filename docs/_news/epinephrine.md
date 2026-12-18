@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>39 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>45 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,67 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (45)
+
+### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+---
+
+### [Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+---
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time - Southend Echo](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHNPZmM5c3FZTXRWRzZiQ2tqU1o4XzNfQ3ZBcGFrcmdkdk5TQjYtaVljZm5JUFVpbW1WSndvYXN5SEdWOERUQ0JuanZtQ3JsU19uTm1vQVpERVYxT2JKY2RVWk53R1dvTDBHQldsS0Zab05MVFdjMXlhRUFUalpMZlhxTTVwc3M3M3h6bGEyT0lMdmFDLXgtSA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Southend Echo](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHNPZmM5c3FZTXRWRzZiQ2tqU1o4XzNfQ3ZBcGFrcmdkdk5TQjYtaVljZm5JUFVpbW1WSndvYXN5SEdWOERUQ0JuanZtQ3JsU19uTm1vQVpERVYxT2JKY2RVWk53R1dvTDBHQldsS0Zab05MVFdjMXlhRUFUalpMZlhxTTVwc3M3M3h6bGEyT0lMdmFDLXgtSA?oc=5)
+
+---
+
+### [Cilastatin attenuates neuronal damage from glaucoma in male and female mice](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEp1SEU4NU4zY0VyZFVpMkw5clFfdzF6bmFjWjJHbDdTdVcxS0NhM1l6SDdjSjZJV3dYZFVPT0tVcHZMQmxRRVltRmZiY2tfYWJ2NTBqa0xOUkRFZl8zbDhkY1phVUlkVzBUVmZMbEd1UkMycXladFdVZUdRakJXb0lYcGh5UGJsM2s5TjVCdnIwa0JkUVlnaUdSQXNVQUFucjBoYm5UYWVnWFg1VWNKaNIBtgFBVV95cUxOQkVQbFVlU0U4OFZ4Tk1NOXdVSjg4R2c1REpXZTBMQTlIVjNLck5feEk0ZkhMRkdXdG05bVNKNklSemhVS2JiWktaWmRzeTFxSHZaUmdOQ2Jxc08tVlNvbXVBNmhyQ1lsRFdseFdRc0VRVlAzWUNfWlVmb1BrTnFXOGlLQ0NQWmNzdkV4YlB1dmpUMTd1b1ZZa2Nud2hXWGlQQkhtREt2dzNiMUdpNEV3eDMzQjR0UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEp1SEU4NU4zY0VyZFVpMkw5clFfdzF6bmFjWjJHbDdTdVcxS0NhM1l6SDdjSjZJV3dYZFVPT0tVcHZMQmxRRVltRmZiY2tfYWJ2NTBqa0xOUkRFZl8zbDhkY1phVUlkVzBUVmZMbEd1UkMycXladFdVZUdRakJXb0lYcGh5UGJsM2s5TjVCdnIwa0JkUVlnaUdSQXNVQUFucjBoYm5UYWVnWFg1VWNKaNIBtgFBVV95cUxOQkVQbFVlU0U4OFZ4Tk1NOXdVSjg4R2c1REpXZTBMQTlIVjNLck5feEk0ZkhMRkdXdG05bVNKNklSemhVS2JiWktaWmRzeTFxSHZaUmdOQ2Jxc08tVlNvbXVBNmhyQ1lsRFdseFdRc0VRVlAzWUNfWlVmb1BrTnFXOGlLQ0NQWmNzdkV4YlB1dmpUMTd1b1ZZa2Nud2hXWGlQQkhtREt2dzNiMUdpNEV3eDMzQjR0UQ?oc=5)
+
+---
+
+### [Cilastatin protects against glaucoma, UCM finding - La Voz de Madrid](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFNFS01IS2xuTWhocWRvTmdJZnkyelNiQnBwcU1uWjFQZVgxZnJ1VER6TzVCNDAtYVh1TzhWdFREeVVqek8zS1VhZXZId29JNUNVdERnYk5aQ0lDZHRTRUhqc1dzYXdSQ1N0RzlPbDgxS3lwbk9vb3ZEbTJWQjVlb3d6dnNuMVFmZHdGODhFMDdPRzlXWHV0S2FLc2VwaGw1ZklMdURBUTJPMWRmTHJiYUNGY1R0bEU3V2xBRVVSYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [La Voz de Madrid](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFNFS01IS2xuTWhocWRvTmdJZnkyelNiQnBwcU1uWjFQZVgxZnJ1VER6TzVCNDAtYVh1TzhWdFREeVVqek8zS1VhZXZId29JNUNVdERnYk5aQ0lDZHRTRUhqc1dzYXdSQ1N0RzlPbDgxS3lwbk9vb3ZEbTJWQjVlb3d6dnNuMVFmZHdGODhFMDdPRzlXWHV0S2FLc2VwaGw1ZklMdURBUTJPMWRmTHJiYUNGY1R0bEU3V2xBRVVSYw?oc=5)
+
+---
+
+### [Don’t wait for vision loss before eye checks - Dr Ahmed warns of glaucoma threat - Graphic Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFJhbDF2eVZPQ3FBSU1qQmlaSmdYNTZKS09tY3JIbWZ3MzM2WDBCb2hqdmkyRVctNGRHaU5YdDZLN1RzX2NPQkNSNkJKVlNVdFd0WEpjTEhTQ1VUVS1PYkVhNmw5NXlmcVU4TkU2ODNqUFRLYjhXbWtjR0haTl9oNWhJWHpTQWJOeHBJdG84bnh1YklHeUZZci1OdUFDa081ei04aExMVTlETllMVDdOSUVBZlRhMTJSWS1xMmtnN2JtWkREVHgxTXFFOFU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Graphic Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFJhbDF2eVZPQ3FBSU1qQmlaSmdYNTZKS09tY3JIbWZ3MzM2WDBCb2hqdmkyRVctNGRHaU5YdDZLN1RzX2NPQkNSNkJKVlNVdFd0WEpjTEhTQ1VUVS1PYkVhNmw5NXlmcVU4TkU2ODNqUFRLYjhXbWtjR0haTl9oNWhJWHpTQWJOeHBJdG84bnh1YklHeUZZci1OdUFDa081ei04aExMVTlETllMVDdOSUVBZlRhMTJSWS1xMmtnN2JtWkREVHgxTXFFOFU?oc=5)
+
+---
 
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
