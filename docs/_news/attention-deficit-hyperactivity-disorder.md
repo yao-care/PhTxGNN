@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 19 articles, 5 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 20 articles, 5 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>19 news articles</strong> and 5 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>20 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
 
@@ -56,6 +56,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-17
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Morphine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 </div>
 
 ## Related News (50)
+
+### [RLStop founder answers common questions about restless legs at night](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
+
+---
 
 ### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 
@@ -124,6 +134,26 @@ Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV
 
 ---
 
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - The Napa Valley Register](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRW40LUdYbXFSZXk4M0U4d0ZpdXNpVmtRV09BTnpPUjFVWkVxRU52VzhiQ196ZkRvOWdTQ3ZUc25kVXNBVGt6b29UNjFSNnVNUE5jbTdUdWRFMmVMRUlLckFtVjF3Vm0tWmkxRUVDTWlmaEdtQnd4WUJvV1pVWHp1RVBzTmxka1k5ZUluYncxb1R6S1lSaURWU04zSVdtNFBCRm81SzZRanpqd25hSTdHMEJqS0dQOWFBSWNXYk9LMFZvemtRU1NrdUt5WlMtTVl1OEZyaW1CTkdQTjVRNWJLS2p6YjZUdTRPcVJnRkdIbWZLdV9wd3ZFajA0YnpXNk9fNEtUbGh5LTNfYktOckNGblVRNUhTLUc1WFRSa19Jc2xzdXJpMnpDdUFuUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [The Napa Valley Register](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRW40LUdYbXFSZXk4M0U4d0ZpdXNpVmtRV09BTnpPUjFVWkVxRU52VzhiQ196ZkRvOWdTQ3ZUc25kVXNBVGt6b29UNjFSNnVNUE5jbTdUdWRFMmVMRUlLckFtVjF3Vm0tWmkxRUVDTWlmaEdtQnd4WUJvV1pVWHp1RVBzTmxka1k5ZUluYncxb1R6S1lSaURWU04zSVdtNFBCRm81SzZRanpqd25hSTdHMEJqS0dQOWFBSWNXYk9LMFZvemtRU1NrdUt5WlMtTVl1OEZyaW1CTkdQTjVRNWJLS2p6YjZUdTRPcVJnRkdIbWZLdV9wd3ZFajA0YnpXNk9fNEtUbGh5LTNfYktOckNGblVRNUhTLUc1WFRSa19Jc2xzdXJpMnpDdUFuUQ?oc=5) · [The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+---
+
 ### [From Cortical Spreading Depression to CGRP: Reconnecting Aristides Leao’s Discovery with Modern Migraine Therapeutics (P8-20.12) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTE8yRXQ2aXpqWjJ0elFxTl9MbnZGOC1pZzJ0bERPUnJrWHZHeHllYU5mdGZoRUNiRVZ3UVlhMjd3aFA5NTlHOUJSQVFtaEtkU0VCdndOYlM2U1pJeXByTzRXTUJ5T1dCRkwwbHhkenpvWQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">migraine</span>
@@ -161,6 +191,16 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpwU1Fu
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+---
+
+### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
 
 ---
 
@@ -515,46 +555,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTG
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [A Common Presentation With an Uncommon Twist in a Neonate: A Case Report of Acquired Methemoglobinemia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">methemoglobinemia</span>
-
-<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [Calgary mayor apologizes to man with Tourette syndrome after interrupting him during budget session](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
-
----
-
-### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
-
-2026-11-30 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

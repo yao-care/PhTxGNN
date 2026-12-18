@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 19 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 20 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+2026-12-17
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+---
 
 ### [Association Between Hypovitaminosis D and Poor Glycemic Control in Type 2 Diabetes Mellitus: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMigwJBVV95cUxPWllod1BnREQybE96Xy1FTHBDZVE4MWpmVmc0SmFvbEpaNlVvQ0ZrUWJONG5fWFg1SENtVnJCcHhJbjNQQ25lc0R0dnFpby1ORDlES2JWX0VRT3FHaC01cE9RS3pnLUs3cmQwME1BNEpHdlhCZjJXSGU3WmlpN19JSzg3Q3hRd1ZDQ2F1Tm8xVGlZOVdrTkFaSmM0dlI3VHhlb1dBRGxiT0tfR1lNRUhERmVmQllId01qRE9KS0R4UW9JVkhYdnZwN3JaWW0tc2xFMC1vUXdfcnlrVi1sRld0LW91V1hFTjZrcUVBXzk5WGZRUGpERC11S1dzYXdNZVpYSy1F?oc=5)
 

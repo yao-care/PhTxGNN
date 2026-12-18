@@ -3,9 +3,9 @@ layout: default
 title: "rheumatoid arthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rheumatoid arthritis. 4 articles, 16 related drugs."
+description: "Health news about rheumatoid arthritis. 7 articles, 16 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # rheumatoid arthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about rheumatoid arthritis?">
-<strong>rheumatoid arthritis</strong> currently has <strong>4 news articles</strong> and 16 related drugs.
+<strong>rheumatoid arthritis</strong> currently has <strong>7 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,31 @@ This page brings together the latest health news about â€œrheumatoid arthritisâ€
 </ul>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Outlook on the Rheumatoid Arthritis Drugs Market: Analysis of Growth Trends and Industry Opportunities](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDNtNnRhbkluZ1M1OWZpOFJPRV9TNEN5SjZ2aDdXRGJzTU9SWGctSjROdGRSNGszSGQ5M2dFR0NnbFVldFVZY1JEbVpFNjJMdUtWajhlRXRsbHhqemlpTFh4NGtaak9IZ0xzMkVzQ0xIdi1BWWVlbndrU0ZKN1V5SWtXYmRTbTRtY013ZG1rMnJfRWdQM0U4eQ?oc=5)
+
+2026-12-18
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDNtNnRhbkluZ1M1OWZpOFJPRV9TNEN5SjZ2aDdXRGJzTU9SWGctSjROdGRSNGszSGQ5M2dFR0NnbFVldFVZY1JEbVpFNjJMdUtWajhlRXRsbHhqemlpTFh4NGtaak9IZ0xzMkVzQ0xIdi1BWWVlbndrU0ZKN1V5SWtXYmRTbTRtY013ZG1rMnJfRWdQM0U4eQ?oc=5)
+
+---
+
+### [Cross-sectional study finds limited disease-activity value for LAR in rheumatoid arthritis](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlFXNEFaOVJZWFM0RlVmUWZ6MngzRnNuYWFmd2tLSGliTXRBSHJpVndSTG5pU1ZVRVI5bkJwOXp2TjFTS1kwZnZ3ZllFMDdrem5uNG9yRXEwZ1ZXcW1VZkxaYWxUSW40Q192eHR3aEdQMFJLWkFINDd3eldVQjV3MGhvRVJpTVVheFFmN3NNM2V4eHoxaTE0ckQ0NmhNMVBFYVN6ODQ3YU9XSzdsU1dZN2ItUHZlQQ?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlFXNEFaOVJZWFM0RlVmUWZ6MngzRnNuYWFmd2tLSGliTXRBSHJpVndSTG5pU1ZVRVI5bkJwOXp2TjFTS1kwZnZ3ZllFMDdrem5uNG9yRXEwZ1ZXcW1VZkxaYWxUSW40Q192eHR3aEdQMFJLWkFINDd3eldVQjV3MGhvRVJpTVVheFFmN3NNM2V4eHoxaTE0ckQ0NmhNMVBFYVN6ODQ3YU9XSzdsU1dZN2ItUHZlQQ?oc=5)
+
+---
+
+### [Tiny nerve implant offers new option for some people with rheumatoid arthritis - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmJHR3dUVlRyYVptTmxTVms4MFpqSDczRmxkQWs4VnZkS3BvWXZseGdCUExmYS1aa2FweTJVa0RQeUxyZEdXNVQyUnhEMS1EOVRDWnVFVzFyMXlDM003VHVldG5XaE52R2tiang2OWpEc1l1N2FudmpOc2tqbjEwS29KbTQ2eHFNWU9CSk5GMnFHTzNfYWN5bVlVcWxqUUtjckRkenBMNm4tcjB2TVk0TEJQVXVBek9MNWp6LTVobWlrdjd2d0Nz?oc=5)
+
+2026-12-17
+
+Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmJHR3dUVlRyYVptTmxTVms4MFpqSDczRmxkQWs4VnZkS3BvWXZseGdCUExmYS1aa2FweTJVa0RQeUxyZEdXNVQyUnhEMS1EOVRDWnVFVzFyMXlDM003VHVldG5XaE52R2tiang2OWpEc1l1N2FudmpOc2tqbjEwS29KbTQ2eHFNWU9CSk5GMnFHTzNfYWN5bVlVcWxqUUtjckRkenBMNm4tcjB2TVk0TEJQVXVBek9MNWp6LTVobWlrdjd2d0Nz?oc=5)
+
+---
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
