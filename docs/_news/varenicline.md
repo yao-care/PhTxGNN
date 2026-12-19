@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Varenicline. 10 predicted indications."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Varenicline News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Varenicline with the latest 
 </div>
 
 ## Related News (50)
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
 
 ### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bryan Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREZUWDFLVTB2SXR0TnpHTkdlcVREeFVvMEpGaGpUenNhdDROQVkyZ1BOVVB1djFFR0ZGNzJLNHNzVTJpa21seTVQNUN0VWlhM1gwdnpLVEZOT05abkRDZnhsRlBFQTNnMzNXdTlrRU5FSW5UbTlaOWZYR0ctVWZsVEdYYVdWUEcwR2dId2k4VWJ5S0pwTDIzbHJHbE1tbm5CX1FILWRqb213eWRUV2hXSFk1VVgwdVpkdWI0aE1pSnR3RHlwTXJtTW9kaklaQlNoLXdqeVphUHhwdjg?oc=5)
-
----
-
-### [GLP-1 hair loss: Causes, treatment, and how to prevent it](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Northwest Signal](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpaa2VYaXBwYWdMalg1VF9uandNamdrenZxS1AtZFlLLUhuZjE5TjlZWmxoUXN2Tl9CY3NBRDR5enpxVEJEZ2VOcEdoamZQYXJXT0owUERGVGR0VXRjem1FYVBmV1lXSnJYT1ZISFcyWTNaY08ySkNyNm9QSTdfTjRtd0FubkJpbm5FV2dkRHd2UVdMM2xhRw?oc=5) · [swiowanewssource.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdlQ4QW9ReDg4NVFJUTY1eE9CdElBMGFRdDFIdVRGbG9hTWozcXlKbi11T2k4alRUbmVIT0k2WHJsLTJaMW50NThXXzdhWDJCYjdHZDM1SlpPU2tXSWlTazNwdTZaNnphbHVMS3NkNzJ1bERXbGx5RG9sSk1LeGVxT2NBa0doSFdxbFE?oc=5) · [Indiana Gazette Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY2RiQUgxUzQ1LWVVVC16dUtYY01lcUJuV2c4dUQ1SXl2TWdRTE9xRG1OUUoxSV9oTEpFN2lRelhDV2h2eVJRd2N5VlJjQlpTbEE2TFNIQ0FlWGRUT2c5REdUSXNZeVRGQ1RoRXJ6TDV1UmJJaEdfN1YxUEJLajdIY2pscG5uY1hJMWJyOTRuS3JnNW1kZTJVdld1QXdZUF9jdUlIZDdYSTI4WEp4aElVNDAwMTcyOXh3YXlCS1UzRmlqd2VqNG5iMFRlQnYxRzFMMUtuMkJ1S1lxZWpNV0tmV3R2WHUyRWRJ?oc=5)
 
 ---
 

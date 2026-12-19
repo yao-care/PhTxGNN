@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iopromide. 9 predicted indications."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Iopromide News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 </div>
 
 ## Related News (50)
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
 
 ### [What do dermatologists actually use for hair loss? Here are the 3 shampoos they start their routines with - Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOaE1aYUgwUmYtblRfcXlYTUQ0S0h2N21talRfQVdXb3dJVGNUZ0EyYjVOcm1CbmxrVFNldm1RUXBOVkkzeXZFaGpPX3Vuc0k5Z2JMamRwUQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbk
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
-
----
-
-### [Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
 
 ---
 

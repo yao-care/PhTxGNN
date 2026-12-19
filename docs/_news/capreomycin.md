@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Capreomycin News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal meningitis</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 </ul></li>
@@ -228,6 +228,16 @@ Aranduh noted that tuberculosis remained a major public health challenge in corr
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+---
+
+### [Daily's night editor opens up on decade-long gout battle](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDhqVTYxZDFQdUEwaFplc3NtX0xXWVpXQnBPY3Y5SWtyNHBsODlJakdTdVFOSDBkb3pEcE5IcDZneEtNekRkTUhTM0hoUFZLZG53VXM4b1hsZzVaLUliUFlHS3RVS2dTYUk5OEIwc3I4WTVUbkFudXVqdlZ6SFROLWpZYWFGdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [HoldtheFrontPage](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDhqVTYxZDFQdUEwaFplc3NtX0xXWVpXQnBPY3Y5SWtyNHBsODlJakdTdVFOSDBkb3pEcE5IcDZneEtNekRkTUhTM0hoUFZLZG53VXM4b1hsZzVaLUliUFlHS3RVS2dTYUk5OEIwc3I4WTVUbkFudXVqdlZ6SFROLWpZYWFGdw?oc=5)
 
 ---
 
@@ -538,16 +548,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem
 <span class="news-basis">Link: “meningococcal meningitis” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
-
----
-
-### [Cal Poly student hospitalized with meningococcal disease - Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
 
 ---
 

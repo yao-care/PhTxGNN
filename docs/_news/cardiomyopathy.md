@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 12 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 15 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (15)
 
 ### [Tenaya Seeks Partners for Cardiomyopathy Gene Therapy Programs as it Shifts Focus to Small-Molecule Development](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1YwREFTTVpfdHR6NlVyRi02ODdUeURGcXFFdS1RS3h6LWVmMlFLTXE0R1VONXZYWE5wNktMZThoVm82SzRKTVhUSDlxQ1Jkd0RnbWhtanl5SkJaUmZHbkt0ZFUxaWg3Y2R4bjBua1hOZ1gtOEVfeHd6VUlIbkpGcDVyWGIwbm1MTlhodVNvWk5rYXB2SHZEcEJjazlnQ0VpWWg0YzdvcGRnMUY1dmdTZw?oc=5)
 
@@ -45,6 +45,30 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1Y
 2026-12-16
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
+
+---
+
+### [Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+2026-12-16
+
+Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+---
+
+### [Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+---
+
+### [Cardiomyopathy Genetic Differences Offer Precision Medicine Hope - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
+
+2026-12-16
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
 
 ---
 

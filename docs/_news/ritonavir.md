@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ritonavir News
@@ -36,6 +36,26 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Hepatitis A Public Notification #4 - possible exposure to at Candace House, Wpg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [DiscoverWestman](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+---
+
+### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+---
 
 ### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House - Yahoo News Canada](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzZ1Ny1PWlJEemFlbGRSOVYya25GODBWcTBsRVQ4dzNCdVVjck93LWZKTmViZWN5NW1QUkpwYjlBc1NyLWlBUHJXYmJNa2F5ZUpsV0FkWUt3WTlkaUV4ZDktTEJkR21lbS1RV1lKcS04VFRMb2F6RlpJWU9RZF9zZVlyVWRmSUla?oc=5)
 
@@ -514,26 +534,6 @@ Source: [PIX11](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDFUWmNFWW16YS1pUjJQbGFaTGQ0eHZ2c2xjemlGMXhiejlGM2tnMnRiWVFUa2o1UU5sSXdBUlhUZ0t0TmZIOE52cS1HZkFzQ0FuVDRqaXZYV0JxN0FlTzZTN3RmLVp1LUIzR01oQXVtZEszMVRESFNQWUNIRVQzdm9QcFFEaHBMZEtDcEhTVE1DLW4zWUF2OG1BbjMwMjE3b2prTUMzV3l0RnBnOUp6bTNFVEdMVzZITTgyLVdlYjBDSnRjTmhNejlPR2JkZDhKc3YwUm5nTlMxcXU5WkE?oc=5)
-
----
-
-### [Quest Diagnostics launches FDA-authorized diagnostic for chronic hepatitis B](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
-
----
-
-### [Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
 
 ---
 
