@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>24 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>26 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+---
 
 ### [Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
+
+---
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [AnGes Begins Rolling BLA Submission for Gene Therapy to Treat Vascular Disease Limb Ischemia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1vdE1WWlVFbm9TNVo1RjdVNFFtQmNIeXFhcXdlaldCV19WamliZEI0N1h5SzItMXUzSkZNeGRKaTA0cC1DaUpERG5MR2FxZlItOXA2NGtZLUNVZVlGQmprd3VFallvMTd2eHJwVjdtSDNUeGVGSEZBalpycV84ZUkzNjBsWnk3cVN0VWR3dmxqTzk5dWYtRS1zNHkxLVVhYVU0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1vdE1WWlVFbm9TNVo1RjdVNFFtQmNIeXFhcXdlaldCV19WamliZEI0N1h5SzItMXUzSkZNeGRKaTA0cC1DaUpERG5MR2FxZlItOXA2NGtZLUNVZVlGQmprd3VFallvMTd2eHJwVjdtSDNUeGVGSEZBalpycV84ZUkzNjBsWnk3cVN0VWR3dmxqTzk5dWYtRS1zNHkxLVVhYVU0?oc=5)
+
+---
+
+### [Why GuideAI Health Corp. (Cboe:GDAI) Is Doubling Down on AI for Vascular Disease](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTU9qcUQwT0ptRVBlcm5kWWFKMW9lTHp3X2w5eTJ0dDJCUUFRYzhTWnFudzVGRUpFYXR5Rkt1TDFRSnB2aHMwR3RuNnZCa1M1LWRPZDE1TkFwRXFMeUV6NU9LV2tZcmwtVElKSEVqbC1ObU9tN25CMnRPZVY4a3JZNjdhVWZKX3ZSeVlETzk1UGhFbFpaOGJyeXVNdG1YWW9MWFdJVXdiOTFPNkl2ek84VFFidDZiX1lTSG9mTDUtR3BkUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → original (approved) indication</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTU9qcUQwT0ptRVBlcm5kWWFKMW9lTHp3X2w5eTJ0dDJCUUFRYzhTWnFudzVGRUpFYXR5Rkt1TDFRSnB2aHMwR3RuNnZCa1M1LWRPZDE1TkFwRXFMeUV6NU9LV2tZcmwtVElKSEVqbC1ObU9tN25CMnRPZVY4a3JZNjdhVWZKX3ZSeVlETzk1UGhFbFpaOGJyeXVNdG1YWW9MWFdJVXdiOTFPNkl2ek84VFFidDZiX1lTSG9mTDUtR3BkUQ?oc=5)
+
+---
 
 ### [Sexual Health Issues Serve as Early Indicators for Systemic Vascular Disease - Azat TV](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdE5RcnJCd2VwRm1vaG1GalFZSlBCQXlJUmowLWV0cHVlWGlBcFNPWXdFcW9YUkVRWXowNzRfaDlRYlNyR3NRcVo2REV5X2VnMlFkNU92d0g1VUdEQmRndGVGMG1UdGhWQ2pXWk5R?oc=5)
 

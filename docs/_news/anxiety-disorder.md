@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 13 articles, 1 related drugs."
+description: "Health news about anxiety (anxiety disorder). 14 articles, 1 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
 
 ### [Sadness, anxiety lead 1.84 lakh Tele-MANAS calls in J&K](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaU05OUpZV1EyOENhS2RXN01fRTg1ZWhzV3ducGs4dllJMHdQdmtjbkZOVEVIbUl5WVoyQ092aWRUYkc0clJyRC1SVU5iMTdIUnhXeHlITExXamVKc0xXZ2w1YTAtUWM0UUQtblB0MTgtSllyZnFpZ2xraXNxTlEwZTNtVTI3Z3pJWUZQU3FWejZHQU8zSE1lSG43VkdSaE1xNjdnRjk2ZVNkMkVDaWdmMDlVTHpLRTFyYUU3YjdXQWJaSFNLTmlwaDNxQ2xjdmo1WXl2aC00dkxyRWc?oc=5)
 

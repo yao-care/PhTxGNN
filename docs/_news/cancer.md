@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "carcinoma (cancer) News"
+title: "tumor (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about carcinoma (cancer). 50 articles, 7 related drugs."
+description: "Health news about tumor (cancer). 50 articles, 7 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# carcinoma (cancer) News
+# tumor (cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> currently has <strong>50 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about tumor (cancer)?">
+<strong>tumor (cancer)</strong> currently has <strong>50 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “carcinoma” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “tumor” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,6 +37,70 @@ This page brings together the latest health news about “carcinoma” and lists
 </div>
 
 ## Related News (50)
+
+### [Sinus Surgery After Years of Lost Smell Exposed a Rare Nerve Tumor Hiding Behind Her Nose - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUYwejNGNzRWOG9sM3k1aHhtVWZDTXZEQV9FeTJLX2ViRVd6MVh1QnJlQm00TExud3VQdlFmNzNXbFF4TUctRXdRNnc5Ym1GMDBvTHN3eWJGY0JBN2d0SWhURmF6YnRINWFGUlNKVWtacXZta3MzUm1lc3FrQ2w1S1I5Z3E4dDdNZWNGeGxfU1pnRTNaTzhyMA?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUYwejNGNzRWOG9sM3k1aHhtVWZDTXZEQV9FeTJLX2ViRVd6MVh1QnJlQm00TExud3VQdlFmNzNXbFF4TUctRXdRNnc5Ym1GMDBvTHN3eWJGY0JBN2d0SWhURmF6YnRINWFGUlNKVWtacXZta3MzUm1lc3FrQ2w1S1I5Z3E4dDdNZWNGeGxfU1pnRTNaTzhyMA?oc=5)
+
+---
+
+### [Early-Stage, Triple-Negative Breast Cancer Patients May Benefit From Personalized Therapy Based on Their Tumor’s Immune Activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+2026-12-18
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
+
+---
+
+### [Pyroptosis in cancer: a dual regulator of tumor cell fate and immune activation - Florida Today](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWlF3TkQ0bXU3T3ZHMVIwTHRfeGFMd3NkUVQ3Z29RY0dBNTVTZm9RelZVZjNzMU5vQXBOd2g5Q3BHTkFCTEVMM3RIcGlIS0Z2Rk9xZS1hZXZyX09NeUJvMmxNWTJwLXVjNVZhNFBZTFJDc3YxU1BPZ3pqQlcwRkt1MTBYWElQcU1pMVVJN2R2ZDNXSDJ6UjFpZ1VtVFp6M2VJTWZQSUk0UjhBZlJ1Z3RNUFdlTF9qY1lVVFZjbnlGOTNLQnhZeXFlUUNBVXBUQTd2?oc=5)
+
+2026-12-18
+
+Source: [Florida Today](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWlF3TkQ0bXU3T3ZHMVIwTHRfeGFMd3NkUVQ3Z29RY0dBNTVTZm9RelZVZjNzMU5vQXBOd2g5Q3BHTkFCTEVMM3RIcGlIS0Z2Rk9xZS1hZXZyX09NeUJvMmxNWTJwLXVjNVZhNFBZTFJDc3YxU1BPZ3pqQlcwRkt1MTBYWElQcU1pMVVJN2R2ZDNXSDJ6UjFpZ1VtVFp6M2VJTWZQSUk0UjhBZlJ1Z3RNUFdlTF9qY1lVVFZjbnlGOTNLQnhZeXFlUUNBVXBUQTd2?oc=5)
+
+---
+
+### [Munjal Acharya: Targeting C5aR1 Reduces Immunotherapy-Related Neuroinflammation and Tumor Growth](https://news.google.com/rss/articles/CBMic0FVX3lxTFA4MFJHRS1Eb3M1MDdKYzJEcURhQkhNOWhHSF9fU015Y1N0RTZSdXlIZVpvb1Fla2hYa2QzR1R5bUNIRG44ZzQ0TTg3UXBFWG04WUJpelNFNGxJNzFOMkpZelhSNUZfbWFKSGc4amJ4dHJWZGc?oc=5)
+
+2026-12-18
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTFA4MFJHRS1Eb3M1MDdKYzJEcURhQkhNOWhHSF9fU015Y1N0RTZSdXlIZVpvb1Fla2hYa2QzR1R5bUNIRG44ZzQ0TTg3UXBFWG04WUJpelNFNGxJNzFOMkpZelhSNUZfbWFKSGc4amJ4dHJWZGc?oc=5)
+
+---
+
+### [PharmaMar Launches UNIQO: AI to Predict Cancer Progression Across 11 Tumor Types](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mbm42enVZQTNTNFBGNnJPZDM0akpveXN5UmNmU1JTaVlGSHZKOVpjRm94ZFB0Q0NSVnlDWV91Mi1zQ3l2cjhHMzB5SXB1NHJ1OFExRl83UWMxZVF1ZXpnMWROaGNTUWM?oc=5)
+
+2026-12-18
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mbm42enVZQTNTNFBGNnJPZDM0akpveXN5UmNmU1JTaVlGSHZKOVpjRm94ZFB0Q0NSVnlDWV91Mi1zQ3l2cjhHMzB5SXB1NHJ1OFExRl83UWMxZVF1ZXpnMWROaGNTUWM?oc=5)
+
+---
+
+### [Hopes for biomarkers in germ cell tumor guidelines - Urology Times](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTRHenp2WDBsdzFnX0d1Rk1rQVd1eWNwQ2w4enIyS2k2RXV4N2RYU2ZsNFRjZEN0bXBLYUJCdlB0OVJfekZla2l1UmV4emZtSUd4MmRpbjNrR21ZRmhQdEJrNFNEQjd2c1BXWDhUOUlia3Z3VmhSSXdRckpvVno0VEVGMXJRc092N3dVLVA3aw?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTRHenp2WDBsdzFnX0d1Rk1rQVd1eWNwQ2w4enIyS2k2RXV4N2RYU2ZsNFRjZEN0bXBLYUJCdlB0OVJfekZla2l1UmV4emZtSUd4MmRpbjNrR21ZRmhQdEJrNFNEQjd2c1BXWDhUOUlia3Z3VmhSSXdRckpvVno0VEVGMXJRc092N3dVLVA3aw?oc=5)
+
+---
+
+### [Rare nerve sheath tumor in young man highlights challenges in diagnosing unusual soft tissue growths](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53OFVsQkxwOXJSemNkZEhwZUtFMHdCcmVmT2h5R3NFcmJMeUFwOGxfR25hX2VfaHVwQksydXNGUllPV29jZnk3bFNFRVA0cFpiZHpQUnp2aVkzWVJD?oc=5)
+
+2026-12-18
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53OFVsQkxwOXJSemNkZEhwZUtFMHdCcmVmT2h5R3NFcmJMeUFwOGxfR25hX2VfaHVwQksydXNGUllPV29jZnk3bFNFRVA0cFpiZHpQUnp2aVkzWVJD?oc=5) · [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3V2loXzAyaFF6RDJjWlpZTUJsdDdTT1NlOER3T1M1VDU4RkhPWklycVRVaVBrMWVuRm40?oc=5)
+
+---
+
+### [Drug-Induced Uveitis: When Cancer Treatment Can Harm Vision](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+---
 
 ### [Even after receiving all the HPV vaccines, regular cervical cancer screenings are still necessary.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lZRVFPd1lteEtKRFpiSXJBZkRySjBrNlpnN1BrNldMZE12dE1kb3cwcEJhY3BscG41R0FzSm1Dbk9QSzN6ZlVobTQwYjhjaUkweDhxYXhlQnBROTJKU0Fmd3JPVVdiZ2l2SWN5UXhRalFkeTBidlNHZXFBMEtNUDZxTGdrenppek9OQ0JlcHROOGs?oc=5)
 
@@ -254,6 +318,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxeENLbFV
 
 ---
 
+### [Rockland County Legislature Issues Proclamation Reinforcing Importance of Lung Cancer Prevention - American Lung Association](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWd2QlpxdFhnU01NZ0xZUlcxc0pob01mVlNJbThTS1dFUzlFeWl2YjBPRGFka1lmLXFjZEhMeFBPRDMzWnlDVDZkdFA3UDVSWVRWU3FOWWs5V2JkOFJJMWtNRlpPc0w5V3JMNWdXZHZLcXl4NnhRZTI5U3RyaWFYNVpaZ3o?oc=5)
+
+2026-12-17
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWd2QlpxdFhnU01NZ0xZUlcxc0pob01mVlNJbThTS1dFUzlFeWl2YjBPRGFka1lmLXFjZEhMeFBPRDMzWnlDVDZkdFA3UDVSWVRWU3FOWWs5V2JkOFJJMWtNRlpPc0w5V3JMNWdXZHZLcXl4NnhRZTI5U3RyaWFYNVpaZ3o?oc=5)
+
+---
+
 ### [Khloe Kardashian’s Good American ordered to pay $9 million to ex-employee with cancer - The Mirror US - News, Sports, Celebrities and Showbiz](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDJPYW1TbTlCVThfNE51WjdHZXBPVGJaN2ZNUFg5QlBNUVhJTUlfTVhXVlR3cGViTDNDZ01QaTRPNjRCQndQR2hCVm9vd2lqeGlnelloaThFRldjRE5KazMtUUZqeHdfRWpKT2JIZmx1MmFsb3BwWXdnMkxyR0xSemJvNDl1NTRYdmY3QWNuNNIBlAFBVV95cUxQQmNaenFUU18yTzNEelhOVjFqZTJZMlNpQlZPUmJIc2VOSm1tQnZ2WjM4al9lSVpkN2ppWmF4emlhbnJNVmVPRG1PbG1JNlB0NjF3dV9TaWxwWGlZS21UYXUwT0dzQmo1Y1FmSTRPMExmVS1wci1ZbEpYNmIyamxuNnFHMnZPaWI3ZXlaTW5WQ3RoVlV1?oc=5)
 
 2026-12-17
@@ -363,78 +435,6 @@ Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZF9Q
 2026-12-16
 
 Source: [Securities.io](https://news.google.com/rss/articles/CBMidEFVX3lxTFB3TG43YjJVWVhRRHpSb2llYkVTZUxwUUNmNV9ZeXRYb3liRHQ4NmhhZ2JnNXZtWTZoVzVDbkhnX19VVjVUa09vTFRDb09zWFp0Rjc1Z0pOMjB0VkRoOS1PcXM5LWlPbGc4cFZRZmsxNEJqZWFs?oc=5)
-
----
-
-### [Texas TV Meteorologist Diamond Dickson, 29, Says Rare Kidney Cancer Is “Taking Over My Life” - International Business Times](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XQ1pNTEtYN3lGcXp2NkpIdm9jSGxPZ0xoYTJEQTNxV1M3ZEg1akxLdW5aX08yVVRfd2FHNmZPbTlJMDQyZFRRNzYtZFlyWTNXRGdETEYzQl9HX1hKaXI2Z2xPTVpZSmp5ZjFmZmFnYw?oc=5)
-
-2026-12-16
-
-Source: [International Business Times](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XQ1pNTEtYN3lGcXp2NkpIdm9jSGxPZ0xoYTJEQTNxV1M3ZEg1akxLdW5aX08yVVRfd2FHNmZPbTlJMDQyZFRRNzYtZFlyWTNXRGdETEYzQl9HX1hKaXI2Z2xPTVpZSmp5ZjFmZmFnYw?oc=5)
-
----
-
-### [Herbal Extract Reduced Tumor Growth in a Diabetic Breast Cancer Mouse Model](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
-
-2026-12-16
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
-
----
-
-### [Cleveland Diagnostics gains CE mark for IsoPSA cancer test - Medical Device Network](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE1sRU1mRkJTaHVfZmxBMXB1eGZIenkwekY1eUJ5ZVhfdVdnWUl0NkpjTmlCZjFJZFYyeWZQdXlxR0pmNHlpd1RHQmt3VzNERzBvZDRzdjZVSVAzWWZCaGhqRUxGTmJNNzJYUldwWndxdXVNc2RKYk10Um94ZkFfaG1mVkNlSkZ3dDJFYTVR?oc=5)
-
-2026-12-16
-
-Source: [Medical Device Network](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE1sRU1mRkJTaHVfZmxBMXB1eGZIenkwekY1eUJ5ZVhfdVdnWUl0NkpjTmlCZjFJZFYyeWZQdXlxR0pmNHlpd1RHQmt3VzNERzBvZDRzdjZVSVAzWWZCaGhqRUxGTmJNNzJYUldwWndxdXVNc2RKYk10Um94ZkFfaG1mVkNlSkZ3dDJFYTVR?oc=5)
-
----
-
-### [A nearly 10 cm tumor ruptured in the abdomen of a 6-month-old boy.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlg0Z1VHQ3lFaWVITzlUbldJZldUUnpaWm9IVldYbUtEYXBWT2Nhb0NGV3I2Vy1hdnhLYmdhc1BwMmp5ZHFXRkVXVGNCWXpSaUZhTnRQblVmTXpwb25DVzJPZnFxZWtYVzZKX3hBYzh1d2kyQ195RHVzTDY0RXM5bURtNA?oc=5)
-
-2026-12-16
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlg0Z1VHQ3lFaWVITzlUbldJZldUUnpaWm9IVldYbUtEYXBWT2Nhb0NGV3I2Vy1hdnhLYmdhc1BwMmp5ZHFXRkVXVGNCWXpSaUZhTnRQblVmTXpwb25DVzJPZnFxZWtYVzZKX3hBYzh1d2kyQ195RHVzTDY0RXM5bURtNA?oc=5)
-
----
-
-### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
-2026-12-16
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
----
-
-### [A look inside Hale 2, our newest Mass General Brigham Cancer Institute space - Mass General Brigham](https://news.google.com/rss/articles/CBMia0FVX3lxTFB1NTNkT2NxT3c0MkNkZV9OQjc0V0lrY0pFUURzT0VVZGxzZms1WmlJZVZ6OWU5SVpFRzlURHlqUUtLZE1FWGdfTXBzM19adWoxWnppajZZTVhocW5BbXdoRms1Ty1GQ1RoYldB?oc=5)
-
-2026-12-16
-
-Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMia0FVX3lxTFB1NTNkT2NxT3c0MkNkZV9OQjc0V0lrY0pFUURzT0VVZGxzZms1WmlJZVZ6OWU5SVpFRzlURHlqUUtLZE1FWGdfTXBzM19adWoxWnppajZZTVhocW5BbXdoRms1Ty1GQ1RoYldB?oc=5)
-
----
-
-### [Clinical, radiological, and demographic features associated with malignancy in soft tissue vascular lesions - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OUV9DWGpkMVZEeFIxQm90bTFSSXRZcWx3ZzMzVW95aDMxdXdQS1BpUThmWkxwWEJKTlJWM0hESkpKWDItNnAxXzY0d0lhNGpOb3VzM0t2Q2tIVG5Vb2Jlb3QzSXNhTHlfZ3Bj?oc=5)
-
-2026-12-16
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OUV9DWGpkMVZEeFIxQm90bTFSSXRZcWx3ZzMzVW95aDMxdXdQS1BpUThmWkxwWEJKTlJWM0hESkpKWDItNnAxXzY0d0lhNGpOb3VzM0t2Q2tIVG5Vb2Jlb3QzSXNhTHlfZ3Bj?oc=5)
-
----
-
-### [Male Breast Cancer: Man in His 50s Diagnosed With Stage 2 Disease After Mistaking Lump for Piercing-Related Tissue](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
-
-2026-12-16
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
-
----
-
-### [Future Directions in Platinum-Resistant Ovarian Cancer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5)
-
-2026-12-15
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5)
 
 ---
 

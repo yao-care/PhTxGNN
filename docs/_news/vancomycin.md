@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Typhoid vaccination campaign begins across Bangladesh - New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrejFneXpoNjYyRjgzMTVSMHpDdENLZ2RuSm9KZFlpWlZFNlpqeWdJenIteHMtY2djbGM3QUxmNmxFTFR4c2lMSVhaXzBXYU1nbU1NbVFOeDRseXRFNWdwRlhDWmpveU1aUEF5bnhUYmR5SWs1b1llcWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrejFneXpoNjYyRjgzMTVSMHpDdENLZ2RuSm9KZFlpWlZFNlpqeWdJenIteHMtY2djbGM3QUxmNmxFTFR4c2lMSVhaXzBXYU1nbU1NbVFOeDRseXRFNWdwRlhDWmpveU1aUEF5bnhUYmR5SWs1b1llcWc?oc=5)
+
+---
+
+### [Typhoid vaccine campaign - New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+---
 
 ### [Free typhoid jabs for Nairobi food handlers: 3 days left to visit City Hall](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
 
