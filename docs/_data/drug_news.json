@@ -15,7 +15,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 29
+      "count": 33
     },
     {
       "url": "/news/cardiomyopathy/",
@@ -28,14 +28,14 @@
       "count": 8
     },
     {
+      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
+      "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
+      "count": 7
+    },
+    {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "hypertrophic cardiomyopathy News",
       "count": 5
-    },
-    {
-      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
-      "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
-      "count": 3
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -259,12 +259,12 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Aripiprazole News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/phelan-mcdermid-syndrome/",
       "title": "phelan-mcdermid syndrome News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/trichotillomania/",
@@ -276,12 +276,12 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hereditary-angioedema/",
@@ -797,12 +797,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Clonazepam News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/clonidine/": [
@@ -1138,7 +1138,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1199,7 +1199,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1444,12 +1444,12 @@
     {
       "url": "/news/fluocinonide/",
       "title": "Fluocinonide News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/fluorescein/": [
@@ -1601,12 +1601,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/hydroxyurea/": [
@@ -1673,12 +1673,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myositis/",
@@ -1729,7 +1729,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1751,7 +1751,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1768,12 +1768,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/pharyngitis/",
@@ -2292,7 +2292,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2450,7 +2450,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2503,12 +2503,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Olanzapine News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/oxacillin/": [
@@ -2544,12 +2544,12 @@
     {
       "url": "/news/oxcarbazepine/",
       "title": "Oxcarbazepine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -2655,24 +2655,24 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/primaquine/": [
@@ -2886,12 +2886,12 @@
     {
       "url": "/news/risperidone/",
       "title": "Risperidone News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/phelan-mcdermid-syndrome/",
       "title": "phelan-mcdermid syndrome News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/trichotillomania/",
@@ -2985,12 +2985,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
@@ -3031,12 +3031,12 @@
     {
       "url": "/news/sennosides/",
       "title": "Sennosides News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -3248,12 +3248,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Tamsulosin News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     }
   ],
   "/drugs/telmisartan/": [
@@ -3299,7 +3299,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3433,12 +3433,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "ankylosing spondylitis News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tramadol/": [
@@ -3540,7 +3540,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3586,12 +3586,12 @@
     {
       "url": "/news/zolpidem/",
       "title": "Zolpidem News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ]
 }

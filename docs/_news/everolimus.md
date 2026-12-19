@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Everolimus with the latest h
 
 ## Related News (50)
 
+### [Omental Tumor Removal Resolved Hypoglycemia in an 83-Year-Old Woman](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5)
+
+---
+
 ### [Lung cancer in non-smokers, heart disease, dementia: What air pollution may be doing to your body - The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxObEp2VEVSRk52Z05FcGdlTTVWU2hpd3BmOUhRQ05LT2JSLVFDRTZ1WjBBbFRpSC1DOHB3OFE1RjY1YjN4STBXeUo3d1JObVYydF92MXFfVWtVSmJocWZBQTY1Mm02Z0JLX2hhNFhIQjVRUWljQkRJQlVCZmJHWEl1R2xGSnYtZ3BrUlMtVXI1R0kwMUNDSGJEUWNRNDhJTG9sWkZYWDFmSGRpYnVnaHViaGxsWkhtcGQtYTdMaVo1ZXdGcS1LY09SWkVkcjYteDjSAdYBQVVfeXFMTjQ3NFJDWmJSb1h2amNudWFuZjBCZ3BfR1Vsb3p0TFkzOGVtZVZ6RUdkeE1fWmZJaVdPdlZHRHlHcnMyZEtRUDdtY2Z0X3VXS2ZhVHZXN2wwZVJZT3NtNDdoSkM0YVpPOUZpSFFRbTctQ1B6NUZnc3NwcTdSQ1RaVC05MldUd2RlR290aHZNZ1pFZVd0TTFCLVNPdUh3S09HQnZHa01nV1Azby1FTnVaOTZZMWxTZFloWTBOU0w0OG15WWpEWE5tZG9CcU5yeEZYMkduS3pwQQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">dementia</span>
@@ -529,16 +539,6 @@ Source: [Northwestern University](https://news.google.com/rss/articles/CBMi0wFBV
 <span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [GenomeWeb](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmU2X2VqLW9CTGVUU2xfaGtaSjQ4b05XYldYVlVoLXQ1SW1xQjc3WVYtcThuYmRHUmFpWXJDdTRrMDhwTHVtbWpoalFDOWlhVDV2T1VGWHVaSlg3RkY2VnkxVjY1akVvZl83NG5TbjdtVWxpT0FXOTNYdmZZMWVfQXJ3VDBXOV9qYWVUMThNaHo5dlE1U0NEZVZpanZNNmszQlJhTg?oc=5)
-
----
-
-### [USF's Garrett Johnson wears No. 9 as a reminder of his battle with a rare tumor - Tampa Bay 28](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZF9QOHZQMHJYemcweUJ5Nk9hOWNESkl6aHJHMk5TcjY2VWpYQXh4eTlFNDd1UkFjOUJtWHBlUWpLMXlXRjlsbF9Eak82cHVJSTB6MFVtQU1HcHhaRkh2aEN3M3AyZE5qaVloVktRLXlsTTdDV2VEa0FEMi0wZVZtMTBRNkYxOVF5WG10THpXenNXT2pkcVMyc0xqaTI0OUJjU3E3QTJaYllYUHVpSklBUg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZF9QOHZQMHJYemcweUJ5Nk9hOWNESkl6aHJHMk5TcjY2VWpYQXh4eTlFNDd1UkFjOUJtWHBlUWpLMXlXRjlsbF9Eak82cHVJSTB6MFVtQU1HcHhaRkh2aEN3M3AyZE5qaVloVktRLXlsTTdDV2VEa0FEMi0wZVZtMTBRNkYxOVF5WG10THpXenNXT2pkcVMyc0xqaTI0OUJjU3E3QTJaYllYUHVpSklBUg?oc=5)
 
 ---
 

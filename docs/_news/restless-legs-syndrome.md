@@ -3,9 +3,9 @@ layout: default
 title: "restless legs (restless legs syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about restless legs (restless legs syndrome). 5 articles, 3 related drugs."
+description: "Health news about restless legs (restless legs syndrome). 6 articles, 3 related drugs."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # restless legs (restless legs syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about restless legs (restless legs syndrome)?">
-<strong>restless legs (restless legs syndrome)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>restless legs (restless legs syndrome)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “restless legs” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+2026-12-17
+
+Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+---
 
 ### [RLStop founder answers common questions about restless legs at night](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
 
