@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about pulmonary hypertension. 17 articles, 8 related drugs."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # pulmonary hypertension News
@@ -46,7 +46,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU
 
 ---
 
-### [Panax notoginseng found to ease PAH signs in lab, mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
 
 2026-12-18
 
