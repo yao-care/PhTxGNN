@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dorzolamide News
@@ -151,6 +151,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ---
 
+### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+---
+
 ### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
 
 2026-12-16 <span class="news-indication-tag">alopecia</span>
@@ -168,6 +178,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUn
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+---
+
+### [The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
 
 ---
 
@@ -208,6 +228,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdT
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUE5S252cm81aHA3R3dtbGNrNnZRanJNeXN6cXo1OHVXNUk1YjJFbi1UZ0xZeEl4dzZmSmo0Mkx0NkNqaTVKOUFIbTRlLXpjbzduSnl1ODJ6UEw1WEFRTkVnTlY5R1N5eVhBa3Znemt2blpHMXc1ajdkZ1Vobjg4STcwam80Q3pBMG9GSXhyVkUwTm9zWVE?oc=5)
+
+---
+
+### [At just 25 years old, he's already bald like his father in his 50s: Dermatologists warn of premature hair loss in young people.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOU
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [UP: Bride Calls Off Wedding After Learning Groom Has Epilepsy And Wears Hair Patch To Hide Baldness - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
-
-2026-12-09 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
-
----
-
-### [Woman undergoes intensive treatment after developing respiratory failure - The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
-
----
-
-### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn0gHrAUFVX3lxTE01MUZlazA1Q0R3VGFvMEg1enBhS0FxbEEzQ3h1eDd0bnlYVWxrblNON2lzY0JaQXlGN0NleGF5UXRGR29ZNGZlNFFSaUs3U3BTZFVjdmxhVVhSYV9PaXBMZXVJNWRoQ0Z5dktEdTN1bkhodFM5N2U0TUJfdzNzVThrTlBvdkdRVnZORU9EZGpRSHpFZkM0QWpYMkpkWjZyOTlIUjJtM3NWRDZ1WHNKeWNIMlpVdGFHMVlqUzdPaElodWltRDYxNVpwbHZmTXVPY3kxdjNxd0VRRlVIUUM0cnoyOV83SGZZUVN5S2c?oc=5)
-
-2026-12-06 <span class="news-drug-tag">Cetirizine</span> <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn0gHrAUFVX3lxTE01MUZlazA1Q0R3VGFvMEg1enBhS0FxbEEzQ3h1eDd0bnlYVWxrblNON2lzY0JaQXlGN0NleGF5UXRGR29ZNGZlNFFSaUs3U3BTZFVjdmxhVVhSYV9PaXBMZXVJNWRoQ0Z5dktEdTN1bkhodFM5N2U0TUJfdzNzVThrTlBvdkdRVnZORU9EZGpRSHpFZkM0QWpYMkpkWjZyOTlIUjJtM3NWRDZ1WHNKeWNIMlpVdGFHMVlqUzdPaElodWltRDYxNVpwbHZmTXVPY3kxdjNxd0VRRlVIUUM0cnoyOV83SGZZUVN5S2c?oc=5)
 
 ---
 

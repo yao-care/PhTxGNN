@@ -1,7 +1,2849 @@
 {
-  "generated": "2026-12-20T05:43:45.307900+00:00",
-  "count": 1242,
+  "generated": "2026-12-20T12:56:29.921246+00:00",
+  "count": 1300,
   "news": [
+    {
+      "id": "6b0071d7531c",
+      "title": "AI anxiety shifts from layoff worries to existential fears - Lee News Central",
+      "published": "2026-12-20T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "Lee News Central",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON29tU0tiaE41Wl8yWDFmOG1YMXpUeE1XaGFKSjBjclNiM1FnekRFYmc0TXJ3SUxWX2NzMF9kUE93ZWRTeWU3VFk4ZDVneUdEbXE0b1dZa29fWG1ZYzVGMDVHMENRbG5uRkFxYkpwS3RsYjM4bU1KWmlyY05zT3NkUUxCRU5sNEU2OVo3VHU4a09OMVp1bEFnMzd6ckVKTHhQdVVMRmI5SUY5eGVjWVhLZmk2RnhWSkZxakJSRzFldnVySDVnY2JqNHhGYXNxZndVVjZnekY2UmxmdEtINjhxZjJRcjBLdDhDR2I5WTZRYV9mWmlvVW40bTRUTl9oU0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "33f461158dfb",
+      "title": "Bipolar Caregivers Describe Adaptation Alongside Persistent Distress",
+      "published": "2026-12-20T10:15:16+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2158d6b66fe",
+      "title": "Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises | Health - Hindustan Times",
+      "published": "2026-12-20T09:43:07+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e742a1846f95",
+      "title": "The Northamptonshire food banks relieving Christmas anxiety",
+      "published": "2026-12-20T06:47:12+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QlVieVp4RjdsTDM0X1JDamZ4WG10VkNkRFltMXVldDk5aThIQjdUbEpjaHp2QnJfVWFUQXg1YUNScFBJZmhwZFhmaWlfaXZKY2JpRHNrSlVUUUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "61f66b4dccbb",
+      "title": "Blood cancer patients talk about the symptoms that helped them detect the disease.",
+      "published": "2026-12-20T05:53:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3Q4TWdCQTRDS0J6X1RPRm4yNnVYanNCNW9VckMzZ2lCMXRHcXE4UW10VjJhaVJxMzl3LTF1d2NpX2x6Tlkxd0JsaHVuOHFQRVJRS0dxSTVtMVhiYVdxOXVORFhUazBXN1JRZTJqOFBYX1hhT05NZXVpcDlLT0xjN0dxMmp2MkZKTUVTMXltZUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82e5034210c5",
+      "title": "Atopic Dermatitis in Children Under Three Years of Age and Its Association With Mode of Delivery: A Retrospective Study From the United Arab Emirates",
+      "published": "2026-12-20T03:56:13+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFNSaGhSZEFVcTEyM2F4dmZnaTlrTHRsNUZ4YUI2bndnSy1OSERRdlUyWG9aYlR1X0ozTS12QjlQeFZnY3lEVDdVZkVTTXNFVHJ4N21WMlZPbXo5d29pcV8wampyQmZDNXB0VEtWa1N5ZkZzS3FsSFk2d3J1OW1TNnZBVGhnRDF3UzJwU0QwRWhZYXRicVMtbmhtN283Vy1yTnhRQll5MkpfbVRya291WjB5N1RjZkd0eVZUdUk1dFYyOUZTVnNISTdjLW56eTAtN3ItVzliMDZVbUJEWWhZQldsRXJQOTBZS1VZbDlGNEFnR19vc04tcjE2Nmx2NHFRZ2RYbkpfdExnTGdicUp3a1VKMzlldkluR2NVS2xFNGtSbEdxakNxMHZjRWI4WDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atopic eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "salmeterol",
+              "name": "Salmeterol",
+              "url": "/drugs/salmeterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ca6e2bae95f",
+      "title": "Well-being check for person with bipolar disorder at apartment, Groton CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T03:00:36+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFlHeTJQaWlMd3UzMHpQMnBaNld0X0k4Mnh6dWJfTncyZmwxQUlsNFB1bEN0OVBhSmQ4WFVxMmg5R0QyZTVYRjRYNHplcWlCRjdYWmsxQVROcVFxVUFSZ3FhcUpwZ2MyMEU0TzRKUE5hS2pTOXU4cnRld19SRHBIcWNZWVdBS0h6Nk11eUJTRF9YazE4N2ZQb1VPY3VqRGE0NjdHUldQNVAtYWRsWjdIbDYxVDBjV1U4Nk9yY2ZhZmlHSGNaQVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31431833fcc1",
+      "title": "Managing severe atopic dermatitis with culturally informed approach - New Zealand Doctor",
+      "published": "2026-12-20T02:46:03+00:00",
+      "sources": [
+        {
+          "name": "New Zealand Doctor",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjNlMnU0a2ZsOUhPUnVFMm54U1hoV2hIYWV1d1hZcEZzdzVsZHpwRTZHc0JtVUpZZ2gyaWJUSDJCOXdtVm5Hc2J6WDZJdEhEM205SElfMFdyX3c5aXZST2RZUzVsRW1VRTBvNjRJay1uU2g0N2Vfb3FTLW81bUF3VHNpUUxuazRvRHprNTBsNHAzVGwzWmNHSnZKS1p6aXBnYnhPUWtKemJSNzdBYU85eTlNWm9TOU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atopic eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "salmeterol",
+              "name": "Salmeterol",
+              "url": "/drugs/salmeterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4ab089c3fea",
+      "title": "Blood-cancer survivor succeeds at tech career after decades of treatment - Báo VietNamNet",
+      "published": "2026-12-20T02:07:00+00:00",
+      "sources": [
+        {
+          "name": "Báo VietNamNet",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTUtbnItaGtSX09KbmVndXVMdG1PWTR2YmxCbk1GLXBFbGc5Tk14SUNzb0hVcFVTc0FWakRuMDBnRmlUMmJNODN4VGlxdERDZzZEMi1WUWluTlVFYkZia3liTzR6YTFob2ExXzNSQVdoV3YyNEpzWm13MXBNUUl2UW5rVjZDOWs3NVRuSjduOGF0QUdmZXptdmdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "911582d21d10",
+      "title": "Lore Gruenbaum: Second Grant to Blood Cancer United to Advance Agentic AI in Clinical Trials",
+      "published": "2026-12-19T21:58:09+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1baa7e4ac780",
+      "title": "75-year-old woman with blood clots in catheter at apartment, Brookings SD - NewsBreak: Local News & Alerts",
+      "published": "2026-12-19T18:54:26+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44a29dc68c9a",
+      "title": "Johnson & Johnson (JNJ) Reported New Blood Cancer And Rare Disease Breakthroughs - Simply Wall St",
+      "published": "2026-12-19T15:07:53+00:00",
+      "sources": [
+        {
+          "name": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUC04QldSblhfZGlqWV9EY1g3cF9TUXpWYlNKcnRIYnlOc05yeXllNno5UExGWEFsMmVCcEVLdkoxNW9CbkxYZkFEb2ZWSUJjak9uMjNycHRZeEI5RVNTR1V0VTlqZUp2eFp3U3NvVmFrTWtJeGVoam5QOXdoNFhjSjJuclFObFFpOWRpN3NtaWtoTDlQWl83UUVjVmR0bFFHNThvYjlNVmxBUkJPQlUtRDhncTc4QkZBcWxVdmN2Q1V3R3ppQ2dNUDVZUnNIN2FrbG14LWlSV2ZDZHE1X1pJ0gHkAUFVX3lxTE1mLVVUamFaQ0NlelVkSjlSRFFYZFVEMHJaaXk2SXkyV1loT0xBZzRZSUhEZmR4enBULWszeDlMRmM0VXZ6V3hHNllQemV1dF9IMkhrOHNWcDF0Y2poWVVZZU83UzRGaUc3VGR4aV9CZER1ZkhELUhKS3BZQlhhVWcweDQtQ0ZRMFRLVmlkYjFtbVhpSUNnUTVoVFV4MFJ3RkJ3UkNUWWRId2gxVW9CRlNBVDZERHZ3b0xIOF9EeWFsTWdhZC1ZTjM1d1MwMlB2LXJrOHJlSlBHaHhhUUNYeWNnWEplZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc966ce1eb77",
+      "title": "Blake Griffin on how performance anxiety took the joy out of his early years in the NBA: “What if I can’t play basketball?” - Basketball Network",
+      "published": "2026-12-19T14:05:00+00:00",
+      "sources": [
+        {
+          "name": "Basketball Network",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU0ZCcllXNjJaNzJIcU0yeDdnS3hpbmNNSV9ObXUyWnYzYUc0R1E3YTF5X3hOS3FkcWNDaVViVmUtMXEzRFo0T1czV2ViNDM0ZVNRYkY3TFgxWHNJNUdnRVNjcmFiaUlCVmRfTS04WEdFVHh0NFNNMGhDRHVvMmhRRVFUWU1VY1g1ZGdxYnBtaWRpZjFtb1dISXhuYzBxazVfSDJiU2treFV4OWdfNnUwSlJJaWdWV2VFZHJpMXBFVXVIajNrSUdrTERZdnNLanhZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "33bb3b72ab0c",
+      "title": "Diabetes Drug Offers New Hope for Cardiovascular Protection - خبرگزاری آنا",
+      "published": "2026-12-19T09:01:03+00:00",
+      "sources": [
+        {
+          "name": "خبرگزاری آنا",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "56e203931915",
+      "title": "Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-19T04:32:14+00:00",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7d00acdf4a7",
+      "title": "Ill 63-year-old man with blood clots at Shunpike Road, Waterford PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-19T02:35:39+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Q5NGt6b1VaU0xWTWoyUnhZWlZYRk5VdVk0aVNPTF9UMWt1blI0Zk1jX2lsN2hzcHNWVldCZlRtU3MxT2RMYlFKNkxwWGJ1ZlRra21QMDVaam9tUEJidi04NVRfQVBQNHBlTlFMbWNmSU1XYWdaUG43TmhUcVJPUk15MkNHUlZXczVoU2w5dkM1TnBhTnFIeXhiSWtCWXRpMUdFVWJJWXFnRkNLemdtR3pVOVA5eFdENnkzTkdXZjhQQ1BkZGpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47edac9d42ad",
+      "title": "65-year-old male transported for bowel obstruction and kidney injury, Waxhaw NC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-19T02:29:39+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdzdiXzVISmk1ekludEpkODlWdGdhM3pKck8wbE1SNmVOczhQU0Rpa3R0WnRFMG5sb3dBcHhLN1RENmRMR29jNXpZS01uVFN6b1VvQjJCcUZxOGZIZDN1Z1FkeUVwa2s5RW56a3pvZ2JJYW43MDBOb2U0ZUhwSDVNRzlybzBfeW5pOXNCdklfcGhnMmctV3ZqOUVmT3EyalVacmM1dkRXZlNfM2FXcWZraUNENDhCUDd1dEVyVjBlWktOTmJ1WDRIRFVvM0hyMHQ3anFwUTBJYXY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1262611f5345",
+      "title": "Doechii breaks silence on Gotye’s 'Anxiety' allegation - Manila Bulletin",
+      "published": "2026-12-19T02:18:27+00:00",
+      "sources": [
+        {
+          "name": "Manila Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlpSYmRPTzhBZi15T1o4MWlQT3UtM05rNW9TSUg1OGt4TFNQeGlObF9ycjBqR3hDcGZ5Q0ZMRENva21EaUh6ZmJ2d2VGalljS2JQWEFfbllnUkRRMzVZWFZaQTBRSjczMGE5dzlUZlN4aWlJS012dWhTN0t4dUZBYnR4Wm5hUms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a30f4948fb1d",
+      "title": "Blood cancer: Recognizing the signs and causes of the disease.",
+      "published": "2026-12-19T01:19:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlFwNXc0UmlEMVlBaTNSeUlfLXJIRklvclFpVGgzVEtOUF9lMVV6dHdQbFNJak41ekJPUEJ6VEJxQTRfWkdOajRwdkF2U1VKb3owWTVBbE1YU25CYUdlU05HNzhYRFlEb3ZDdVF3YWw4alR0V2VJNEIwZzhOSU01TEREVjlQOXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0eab4a85da19",
+      "title": "Director of the Leukemia Center speaks about blood cancer treatment.",
+      "published": "2026-12-18T23:45:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "654d52b232ee",
+      "title": "COPD and Anxiety: How to Cope - Everyday Health",
+      "published": "2026-12-18T22:41:24+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b890beab397b",
+      "title": "E. Anders Kolb։ Reflecting on Blood Cancer United’s Research and Initiatives at ASH 2026",
+      "published": "2026-12-18T22:39:16+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "blood cancer",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "109082f78ff8",
+      "title": "Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics",
+      "published": "2026-12-18T22:03:35+00:00",
+      "sources": [
+        {
+          "name": "Contemporary Pediatrics",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "991a17d71c32",
+      "title": "Rare Ileal Medullary Carcinoma Reported in a 70-Year-Old Man",
+      "published": "2026-12-18T20:53:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70cc4c2d4f0b",
+      "title": "Coordinators, Pharmacy Teams, and Dashboards Offer Practical Routes Around Atopic Dermatitis Access Barriers - The American Journal of Managed Care",
+      "published": "2026-12-18T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVBzVGk1TmdkbnBDbnJkdmlwZjJrR29JN09lTzBCLXp5NWhGY1pvWFRJNlc1ZzhBQVA3enZMMGNaWHVyRE5SSkN0Vjdlby0xcnZCYzVaeHhKaFFielBxYjlrTXpVS0NZak5GRFlpUDVBYVZKUUpLZU1wcmhPUmZSckZGU2JMdDEwVVBUT05wbFRZRldEVWNqMldGN2ZWazdSQmp6dXJoQ0VfdWJ1cFF5TzZRUXdOVlNIVkJ5LWR5Nk80X1YzVTVNRWlwMlQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atopic eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "salmeterol",
+              "name": "Salmeterol",
+              "url": "/drugs/salmeterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8665ce7efb68",
+      "title": "Woman with blood clots having shallow breathing at home, Madison OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-18T18:50:05+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTI2Q1hKTXFXRWNRaDlxaTNfWTBGLXJkWHpVZVdHRmdKM0xzdHctVEpod2F4cXlxS1Z1Skp2UVVrUnVYS04xdXhzUU9MejlmeTAwcmU3bllMVU8tNU0zaV9fbHEyMnVPemQwd200VE44dkl1b0tFdEZLZ3B4Z3drNDFScGp6RDJ3Z1AxVDdRbG9xNUlWSjdXbzMtcWFNWEVibXBvVFRGNkZ3RlJIZThhd285bWlyX19yLUxobEpkdDk0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e3a57ab810d",
+      "title": "Yale researchers identify drivers of three bile duct cancer subtypes — News-Medical",
+      "published": "2026-12-18T18:24:50+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "856740244a51",
+      "title": "Jalen Hurts Is Reportedly Back in the Eagles’ Weight Room as He Recovers From Blood Clots - The Quintessential Gentleman",
+      "published": "2026-12-18T18:17:50+00:00",
+      "sources": [
+        {
+          "name": "The Quintessential Gentleman",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTcySlFVNEtOODNBR3U2ZUkyampYdkw2Tlppc2FpOWpuNHVhc2MzcmtleHNfbnh0bjgxUS1FZmdqN2I0eHlmREJJajlNN1Nhc0dHWDRGdkNBOU9lbGotNnFuZTljMHA0N25KQWVYajlKemJfSU83b0tXdE85alJHNFE3WlB5QzUyQXdCcTNVUm1GdGNaMGVxbVVWREh0c0lSRU5sZWk2Y05tR3M5bjVJWUlKTDdMYzVaZ1BjXzlUTVRoNGtQTVBNZGl2X3g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "832939c6da17",
+      "title": "FDA approves first blood test to screen for multiple types of cancer - Rare Cancer News",
+      "published": "2026-12-18T18:00:18+00:00",
+      "sources": [
+        {
+          "name": "Rare Cancer News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWota3Q0eWpaSzFqWjlVXzVvY3FkeXB3d3lBX3Q3RExZS0dfX1JlQi1mYjFtcU9LNnh5emJzeWRoRlRnLXgtc1Vnd3hiTGd3QUJERktBYlBKT2NHT2xiSkZJQmZkbTh6ejV5VGEyZXFBdE5BSnRpVWVQVkpRRVZ3T2hMcDVQR1hoWFFYU2poY2p5QWVnZmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f52c13eb27b8",
+      "title": "6 Ways to Manage Social Anxiety During Christmas - POLITIS - To the point",
+      "published": "2026-12-18T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "POLITIS - To the point",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVRxSFNmT2FOc0xDelhxdXA5VHZkRV9fM0NMdEJiQW00ZDlMTm1ndFU4SEwxLWxReDdJMjZZalpzdHREbmFDQ3luLXk5MUJfU1BBN25qR0V4OG9RaFFSUVBpaTY1WS1QcF9iRUdJNG52RGZCTnE2WkprUzcyeDB1TDFnMlV0Ulc2X1BidWRLVFoyWDllQjZQMXB1a0I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8111edd27b60",
+      "title": "Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology",
+      "published": "2026-12-18T17:59:50+00:00",
+      "sources": [
+        {
+          "name": "American Academy of Ophthalmology",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0aeb18401dce",
+      "title": "NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times",
+      "published": "2026-12-18T17:52:31+00:00",
+      "sources": [
+        {
+          "name": "The Brussels Times",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "019a91f86fed",
+      "title": "Yale study reveals distinct genetic drivers of bile duct cancer",
+      "published": "2026-12-18T17:29:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZNU00ydVRwWG83LUVLVVF3T25ucjRQZmRoXzl6QzkxcFRUcEFoWlZXcTZEVXFNRmRpXzlDNzZZa3pYUnZtRGZTX1dKWWNmQ21EUTNxcGs2RE9CN3I3TGNIbmpCTHBlM2pCZ2d5b09qY05ST0pBTm02OEs5NjgxbXNFUjBuNGRQMEt6TDJVb0U4VjJwbGc3aGtaRURacjBkYWI3dzFRNFJXMFNZTXZ2bQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40ed562e8ad2",
+      "title": "Review Maps Migraine Treatment Choices Across Mood Disorders",
+      "published": "2026-12-18T17:28:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc1328f8ec3",
+      "title": "For Niners Fans, Every Game Is Insane Anxiety",
+      "published": "2026-12-18T16:27:52+00:00",
+      "sources": [
+        {
+          "name": "Audacy",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUNfdGp3UjRWVHlMeVhEbDJQWmRiT05uZXJqZ3dYaVRTbmw5LTdMOUVxZHFQRDNMRmQxeURxYmNvbl9GQ2pfTnhVclFLN0daTGxFbzdKR3kxTXk4TFpfMUsxdC1IM2hjWFhlQUo4UDdJVEFKTkp6bGw5ZTdEZzd5VW1KS2lYTmZBcmVrNWF6ZkxLNmJEVWlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2b631ee12787",
+      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+      "published": "2026-12-18T16:18:40+00:00",
+      "sources": [
+        {
+          "name": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0b65f4ece53f",
+      "title": "The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News",
+      "published": "2026-12-18T15:20:13+00:00",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b08ecbdb0d0",
+      "title": "An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science",
+      "published": "2026-12-18T12:41:46+00:00",
+      "sources": [
+        {
+          "name": "ZME Science",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "270060162cf9",
+      "title": "HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds",
+      "published": "2026-12-18T11:41:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "fascioliasis",
+          "keyword": "liver fluke",
+          "related_drugs": [
+            {
+              "slug": "bedaquiline",
+              "name": "Bedaquiline",
+              "url": "/drugs/bedaquiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a052d8c522f",
+      "title": "Gene-expression patterns align with cortical differences in adult bipolar disorder",
+      "published": "2026-12-18T11:36:29+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beb80b2d49b3",
+      "title": "First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor",
+      "published": "2026-12-18T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Neurology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "552ce899e8aa",
+      "title": "Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor",
+      "published": "2026-12-18T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Neurology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebf83b849d3c",
+      "title": "A Donor Pancreas May Hold an Embryo Bud Suspected in a Cancer-Linked Bile Duct Defect - Medical Daily",
+      "published": "2026-12-18T04:52:32+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0FVMXVJR05UeXlXakU1OUtJWUMxQ0tOS3diVFhqM29fX3RWdTFFRkwyMlFyVFlidV8zbEV6aTY0aW1jd1ZHRF9uZjZobFk0eXY4eXVhaGREWU1RSHBMZ1ljMVRmWjBHR1hxYkFJZm5kYm9PQmZTSmZvekZxNmthWVZab0xtOWg5c2E0ejFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02c57d8583d1",
+      "title": "Blue Toe Syndrome in a Patient With Syphilis",
+      "published": "2026-12-18T01:45:30+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0cxcWpsa21jVXFod2JSZWZJRW95cUJmSnBYMHowd0F4ZW91N3dZR2ZvSXFsZTV3dlhWclJER0ZKN1hmbFlYRHNXOTRfVDhjSmhjd1VLQXZQUEFZSlREa1VvYVN0VnFKUlpsNWFUU0l1T3NWbTRRd1F5Tm5Uams2RGZtemN3RUxnQk1VNUhJdmRWS0pFcWJNNURHYkdzMW40UEExRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "blue toe syndrome",
+          "keyword": "blue toe syndrome",
+          "related_drugs": [
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            },
+            {
+              "slug": "latanoprost",
+              "name": "Latanoprost",
+              "url": "/drugs/latanoprost/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df0cbd26cbc1",
+      "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US - Korea Biomedical Review",
+      "published": "2026-12-18T01:27:10+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0dbef6f6527",
+      "title": "Elevar Launches RLYNQ For Bile Duct Cancer",
+      "published": "2026-12-18T01:11:41+00:00",
+      "sources": [
+        {
+          "name": "Businesskorea",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iX0MzZTlEZ1dJTnd6bkN2UEZzVXpYWEdtLVVacFVMVVpoU3VMdUVFNUdhUGlSQTNnNkVoMXFBd3pkaVRsV0NRdlpiOEZKRlpaLTE5UC1Sa01SWnFFbUp4dERsZ2wzY0pmVWpUSHFtZk5PcDZk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "524dadd3d31b",
+      "title": "HLB launches bile duct cancer drug Lyrfigtu in US",
+      "published": "2026-12-17T23:40:00+00:00",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVW9uUnd5ZXZsR2lFTU0xT1VXa0VxZEJKelRYUDl5SkdVY2M1TGZvVEdKaDB5SUtUZW8yXzQ2OGxVNVZBYk9sVVhnT3pwd0tBNUNjWFU4OWMyZWNXTFpqN0ZxYWtpa29qbzFOTG1vSzBrYWZMQk9SejVNOHNlSkJ4QtIBlAFBVV95cUxPTHdMRkdTSWdUaFlFcnhEd1ZNWk8xX1ppZ0pKc0lLSnFHbVBPQkdiY2YwRUt1cDYtaFRFNFFPY1dPbXNLTFBOYmQ0M0FjbEE5SEhCUm84d2ZuVXB6UHNDOE5fTnRsZWRaSlN5MmxLT1gxWUlzdTdRTFNkaE4zX1MxRkZiTGZsSnhzZURSUDM3MXBlNnVH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c8a26e348e3",
+      "title": "One Simple Habit on Flights Can Lower Your Risk of Blood Clots",
+      "published": "2026-12-17T17:15:36+00:00",
+      "sources": [
+        {
+          "name": "Health.com",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2VFekh5RkhWQ1FKMU9OVDlMdjJIaWxzRDJPdWowQWRJOGJ0ZDNzcEpRVmRLanVYRk1pZ2VzN3NoV1gxdkpKRU9qU0dkUExtQnM4ckNxWkVzT0hKekEyY2VXbzRKLVY2MUNqWlY0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ed2bad6d2ee",
+      "title": "What to know about new ADHD medication",
+      "published": "2026-12-17T17:03:17+00:00",
+      "sources": [
+        {
+          "name": "WBUR",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b071cb37a398",
+      "title": "Woman with abdominal pain suspected bowel obstruction en route, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T13:56:51+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUi1yWXFGWnZWcndwSHFLcGp2QVV6VDVYcTdtSWd4QnFQWHkxNzZPNWZVMTAzRDJYdnZkdXBJSTZxeVQ0ZEtTZXpkRlZ2NU9mSGJ3LVdkVndtbGhhYng0WVU1YmZmdUJ4Zzg4QnN5NEdNSnpxbFMwLURuOGplNDBDSjJvUDU5MlZaNVBvQ2ZVWUNpcHFLNnVOdzg1czZERS1ZY1pXR3d6dTFhZEJKTU5rRHZwU3dmTkk3S0dhd3lHV19LeG9jNFp2eWxVc2txNnpBZnota2hR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efcbf866971c",
+      "title": "Hair loss at age 24",
+      "published": "2026-12-17T12:36:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1b43ba3a661",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psyche",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc80d3f56178",
+      "title": "Around 500 children and adolescents with ADHD to benefit from new free medication - The Malta Independent Online",
+      "published": "2026-12-17T10:38:00+00:00",
+      "sources": [
+        {
+          "name": "The Malta Independent Online",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR2FRcFByN081OEJBdnVQZlc0VFZ3N01fTnZDWTFnb1l0NUdQcFhjRmoxdTBMY2NndVJ3VmlsOXRwM3F4aFZqSENrRG5DUDhnZjNlQTVhNktmRWs4QnpIeEkzSU9ON1Zac0E3LW9BTWdpczJ6TEo5OWo1cEYxMmdGaTg5TXlnQUkwUkNndzZwaDJMdks3UVRYc0VuZ09SMnVJeVNPSjVpMHZoSmtSTkZtV3FrN2U5aFV1emREVENjNWdsMl9va2MyUE5xUGhMWTNxX1dXV0VXdHZtQWE0eGpEckZpU3Fjck53V0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00825ef5bbfc",
+      "title": "ADHD and Cannabis: Review Maps Relief, Risk and Uncertain Pathways",
+      "published": "2026-12-17T08:51:31+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGlEaDd4aGJSU0Q4RGNucE5wM1FkQzBxRW5yZm1PZzZtQjRtV2c2dUZZSW94TEx5VVVvVVFnT2IyVV9YdkxkSzVEUXktRExRVTQ4cV93MFZHMTU4WnNhQ0hNRmNGTjQ4Tm1CU1dQTlU5YTd4Z1JLTmM2V05BLVlGendSV3ZscTk3YndNUHJZc0ZJRWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c292db73a93",
+      "title": "Korea tightens propofol dosing limits, ADHD drug prescribing rules - Korea Biomedical Review",
+      "published": "2026-12-17T07:44:11+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "propofol",
+          "name": "Propofol",
+          "slug": "propofol",
+          "url": "/drugs/propofol/"
+        },
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77c3de0ea104",
+      "title": "GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery",
+      "published": "2026-12-17T05:37:35+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ee1e11dcc26",
+      "title": "ACT expands GP prescribing powers for ADHD - Canberra CityNews",
+      "published": "2026-12-16T23:23:39+00:00",
+      "sources": [
+        {
+          "name": "Canberra CityNews",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82NU1rd24yZ2JwbHUxN3lSVW1ibVpPdDRXZkUtVllNX0l1Um8zdlR4OGdLMS0tN293RlFtQm8xdWVPVzk1QkhVdmZfRUlfWnRscEl4TUVzUGYzOXpzbUpMLVhCRUgtTll4WDF5eEVCR0dDVmxIdm9IWlZGc2w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66f0dbf4eb88",
+      "title": "Gastrointestinal Sarcoidosis With Suspected Small Bowel Obstruction: A Case Report and Literature Review",
+      "published": "2026-12-16T17:39:50+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edfc4b795002",
+      "title": "Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis",
+      "published": "2026-12-16T10:49:52+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "intestinal obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a6ba040ea29",
+      "title": "Liver Disease Often Diagnosed At Advanced Stage - The National Tribune",
+      "published": "2026-12-16T10:14:02+00:00",
+      "sources": [
+        {
+          "name": "The National Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "liver disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b62bbc16e8a2",
+      "title": "Could You Have a Bowel Obstruction? - NewsBreak: Local News & Alerts",
+      "published": "2026-12-15T23:33:55+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6acd41ee5ba0",
+      "title": "Acute Small Bowel Obstruction Associated With a Benign Mesothelial-Lined Ileal Cyst in a Two-Year-Old Boy: A Case Report",
+      "published": "2026-12-15T19:27:18+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTGktc19tb1VTd1g1LUpBVWl0ek1pQnlVdEx6VzdnOWplbUVHWW93OVU5T0l1M3pmWk5FN2JacDNrYWZiaGJ3YWRBS0NkXzlXNXdWUTcwUV9ERE0wTGRiaTF6bF9rcVg2ZTNSMVAxZUNNQ05tS3l5SUUwNWJDOFh4TW44eXMxY0daSDJiR0tjM2VNOWR6Y0xMbjNQOGZ6X0RRSjNGLUFNQ0s1X1ZncDhBalIzRVcyc0VLREwxdHE0dll0SkRIVEdXakswNnpnMWlOR0R0VWdSWERVM2haVjhFVjhFQ3dnaU9iQ2ZXcEl4OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca1717b15789",
+      "title": "The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express",
+      "published": "2026-12-15T13:30:13+00:00",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "baldness",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3030b3e9215",
+      "title": "Man arrested after assault leaves victim with bleed on the brain - Great Yarmouth Mercury",
+      "published": "2026-12-15T10:10:00+00:00",
+      "sources": [
+        {
+          "name": "Great Yarmouth Mercury",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZm9uOENTckJYY3RibGN4bFRuWGtJRmtuNnNaZFY4ekZUT010Z3ItSkFhaEZ3dWRQUlI5c1BYMkprbmliNWhCOE9fTnd3bHB3eFlRS3lRd1lId0dWLVhHVVNLQ2VuZnF0STFPYUpTajgtbEttcm96VlFLbWtoV1p1bWRBNlItSUNSXzdNZzdUclNWeHVwblNIamd3d2ZOdUtueUNr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "bleed on the brain",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1961741a14b3",
+      "title": "At just 25 years old, he's already bald like his father in his 50s: Dermatologists warn of premature hair loss in young people.",
+      "published": "2026-12-15T09:14:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7487f4d559fe",
+      "title": "Axial Spondyloarthritis Treatment Guidelines Updated With NSAIDs as First-Line Therapy",
+      "published": "2026-12-15T01:06:02+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2h6SUhkRm9LRDNuaWZtamcwYms0am1xaGpJUlFRMF9DMDN3dXh0cV9jYVBxVHE0NG8yVzN2RVkwanFlb0pWMVJkQlJSam5ZczlYWVB6dHFQSjF1cmVzX2puUmpxVWpSaWV1TVoxVkVKOGNFY0ZtV3pCWEp4QVhpY0FpUFYyVnlreUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "axial spondyloarthritis",
+          "related_drugs": [
+            {
+              "slug": "tocilizumab",
+              "name": "Tocilizumab",
+              "url": "/drugs/tocilizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34977cab8ed1",
+      "title": "Cabaletta Bio Pauses All RESET Trials After Myositis Patient Dies Following CAR-T Infusion - BigGo Finance",
+      "published": "2026-12-14T14:25:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUGpPcEx0QUpYWXJxVXdiRHRGb2kzampQbEdKUnZsSndVX19jUTB1N1RsdlBBTTJDdVJIMGN2OW80dFJwdHk4VHdabTdCWnl0dWJTOUFHRlZuMVZPbVViSjBUY1hSMkRhTE5KU2N4OURwUGdCckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e931ed2d4604",
+      "title": "Do Nitrates in Tap Water Raise Cancer Risk? What the Research Shows - Verywell Health",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Verywell Health",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlFRcllGUHVuNU9qc0ZNc2pXVWlsdmJhdmJwajRoSjNERnFCYXFFTmFhd3lDT1g0SzdYdE5QNGdmN2hMenJkQUV0M3JYNXI2cFlQc2lIOThjWURFTWNEbjd0d2ZhZ0JjNnN5SHduWG0wNjFLUDY3ZnlIcFVKTG5xcF8tVnVoNkxpeUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3aae5965cef9",
       "title": "Vaping Becomes More Popular Than Smoking in the UK as Millions Develop Nicotine Dependence",
@@ -1922,71 +4764,6 @@
       ]
     },
     {
-      "id": "5b08ecbdb0d0",
-      "title": "An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science",
-      "published": "2026-12-18T12:41:46+00:00",
-      "sources": [
-        {
-          "name": "ZME Science",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f9757b493ac7",
       "title": "Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
       "published": "2026-12-18T11:20:57+00:00",
@@ -2318,46 +5095,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d1b43ba3a661",
-      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-      "published": "2026-12-17T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Psyche",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
             }
           ]
         }
@@ -5527,46 +8264,6 @@
       ]
     },
     {
-      "id": "beb80b2d49b3",
-      "title": "First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor",
-      "published": "2026-12-18T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Neurology Advisor",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "33e91f4f2983",
       "title": "Thrush's Nest & Crab Apples (2026) by Hilary Irons - For Sale",
       "published": "2026-12-17T21:24:17+00:00",
@@ -8207,73 +10904,6 @@
       ]
     },
     {
-      "id": "df0cbd26cbc1",
-      "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US - Korea Biomedical Review",
-      "published": "2026-12-18T01:27:10+00:00",
-      "sources": [
-        {
-          "name": "Korea Biomedical Review",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "bile duct neoplasm",
-          "keyword": "bile duct cancer",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "50be213aa5b4",
       "title": "State confirms cancer cluster in Ladera Ranch affecting children and teens - Los Angeles Times",
       "published": "2026-12-18T01:02:00+00:00",
@@ -10038,31 +12668,6 @@
       ]
     },
     {
-      "id": "77c3de0ea104",
-      "title": "GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery",
-      "published": "2026-12-17T05:37:35+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "bowel obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b104a732a393",
       "title": "Brain bleed, hearing loss: Teen punched outside pub - The Courier Mail",
       "published": "2026-12-16T21:07:39+00:00",
@@ -10087,31 +12692,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "66f0dbf4eb88",
-      "title": "Gastrointestinal Sarcoidosis With Suspected Small Bowel Obstruction: A Case Report and Literature Review",
-      "published": "2026-12-16T17:39:50+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "bowel obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
             }
           ]
         }
@@ -10172,31 +12752,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "edfc4b795002",
-      "title": "Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis",
-      "published": "2026-12-16T10:49:52+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "intestinal obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
             }
           ]
         }
@@ -10295,31 +12850,6 @@
       ]
     },
     {
-      "id": "b62bbc16e8a2",
-      "title": "Could You Have a Bowel Obstruction? - NewsBreak: Local News & Alerts",
-      "published": "2026-12-15T23:33:55+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "bowel obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cce49e7b3ba2",
       "title": "Man charged with assault in Crawford County after victim suffers brain bleed, broken jaw",
       "published": "2026-12-15T20:08:29+00:00",
@@ -10344,31 +12874,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6acd41ee5ba0",
-      "title": "Acute Small Bowel Obstruction Associated With a Benign Mesothelial-Lined Ileal Cyst in a Two-Year-Old Boy: A Case Report",
-      "published": "2026-12-15T19:27:18+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTGktc19tb1VTd1g1LUpBVWl0ek1pQnlVdEx6VzdnOWplbUVHWW93OVU5T0l1M3pmWk5FN2JacDNrYWZiaGJ3YWRBS0NkXzlXNXdWUTcwUV9ERE0wTGRiaTF6bF9rcVg2ZTNSMVAxZUNNQ05tS3l5SUUwNWJDOFh4TW44eXMxY0daSDJiR0tjM2VNOWR6Y0xMbjNQOGZ6X0RRSjNGLUFNQ0s1X1ZncDhBalIzRVcyc0VLREwxdHE0dll0SkRIVEdXakswNnpnMWlOR0R0VWdSWERVM2haVjhFVjhFQ3dnaU9iQ2ZXcEl4OA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "bowel obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
             }
           ]
         }
@@ -29996,46 +32501,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "109082f78ff8",
-      "title": "Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics",
-      "published": "2026-12-11T16:00:00+00:00",
-      "sources": [
-        {
-          "name": "Contemporary Pediatrics",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
             }
           ]
         }

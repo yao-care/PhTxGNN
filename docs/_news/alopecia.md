@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about hair loss (alopecia). 50 articles, 11 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # hair loss (alopecia) News
@@ -128,6 +128,14 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ---
 
+### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+---
+
 ### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
 
 2026-12-16
@@ -141,6 +149,14 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUn
 2026-12-15
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+---
+
+### [The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
+
+2026-12-15
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
 
 ---
 
@@ -173,6 +189,14 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdT
 2026-12-15
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUE5S252cm81aHA3R3dtbGNrNnZRanJNeXN6cXo1OHVXNUk1YjJFbi1UZ0xZeEl4dzZmSmo0Mkx0NkNqaTVKOUFIbTRlLXpjbzduSnl1ODJ6UEw1WEFRTkVnTlY5R1N5eVhBa3Znemt2blpHMXc1ajdkZ1Vobjg4STcwam80Q3pBMG9GSXhyVkUwTm9zWVE?oc=5)
+
+---
+
+### [At just 25 years old, he's already bald like his father in his 50s: Dermatologists warn of premature hair loss in young people.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
 
 ---
 
@@ -413,30 +437,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwJBVV95cUxOa1dHUWJ
 2026-12-03
 
 Source: [Milton Keynes Citizen](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1IxQVphLW44NTY3MGxRRXdsMmZNbTBLalRFWVB2NFBpam5JSFozVFd6OE5xaU1VNy1FVjFNdVhTajBCbzVlaVJ5ZkFybDVDTENSRGZBUnRQWnBMRURUUlVlV2FlRjUyNzRMWUJwUW8wWVRXM0cyN0dQMzMzbzVFNTN5cUxsa0pRZDZPUkkwSG1FQXlPTE1Kak8tUklTLWsxMmxaMVBnWGZRcHNzOVowTXk4cGR4WFVXVGZlSW5uOXJYVU9VeDA5ZjFTb2xiVVFkdW5NN3dQWFJLaGZaZFJONEZIM2U?oc=5)
-
----
-
-### [Woman, 38, 'over the moon' as £14 serum made 'incredible' difference to hair loss - The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXE3bWZucUxmZExEOXhxYWJ5NThqZ1pjcHVLaDlQSDBMNVFSNDZva3V4SUpiVHRTUm5IZnZtcE1fMjRoRHdhSDV5UUEtYlpQMmd0MjRnNktXcHRYbjZjTDJSa3l6NXRuWTVSQlM3YVo2X3Q3RTh1ajdlU21FZE1ZcF9ZbkU2azdXQ0pHVU41ONIBlAFBVV95cUxNOEJqWVVZZ3ZWck93WkVpQmFHenFKT25ZQ2NVX1hSNjhJNG5oa29yMFlxZV9qZEZBRGFqMkl4MzQyUFB4QThnNGRHX0JfTnVHSU9uZW5HMHM0ZVllNFZFQWJEMGdUbUR0VkJJOFNlenlqVVlWSHJ3NUpYcWhFNDRIMTNDQU9xczQ2ZnVCQms3cmJzNlhL?oc=5)
-
-2026-12-03
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXE3bWZucUxmZExEOXhxYWJ5NThqZ1pjcHVLaDlQSDBMNVFSNDZva3V4SUpiVHRTUm5IZnZtcE1fMjRoRHdhSDV5UUEtYlpQMmd0MjRnNktXcHRYbjZjTDJSa3l6NXRuWTVSQlM3YVo2X3Q3RTh1ajdlU21FZE1ZcF9ZbkU2azdXQ0pHVU41ONIBlAFBVV95cUxNOEJqWVVZZ3ZWck93WkVpQmFHenFKT25ZQ2NVX1hSNjhJNG5oa29yMFlxZV9qZEZBRGFqMkl4MzQyUFB4QThnNGRHX0JfTnVHSU9uZW5HMHM0ZVllNFZFQWJEMGdUbUR0VkJJOFNlenlqVVlWSHJ3NUpYcWhFNDRIMTNDQU9xczQ2ZnVCQms3cmJzNlhL?oc=5)
-
----
-
-### [OliX begins phase 2a trial of male pattern hair loss treatment - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZ19kS1NnbnQwZ3JqVm9mRGN1NFpCQWhDR1F1c0E1enE4bWh5cEdSd1IxamhyRzU4aGRXdHVDNTd1YUwxSTlfWVVTLXdKQmVBeHJfd2VPRUdiTXF3YjZMWUtMbXJZTjBpWG5PemVR0gFyQVVfeXFMUHV0UlNERjdnZ09FWm81UHVYVjRyZ1pTT1FKQkg0Vkd3Ym5vck9JZVNVcTR6QzBhYVZoRjFQRWRMMk54amRteW9QN2FBXzB3MnFxTGNKSjNDQzZHQmR2UFM1RkY5VTRfdDVzbmljUmZUQS1B?oc=5)
-
-2026-12-03
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZ19kS1NnbnQwZ3JqVm9mRGN1NFpCQWhDR1F1c0E1enE4bWh5cEdSd1IxamhyRzU4aGRXdHVDNTd1YUwxSTlfWVVTLXdKQmVBeHJfd2VPRUdiTXF3YjZMWUtMbXJZTjBpWG5PemVR0gFyQVVfeXFMUHV0UlNERjdnZ09FWm81UHVYVjRyZ1pTT1FKQkg0Vkd3Ym5vck9JZVNVcTR6QzBhYVZoRjFQRWRMMk54amRteW9QN2FBXzB3MnFxTGNKSjNDQzZHQmR2UFM1RkY5VTRfdDVzbmljUmZUQS1B?oc=5)
-
----
-
-### [Best Products for Postpartum Hair Loss in 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
-
-2026-11-30
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
 
 ---
 

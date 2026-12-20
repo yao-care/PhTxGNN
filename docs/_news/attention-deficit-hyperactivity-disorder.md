@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 22 articles, 5 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 28 articles, 5 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>22 news articles</strong> and 5 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>28 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,37 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (28)
+
+### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+2026-12-18
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+---
 
 ### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
 2026-12-18
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+---
+
+### [Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
+
+2026-12-18
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
+
+---
+
+### [What to know about new ADHD medication](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
+
+2026-12-17
+
+Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5)
 
 ---
 
@@ -72,6 +96,38 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMG
 2026-12-17
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+---
+
+### [Around 500 children and adolescents with ADHD to benefit from new free medication - The Malta Independent Online](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR2FRcFByN081OEJBdnVQZlc0VFZ3N01fTnZDWTFnb1l0NUdQcFhjRmoxdTBMY2NndVJ3VmlsOXRwM3F4aFZqSENrRG5DUDhnZjNlQTVhNktmRWs4QnpIeEkzSU9ON1Zac0E3LW9BTWdpczJ6TEo5OWo1cEYxMmdGaTg5TXlnQUkwUkNndzZwaDJMdks3UVRYc0VuZ09SMnVJeVNPSjVpMHZoSmtSTkZtV3FrN2U5aFV1emREVENjNWdsMl9va2MyUE5xUGhMWTNxX1dXV0VXdHZtQWE0eGpEckZpU3Fjck53V0E?oc=5)
+
+2026-12-17
+
+Source: [The Malta Independent Online](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR2FRcFByN081OEJBdnVQZlc0VFZ3N01fTnZDWTFnb1l0NUdQcFhjRmoxdTBMY2NndVJ3VmlsOXRwM3F4aFZqSENrRG5DUDhnZjNlQTVhNktmRWs4QnpIeEkzSU9ON1Zac0E3LW9BTWdpczJ6TEo5OWo1cEYxMmdGaTg5TXlnQUkwUkNndzZwaDJMdks3UVRYc0VuZ09SMnVJeVNPSjVpMHZoSmtSTkZtV3FrN2U5aFV1emREVENjNWdsMl9va2MyUE5xUGhMWTNxX1dXV0VXdHZtQWE0eGpEckZpU3Fjck53V0E?oc=5)
+
+---
+
+### [ADHD and Cannabis: Review Maps Relief, Risk and Uncertain Pathways](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGlEaDd4aGJSU0Q4RGNucE5wM1FkQzBxRW5yZm1PZzZtQjRtV2c2dUZZSW94TEx5VVVvVVFnT2IyVV9YdkxkSzVEUXktRExRVTQ4cV93MFZHMTU4WnNhQ0hNRmNGTjQ4Tm1CU1dQTlU5YTd4Z1JLTmM2V05BLVlGendSV3ZscTk3YndNUHJZc0ZJRWs?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGlEaDd4aGJSU0Q4RGNucE5wM1FkQzBxRW5yZm1PZzZtQjRtV2c2dUZZSW94TEx5VVVvVVFnT2IyVV9YdkxkSzVEUXktRExRVTQ4cV93MFZHMTU4WnNhQ0hNRmNGTjQ4Tm1CU1dQTlU5YTd4Z1JLTmM2V05BLVlGendSV3ZscTk3YndNUHJZc0ZJRWs?oc=5)
+
+---
+
+### [Korea tightens propofol dosing limits, ADHD drug prescribing rules - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5)
+
+2026-12-17
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5)
+
+---
+
+### [ACT expands GP prescribing powers for ADHD - Canberra CityNews](https://news.google.com/rss/articles/CBMifEFVX3lxTE82NU1rd24yZ2JwbHUxN3lSVW1ibVpPdDRXZkUtVllNX0l1Um8zdlR4OGdLMS0tN293RlFtQm8xdWVPVzk1QkhVdmZfRUlfWnRscEl4TUVzUGYzOXpzbUpMLVhCRUgtTll4WDF5eEVCR0dDVmxIdm9IWlZGc2w?oc=5)
+
+2026-12-16
+
+Source: [Canberra CityNews](https://news.google.com/rss/articles/CBMifEFVX3lxTE82NU1rd24yZ2JwbHUxN3lSVW1ibVpPdDRXZkUtVllNX0l1Um8zdlR4OGdLMS0tN293RlFtQm8xdWVPVzk1QkhVdmZfRUlfWnRscEl4TUVzUGYzOXpzbUpMLVhCRUgtTll4WDF5eEVCR0dDVmxIdm9IWlZGc2w?oc=5)
 
 ---
 
@@ -168,14 +224,6 @@ Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJ
 2026-12-11
 
 Source: [Minnesota Sports Fan](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUgtYTJSRkQxY1BJWVRHVldhbmRYOGpIVUE2TllWdVBJMXVTMF9ZeXMzSVRya3dHbi11UjZNMXcxbDRjLVBla2k3STVkZElSeVFxYy1ZLU9mRDh2c3otcjN3MFZybWRRdTU1R01qLVJZOXdPbHNhcFRrSHNyUWM3Y1dnaU9GTHBZemVlaXM4anFKYmloZGxkaXE1dUViTk0?oc=5)
-
----
-
-### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
-
-2026-12-11
-
-Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
 
 ---
 

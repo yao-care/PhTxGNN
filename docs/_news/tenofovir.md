@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tenofovir. 3 predicted indications."
 permalink: /news/tenofovir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tenofovir News
@@ -84,6 +84,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiak
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [QNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
+
+---
+
+### [Liver Disease Often Diagnosed At Advanced Stage - The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [Qazinform](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZoend
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
-
----
-
-### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
 
 ---
 

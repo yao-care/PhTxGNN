@@ -114,6 +114,16 @@ Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 
 ---
 
+### [Liver Disease Often Diagnosed At Advanced Stage - The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+---
+
 ### [Cirrhosis Complications Track Higher Odds of Same-Hospital Readmission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cirrhosis</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNzdLb1prYi1PVXNFVDlLQjZ6QnA2c2JqTktFTWwwbnNvRFdwdkxQc1RBazZLcVZhbDliSG1CRjRya0kwdDhWYV91encyVDFtbG9ITFNBYmlLLVdtcUM3NE5EVDJva3NoRGRENmJoaWJJUmxFVy1HdHRYajBObjc3aEFXUlVwNENvYVRnM2xObFRhSTg4bXpVd1dwdU1EMGlqUkRaa0pRZ0w2WTZNUTBENHZ4TUtIZFRLTHRCXzZEaUE5T3VTNG1COXZjNFg2dGpKdlpPZ2xtNzZSNXVNemFvNVVVSDltX2Nlb3JVUU90OA?oc=5)
-
----
-
-### [Abbott launches Alinity Anti-HCV assay for Hepatitis C antibodies - Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 8 articles, 1 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 10 articles, 1 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [65-year-old male transported for bowel obstruction and kidney injury, Waxhaw NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdzdiXzVISmk1ekludEpkODlWdGdhM3pKck8wbE1SNmVOczhQU0Rpa3R0WnRFMG5sb3dBcHhLN1RENmRMR29jNXpZS01uVFN6b1VvQjJCcUZxOGZIZDN1Z1FkeUVwa2s5RW56a3pvZ2JJYW43MDBOb2U0ZUhwSDVNRzlybzBfeW5pOXNCdklfcGhnMmctV3ZqOUVmT3EyalVacmM1dkRXZlNfM2FXcWZraUNENDhCUDd1dEVyVjBlWktOTmJ1WDRIRFVvM0hyMHQ3anFwUTBJYXY?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdzdiXzVISmk1ekludEpkODlWdGdhM3pKck8wbE1SNmVOczhQU0Rpa3R0WnRFMG5sb3dBcHhLN1RENmRMR29jNXpZS01uVFN6b1VvQjJCcUZxOGZIZDN1Z1FkeUVwa2s5RW56a3pvZ2JJYW43MDBOb2U0ZUhwSDVNRzlybzBfeW5pOXNCdklfcGhnMmctV3ZqOUVmT3EyalVacmM1dkRXZlNfM2FXcWZraUNENDhCUDd1dEVyVjBlWktOTmJ1WDRIRFVvM0hyMHQ3anFwUTBJYXY?oc=5)
+
+---
+
+### [Woman with abdominal pain suspected bowel obstruction en route, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUi1yWXFGWnZWcndwSHFLcGp2QVV6VDVYcTdtSWd4QnFQWHkxNzZPNWZVMTAzRDJYdnZkdXBJSTZxeVQ0ZEtTZXpkRlZ2NU9mSGJ3LVdkVndtbGhhYng0WVU1YmZmdUJ4Zzg4QnN5NEdNSnpxbFMwLURuOGplNDBDSjJvUDU5MlZaNVBvQ2ZVWUNpcHFLNnVOdzg1czZERS1ZY1pXR3d6dTFhZEJKTU5rRHZwU3dmTkk3S0dhd3lHV19LeG9jNFp2eWxVc2txNnpBZnota2hR?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUi1yWXFGWnZWcndwSHFLcGp2QVV6VDVYcTdtSWd4QnFQWHkxNzZPNWZVMTAzRDJYdnZkdXBJSTZxeVQ0ZEtTZXpkRlZ2NU9mSGJ3LVdkVndtbGhhYng0WVU1YmZmdUJ4Zzg4QnN5NEdNSnpxbFMwLURuOGplNDBDSjJvUDU5MlZaNVBvQ2ZVWUNpcHFLNnVOdzg1czZERS1ZY1pXR3d6dTFhZEJKTU5rRHZwU3dmTkk3S0dhd3lHV19LeG9jNFp2eWxVc2txNnpBZnota2hR?oc=5)
+
+---
 
 ### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 14 articles, 1 related drugs."
+description: "Health news about anxiety (anxiety disorder). 24 articles, 1 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (14)
+## Related News (24)
+
+### [AI anxiety shifts from layoff worries to existential fears - Lee News Central](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON29tU0tiaE41Wl8yWDFmOG1YMXpUeE1XaGFKSjBjclNiM1FnekRFYmc0TXJ3SUxWX2NzMF9kUE93ZWRTeWU3VFk4ZDVneUdEbXE0b1dZa29fWG1ZYzVGMDVHMENRbG5uRkFxYkpwS3RsYjM4bU1KWmlyY05zT3NkUUxCRU5sNEU2OVo3VHU4a09OMVp1bEFnMzd6ckVKTHhQdVVMRmI5SUY5eGVjWVhLZmk2RnhWSkZxakJSRzFldnVySDVnY2JqNHhGYXNxZndVVjZnekY2UmxmdEtINjhxZjJRcjBLdDhDR2I5WTZRYV9mWmlvVW40bTRUTl9oU0E?oc=5)
+
+2026-12-20
+
+Source: [Lee News Central](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON29tU0tiaE41Wl8yWDFmOG1YMXpUeE1XaGFKSjBjclNiM1FnekRFYmc0TXJ3SUxWX2NzMF9kUE93ZWRTeWU3VFk4ZDVneUdEbXE0b1dZa29fWG1ZYzVGMDVHMENRbG5uRkFxYkpwS3RsYjM4bU1KWmlyY05zT3NkUUxCRU5sNEU2OVo3VHU4a09OMVp1bEFnMzd6ckVKTHhQdVVMRmI5SUY5eGVjWVhLZmk2RnhWSkZxakJSRzFldnVySDVnY2JqNHhGYXNxZndVVjZnekY2UmxmdEtINjhxZjJRcjBLdDhDR2I5WTZRYV9mWmlvVW40bTRUTl9oU0E?oc=5)
+
+---
+
+### [The Northamptonshire food banks relieving Christmas anxiety](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QlVieVp4RjdsTDM0X1JDamZ4WG10VkNkRFltMXVldDk5aThIQjdUbEpjaHp2QnJfVWFUQXg1YUNScFBJZmhwZFhmaWlfaXZKY2JpRHNrSlVUUUU?oc=5)
+
+2026-12-20
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QlVieVp4RjdsTDM0X1JDamZ4WG10VkNkRFltMXVldDk5aThIQjdUbEpjaHp2QnJfVWFUQXg1YUNScFBJZmhwZFhmaWlfaXZKY2JpRHNrSlVUUUU?oc=5)
+
+---
+
+### [Blake Griffin on how performance anxiety took the joy out of his early years in the NBA: “What if I can’t play basketball?” - Basketball Network](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU0ZCcllXNjJaNzJIcU0yeDdnS3hpbmNNSV9ObXUyWnYzYUc0R1E3YTF5X3hOS3FkcWNDaVViVmUtMXEzRFo0T1czV2ViNDM0ZVNRYkY3TFgxWHNJNUdnRVNjcmFiaUlCVmRfTS04WEdFVHh0NFNNMGhDRHVvMmhRRVFUWU1VY1g1ZGdxYnBtaWRpZjFtb1dISXhuYzBxazVfSDJiU2treFV4OWdfNnUwSlJJaWdWV2VFZHJpMXBFVXVIajNrSUdrTERZdnNLanhZ?oc=5)
+
+2026-12-19
+
+Source: [Basketball Network](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU0ZCcllXNjJaNzJIcU0yeDdnS3hpbmNNSV9ObXUyWnYzYUc0R1E3YTF5X3hOS3FkcWNDaVViVmUtMXEzRFo0T1czV2ViNDM0ZVNRYkY3TFgxWHNJNUdnRVNjcmFiaUlCVmRfTS04WEdFVHh0NFNNMGhDRHVvMmhRRVFUWU1VY1g1ZGdxYnBtaWRpZjFtb1dISXhuYzBxazVfSDJiU2treFV4OWdfNnUwSlJJaWdWV2VFZHJpMXBFVXVIajNrSUdrTERZdnNLanhZ?oc=5)
+
+---
+
+### [Doechii breaks silence on Gotye’s 'Anxiety' allegation - Manila Bulletin](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlpSYmRPTzhBZi15T1o4MWlQT3UtM05rNW9TSUg1OGt4TFNQeGlObF9ycjBqR3hDcGZ5Q0ZMRENva21EaUh6ZmJ2d2VGalljS2JQWEFfbllnUkRRMzVZWFZaQTBRSjczMGE5dzlUZlN4aWlJS012dWhTN0t4dUZBYnR4Wm5hUms?oc=5)
+
+2026-12-19
+
+Source: [Manila Bulletin](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlpSYmRPTzhBZi15T1o4MWlQT3UtM05rNW9TSUg1OGt4TFNQeGlObF9ycjBqR3hDcGZ5Q0ZMRENva21EaUh6ZmJ2d2VGalljS2JQWEFfbllnUkRRMzVZWFZaQTBRSjczMGE5dzlUZlN4aWlJS012dWhTN0t4dUZBYnR4Wm5hUms?oc=5)
+
+---
+
+### [COPD and Anxiety: How to Cope - Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
+
+2026-12-18
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
+
+---
+
+### [6 Ways to Manage Social Anxiety During Christmas - POLITIS - To the point](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVRxSFNmT2FOc0xDelhxdXA5VHZkRV9fM0NMdEJiQW00ZDlMTm1ndFU4SEwxLWxReDdJMjZZalpzdHREbmFDQ3luLXk5MUJfU1BBN25qR0V4OG9RaFFSUVBpaTY1WS1QcF9iRUdJNG52RGZCTnE2WkprUzcyeDB1TDFnMlV0Ulc2X1BidWRLVFoyWDllQjZQMXB1a0I?oc=5)
+
+2026-12-18
+
+Source: [POLITIS - To the point](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVRxSFNmT2FOc0xDelhxdXA5VHZkRV9fM0NMdEJiQW00ZDlMTm1ndFU4SEwxLWxReDdJMjZZalpzdHREbmFDQ3luLXk5MUJfU1BBN25qR0V4OG9RaFFSUVBpaTY1WS1QcF9iRUdJNG52RGZCTnE2WkprUzcyeDB1TDFnMlV0Ulc2X1BidWRLVFoyWDllQjZQMXB1a0I?oc=5)
+
+---
+
+### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+2026-12-18
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+---
+
+### [NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+2026-12-18
+
+Source: [The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+---
+
+### [For Niners Fans, Every Game Is Insane Anxiety](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUNfdGp3UjRWVHlMeVhEbDJQWmRiT05uZXJqZ3dYaVRTbmw5LTdMOUVxZHFQRDNMRmQxeURxYmNvbl9GQ2pfTnhVclFLN0daTGxFbzdKR3kxTXk4TFpfMUsxdC1IM2hjWFhlQUo4UDdJVEFKTkp6bGw5ZTdEZzd5VW1KS2lYTmZBcmVrNWF6ZkxLNmJEVWlB?oc=5)
+
+2026-12-18
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUNfdGp3UjRWVHlMeVhEbDJQWmRiT05uZXJqZ3dYaVRTbmw5LTdMOUVxZHFQRDNMRmQxeURxYmNvbl9GQ2pfTnhVclFLN0daTGxFbzdKR3kxTXk4TFpfMUsxdC1IM2hjWFhlQUo4UDdJVEFKTkp6bGw5ZTdEZzd5VW1KS2lYTmZBcmVrNWF6ZkxLNmJEVWlB?oc=5)
+
+---
+
+### [From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5)
+
+2026-12-18
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5)
+
+---
 
 ### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
 
