@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 23 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 24 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [SGLT2 Inhibitor Therapy Offers Greater CV Benefits among Patients with Type 2 Diabetes and Heart Failure: ... - Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
+
+2026-12-19
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
+
+---
 
 ### [Fresh NCD funding signals hope for hypertension, diabetes care: CSOs - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV84bXVKVU93NUx0LWhEdW5KRlpfTXVwb2FhejUwVHZUUkVpWFFJTEZLUmhPdEdfcUFDZ0ljNUNRN3ZQS05mZjcyd1gxcDVRTlNNbFp2ZnJGRDRFZDhwRDRBWEVSTWx4dE9RSWdZT2EtUVNtYmhWRDJJWTR2N2Z6d1JWeGpyWXlHeGhwUzJRUlRXQzRw?oc=5)
 

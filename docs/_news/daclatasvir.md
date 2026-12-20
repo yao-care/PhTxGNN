@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daclatasvir. 10 predicted indications."
 permalink: /news/daclatasvir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Daclatasvir News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 </div>
 
 ## Related News (50)
+
+### [Hepatitis A Public Notification #4 - possible exposure to at Candace House, Wpg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [DiscoverWestman](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+---
+
+### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication; “hepatitis A” → predicted indication “hepatitis A virus infection” (L5)</span>
+
+Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+---
 
 ### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House - Yahoo News Canada](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzZ1Ny1PWlJEemFlbGRSOVYya25GODBWcTBsRVQ4dzNCdVVjck93LWZKTmViZWN5NW1QUkpwYjlBc1NyLWlBUHJXYmJNa2F5ZUpsV0FkWUt3WTlkaUV4ZDktTEJkR21lbS1RV1lKcS04VFRMb2F6RlpJWU9RZF9zZVlyVWRmSUla?oc=5)
 
@@ -101,6 +121,16 @@ Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 <span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjRGSldscjJobGlvRFZwM3M3Y2puR2NrMEFublpWYUtGTUpBWmZURnpUUlhqZW41YmU4dlJRa0NPUGZwNmtjTmctdTBtcjdLeHJiSHVkNDBYRVZnTmFtLTYwSm51SzhxQjVhX3ZCcXNuZm9XR3AyWVA5dkVjalg0Q0xnTDNJZU44SzhYWTNjYkJlNElybVZEcWdyNA?oc=5)
+
+---
+
+### [CATIE | Canadian study examines drivers of aging-related health issues in older people with HIV - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi7wFBVV95cUx
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
-
----
-
-### [Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch - Indian Pharma Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXRtRzhQelJHQXFSa3AwUGVyejV0SUpyWFZOVXpXM3FtbVZhNGs3bmZiMFctVDV4c1V2ekVLaExSS2dsWGpaUXRscjZYeHZXY2pUQUxNWTlQTkZFVmt0cEszckhPMl9hV0tGcHZwejF2emhsYkV6UFFSaERUcHlsT3poTFNGSF8tdG9SMnRJS0g0aXVGOVI5QjdVMEQyTktIMmVJZDRaWGNscDAwSUxoM2VwZ05HM1R5bkUtRlNvLUxDTnJvWE4xRGxWbktSdjYwc01iNtIB2wFBVV95cUxQTmxrVm9tSkRFYTdIdTFqVV9PWGFCdnl2R0lOMFBQRDJ0U0c4ejUwN3BGc2Y0SnA1NUpUQkU5bFRXY1R5YW5uc0VJTWNvMndRMm5OemRsV1pvMW1VQjEwazF1RUxldHFfZk1oN2llT2pkamtGd0dxYXhrcFN3WHlxU0Zkckw0Uy11M3lZLVpGU1hNU0tPX191S3A0WHdJYXZPMzQyMzlYM3YyWjZKM2wyWnVsby1ZMUlHY3JzdUlZN0tMVTZtdmYxS3dhNzVyVHpadFZIVHJlUTRCOGs?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXRtRzhQelJHQXFSa3AwUGVyejV0SUpyWFZOVXpXM3FtbVZhNGs3bmZiMFctVDV4c1V2ekVLaExSS2dsWGpaUXRscjZYeHZXY2pUQUxNWTlQTkZFVmt0cEszckhPMl9hV0tGcHZwejF2emhsYkV6UFFSaERUcHlsT3poTFNGSF8tdG9SMnRJS0g0aXVGOVI5QjdVMEQyTktIMmVJZDRaWGNscDAwSUxoM2VwZ05HM1R5bkUtRlNvLUxDTnJvWE4xRGxWbktSdjYwc01iNtIB2wFBVV95cUxQTmxrVm9tSkRFYTdIdTFqVV9PWGFCdnl2R0lOMFBQRDJ0U0c4ejUwN3BGc2Y0SnA1NUpUQkU5bFRXY1R5YW5uc0VJTWNvMndRMm5OemRsV1pvMW1VQjEwazF1RUxldHFfZk1oN2llT2pkamtGd0dxYXhrcFN3WHlxU0Zkckw0Uy11M3lZLVpGU1hNU0tPX191S3A0WHdJYXZPMzQyMzlYM3YyWjZKM2wyWnVsby1ZMUlHY3JzdUlZN0tMVTZtdmYxS3dhNzVyVHpadFZIVHJlUTRCOGs?oc=5)
-
----
-
-### [Health news update December 9th: Warning about the risk of liver cancer in people with chronic hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
-
----
-
-### [NYC Hepatitis B Cases Fall 16% in 2025](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
 
 ---
 

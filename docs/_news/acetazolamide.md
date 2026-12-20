@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (33)
+
+### [Pompe Disease Treatment Market to Reach US$4.06 Billion by 2033](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnFqUjdLZzhvNFZ5UG1leV8xZFNJSllsdXhQYUZ6UEtWUXZIRExOZlB1US05cGRzME5XTGdRVGVtcEk5NnlFQW01LWFVMTdIai1jdV9UV2lRUVFKZnVoRTNWdVladHVJTG9MaFFzQXlTVlBwNENaTW9iWTd5bkNEWk84bEctQ3dNb0ZtU3hGa2RacmVsRVlUM1liX3ZGMkRK?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnFqUjdLZzhvNFZ5UG1leV8xZFNJSllsdXhQYUZ6UEtWUXZIRExOZlB1US05cGRzME5XTGdRVGVtcEk5NnlFQW01LWFVMTdIai1jdV9UV2lRUVFKZnVoRTNWdVladHVJTG9MaFFzQXlTVlBwNENaTW9iWTd5bkNEWk84bEctQ3dNb0ZtU3hGa2RacmVsRVlUM1liX3ZGMkRK?oc=5)
+
+---
+
+### [FDA approves expanded use of late-onset Pompe therapy - Pompe Disease News](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1JRM2hvTnNWRW1JNE5tcl9wRHJWRzJTeDR2U1p5cEVaUmUxTHBKRmtQUVB2VEZjQjhaY3BnOFZIdVVQd3dFbkpITndIRTJOdnF1bE9ueDFlRmlocktSbk02Z0pEV3ZTclNBcHZ1RGt4RHpIY3VPUXEwclU0TFFEMUd2WkVjcU0xbnlCZWRB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Pompe Disease News](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1JRM2hvTnNWRW1JNE5tcl9wRHJWRzJTeDR2U1p5cEVaUmUxTHBKRmtQUVB2VEZjQjhaY3BnOFZIdVVQd3dFbkpITndIRTJOdnF1bE9ueDFlRmlocktSbk02Z0pEV3ZTclNBcHZ1RGt4RHpIY3VPUXEwclU0TFFEMUd2WkVjcU0xbnlCZWRB?oc=5)
+
+---
 
 ### [Tenaya Seeks Partners for Cardiomyopathy Gene Therapy Programs as it Shifts Focus to Small-Molecule Development](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1YwREFTTVpfdHR6NlVyRi02ODdUeURGcXFFdS1RS3h6LWVmMlFLTXE0R1VONXZYWE5wNktMZThoVm82SzRKTVhUSDlxQ1Jkd0RnbWhtanl5SkJaUmZHbkt0ZFUxaWg3Y2R4bjBua1hOZ1gtOEVfeHd6VUlIbkpGcDVyWGIwbm1MTlhodVNvWk5rYXB2SHZEcEJjazlnQ0VpWWg0YzdvcGRnMUY1dmdTZw?oc=5)
 
@@ -84,6 +104,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0
 
 ---
 
+### [Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+---
+
+### [Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+---
+
 ### [Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">intestinal obstruction</span>
@@ -91,6 +131,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0
 <span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+---
+
+### [Cardiomyopathy Genetic Differences Offer Precision Medicine Hope - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5)
 
 ---
 
@@ -124,6 +174,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk
 
 ---
 
+### [Chronic pain is present in more than 8 out of 10 patients with late-onset Pompe disease - Institut Myologie](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Institut Myologie](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5)
+
+---
+
 ### [FDA Expands Pombiliti Plus Opfolda Approval to Adolescents 12 Years and Older With Late-Onset Pompe Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1M2Um9Hdm9pWHFWTEtQZkdvTWdmejAwOTFWNWtLa3plakxreldKVDJiRUlqYkhNOTM2cW9McndUNDF5OTBsWXdtVXY5dmFHS2N4Ykw3WUE3eGlvQmJibXVud2s2MVRCSURmSkNLMlpWQjF1TW5Hak55RmtvWENrNEoxTFVQWk04QW93VE5nS0p3N1JEMWxyNGlEWlRLM0Q3WTB0SGpoalJpSy1FOU8wSlViNWtZdWFIR2lIVXdEYzJqa0lRZEtjZ29R?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Pompe disease</span>
@@ -131,6 +191,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk
 <span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1M2Um9Hdm9pWHFWTEtQZkdvTWdmejAwOTFWNWtLa3plakxreldKVDJiRUlqYkhNOTM2cW9McndUNDF5OTBsWXdtVXY5dmFHS2N4Ykw3WUE3eGlvQmJibXVud2s2MVRCSURmSkNLMlpWQjF1TW5Hak55RmtvWENrNEoxTFVQWk04QW93VE5nS0p3N1JEMWxyNGlEWlRLM0Q3WTB0SGpoalJpSy1FOU8wSlViNWtZdWFIR2lIVXdEYzJqa0lRZEtjZ29R?oc=5)
+
+---
+
+### [US FDA clears BioMarin’s Pompe disease therapy for adolescents](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUxRUGNWdHJtWUdKcGttc2x4TWVxQklsRUxGVkdUTUEzNlFmRUw2Uzc4UzA0bURuUTRodmlIWENOdUZUNm5CdjVkVTdlbUktZTN2SDFiWFRfbzlFM3RCRms2aHE0MzBTWnFKcDNyM0ZwVDJLQU5IdjJWTDdxTlJMOUlhaVBSRE50SEE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZUxRUGNWdHJtWUdKcGttc2x4TWVxQklsRUxGVkdUTUEzNlFmRUw2Uzc4UzA0bURuUTRodmlIWENOdUZUNm5CdjVkVTdlbUktZTN2SDFiWFRfbzlFM3RCRms2aHE0MzBTWnFKcDNyM0ZwVDJLQU5IdjJWTDdxTlJMOUlhaVBSRE50SEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bisoprolol. 4 predicted indications."
 permalink: /news/bisoprolol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Bisoprolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Bisoprolol?">
-<strong>Bisoprolol</strong> currently has <strong>48 news articles</strong>, with 4 predicted indications.
+<strong>Bisoprolol</strong> currently has <strong>50 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,87 @@ This page combines the AI-predicted indications for Bisoprolol with the latest h
 <p><a href="{{ '/drugs/bisoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+---
+
+### [Besigye develops hypertension, collapses in prison as trial is delayed- PFF - Daily Monitor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTZ6dEtFenpsWlgzSTYybUg5UFBzSDdOMjhEOTZId2d2UXVQYWx3dWlOdFdpZmd0eWlDcV9FLThOaHlhYUtJZUQxYUY2ZlNtU3JMTUp0cEpkSW5fUm5NU1pRd0FBTWZ2SG1BcDQ3QjdrVDZ0RkdJVEExcGtrSXAxenA2Y3ItRkx6NDNjLUxuR1AzaVlSNmY2WE1aSG1sVS0zUUw1NXNSZGx1Z3NEcEhjUksyUllEd21LOV9EekFfRHVrVjJnU1V3WA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Daily Monitor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTZ6dEtFenpsWlgzSTYybUg5UFBzSDdOMjhEOTZId2d2UXVQYWx3dWlOdFdpZmd0eWlDcV9FLThOaHlhYUtJZUQxYUY2ZlNtU3JMTUp0cEpkSW5fUm5NU1pRd0FBTWZ2SG1BcDQ3QjdrVDZ0RkdJVEExcGtrSXAxenA2Y3ItRkx6NDNjLUxuR1AzaVlSNmY2WE1aSG1sVS0zUUw1NXNSZGx1Z3NEcEhjUksyUllEd21LOV9EekFfRHVrVjJnU1V3WA?oc=5)
+
+---
+
+### [Internet user asks why high blood pressure causes kidney failure; here’s what a nephrologist says - The Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbHFfWTdQakV2eFpNeXlVLXc2WXVyLU1wQ3RrSFRRX1hlV3N3MExGNE9lVk9xN0U3S3NZZElHTDlyYTlzdWV3MzkxMFVIOG11WFZsNnV6aXhaUDBnT2RmLXlsRU1tY18zN2NBSkZja3JyaGJRTy04X0w3b25ENmplb3lHam5xTFJEZlBVTTRJQTlpNG16ZWhkM0taMkRrUzhNVm5wbVZrVkRJcTA5cUI5SDNraG8zTTNfRFhGQWJNdU9VZWxaaTRwRkM0eXhKZnpiT0lrMk1penNpaG9KSHhTVkZyUVMzc3hjN0p0MtIB8wFBVV95cUxNMm1VeF9FX2V5TGRBeHFad3NSUmx6R3B4MF9naWRNbDMzZzc5RmJsRVNpcHg4SXVqWmZwOEVrcGI5WUpGRWFvNzc0QTRwemt5cXNzZXppbzc5Nkc2czItMnFTdDBpZUczNjhaTW9mNUFBeWlEMEFqeEZLYXZYb1ZWajYwWHVod2FUTVlycmQ3cjRzQjdENW53TEpWR293aHRFR3E4RWdZOEg3MkhWVXZFVm42N2M4ZkwzcjVtYnY5MVN6cGx4d1hqMkZ1Q0NJdThjYmxtRmlSTEN6c1UtWXdMTVB4djNZM2lYa2p4cnY0Uy1WREU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">high blood</span>
+
+<span class="news-basis">Link: “high blood” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbHFfWTdQakV2eFpNeXlVLXc2WXVyLU1wQ3RrSFRRX1hlV3N3MExGNE9lVk9xN0U3S3NZZElHTDlyYTlzdWV3MzkxMFVIOG11WFZsNnV6aXhaUDBnT2RmLXlsRU1tY18zN2NBSkZja3JyaGJRTy04X0w3b25ENmplb3lHam5xTFJEZlBVTTRJQTlpNG16ZWhkM0taMkRrUzhNVm5wbVZrVkRJcTA5cUI5SDNraG8zTTNfRFhGQWJNdU9VZWxaaTRwRkM0eXhKZnpiT0lrMk1penNpaG9KSHhTVkZyUVMzc3hjN0p0MtIB8wFBVV95cUxNMm1VeF9FX2V5TGRBeHFad3NSUmx6R3B4MF9naWRNbDMzZzc5RmJsRVNpcHg4SXVqWmZwOEVrcGI5WUpGRWFvNzc0QTRwemt5cXNzZXppbzc5Nkc2czItMnFTdDBpZUczNjhaTW9mNUFBeWlEMEFqeEZLYXZYb1ZWajYwWHVod2FUTVlycmQ3cjRzQjdENW53TEpWR293aHRFR3E4RWdZOEg3MkhWVXZFVm42N2M4ZkwzcjVtYnY5MVN6cGx4d1hqMkZ1Q0NJdThjYmxtRmlSTEN6c1UtWXdMTVB4djNZM2lYa2p4cnY0Uy1WREU?oc=5)
+
+---
+
+### [Rethinking the Role of Aldosterone in Hypertension and Cardiovascular-Kidney-Metabolic Disease](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa0RJc0EtbF9aZEJ4TkRSR3hfdXRJQmpnNVhWZDlQbkRVRi1iRm94RWVVMW1KQkxKZ29iLTRDdkdkcUYxWS1YMWFjOEZfOTJWRGhlOW5sVU5ucFdnRVFCR1M2WDVVR3l1RGdoTzZJMkRvRGVhQTRDLU9FVEJaVkJWd2JzcUVtZDdlNjZGVndTOVhhcG0zU0NHdnJwdk5sZU03NFJXNHM2dlJ5MHNjdWJVdU1WNTA4MmpybGxKZllETmxQLTRjMjlLN01fZnlnckNlVVZUMW93?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa0RJc0EtbF9aZEJ4TkRSR3hfdXRJQmpnNVhWZDlQbkRVRi1iRm94RWVVMW1KQkxKZ29iLTRDdkdkcUYxWS1YMWFjOEZfOTJWRGhlOW5sVU5ucFdnRVFCR1M2WDVVR3l1RGdoTzZJMkRvRGVhQTRDLU9FVEJaVkJWd2JzcUVtZDdlNjZGVndTOVhhcG0zU0NHdnJwdk5sZU03NFJXNHM2dlJ5MHNjdWJVdU1WNTA4MmpybGxKZllETmxQLTRjMjlLN01fZnlnckNlVVZUMW93?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+---
+
+### [Bisoprolol revisited in 2026: Six Considerations in cardiology practice - Medical Dialogues](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0p3MXh3bjZfbGpwenpKa1ZBTjZuVUJXOFVWOVljS1F4dkdHc002V3dUN1J2YlhNN3lVRE50eUFhSFNZRE41V0hMa0YzN2E2c2ZkVGEyQlNhaUtveHhySlRsUUppdVhfMzZHckZSc3JSZlN4d21zRWthYlBCVGMwdXl1T0tDUEJ2NGtMdWx2Q3pHWWtxY1F1TkNDVURfZ3F5ZUJVTVdFaUVuVmNLT3k2cV96ZEdIYWRZZnFYRE9KVWhYZjBk0gHKAUFVX3lxTE9CRzNaeWJJZTdDR2tUajVEeFY4dncxRUcxcGdkQkJwdldlZ1hNdjMzOVNRdjFnSm1LYzM4Z0p1ZW1TYTVSbWhIMDItNTh6S1ZiWlp2d0VONi1UTWlpUVFkNUFrYTQyY00tZXZ0WDZncFFYZDBLWE82amFtcFhZZURZVklkNGxXOFhGWGQ1QXBLUGZKdXR1UlotS3hVcnpXMlNDTmczXzZGa3VzeHpwOG1Oalk1T1E5VVpWaG4wVGlpY3E2YjNsZlRRZUE?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Bisoprolol</span>
+
+<span class="news-basis">Link: “bisoprolol” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0p3MXh3bjZfbGpwenpKa1ZBTjZuVUJXOFVWOVljS1F4dkdHc002V3dUN1J2YlhNN3lVRE50eUFhSFNZRE41V0hMa0YzN2E2c2ZkVGEyQlNhaUtveHhySlRsUUppdVhfMzZHckZSc3JSZlN4d21zRWthYlBCVGMwdXl1T0tDUEJ2NGtMdWx2Q3pHWWtxY1F1TkNDVURfZ3F5ZUJVTVdFaUVuVmNLT3k2cV96ZEdIYWRZZnFYRE9KVWhYZjBk0gHKAUFVX3lxTE9CRzNaeWJJZTdDR2tUajVEeFY4dncxRUcxcGdkQkJwdldlZ1hNdjMzOVNRdjFnSm1LYzM4Z0p1ZW1TYTVSbWhIMDItNTh6S1ZiWlp2d0VONi1UTWlpUVFkNUFrYTQyY00tZXZ0WDZncFFYZDBLWE82amFtcFhZZURZVklkNGxXOFhGWGQ1QXBLUGZKdXR1UlotS3hVcnpXMlNDTmczXzZGa3VzeHpwOG1Oalk1T1E5VVpWaG4wVGlpY3E2YjNsZlRRZUE?oc=5)
+
+---
+
+### [Tomato Paste May Offer Blood Pressure Benefits, Especially for People With Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
+
+---
+
+### [MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch - Yahoo Finance](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXRTNUpaRjM1Xzg2ZWQxQXlBTWdkN0c0MmcxLVJHNUhfX0lTN1FERXZ6TUp5UnF3dWpmOFBXclVBdnFkb3NPR05ON1FGT19oMjkyX0NHdmpYX25Kem1VSTNCVjRqVXZwT0F4OTdJOWp3THRSb1pRZ2ppMkh2TkJRczk0dDYyU0ZJRE40d2JB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXRTNUpaRjM1Xzg2ZWQxQXlBTWdkN0c0MmcxLVJHNUhfX0lTN1FERXZ6TUp5UnF3dWpmOFBXclVBdnFkb3NPR05ON1FGT19oMjkyX0NHdmpYX25Kem1VSTNCVjRqVXZwT0F4OTdJOWp3THRSb1pRZ2ppMkh2TkJRczk0dDYyU0ZJRE40d2JB?oc=5)
+
+---
 
 ### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
 
@@ -455,66 +535,6 @@ Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObWtvSEE2ajJhdTgwbm9YdVBvREJadTg2VW14LS1IQmpkUTY3OXpHT182ZXNkcUozVU4yZDl5aF8yZ2FHQWNQS3hyb3d2cnRMckgxcEZjenloQ1IxQTNBRVEyRWNlNWp0N1V6Nkc4eTdwSTMzYUxVX3pDZEpXbHVTMWlmQi02TE1USXgw?oc=5) · [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
-
----
-
-### [Rep. Ayanna Pressley Hospitalized: 5 Sneaky Signs of High Blood Pressure - Woman's World](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWlrck11bThQUldjYjJpTV9JVEhXODFjMk5oTzZMRkI1T3k3Mm1PMWdtNnhQS0Z2VkRfNGZBbWVXcU9CSXp6NmhjczUwa2V6ZzFrREZEWURjYzVqaF9ZVnFDVHVKTFFqOFBvWXRydU8ycXdEXy1OaHAyemg2QmdSSFZBeEFkd1dLWDRkWXdhWHJ3R3NqZERIU3V6MHZsTWZhOHZ4LWRLMGw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">high blood</span>
-
-<span class="news-basis">Link: “high blood” → original (approved) indication</span>
-
-Source: [Woman's World](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWlrck11bThQUldjYjJpTV9JVEhXODFjMk5oTzZMRkI1T3k3Mm1PMWdtNnhQS0Z2VkRfNGZBbWVXcU9CSXp6NmhjczUwa2V6ZzFrREZEWURjYzVqaF9ZVnFDVHVKTFFqOFBvWXRydU8ycXdEXy1OaHAyemg2QmdSSFZBeEFkd1dLWDRkWXdhWHJ3R3NqZERIU3V6MHZsTWZhOHZ4LWRLMGw?oc=5)
-
----
-
-### [Cardiology Drug Pipeline 2026: Top 5 FDA Approvals and Phase 3 Results in Lp(a), Hypertension, and Stroke](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcU45cnpObGhIMjZUVW9lRGVldGFMR0lhMGFwbVJ3a3l3WmhPUk1LRDl2enZOb2lKSVZzSFlHMkFSd2FHdVl3Q1BqckppazFHLUtqOG14cmwtSVhhcVpnNHZ0MGFXbUNxbVJCSjBtcGx0RmdRRWZlU3hlWmp3cUM4Z3VvMWwyekNabnBVaEh4eW51V0ZBSDYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcU45cnpObGhIMjZUVW9lRGVldGFMR0lhMGFwbVJ3a3l3WmhPUk1LRDl2enZOb2lKSVZzSFlHMkFSd2FHdVl3Q1BqckppazFHLUtqOG14cmwtSVhhcVpnNHZ0MGFXbUNxbVJCSjBtcGx0RmdRRWZlU3hlWmp3cUM4Z3VvMWwyekNabnBVaEh4eW51V0ZBSDYw?oc=5)
-
----
-
-### [Pregnancy High Blood Pressure Was Linked to Nearly Double the Risk of Major Heart Events in English Mothers - Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">high blood</span>
-
-<span class="news-basis">Link: “high blood” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxORGxBN1hLOFdLQVRERFRwQnBhSnZUSF84YVdSVTZrTnNPMTl1d2Y4ZElQOW9KdV9JRHBuQXFKM21YeEFKd0sxNE5feDd1dzlLOUViMzg5YnpKVHJTQmpkMkhsVFI3WXBYQkxJdGlvaVNWZmUtUHozRzlYOUlnaDdpbkI0bW1DZlJKRVh6YkFLU3BVYlptVVNROEJR?oc=5)
-
----
-
-### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
----
-
-### [Nebivolol Lowers Placental Vascular Resistance Unlike Bisoprolol in Ex Vivo Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWl0RnVPc1hXUVRCX21xZ1FRNTQ3VUFxajlacElpUng0WHByVTlXdnhjWmNiSDBlZkdzWUtONkplZjg2M2VsM0h3NnZmaXVHemdUUDJlMVFhX25sQjJXLUhaYUNKajFlVVpuNmpGc1ludEJ0aEp2NVppMFJPbmdjT1A5MW0tOU1tb1ZaMHdnVzBFdEdUQ2FvdEpWcENPUFpDdEFONjBaTG02UQ?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Bisoprolol</span>
-
-<span class="news-basis">Link: “bisoprolol” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWl0RnVPc1hXUVRCX21xZ1FRNTQ3VUFxajlacElpUng0WHByVTlXdnhjWmNiSDBlZkdzWUtONkplZjg2M2VsM0h3NnZmaXVHemdUUDJlMVFhX25sQjJXLUhaYUNKajFlVVpuNmpGc1ludEJ0aEp2NVppMFJPbmdjT1A5MW0tOU1tb1ZaMHdnVzBFdEdUQ2FvdEpWcENPUFpDdEFONjBaTG02UQ?oc=5)
-
----
-
-### [Beyond swollen feet: Understanding high blood pressure in pregnancy - The Standard Media Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjlqbnZEb0ZRWldxVHZab1RVN1ktdVRrNU1EN2tMYzRoYVJkVzZZOWIzM2ZhNFlKcUZFOVFub25IT3dwcGhqdWNCT0lneHhCZVk1dTI2Z1JHcFpDQzNJelUtTmh3YUd0Sng1TWt0Z0VzRzk2WndadUR4ZHBOMUt6eVlkdkpoaDM0akp1UDJlRk9MdDFhcFRnZjIyVGdpTUxFVk1vaktXM2pSNWtaeDlKcTJGcFJrTUtBWDg1dURTZ1kxM0VlNi1xWmJmV3ExcEtPOWFvSXF30gHbAUFVX3lxTE5wbmR0ck55X1E2cTh6NmR4YnoyWUhhOGJuQ2gtQzQ0RWx3SWQ0anNsWS16YkpYN2tVa1ZkOHBudWNyb0tKek5NS3VwY3RxSTVua29jaGM4MjJxQ2ZnRG5UNUZLZ0o1QlVfMDItUGhoLU43OU1rUi1nM2Y5WkN2NEFSYWVGQ3dkbGQyNVNQQWxDMFVBQVU0WkhrRlJCNGpPbkpYLVcyeFRLdXVYR3dKMmg5WW9STWY2aXJHQXQzb2NuUVE3RFZJeE5LV2lyaEFOX0FXanozYnA4dWZNYw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">high blood</span>
-
-<span class="news-basis">Link: “high blood” → original (approved) indication</span>
-
-Source: [The Standard Media Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjlqbnZEb0ZRWldxVHZab1RVN1ktdVRrNU1EN2tMYzRoYVJkVzZZOWIzM2ZhNFlKcUZFOVFub25IT3dwcGhqdWNCT0lneHhCZVk1dTI2Z1JHcFpDQzNJelUtTmh3YUd0Sng1TWt0Z0VzRzk2WndadUR4ZHBOMUt6eVlkdkpoaDM0akp1UDJlRk9MdDFhcFRnZjIyVGdpTUxFVk1vaktXM2pSNWtaeDlKcTJGcFJrTUtBWDg1dURTZ1kxM0VlNi1xWmJmV3ExcEtPOWFvSXF30gHbAUFVX3lxTE5wbmR0ck55X1E2cTh6NmR4YnoyWUhhOGJuQ2gtQzQ0RWx3SWQ0anNsWS16YkpYN2tVa1ZkOHBudWNyb0tKek5NS3VwY3RxSTVua29jaGM4MjJxQ2ZnRG5UNUZLZ0o1QlVfMDItUGhoLU43OU1rUi1nM2Y5WkN2NEFSYWVGQ3dkbGQyNVNQQWxDMFVBQVU0WkhrRlJCNGpPbkpYLVcyeFRLdXVYR3dKMmg5WW9STWY2aXJHQXQzb2NuUVE3RFZJeE5LV2lyaEFOX0FXanozYnA4dWZNYw?oc=5)
 
 ---
 

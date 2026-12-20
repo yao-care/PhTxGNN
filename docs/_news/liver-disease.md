@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about hepatitis (liver disease). 50 articles, 4 related drugs."
 permalink: /news/liver-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # hepatitis (liver disease) News
@@ -34,6 +34,22 @@ This page brings together the latest health news about “hepatitis” and lists
 </div>
 
 ## Related News (50)
+
+### [Hepatitis A Public Notification #4 - possible exposure to at Candace House, Wpg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+2026-12-19
+
+Source: [DiscoverWestman](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+---
+
+### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+2026-12-18
+
+Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+---
 
 ### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House - Yahoo News Canada](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzZ1Ny1PWlJEemFlbGRSOVYya25GODBWcTBsRVQ4dzNCdVVjck93LWZKTmViZWN5NW1QUkpwYjlBc1NyLWlBUHJXYmJNa2F5ZUpsV0FkWUt3WTlkaUV4ZDktTEJkR21lbS1RV1lKcS04VFRMb2F6RlpJWU9RZF9zZVlyVWRmSUla?oc=5)
 
@@ -416,22 +432,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNV
 2026-12-03
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1naHlmc1Z1TElGcXFTdEVuUGpQMlRKb1hLVUpOMHdlYVo1ZmxLNlhJV1FCWFZSLV96dEVibERKUXB1UUM5X2Z4TjJqNXVGV2JtbDB4V1NIMFNHR3NKLV9nYzItSW1Qbnc4?oc=5)
-
----
-
-### [Chronic Hepatitis B Virus Pipeline Insights 2026: Novel](https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2JyZ0g3Q3dqX3ViZjVtNHB4dEoyYVpSQng3RXhMOXF6SWQyTDRqZHFxT0M4Q3NBd1lqQzd2Zko0YTNnc3A2Nk5DMl8xTlIycmVLcDQ2RjVBZmNKUFFiYnhfMm5jLUwxZURnQTVKSXYtWEhqNWpUM0V3NGQ4c1FNOWZuZ29sRnVOSFUzanp0VUs0Tnhi?oc=5)
-
-2026-12-03
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2JyZ0g3Q3dqX3ViZjVtNHB4dEoyYVpSQng3RXhMOXF6SWQyTDRqZHFxT0M4Q3NBd1lqQzd2Zko0YTNnc3A2Nk5DMl8xTlIycmVLcDQ2RjVBZmNKUFFiYnhfMm5jLUwxZURnQTVKSXYtWEhqNWpUM0V3NGQ4c1FNOWZuZ29sRnVOSFUzanp0VUs0Tnhi?oc=5)
-
----
-
-### [Record number of hepatitis B diagnoses in 2025](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjNZTmk2SzF2M2NBRkxFb2hTY1dvVm1hc003bTRmMUdIa1dqeEhUZjBUNjdDUGVhN3IzOTFzckZMZVRxNS15T1RtVDItd21TdFppT1lGUjc2TTk1TS0xTHlidWtrUFhrd1Npa0pndGc1dnl1dzQ5cENCczNwQkNqcHNDV2ZuSkY3?oc=5)
-
-2026-12-03
-
-Source: [GOV.UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjNZTmk2SzF2M2NBRkxFb2hTY1dvVm1hc003bTRmMUdIa1dqeEhUZjBUNjdDUGVhN3IzOTFzckZMZVRxNS15T1RtVDItd21TdFppT1lGUjc2TTk1TS0xTHlidWtrUFhrd1Npa0pndGc1dnl1dzQ5cENCczNwQkNqcHNDV2ZuSkY3?oc=5)
 
 ---
 
