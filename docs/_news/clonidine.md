@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Clonidine News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 </ul></li>
 </ul>
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Ranked: Obesity Rates Across the U.S. and Canada - Visual Capitalist](https://news.google.com/rss/articles/CBMibEFVX3lxTE95MlB3NTlNT3JaWThBeWNNSDBsUmlBSEhNeVhpNTBqN3FnRnE5dWJpM1lNbGxfWU1hQnFlMnNGRlpSakNUSWpMVjlQQ0FzbmNhZjg0UWlycHRlLXoxTFBDRXFZMGs0alBrajdnYg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Visual Capitalist](https://news.google.com/rss/articles/CBMibEFVX3lxTE95MlB3NTlNT3JaWThBeWNNSDBsUmlBSEhNeVhpNTBqN3FnRnE5dWJpM1lNbGxfWU1hQnFlMnNGRlpSakNUSWpMVjlQQ0FzbmNhZjg0UWlycHRlLXoxTFBDRXFZMGs0alBrajdnYg?oc=5)
+
+---
+
+### [Effects of semaglutide on anthropometrics, cardiometabolic risk factors, and quality of life in women with overweight or obesity by menopausal status: an exploratory analysis from the STEP and STEP UP trials - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWdvQU1Ca2U3akFsdTIyS0U0V0VObUJSUGEzLUoxNmxucjR6ZDh1czJaZzlfVzVFZW9uWXdETHJoNG1SdHlJdTZUbVhoN2dyNGtQUjRTVDdkNm5HTTVuemN6dUxqdXlGZU9MMGxqRWg0MWN0eTRESGJ1NnlTZTdFTjYwTWpxZUVmeHB3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWdvQU1Ca2U3akFsdTIyS0U0V0VObUJSUGEzLUoxNmxucjR6ZDh1czJaZzlfVzVFZW9uWXdETHJoNG1SdHlJdTZUbVhoN2dyNGtQUjRTVDdkNm5HTTVuemN6dUxqdXlGZU9MMGxqRWg0MWN0eTRESGJ1NnlTZTdFTjYwTWpxZUVmeHB3?oc=5)
+
+---
+
+### [Obesity trial sponsors must rethink retention](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDA5eFgtY1JGb2xqS3dlM21QcVBXalpqcW1BeElFZGpHMjg2cElCM2ZTOTQwNm5wV2c4ekdkVkZVRElWRl9kSzB5dmh5ejBFZmhXY25NNGQtY0xuREdYejEwS2tORUV1UnBqdlRfNkFDMzlSMGQ0dDhjR1E4VlpXTVYyX0xoRUZGZ2JGa0J2ck5iTTA1cE01S1pwcm83bTd2?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BioXconomy](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDA5eFgtY1JGb2xqS3dlM21QcVBXalpqcW1BeElFZGpHMjg2cElCM2ZTOTQwNm5wV2c4ekdkVkZVRElWRl9kSzB5dmh5ejBFZmhXY25NNGQtY0xuREdYejEwS2tORUV1UnBqdlRfNkFDMzlSMGQ0dDhjR1E4VlpXTVYyX0xoRUZGZ2JGa0J2ck5iTTA1cE01S1pwcm83bTd2?oc=5)
+
+---
+
+### [The FDA Just Approved Glemway, a New GLP-1 for Obesity - Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
+
+---
+
+### [Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price - MedCity News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHRfUHZHNGQxdHdnU0dqc0pRTHd2dUI0U1RlYU1WeDNZUHRjSDFwN3ZjMElaMHVUSEpUNDJFUkttNGMybW1UT3lvdUFHdGJ2VDdleVVxQ0k0RVRkYVJidjktM1NyMnMydFNTUGFxMkN0RmlGeHZlREZGV1IwUUdhYzY2d0dxTXFPc3FfWDMwOUs5OXRndGFzdVVLQURfdjc4bTJHWHJaOFotSnlEMnJiREE0MA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [MedCity News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHRfUHZHNGQxdHdnU0dqc0pRTHd2dUI0U1RlYU1WeDNZUHRjSDFwN3ZjMElaMHVUSEpUNDJFUkttNGMybW1UT3lvdUFHdGJ2VDdleVVxQ0k0RVRkYVJidjktM1NyMnMydFNTUGFxMkN0RmlGeHZlREZGV1IwUUdhYzY2d0dxTXFPc3FfWDMwOUs5OXRndGFzdVVLQURfdjc4bTJHWHJaOFotSnlEMnJiREE0MA?oc=5)
+
+---
+
+### [More than 90% of eligible teens miss obesity treatments, study finds - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1oxQmowS2FuRkRhNzZMSGV3MUZWcEtCWERVSzZubEhoak1WMEFULXlSU25LV2hyQVE0c0Rpa3dDbC1URUszRFQ4Z29MUzlkaEszZjFQbmstLXgwaGYxdl9mV2pENlN3YUl2OTA1ZkZaR1h6X1FGT2ludWJ2T3VfcjVrZHZScVRhZDc1dlphZkJaWEluVEJIU3pfeVRVdHQ2NWduOHBUT1h3eE5fVUsw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1oxQmowS2FuRkRhNzZMSGV3MUZWcEtCWERVSzZubEhoak1WMEFULXlSU25LV2hyQVE0c0Rpa3dDbC1URUszRFQ4Z29MUzlkaEszZjFQbmstLXgwaGYxdl9mV2pENlN3YUl2OTA1ZkZaR1h6X1FGT2ludWJ2T3VfcjVrZHZScVRhZDc1dlphZkJaWEluVEJIU3pfeVRVdHQ2NWduOHBUT1h3eE5fVUsw?oc=5)
+
+---
+
+### [Chromatin and transcriptomic landscape of POMC neurons in obesity uncover Hdac11 as key regulator of insulin sensitivity and secretion](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Famx2OUZjSnNsSGJlZEhiMWtlRHlPeVVCQzNqS25jZ0djWU02ZkpLUmtDMlBPRGlIM1lyQWhaLWNNQ3c5NDlPbkl0ZU1udWZzdXNuLWZsZDFnWjVNZjZr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Famx2OUZjSnNsSGJlZEhiMWtlRHlPeVVCQzNqS25jZ0djWU02ZkpLUmtDMlBPRGlIM1lyQWhaLWNNQ3c5NDlPbkl0ZU1udWZzdXNuLWZsZDFnWjVNZjZr?oc=5)
+
+---
+
+### [Rare genetic variants may help improve prediction of obesity risk, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZmswaXZpYWhkVGNscWNGTEswVVNJUVdoZ2kwblY0S1lXQ0c5eFNKTWxhek5IQ0J5U2p3SEpUTmxyX1BrN01FWEVfcG8zUVY2YUVRd2syVHFvaU4xQ0FpdXBFWWdKQ3hSTDE0bDE1UllFd3BNMmE4enFQQUpWdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZmswaXZpYWhkVGNscWNGTEswVVNJUVdoZ2kwblY0S1lXQ0c5eFNKTWxhek5IQ0J5U2p3SEpUTmxyX1BrN01FWEVfcG8zUVY2YUVRd2syVHFvaU4xQ0FpdXBFWWdKQ3hSTDE0bDE1UllFd3BNMmE4enFQQUpWdw?oc=5)
+
+---
+
+### [Novo to undercut Lilly on price with new obesity drug - BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
+
+---
 
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 
@@ -465,96 +555,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtN
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWZYbVROVEFBcnZnMTVTOVA3aVBROWRlbHBPNExkdnA3MW1SNEVBSndwWDdKVEo4aTBxSnBORUQweF9nYWVGLWdXb0J6QWhmTW1YSWY5VWdvVkJYV1dDVkZFSVJQWkhSMkphMTJnTjVvUFFkb1c1VF80ZjctVEhyTlBPREs3dFkyRHNjMTM1VHQtVWdwdkVRejh3OVRPSkFkTDhSWmE4cTZWaEJfTFNCY2Rn?oc=5)
-
----
-
-### [Dr Abir Lal Nath Announces Free Botox Treatment for Migraine, Facial Spasm Patients at AGMC - Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
----
-
-### [Latvian obesity rate second-highest in European Union / Article - Latvian Public Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFVmOEctbk5MSXBBN1FPWmZSRFRocG9TVS0tSzlWYzlDZU5IOGxGcF9PY2s3RzJfdFpuX3lJTzBfWEtZTlFEOHpkZzVSRDdvNm9mWEZ6Z0FiblVqUzVYNUdJVTZyRG1KNFBHczhZZXRyUTFEZWlmUHAxVk1kdTl4M2NGS185el9TWnQ3S19EM2l5cXlGOHIyMkttbkNPb0JQUG9qSjRQeXNqRUJNZVN1UjdteUZnZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Latvian Public Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFVmOEctbk5MSXBBN1FPWmZSRFRocG9TVS0tSzlWYzlDZU5IOGxGcF9PY2s3RzJfdFpuX3lJTzBfWEtZTlFEOHpkZzVSRDdvNm9mWEZ6Z0FiblVqUzVYNUdJVTZyRG1KNFBHczhZZXRyUTFEZWlmUHAxVk1kdTl4M2NGS185el9TWnQ3S19EM2l5cXlGOHIyMkttbkNPb0JQUG9qSjRQeXNqRUJNZVN1UjdteUZnZw?oc=5)
-
----
-
-### [ACS launches first national registry to collect standardized clinical data on obesity treatment](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5)
-
-2026-12-05 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5)
-
----
-
-### [Children's Hospital Los Angeles Study Finds No Best Window for Time-Restricted Eating in Teens with Obesity | Newswise](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMzg4cXFwVmQ1aFBVTXJJNTZaNUM4c3A5NVBOck9qV0xrY1JfT2RtNXpWdFkxSDFzekVQSkxFZWh5eVlDVTZjTDZlOEJCblAwSUItWXhOTzJnX0RuRE1Od1BFa0JTX21kS1RfVWJYOXhZd2dWN2w0aldFOW1LZWpiUTZfRHVrRjZHRW1ESFlBVkxCc1A3dURzNEgzUlg4SXYtZGxnX2Y0NXBuQjJxT1hMVEhCbzZDM2R2VFVpTm00Tk8yLTVjLWFSNXFmQldDZmNKbmczZ3NWZ2nSAdgBQVVfeXFMTjM4OHFxcFZkNWhQVU1ySTU2WjVDOHNwOTVQTnJPaldMa2NSX09kbTV6VnRZMUgxc3pFUEpMRWVoeXlZQ1U2Y0w2ZThCQm5QMElCLVl4Tk8yZ19EbkRNTndQRWtCU19tZEtUX1ViWDl4WXdnVjdsNGpXRTltS2VqYlE2X0R1a0Y2R0VtREhZQVZMQnNQN3VEczRIM1JYOEl2LWRsZ19mNDVwbkIycU9YTFRIQm82QzNkdlRVaU5tNE5PMi01Yy1hUjVxZkJXQ2ZjSm5nM2dzVmdp?oc=5)
-
-2026-12-05 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMzg4cXFwVmQ1aFBVTXJJNTZaNUM4c3A5NVBOck9qV0xrY1JfT2RtNXpWdFkxSDFzekVQSkxFZWh5eVlDVTZjTDZlOEJCblAwSUItWXhOTzJnX0RuRE1Od1BFa0JTX21kS1RfVWJYOXhZd2dWN2w0aldFOW1LZWpiUTZfRHVrRjZHRW1ESFlBVkxCc1A3dURzNEgzUlg4SXYtZGxnX2Y0NXBuQjJxT1hMVEhCbzZDM2R2VFVpTm00Tk8yLTVjLWFSNXFmQldDZmNKbmczZ3NWZ2nSAdgBQVVfeXFMTjM4OHFxcFZkNWhQVU1ySTU2WjVDOHNwOTVQTnJPaldMa2NSX09kbTV6VnRZMUgxc3pFUEpMRWVoeXlZQ1U2Y0w2ZThCQm5QMElCLVl4Tk8yZ19EbkRNTndQRWtCU19tZEtUX1ViWDl4WXdnVjdsNGpXRTltS2VqYlE2X0R1a0Y2R0VtREhZQVZMQnNQN3VEczRIM1JYOEl2LWRsZ19mNDVwbkIycU9YTFRIQm82QzNkdlRVaU5tNE5PMi01Yy1hUjVxZkJXQ2ZjSm5nM2dzVmdp?oc=5)
-
----
-
-### [Can your practice afford to keep Botox on hand for chronic migraine?](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
----
-
-### [It’s more than just pain: A closer look at the prodrome, aura, and postdrome phases in migraine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaS1PYklzSDhKVlVIZzlEaEFLWmRtMXJnZmdzUGNjNjFqTElOTkJrdTB0emJkY0hVNzIwbWVkdzJia245elRFS1BnSW9aYVg4UXNZenQtTjZSWXF5cGRYbS1LV0t3RXI1NS1iQXp0Q2hQb29OMUtfN0FLSFZTQm5qMjk5dC1tVHhIal9HYWVGS01aMlRuQ09qcHNmQVFENl9UUG84WHh4bTJpMVg1dmsydGI2QjNBc2d0enlFUWY1MU04THZmRXU5ZXlvalBETUIzWTJvcHd2aENVdEsxS2Z3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaS1PYklzSDhKVlVIZzlEaEFLWmRtMXJnZmdzUGNjNjFqTElOTkJrdTB0emJkY0hVNzIwbWVkdzJia245elRFS1BnSW9aYVg4UXNZenQtTjZSWXF5cGRYbS1LV0t3RXI1NS1iQXp0Q2hQb29OMUtfN0FLSFZTQm5qMjk5dC1tVHhIal9HYWVGS01aMlRuQ09qcHNmQVFENl9UUG84WHh4bTJpMVg1dmsydGI2QjNBc2d0enlFUWY1MU04THZmRXU5ZXlvalBETUIzWTJvcHd2aENVdEsxS2Z3?oc=5)
-
----
-
-### [Only “Around 1%” of People With Obesity Have Been Treated. That’s Eli Lilly’s Runway](https://news.google.com/rss/articles/CBMipwFBVV95cUxORV9lUG1DZlZ5ZHdoaEhTZ0FSTVN6b2w2MC1tOVpnZEZsbTNMd2lFSElvVm5XVnRCanpaeEFUcTQyclBIb1JfcXVBY0h1OXREZHdlOGY1a3M4ckxBTmhIcEhuVGNJMFdLNEYtWEFxSTZTUzdPTVRVSW1pd04yNjZUNW5SbC1YWU4tQnZkMDRyem9LM25Rdk5hUmtxbUlaVWx4SmNOTXhCTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [TIKR.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxORV9lUG1DZlZ5ZHdoaEhTZ0FSTVN6b2w2MC1tOVpnZEZsbTNMd2lFSElvVm5XVnRCanpaeEFUcTQyclBIb1JfcXVBY0h1OXREZHdlOGY1a3M4ckxBTmhIcEhuVGNJMFdLNEYtWEFxSTZTUzdPTVRVSW1pd04yNjZUNW5SbC1YWU4tQnZkMDRyem9LM25Rdk5hUmtxbUlaVWx4SmNOTXhCTQ?oc=5)
-
----
-
-### [What Is Behind AbbVie (NYSE:ABBV) Edging Up 1.09% After Positive Phase 3 UBRELVY Menstrual Migraine Data?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Stock Edges Up With Phase 3 UBRELVY Menstrual Migraine Win and Bretisilocin Update in Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM3N0eGhlN1E3cnpDZ29rbnJvcVg5S2xoX1p4dWNGWXB4bzcyQ1hFc3lCeVA2Y2FpWHNJTnlLQUlhNWczTldqTzlPc290c1lNeUhLYkwtME05aG5vQmpFVGFpRGN6S0xVa2hGbWV3LTlNWVp4QzBGMWhhQmNZYkJhTi1yVUowUXMwZkhfdE5WYXJ5WU9sTzlmanM2V1BFb0NZZ1NRanRvVC0wUUZHUkZKN3hKSDBubnA5YUFLaG9UUTRQZkFXMV9JQXplOHhZZnVWQTM0dnNWbFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM3N0eGhlN1E3cnpDZ29rbnJvcVg5S2xoX1p4dWNGWXB4bzcyQ1hFc3lCeVA2Y2FpWHNJTnlLQUlhNWczTldqTzlPc290c1lNeUhLYkwtME05aG5vQmpFVGFpRGN6S0xVa2hGbWV3LTlNWVp4QzBGMWhhQmNZYkJhTi1yVUowUXMwZkhfdE5WYXJ5WU9sTzlmanM2V1BFb0NZZ1NRanRvVC0wUUZHUkZKN3hKSDBubnA5YUFLaG9UUTRQZkFXMV9JQXplOHhZZnVWQTM0dnNWbFE?oc=5)
 
 ---
 

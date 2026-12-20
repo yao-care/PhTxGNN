@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iopromide. 9 predicted indications."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Iopromide News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 </div>
 
 ## Related News (50)
+
+### [Cartilage Repair Scaffold Matrices Market Demand Rises on Osteoarthritis Burden, Forecast Points Higher by 2035](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkswQUdra0QwdnctSng5ak9uZVdpSGZpazZSXzdheUl4QXVYcGhpNmtEay04MUFWSzZjOWkwek1NTG5wREFvOVZ1cWN5MzlPcW9GdmQwcjdNMnBDcUNKaEZCVE9vNmNvWnd5YzE0ZFU0WjVjVHhaVVdpOG1rVEhad0NRY1R4MHNkZzlEWGp1WTIwNmNmWGVzelRHZTRnU0tQLTZ2eUVJSnJMZzVhb20xLW9lOUxsWXdVOUxuN2xPU3FBVG5pblZkM1RXel9NeTBIbzlSamRwRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkswQUdra0QwdnctSng5ak9uZVdpSGZpazZSXzdheUl4QXVYcGhpNmtEay04MUFWSzZjOWkwek1NTG5wREFvOVZ1cWN5MzlPcW9GdmQwcjdNMnBDcUNKaEZCVE9vNmNvWnd5YzE0ZFU0WjVjVHhaVVdpOG1rVEhad0NRY1R4MHNkZzlEWGp1WTIwNmNmWGVzelRHZTRnU0tQLTZ2eUVJSnJMZzVhb20xLW9lOUxsWXdVOUxuN2xPU3FBVG5pblZkM1RXel9NeTBIbzlSamRwRQ?oc=5)
+
+---
 
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
@@ -83,6 +93,16 @@ Source: [Vogue Adria](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ckFOa
 
 ---
 
+### [Scientists regrow knee cartilage offering new osteoarthritis therapy for the elderly](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVmNJVEVlOTJpOEdjTTJJelFsTmlCcjc1N1I3SHFWS205aTNRTkNGX1RnZW1kV01kcWNjRXBreDF6OGk3SWlDa3RTWWhrSENjZHVHamhUMGg4WXdGRWVjWXF0WV9zNEJBVXVyNkdVOW9nRlZBd1Z2TkZUWmtpY2xiWXZLZlNNOFA2WEtHQ25zM2d3cHJhT2xpVDhMMzkwckF2NHVzMHpRX0pXRnhPYUFXX1dIcEx6aURULUZRYmlGLXRLZE9H?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [BusinessMirror](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVmNJVEVlOTJpOEdjTTJJelFsTmlCcjc1N1I3SHFWS205aTNRTkNGX1RnZW1kV01kcWNjRXBreDF6OGk3SWlDa3RTWWhrSENjZHVHamhUMGg4WXdGRWVjWXF0WV9zNEJBVXVyNkdVOW9nRlZBd1Z2TkZUWmtpY2xiWXZLZlNNOFA2WEtHQ25zM2d3cHJhT2xpVDhMMzkwckF2NHVzMHpRX0pXRnhPYUFXX1dIcEx6aURULUZRYmlGLXRLZE9H?oc=5)
+
+---
+
 ### [Dermatologist Shares Hair Loss Treatments for Men and Women](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJfVWpHYkRDRVRzVF9EZ0xQMFhuZGVjR3czbl8ta0w5RU5FQ3psM2I3WlpITmpUcnB5cVRlSGVIRmJQV051Z2lnSDNLR2NDYVVxZGFnV2xYNTN0TWlmNURGVUl2STFISGtFbTBVOWw3OWVZeTh0NnVTOXg3WGpxakdBT3VNcEttRGVpYVl6YXc3b1hLRmFR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">hair loss</span>
@@ -113,6 +133,16 @@ Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4Z
 
 ---
 
+### [Review proposes an autophagy-linked cell-death cycle in osteoarthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
+
+---
+
 ### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">hair loss</span>
@@ -120,6 +150,16 @@ Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4Z
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+---
+
+### [Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNW
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXQ5eE55TnB2VkFKV1FjQ0JUWU1xcG14VWM5enBoQV9PdzNpOWtxSmNyOW9OUlFRV3lmYTY5VHpwbnVZbXZuMkhMcTFaREpIUXdDcFUxcWZZWV9ubnV4b1UxdjR3WW9kQjI4OVJ2dkpqb2F4WEZmRUxndFdUR0hYRkJhNVNRV0loeHlPc19fQ1l3VWEzenNPWXVnTG1jUDJQWWxkdTZoVFMtdmJ4XzNTd2M5b0p5dHoxb3Fj?oc=5)
-
----
-
-### [WWE’s Thea Hail Hits Back at Accusations of Faking Alopecia](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGdnblZpZzJyNmVMemswRkNZRlc2c0xvb0taTVE5YjFqR18yaEJpb1k0MEtuaUI3WTR0bDJiYXdMX0NISmt3X2ZBRkxaZUtuREcza2dmLTFBNllxRnlILVRncldpMWY1T3ZlaVVmMmpIQXhYRFVlS2Z4czhOMWlqT2FkX0xIS0FzdzZpcTlsQ0pHWFFsWEHSAZsBQVVfeXFMT0FsZTBvdVJZejFhT0o2S3I2Y2FRY3FraWlWbi1mcVpiTVRjMWcwZ3dBa0hlMl9SWmFwQ3RkWEJDbi12NElXWG1KeDFjTFRhS2MtSVlES0h5a0h1dXNETWhDczJVZFRNRTlHRnMwbGlpMzVrY29DS3B6RGhSZEszQ19nNnRIY1h0QzZjM2lhMldRaFh5RHBRaVQ1YXM?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wrestlezone](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGdnblZpZzJyNmVMemswRkNZRlc2c0xvb0taTVE5YjFqR18yaEJpb1k0MEtuaUI3WTR0bDJiYXdMX0NISmt3X2ZBRkxaZUtuREcza2dmLTFBNllxRnlILVRncldpMWY1T3ZlaVVmMmpIQXhYRFVlS2Z4czhOMWlqT2FkX0xIS0FzdzZpcTlsQ0pHWFFsWEHSAZsBQVVfeXFMT0FsZTBvdVJZejFhT0o2S3I2Y2FRY3FraWlWbi1mcVpiTVRjMWcwZ3dBa0hlMl9SWmFwQ3RkWEJDbi12NElXWG1KeDFjTFRhS2MtSVlES0h5a0h1dXNETWhDczJVZFRNRTlHRnMwbGlpMzVrY29DS3B6RGhSZEszQ19nNnRIY1h0QzZjM2lhMldRaFh5RHBRaVQ1YXM?oc=5)
-
----
-
-### [Thea Hail Shuts Down Accusations She’s Faking Alopecia for WWE Storyline - Ringside News](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWg3bTNDQWZUT2hldjYtZXRnSzFIQm4yYWd2OGJIRzZnQTIzbmNkZWZhajdWVE9pVm9ZZjVEWnhLNGRKN2NzMlROZWtQUWUxbEs4XzhEeHRoUjg4NEZ0TTNWNlktZlpoanJIdFVYY2FTR01jdDh4d1dXbE5Qc1ZFcFZFd3FRMG10WUE4dFdEbzY1VUg3dFlJd3B5RFBFdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Ringside News](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWg3bTNDQWZUT2hldjYtZXRnSzFIQm4yYWd2OGJIRzZnQTIzbmNkZWZhajdWVE9pVm9ZZjVEWnhLNGRKN2NzMlROZWtQUWUxbEs4XzhEeHRoUjg4NEZ0TTNWNlktZlpoanJIdFVYY2FTR01jdDh4d1dXbE5Qc1ZFcFZFd3FRMG10WUE4dFdEbzY1VUg3dFlJd3B5RFBFdw?oc=5)
-
----
-
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
----
-
-### [South Korea's Penitrium Bio Returns Rheumatoid Arthritis Rights to CnPharm, Bets on Cancer Drug with 3 Billion Won Licensing Deal - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5)
 
 ---
 

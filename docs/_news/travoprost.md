@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Travoprost News
@@ -334,6 +334,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemla
 
 ---
 
+### [Moorfields Performs First Open-Clinic Glaucoma Treatment With Lumibird’s Astral Laser](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
+
+---
+
 ### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span>
@@ -394,6 +404,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2
 
 ---
 
+### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+---
+
 ### [SCAD Celebrates 32 Years of Spreading Holiday Joy at Union Mission - The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
 
 2026-12-16 <span class="news-indication-tag">SCAD</span>
@@ -424,6 +444,16 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 
 ---
 
+### [Pickleball injuries linked to glaucoma risk - NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+---
+
 ### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -451,6 +481,16 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95c
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
+
+---
+
+### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [TipRanks](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pX
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGdoaEU4U01TRldxX2JJWXlPZzBVREEyM2lkZ2ltdktQdE1zQ1RXY0VDY2ZPMUxRSUYxMTdINWpMUEswQ2NoWDhySDk1QUV0MEV6dkl0TnFZeDNuWFVuUDJpUkhEY3VCaGxIZEpxUWhRZGVTY3VzQk9oQl82SDRJUEdkdUQ?oc=5)
-
----
-
-### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
----
-
-### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
-
----
-
-### [Dr Benjamin Woolf awarded BHF Discovery Research Early Career Fellowship to advance pulmonary hypertension research - Imperial College London](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Imperial College London](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU0RfS3VQQ3dmQmYzTm9wcHZPMGliN1NlRjlFckF5TlF4VUJpWDVqY1MxaTFUdnZPa1pLRGlzSWREZFBuajJtdUhkamJpN0VZMDNwTVFXdUc5MDBWNEhNN2gwZkxvQXhzb0RtVFBWLUtBQWZSdjRGTmtjVE1sRXVZTHdjanZMX3UxLTNqNkt3bHNRaF9ET25qNV9sa2x4WmdHdzh1VWN3QzNNN2MzYUI0MjNULUljWmI0M2hTOVZ2ZlIzNU5uUk9NVmF2VFdKU2tFU0RfTHBMT2JhejN3Q3E1Z0hTb25aQk9iSnlLSkwySER1QWFtdTVBLTB2NjB0M2FuelRYU1lpMDc?oc=5)
-
----
-
-### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - The Manila Times](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTlpZdWU5cjVYbW5uRVVGSWdZams3T0IyemV3VXJvdnREY0RyUkwtdWtGZHkteFpoLWlkNFBqRjdWQVAyYS1XTURRQ04zSWtHUWM1VHpwUGJqenk0ZzFLeXItZUpBb3JJZV9ta1JVNUZLZTNLYmR6a3BFaHFKSjRLRE9tVWhzLUlHcHNVSTQ2UG1nQ1pmbWR5Z3F6cDJ4Nlp6cjI4OTREcDVfbS10clJjVThjLS14OGJBVllhaGJsTTgtSW4xWWQzMXFlY0JYZ25TaUI0YkJyQ0RxdGFrMWl4OUpaaFRJRjFYSVk0aEUzTTVvT2Nfd2FRajRmamplbWU5aXB2Z2pxbzZBSWdZUlh0Y05FdDA2UTFHYnBqT1g1dEJOUUdTNzJuQlNaRHZwdUV4ZEFDMG9MWEVfOGFHYlE5bjBxZ3p2OUlQTFVFY3ZZcnBDaUxnVl8yUy1vX1o1TGZGSlhvSFIzMm1RUdIB7wJBVV95cUxOTjI3MlZDbmo5aU56blB3bGZxRmt0OEd1OGh6TkFEc0Z2ZjNLTnppNlhfaGxxTkJOM29hanhqTTRuU1BwcGduTWs3Z3NrbW5YdzJWYzZJb0I5bkZ5amk4VUh0SnJPVmNpdWdCLWxoZTJUT2p1SUk2cWNLUVVfVEIwa0J2UWx2aXZDSldSYmp4LTJzaGE3QWtWMUVwZWEzV2duLXRvWnZKTm5QZVNNRmpxdEFXTUJWczFYaGZyeGs2WWdsRlZwMElsaFJMdVNJZDAwV2U4bWNqZngtdWNJbXlEcFRJSzViMWxRdjU0OGplUVp5bTB1dEQ0Q0xMWnotQTFYMXV5V2J1eGJEanJFbkxqWjhmYmxRVURsSVZ2dDRKTm1JVHU5ejcwbzhXR1RXTWpza1l5dFNnWWp0aWVqNFIyTHdlNk1QUHlvU3RfZ3FzYzE5NUxua0c3OElkTE42djMzY3ppNURUU3R5YWU1Zkhr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">SCAD</span>
-
-<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTlpZdWU5cjVYbW5uRVVGSWdZams3T0IyemV3VXJvdnREY0RyUkwtdWtGZHkteFpoLWlkNFBqRjdWQVAyYS1XTURRQ04zSWtHUWM1VHpwUGJqenk0ZzFLeXItZUpBb3JJZV9ta1JVNUZLZTNLYmR6a3BFaHFKSjRLRE9tVWhzLUlHcHNVSTQ2UG1nQ1pmbWR5Z3F6cDJ4Nlp6cjI4OTREcDVfbS10clJjVThjLS14OGJBVllhaGJsTTgtSW4xWWQzMXFlY0JYZ25TaUI0YkJyQ0RxdGFrMWl4OUpaaFRJRjFYSVk0aEUzTTVvT2Nfd2FRajRmamplbWU5aXB2Z2pxbzZBSWdZUlh0Y05FdDA2UTFHYnBqT1g1dEJOUUdTNzJuQlNaRHZwdUV4ZEFDMG9MWEVfOGFHYlE5bjBxZ3p2OUlQTFVFY3ZZcnBDaUxnVl8yUy1vX1o1TGZGSlhvSFIzMm1RUdIB7wJBVV95cUxOTjI3MlZDbmo5aU56blB3bGZxRmt0OEd1OGh6TkFEc0Z2ZjNLTnppNlhfaGxxTkJOM29hanhqTTRuU1BwcGduTWs3Z3NrbW5YdzJWYzZJb0I5bkZ5amk4VUh0SnJPVmNpdWdCLWxoZTJUT2p1SUk2cWNLUVVfVEIwa0J2UWx2aXZDSldSYmp4LTJzaGE3QWtWMUVwZWEzV2duLXRvWnZKTm5QZVNNRmpxdEFXTUJWczFYaGZyeGs2WWdsRlZwMElsaFJMdVNJZDAwV2U4bWNqZngtdWNJbXlEcFRJSzViMWxRdjU0OGplUVp5bTB1dEQ0Q0xMWnotQTFYMXV5V2J1eGJEanJFbkxqWjhmYmxRVURsSVZ2dDRKTm1JVHU5ejcwbzhXR1RXTWpza1l5dFNnWWp0aWVqNFIyTHdlNk1QUHlvU3RfZ3FzYzE5NUxua0c3OElkTE42djMzY3ppNURUU3R5YWU1Zkhr?oc=5)
 
 ---
 

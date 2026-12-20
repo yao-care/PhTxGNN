@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>26 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>29 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (29)
+
+### [Vaping Becomes More Popular Than Smoking in the UK as Millions Develop Nicotine Dependence](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcldNWkZTS1Nvbkl4MUxUSnVodDRMLWRUUzMxZy15c0pfcGtQaXh0dTNWVzNJTmo1TVdDYURJVDNWMXJJcktvM3A2LWFBa2ZScFNtazZhaTJFRW9uMkRwTm9yQWNmemlhZ09RYjRjVU1jRjZlYWxaV0JvcmtBbUc0OG5GeTVlVkV5Q0c2ck9uVm9qR0hDNGRFRHMyOXd1YlV2ZnJ2WDN0R3JzbzgxQVhfMzJfRFJIdHVD?oc=5)
+
+2026-12-20 <span class="news-indication-tag">nicotine dependence</span>
+
+<span class="news-basis">Link: “nicotine dependence” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcldNWkZTS1Nvbkl4MUxUSnVodDRMLWRUUzMxZy15c0pfcGtQaXh0dTNWVzNJTmo1TVdDYURJVDNWMXJJcktvM3A2LWFBa2ZScFNtazZhaTJFRW9uMkRwTm9yQWNmemlhZ09RYjRjVU1jRjZlYWxaV0JvcmtBbUc0OG5GeTVlVkV5Q0c2ck9uVm9qR0hDNGRFRHMyOXd1YlV2ZnJ2WDN0R3JzbzgxQVhfMzJfRFJIdHVD?oc=5)
+
+---
 
 ### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+---
+
+### [Educators need better tools to address nicotine addiction](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [Chalkbeat](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
 
 ---
 
@@ -73,6 +93,16 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMG
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+---
+
+### [MMA urges firm date for total vape ban, warns delays could fuel nicotine addiction among youths - The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
 
 ---
 
