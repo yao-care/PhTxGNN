@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Terazosin with the latest he
 
 ## Related News (50)
 
+### [Does Creatine Actually Cause Hair Loss? Here's What the Science Says - Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+---
+
+### [Baldness Breakthrough: New Electric Comb Restores Nearly 100% of Hair in Study](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Unboxholics](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
+
+---
+
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
 2026-12-21 <span class="news-indication-tag">hair loss</span>
@@ -181,6 +201,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cU
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFRCX0k0NXlkVDZBdF9TMUwtdUFGcDFBNGNkcWZiSnljOFJGcWRwYkFpRF9nSUhQaXl0YzVqMGU2X0c0MTVvNFpfRVhUb2swUlhNaXlBRGIzNDBsYTBEbjVKU0U4Y2xRMkJ3bnBsSHY2ZEs0NkRiNkQxNVBKc2VFU2ZuQUg1S1U?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTB
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Ringside News](https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXN3dXpETXNUSVo0RldwMDR5Snh0Q3RYaWhBX3RISDZfVFRRUEhVRjFmTXR5TEVnMzZkRTdTRTNreDkwWEVucXZOUWJ1TWI2WFQ0Y0lFWTl3UHp4MWVfYTJxaENFMHFWcnFmTHVtNkdSd0RvcFcxWV9qbnpRMlJTb3hyZGFIXzVnbUt1ZjNERURFNmZzemdveGdJN0k?oc=5)
-
----
-
-### [Thea Hail Shuts Down Fake Alopecia Accusations - Wrestling Attitude](https://news.google.com/rss/articles/CBMiekFVX3lxTE15eGs1TTNCUXhSMi1uUkJXaExhZk1uZXdfV0dhZ3plT2RJSnFFR2F1QlZoYXRKU3oxak42UWVEVGhobTROMXFqTllFazRTczd4LUQ5Yk9xeU8yMXFwNEJKR1FleUF4SDFucUpLRktJZ1JRVXNZanpiRWtB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wrestling Attitude](https://news.google.com/rss/articles/CBMiekFVX3lxTE15eGs1TTNCUXhSMi1uUkJXaExhZk1uZXdfV0dhZ3plT2RJSnFFR2F1QlZoYXRKU3oxak42UWVEVGhobTROMXFqTllFazRTczd4LUQ5Yk9xeU8yMXFwNEJKR1FleUF4SDFucUpLRktJZ1JRVXNZanpiRWtB?oc=5)
-
----
-
-### [Alopecia Areata Market Set for Strong Growth Through 2036 as](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
-
----
-
-### [WWE’s Thea Hail Hits Back at Accusations of Faking Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXQ5eE55TnB2VkFKV1FjQ0JUWU1xcG14VWM5enBoQV9PdzNpOWtxSmNyOW9OUlFRV3lmYTY5VHpwbnVZbXZuMkhMcTFaREpIUXdDcFUxcWZZWV9ubnV4b1UxdjR3WW9kQjI4OVJ2dkpqb2F4WEZmRUxndFdUR0hYRkJhNVNRV0loeHlPc19fQ1l3VWEzenNPWXVnTG1jUDJQWWxkdTZoVFMtdmJ4XzNTd2M5b0p5dHoxb3Fj?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXQ5eE55TnB2VkFKV1FjQ0JUWU1xcG14VWM5enBoQV9PdzNpOWtxSmNyOW9OUlFRV3lmYTY5VHpwbnVZbXZuMkhMcTFaREpIUXdDcFUxcWZZWV9ubnV4b1UxdjR3WW9kQjI4OVJ2dkpqb2F4WEZmRUxndFdUR0hYRkJhNVNRV0loeHlPc19fQ1l3VWEzenNPWXVnTG1jUDJQWWxkdTZoVFMtdmJ4XzNTd2M5b0p5dHoxb3Fj?oc=5)
 
 ---
 

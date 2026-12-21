@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromocriptine. 10 predicted indications."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # Bromocriptine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Bromocriptine?">
-<strong>Bromocriptine</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Bromocriptine</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bromocriptine with the lates
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Early Keto Diet Trials Show Improved Weight and Blood Sugar Markers in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+---
 
 ### [FDA Clears New Phone App for “Negative Symptoms” of Schizophrenia - Mad In America](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTRLamFwa1AxMXQxUDQyVUJOUlZYeDVKRGdRUEJoZ245Y0pXNVp1ZHpnak5VX0lGTnRxVjBnWkEzUnE5LUxmLXpiMm5rX2tFZVZyZllxc1VvYzFaR1lmeWU3eUQ2cnMxY0dnTjdRQ0ZsRFFmd2VnQzI4TnlSMllLU0NvWWd3QlBWcHhyOFktQmtLWXdyNkRUVTVYejNEbDJZV3Nj?oc=5)
 

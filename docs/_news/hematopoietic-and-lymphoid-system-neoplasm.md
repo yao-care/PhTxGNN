@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 17 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 24 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (17)
+## Related News (24)
+
+### [Ipsen Licenses Corellia's Preclinical Blood Cancer ADC in Up-to-$880M Deal](https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTFlZeHRkbDF4enFwdG5HRXBCVkY3eWF6S2pTTHZqWEdCMDBKeHZfWVlzWFNqUnd0bzBnSlNnWDJldXA5Sk5QX3I1NGdsMGJIN0FDT0RNMFloTlJCX0pkTUd1RGp5SkpqMDhDa0RLQXNvODRnYmc?oc=5)
+
+2026-12-21
+
+Source: [finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTFlZeHRkbDF4enFwdG5HRXBCVkY3eWF6S2pTTHZqWEdCMDBKeHZfWVlzWFNqUnd0bzBnSlNnWDJldXA5Sk5QX3I1NGdsMGJIN0FDT0RNMFloTlJCX0pkTUd1RGp5SkpqMDhDa0RLQXNvODRnYmc?oc=5)
+
+---
+
+### [Ipsen strengthens ADC pipeline with $880M deal for preclinical blood cancer asset - Fierce Biotech](https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3VOdWxKUUdXT0RDMGp6QVMyWWZYYTZ1Yk1mMnpDTEpEOEZ3c1RiX3AyMnQtdUdPd2NSOFJsNkpPUkRhYmhXYTF4RUVYRU9CZXFvY1dQSmZSaHV3LWFGMHNFc2lYZ2IxbXlYYzB6TjdMa0RBOFFuZEdrV1pITWQwMG1acU9ZTkdHd0pEVUJpUWY2ZHdCWVZ3WWk5Rl92UmtERnhHVXFrOHFaYllUWWc?oc=5)
+
+2026-12-21
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3VOdWxKUUdXT0RDMGp6QVMyWWZYYTZ1Yk1mMnpDTEpEOEZ3c1RiX3AyMnQtdUdPd2NSOFJsNkpPUkRhYmhXYTF4RUVYRU9CZXFvY1dQSmZSaHV3LWFGMHNFc2lYZ2IxbXlYYzB6TjdMa0RBOFFuZEdrV1pITWQwMG1acU9ZTkdHd0pEVUJpUWY2ZHdCWVZ3WWk5Rl92UmtERnhHVXFrOHFaYllUWWc?oc=5)
+
+---
+
+### [Ipsen’s $880M Corellia ADC deal pads blood cancer push](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlB3UlFZRENuejROWkVLREtqTUJ5cktRbUNhVlhtbGh3R3VRUXJzRFpOV1p1bHdKQnlRVm95d20zSm9ncUdtSjBXV2djcEZlRGpaa3F3a21KRkk5UFFCUi1peGt0SFplZ19MS3BlRURYcEp0TkxnTktJZVFtSVdQWVNENlRvMXZEUEJZNE1xNA?oc=5)
+
+2026-12-21
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlB3UlFZRENuejROWkVLREtqTUJ5cktRbUNhVlhtbGh3R3VRUXJzRFpOV1p1bHdKQnlRVm95d20zSm9ncUdtSjBXV2djcEZlRGpaa3F3a21KRkk5UFFCUi1peGt0SFplZ19MS3BlRURYcEp0TkxnTktJZVFtSVdQWVNENlRvMXZEUEJZNE1xNA?oc=5)
+
+---
+
+### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+2026-12-21
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+---
+
+### [Ipsen makes $880M bet on Corellia's preclinical blood cancer ADC - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tQTFtaWFBZlhjT1BrM253NlBzWHkwRzBhQXVYbnB1b3Y4SmZES0M1bHpPektkQTBkZlNTZ241bmJGSXJWQW12Ui1ZZFNBb0pqNWtR?oc=5)
+
+2026-12-21
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tQTFtaWFBZlhjT1BrM253NlBzWHkwRzBhQXVYbnB1b3Y4SmZES0M1bHpPektkQTBkZlNTZ241bmJGSXJWQW12Ui1ZZFNBb0pqNWtR?oc=5)
+
+---
+
+### [Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M - Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2VDUXY2V3RNWm5vdFZncjVfT3h4THNMUUdzbmR5OUk5OUhxRTNyNzRhcDlSQnVVWVlBTDFzLVFGSGhOMjJVNTYzTng2YWJUV01Db2xESFlzNHJtY3JOV0tlMUE4XzZqQnI1YXd5VDhBdFdjMWlxdmpTalhIem1jTUlfYmRQeXI4WS1KbVVseHZ1Y0sxMmZTVmMwRzJSdw?oc=5)
+
+2026-12-21
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2VDUXY2V3RNWm5vdFZncjVfT3h4THNMUUdzbmR5OUk5OUhxRTNyNzRhcDlSQnVVWVlBTDFzLVFGSGhOMjJVNTYzTng2YWJUV01Db2xESFlzNHJtY3JOV0tlMUE4XzZqQnI1YXd5VDhBdFdjMWlxdmpTalhIem1jTUlfYmRQeXI4WS1KbVVseHZ1Y0sxMmZTVmMwRzJSdw?oc=5)
+
+---
+
+### [Jin Sung Beats Blood Cancer, Cancels Vocal Cord Surgery Fearing Voice Loss](https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXJmS1BCTGxFY3JxM1l3YXB2eWo4ZHJJeTBBM3E3NF9WSVdpMUR6a19tOF8xdUpWZnlqeEtfSFlLWmxScmdXNlgxVGk1QkRESkprSzN0VDJydHdxQzhtNjVubTNpb2wtNGxLc0M0RXl0VmcweHF4WmhUcS00TExZd2lCbw?oc=5)
+
+2026-12-21
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXJmS1BCTGxFY3JxM1l3YXB2eWo4ZHJJeTBBM3E3NF9WSVdpMUR6a19tOF8xdUpWZnlqeEtfSFlLWmxScmdXNlgxVGk1QkRESkprSzN0VDJydHdxQzhtNjVubTNpb2wtNGxLc0M0RXl0VmcweHF4WmhUcS00TExZd2lCbw?oc=5)
+
+---
 
 ### [Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5)
 

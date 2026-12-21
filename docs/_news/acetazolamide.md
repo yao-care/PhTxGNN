@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Elderly woman with bowel obstruction at Nazareth apartment, Nazareth PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUFNpd0ZXNWxZTktFa09NRmZoTk5GU0Zld3ZKaXJ4UGxVQkVQNkI1aUJ1S0d6TkJtV3FKOVgyVTFKeDh1WG9HaThDQlNxOGIyOE5nOWluV3BSNW9LeG1rZjZMWG01MTdBMDI3WjM3dG9zOC1Vc2paeXlBckN0eXdON3RRTW1XU3l4aVBwV1VfSVBKd0VVX0xvTWNjMEJZc0hlb2drQUdLSmRRb1F6OWtTT19fZmoxTzVfRkhub0JuY1JVNlhNSXpTT2N3elRrZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUFNpd0ZXNWxZTktFa09NRmZoTk5GU0Zld3ZKaXJ4UGxVQkVQNkI1aUJ1S0d6TkJtV3FKOVgyVTFKeDh1WG9HaThDQlNxOGIyOE5nOWluV3BSNW9LeG1rZjZMWG01MTdBMDI3WjM3dG9zOC1Vc2paeXlBckN0eXdON3RRTW1XU3l4aVBwV1VfSVBKd0VVX0xvTWNjMEJZc0hlb2drQUdLSmRRb1F6OWtTT19fZmoxTzVfRkhub0JuY1JVNlhNSXpTT2N3elRrZw?oc=5)
+
+---
 
 ### [Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5)
 

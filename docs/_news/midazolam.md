@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (32)
+
+### [Fading AI Anxiety Lifts Asian Stock Markets](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVZfVmphQUdmcFh5ZjR1MzZGZXJvcG8telh5YzlKdmJvdi1zRmpOMkVTemcyM29jLVdPM25naUNyZDVVTHF1cnZTbVRPNTUweGhTWkdwb1ZpU09DMEhpbEhLQWwyRlZXX1l5UDRBUC0wMzNPb3VTTzJJOWtrYWhPS2RBOVlpbVRucUVocERuQlNoRkdiazhVOGxSa3M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVZfVmphQUdmcFh5ZjR1MzZGZXJvcG8telh5YzlKdmJvdi1zRmpOMkVTemcyM29jLVdPM25naUNyZDVVTHF1cnZTbVRPNTUweGhTWkdwb1ZpU09DMEhpbEhLQWwyRlZXX1l5UDRBUC0wMzNPb3VTTzJJOWtrYWhPS2RBOVlpbVRucUVocERuQlNoRkdiazhVOGxSa3M?oc=5)
+
+---
+
+### [Academic self-handicapping in higher vocational public English learning: the mediating role of test anxiety and self-efficacy](https://news.google.com/rss/articles/CBMicEFVX3lxTE15Yl9jbm9iU0JyMjdua01oTWNQc3JLX3RDWnZ0eDBxejJaeW1RUERpZ2JkTkxYdmtsTF9kNWtQOTlDZkJmOXFteHhZcW1VNVM5M3hwckVHUU84M3lCOWlQeWtmSk1WRG5zVk5iRDVHalE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Frontiers](https://news.google.com/rss/articles/CBMicEFVX3lxTE15Yl9jbm9iU0JyMjdua01oTWNQc3JLX3RDWnZ0eDBxejJaeW1RUERpZ2JkTkxYdmtsTF9kNWtQOTlDZkJmOXFteHhZcW1VNVM5M3hwckVHUU84M3lCOWlQeWtmSk1WRG5zVk5iRDVHalE?oc=5)
+
+---
+
+### [Singaporeans Say Living Costs Defined 2026; AI and Jobs Anxiety Stir Unease for 2027 - Blackbox Research Survey - The Manila Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMmhUcUhQUS1kZjEwWWNOYWVHU2M0NXl1Z0RManZfWmt4V2lDbEtVNy1vVWNCN0dzVEZfNzVGTjZzVmVJU3ZoR29hbGpfeFp6TnNvZFZKMk9LNWl3MXlTY1BpQzFDLTlpNEtpVVBlVm43ZkZIbTNpQlJ6cG8wVW1NeHcyVTh6X3I1QmpYemxIOW1ldTc1QV9qQUhTa0RQMUFnbWh2TjAwdkJvbEYzS084dEdqVnd5dzVWRTJBdXJTSndUNjluRVptemxMVTd6ZFJYRXVZai00ZXFRVVNITzF2UnNfUFVocFNTeWpXOEVlSmxkNzMyQWUyMGMtVXFBVUo4LThlRzNtTUVUakFhS2o3LUlYYy1zemNVWGpIQtIBogJBVV95cUxNR0s4bkFwRm5QcF9MeVlqTVRxdXRuRHFJekQ5Y3BwNzlCc09fSENMcjhWV3hFdEg2Q09iZm91NTlsbXBPcDZhYU43UThvN3pQcE1VTUJwanJYa3FuOHE3ZGI3dzlEQzlwYzNaU1Q0RUstYU5tSjl6UjFpVHd0WjNIZWpHMXZnRm80cDBRSTlPZWs1a0ItUnR4WUN0YW96QVVsZEVJVXJ3VkxydmdOSDU0Y2RBX1FPTE95b0o3VFNQYWVpZmstMW1XMTlPcUJiUjRHN1VvRFFTRm9KOVFyWXhmTEVkZUllTnRRc2h1WnNLWDFrRFhDSTlvZW1ZdkVXUHZzRzVKLWRrSm5XeDBERXUxc0FUa3hfc1dCWC1sMkw1dUNnZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMmhUcUhQUS1kZjEwWWNOYWVHU2M0NXl1Z0RManZfWmt4V2lDbEtVNy1vVWNCN0dzVEZfNzVGTjZzVmVJU3ZoR29hbGpfeFp6TnNvZFZKMk9LNWl3MXlTY1BpQzFDLTlpNEtpVVBlVm43ZkZIbTNpQlJ6cG8wVW1NeHcyVTh6X3I1QmpYemxIOW1ldTc1QV9qQUhTa0RQMUFnbWh2TjAwdkJvbEYzS084dEdqVnd5dzVWRTJBdXJTSndUNjluRVptemxMVTd6ZFJYRXVZai00ZXFRVVNITzF2UnNfUFVocFNTeWpXOEVlSmxkNzMyQWUyMGMtVXFBVUo4LThlRzNtTUVUakFhS2o3LUlYYy1zemNVWGpIQtIBogJBVV95cUxNR0s4bkFwRm5QcF9MeVlqTVRxdXRuRHFJekQ5Y3BwNzlCc09fSENMcjhWV3hFdEg2Q09iZm91NTlsbXBPcDZhYU43UThvN3pQcE1VTUJwanJYa3FuOHE3ZGI3dzlEQzlwYzNaU1Q0RUstYU5tSjl6UjFpVHd0WjNIZWpHMXZnRm80cDBRSTlPZWs1a0ItUnR4WUN0YW96QVVsZEVJVXJ3VkxydmdOSDU0Y2RBX1FPTE95b0o3VFNQYWVpZmstMW1XMTlPcUJiUjRHN1VvRFFTRm9KOVFyWXhmTEVkZUllTnRRc2h1WnNLWDFrRFhDSTlvZW1ZdkVXUHZzRzVKLWRrSm5XeDBERXUxc0FUa3hfc1dCWC1sMkw1dUNnZw?oc=5)
+
+---
+
+### [“Worried Labor-Management Relations Could Grow More Contentious”... Companies’ Anxiety at a 10-Year High](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fVlBVQzZKY3BiSF83TDc5OXVEMXZuYmxsaFhuUm5HLW4xVFdBUHhrMW1QNmFkWWZLUVRsTk1MZ3Yyc0lnVmkzT05tcUlfSGEzcm9n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fVlBVQzZKY3BiSF83TDc5OXVEMXZuYmxsaFhuUm5HLW4xVFdBUHhrMW1QNmFkWWZLUVRsTk1MZ3Yyc0lnVmkzT05tcUlfSGEzcm9n?oc=5)
+
+---
+
+### ['Variety Show Anxiety' Shim Eun-kyung Wows Yoo Jae-suk and SHINee’s Min-ho With Her Unexpected Dance Skills ('Pinggyego')](https://news.google.com/rss/articles/CBMigwFBVV95cUxOazF2S3E3Q0NBVUJHSDlfODJLbVRTMS14NFFPN19CdzI2S25TSG5NRTVMSkpwS0UwUUtMMUEwMEpyZ2F2T2NJLUhET1NvYjU3VFNPRTV0WkRDbWJqMFlySGRtcUNZZ3BlNDNSVkJ2R3l2UFZjZ1JhUVlYVzlVMFROU2Uxcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOazF2S3E3Q0NBVUJHSDlfODJLbVRTMS14NFFPN19CdzI2S25TSG5NRTVMSkpwS0UwUUtMMUEwMEpyZ2F2T2NJLUhET1NvYjU3VFNPRTV0WkRDbWJqMFlySGRtcUNZZ3BlNDNSVkJ2R3l2UFZjZ1JhUVlYVzlVMFROU2Uxcw?oc=5)
+
+---
+
+### [Scientists Find a New Clue to Parkinson’s Depression, Anxiety, and Memory Problems](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHpfOG1LNGRFdVl5NTAyWUZXUFhuYWR4bXB2ZXRkZUFudkRBNGI2NFNxektuV3F1UGlEbnZ6ZldqdmtZd2cyZnlobTJrWGkteEZsaHFCVV8zUWZrZFY3SXpfWUJfQlRNdzVQWlVxbzJoNWhlN0VhWWl1RkZaRmtxN1JveDBqcExOb0dQdXZvQ2xzMEtJYzhPcWs2RmRabEFwNmE4alE1eG4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHpfOG1LNGRFdVl5NTAyWUZXUFhuYWR4bXB2ZXRkZUFudkRBNGI2NFNxektuV3F1UGlEbnZ6ZldqdmtZd2cyZnlobTJrWGkteEZsaHFCVV8zUWZrZFY3SXpfWUJfQlRNdzVQWlVxbzJoNWhlN0VhWWl1RkZaRmtxN1JveDBqcExOb0dQdXZvQ2xzMEtJYzhPcWs2RmRabEFwNmE4alE1eG4?oc=5)
+
+---
 
 ### [AI anxiety shifts from layoff worries to existential fears - Lee News Central](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON29tU0tiaE41Wl8yWDFmOG1YMXpUeE1XaGFKSjBjclNiM1FnekRFYmc0TXJ3SUxWX2NzMF9kUE93ZWRTeWU3VFk4ZDVneUdEbXE0b1dZa29fWG1ZYzVGMDVHMENRbG5uRkFxYkpwS3RsYjM4bU1KWmlyY05zT3NkUUxCRU5sNEU2OVo3VHU4a09OMVp1bEFnMzd6ckVKTHhQdVVMRmI5SUY5eGVjWVhLZmk2RnhWSkZxakJSRzFldnVySDVnY2JqNHhGYXNxZndVVjZnekY2UmxmdEtINjhxZjJRcjBLdDhDR2I5WTZRYV9mWmlvVW40bTRUTl9oU0E?oc=5)
 
@@ -42,6 +102,16 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Lee News Central](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON29tU0tiaE41Wl8yWDFmOG1YMXpUeE1XaGFKSjBjclNiM1FnekRFYmc0TXJ3SUxWX2NzMF9kUE93ZWRTeWU3VFk4ZDVneUdEbXE0b1dZa29fWG1ZYzVGMDVHMENRbG5uRkFxYkpwS3RsYjM4bU1KWmlyY05zT3NkUUxCRU5sNEU2OVo3VHU4a09OMVp1bEFnMzd6ckVKTHhQdVVMRmI5SUY5eGVjWVhLZmk2RnhWSkZxakJSRzFldnVySDVnY2JqNHhGYXNxZndVVjZnekY2UmxmdEtINjhxZjJRcjBLdDhDR2I5WTZRYV9mWmlvVW40bTRUTl9oU0E?oc=5)
+
+---
+
+### [Korean crypto investors feeling quantum anxiety as they near retirement: Report](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZW85dldJYzVrZkR0ZkdBWHhCZW03LXdtODI0aTM1UEpCMUdkZERpUk9tQUx6RmtKZWtlUDBuaHRPdVhLMDQyQXJaQUQtaWpBeENkdWxoQkptc3dDajdOUFdWMGo4R3lsYzdKbXpyT3ZSWk5jdE1WMTk5bnppb3BvV0JIQXREV3hyZEdZbmlHajFUT0dQYVVGQ0c2LTJld2RDMTNqaTVtY1d2WXdINVlmNF9wdEpyVi01aGY2eEtwcVVGNkViU1FaMXRPWUp0Uk00X3JSclFkMHlsZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZW85dldJYzVrZkR0ZkdBWHhCZW03LXdtODI0aTM1UEpCMUdkZERpUk9tQUx6RmtKZWtlUDBuaHRPdVhLMDQyQXJaQUQtaWpBeENkdWxoQkptc3dDajdOUFdWMGo4R3lsYzdKbXpyT3ZSWk5jdE1WMTk5bnppb3BvV0JIQXREV3hyZEdZbmlHajFUT0dQYVVGQ0c2LTJld2RDMTNqaTVtY1d2WXdINVlmNF9wdEpyVi01aGY2eEtwcVVGNkViU1FaMXRPWUp0Uk00X3JSclFkMHlsZw?oc=5)
 
 ---
 

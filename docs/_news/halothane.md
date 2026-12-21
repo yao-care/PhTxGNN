@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halothane. 6 predicted indications."
 permalink: /news/halothane/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Halothane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Halothane?">
-<strong>Halothane</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Halothane</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <p><a href="{{ '/drugs/halothane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (38)
+
+### [Train GPs to spot signs of bipolar to speed up diagnoses, experts urge - The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
+
+---
+
+### [Experts Call for Better Bipolar Training for GPs - Oz Arab Media](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUU55S1l0LURwWXJXeC1HbUp4LUdUbzZBdVlEbWdMQTRETlprYUY2UFVqWFBZdG12bHBmUTk1ZmhtOVFyeFVWQVZ1YjZTV29PNjhOWUMtdlJBNTZsV3M1dVpiUzc2Ni14V2tyci0wMWhoblM5c3JEMG1nRWM3N0tuUXdxeEJVeVUzbEdIdDZEWDVDWXFmanMyMDJlcHpRMjNxcVFKRFpOd2M1aS0xV29xWV91MHBzNGZrakhmcHItTllmaXZIRGZ2UG9pUUd3UFlFSUFYUjBJRjVsRy1rSVVFTkxrLVBlNGFndjlZbVJnMHR5NEZV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUU55S1l0LURwWXJXeC1HbUp4LUdUbzZBdVlEbWdMQTRETlprYUY2UFVqWFBZdG12bHBmUTk1ZmhtOVFyeFVWQVZ1YjZTV29PNjhOWUMtdlJBNTZsV3M1dVpiUzc2Ni14V2tyci0wMWhoblM5c3JEMG1nRWM3N0tuUXdxeEJVeVUzbEdIdDZEWDVDWXFmanMyMDJlcHpRMjNxcVFKRFpOd2M1aS0xV29xWV91MHBzNGZrakhmcHItTllmaXZIRGZ2UG9pUUd3UFlFSUFYUjBJRjVsRy1rSVVFTkxrLVBlNGFndjlZbVJnMHR5NEZV?oc=5)
+
+---
+
+### [Kremlin blasts 'bipolar' Andy Burnham and Wes Streeting over plot to 'screw Russia up' - Daily Star](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM25lbEFwN1d3eXNxSGxTdTE3WlpBYjg0YVh4cHExUldEeGRLR2Vuc0ZqY1pBZEwzdVd2Y1FjckMyS2h5ZzVOdDhtWnVzZld6aXptWTZmUHRaa2lKY0l3bGlUVzZncGtQbHlvTk1IUHc2ZXhCbzZwR1JCZTZLM21KV3VvemdwVEgyVHdtS04tUGN5aHM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Daily Star](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM25lbEFwN1d3eXNxSGxTdTE3WlpBYjg0YVh4cHExUldEeGRLR2Vuc0ZqY1pBZEwzdVd2Y1FjckMyS2h5ZzVOdDhtWnVzZld6aXptWTZmUHRaa2lKY0l3bGlUVzZncGtQbHlvTk1IUHc2ZXhCbzZwR1JCZTZLM21KV3VvemdwVEgyVHdtS04tUGN5aHM?oc=5)
+
+---
+
+### ["Psycho recognize Psycho," "Unhinged bipolar fighters" - Fans got crazy as Josh Hokit faces off against Khamzat Chimaev](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRms2MFN0T2NFMy11dW8wUzVRaWF0Y2RIRFM2anp4TGJvcE5BdHRNczZWZDEzSFVnTkhGa2lDZjJDYTZCZGFoSmpiRmg2aGc2QXJxX3hFS19UMEx6UGJZZWNoOVhrdWtDZ09pZTRaQkl3bC10ZUVZWXVZZWVuNVNxT1hIajlVekF4aDR0TzRrTnpLT2lKZUtablJkU3dTb2JzRUdSTjJaQlctTGtMVEJGaV84NTlUenRJRzdsdTh1c2JWdzBKVGhMUjJzRF9VYlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRms2MFN0T2NFMy11dW8wUzVRaWF0Y2RIRFM2anp4TGJvcE5BdHRNczZWZDEzSFVnTkhGa2lDZjJDYTZCZGFoSmpiRmg2aGc2QXJxX3hFS19UMEx6UGJZZWNoOVhrdWtDZ09pZTRaQkl3bC10ZUVZWXVZZWVuNVNxT1hIajlVekF4aDR0TzRrTnpLT2lKZUtablJkU3dTb2JzRUdSTjJaQlctTGtMVEJGaV84NTlUenRJRzdsdTh1c2JWdzBKVGhMUjJzRF9VYlE?oc=5)
+
+---
+
+### [Haile Clacken Bipolar Foundation Holds Eighth Gala in New York - South Florida Caribbean News](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZDVhZnFHOFVIY1JjS1kxNGxYejdfY2hOeFk5UWhoWVNwMEdwNWJCbmtWaTYxMWF2T1ktNDM3ZjhoUVY2MFFBX2FyRGxWa2RoY2sySVlRYkxSdjRWVENmQWhXNGg3RnlvUnVWSnItbzM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [South Florida Caribbean News](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZDVhZnFHOFVIY1JjS1kxNGxYejdfY2hOeFk5UWhoWVNwMEdwNWJCbmtWaTYxMWF2T1ktNDM3ZjhoUVY2MFFBX2FyRGxWa2RoY2sySVlRYkxSdjRWVENmQWhXNGg3RnlvUnVWSnItbzM?oc=5)
+
+---
+
+### [Early Keto Diet Trials Show Improved Weight and Blood Sugar Markers in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+---
 
 ### [Bipolar Caregivers Describe Adaptation Alongside Persistent Distress](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
 
