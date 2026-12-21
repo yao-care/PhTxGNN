@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Travoprost News
@@ -43,6 +43,106 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Thicker Necks Linked to Higher Diabetes and Hypertension Rates](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5)
+
+---
+
+### [Two-Cohort Study Links Treated, Uncontrolled Hypertension to Higher Risk](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2YxOUd6M29YNHBlZllKSVhNSWZIVGlTbzQ5cWlCaFQtNFZvUFE4R3BUanI5WVBhVHR5cDZXV0gxZjlSWEFPT0huMkNQck4zY3doQzZXMEhub25VUnJjeWQtN0xwZzlvT282MjNpZ21SaEtzbjJsaVBHTlpJTjBoS0FuZ3Vnb2dJbi03eENVdXR1emNUelBpX2JXM0Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2YxOUd6M29YNHBlZllKSVhNSWZIVGlTbzQ5cWlCaFQtNFZvUFE4R3BUanI5WVBhVHR5cDZXV0gxZjlSWEFPT0huMkNQck4zY3doQzZXMEhub25VUnJjeWQtN0xwZzlvT282MjNpZ21SaEtzbjJsaVBHTlpJTjBoS0FuZ3Vnb2dJbi03eENVdXR1emNUelBpX2JXM0Q?oc=5)
+
+---
+
+### [PHILHEALTH GAMOT TO COVER 135 MEDICINES STARTING 2027 
+
+PhilHealth will expand its GAMOT outpatient medicine benefit package to include 135 medicines effective January 1, 2027.
+
+The expanded list covers medicines for various conditions, including infections, hypertension, diabetes, mental health concerns, respiratory illnesses, and pain management.
+
+The benefit package also includes family planning medicines, vaccines, and other supportive therapies.
+
+Members may scan the QR codes in the PhilHealth Region XI announcement to access YAKAP registration and the list of GAMOT providers.
+
+#SunStarSPECIALS  #AllYouNeedToKnow](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbklNOTNEeEZ5OVpydUx1UFB4V3B3LVV1X2p1UFlzRjk1aEpSakZndldUaThrMS0yczlqOWI0NGJTYmxOby1qTWpQTFZ2ZWxfZ3dxOUZ2bXR6SG5XalVoWFpqcHhWYTQzLTBlWjhmTEJCb201VGdCWFJNR2xIdGZrN19vd3lPWVdHVGlZWHpIeXh0dkVjNUdnVF9uaHZLOFR6bzJpQ1JwTzNQZnBMQXNaZk5CaF9SY1NCVVdJU1RzVlp2NmxtY2JMOXdmYms2dFc0LXpCcVNubDBDanM2YjJDaA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbklNOTNEeEZ5OVpydUx1UFB4V3B3LVV1X2p1UFlzRjk1aEpSakZndldUaThrMS0yczlqOWI0NGJTYmxOby1qTWpQTFZ2ZWxfZ3dxOUZ2bXR6SG5XalVoWFpqcHhWYTQzLTBlWjhmTEJCb201VGdCWFJNR2xIdGZrN19vd3lPWVdHVGlZWHpIeXh0dkVjNUdnVF9uaHZLOFR6bzJpQ1JwTzNQZnBMQXNaZk5CaF9SY1NCVVdJU1RzVlp2NmxtY2JMOXdmYms2dFc0LXpCcVNubDBDanM2YjJDaA?oc=5)
+
+---
+
+### [Can Tho City General Hospital launches a program to control hypertension and diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0JMV1BvV1JtSjcwMjhfQWdVU0VFNE9PcGVWZ0lxSXdlNXk4aVZENnV5RGFMb1JjU3picy1jOHBLc2x4Z3Y3eEpxWVdBT0FCX3k4dWZOT2xmV1ZkWTZIeVZaSFFHYkhDVWdWNEpwSExSZkpaZlBfcXNidTk3X1NxYlRRd0NZcnZPTDY0ZWlkWUlyRE5nNVlQWUlEYjl4eHZCVmhmemtkcmNMc25SeHBZNGZNanF4MEp4RUlJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0JMV1BvV1JtSjcwMjhfQWdVU0VFNE9PcGVWZ0lxSXdlNXk4aVZENnV5RGFMb1JjU3picy1jOHBLc2x4Z3Y3eEpxWVdBT0FCX3k4dWZOT2xmV1ZkWTZIeVZaSFFHYkhDVWdWNEpwSExSZkpaZlBfcXNidTk3X1NxYlRRd0NZcnZPTDY0ZWlkWUlyRE5nNVlQWUlEYjl4eHZCVmhmemtkcmNMc25SeHBZNGZNanF4MEp4RUlJ?oc=5)
+
+---
+
+### [Neuropsychiatric Systemic Lupus Erythematosus Presenting as an Isolated Intracranial Hypertension Syndrome - Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE5GOWlmcHR5ZW5jemVqM2Q3WjBXVy1maEJ6a3h2d0czbzk2cjctWmdjN1F4d1YtQUdDbnFjUjhIYUVERmNIMEYtZExLSEk1QmcwQWx1OURqWThkWVM2Z1RvVmg1MHotbVlVdlBoaHJxNGo2aTY4TlhJ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE5GOWlmcHR5ZW5jemVqM2Q3WjBXVy1maEJ6a3h2d0czbzk2cjctWmdjN1F4d1YtQUdDbnFjUjhIYUVERmNIMEYtZExLSEk1QmcwQWx1OURqWThkWVM2Z1RvVmg1MHotbVlVdlBoaHJxNGo2aTY4TlhJ?oc=5)
+
+---
+
+### [New hypertension procedure enters clinical trial in San Antonio - San Antonio Report](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzB5OFBRVTh5UjZYVjd2ZjlzMWFkaFIzMjUyVXpVb2pRZkJ2SW93bGFxeVU3WnRaWjUxdXdUeFdMVDJlWmtySW1yZ1ZOYzhhRHV5eW11WVhBYUU3UDcxQ1lIS1hjSVBPQjlkWURWRWtnUUtGSFNRVWpqLWFKZ2dwSWdYd1Vra3dIUEJFdWJLakZQam9tN3Naa3p0THVOODY3R2U2Q1JGWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [San Antonio Report](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzB5OFBRVTh5UjZYVjd2ZjlzMWFkaFIzMjUyVXpVb2pRZkJ2SW93bGFxeVU3WnRaWjUxdXdUeFdMVDJlWmtySW1yZ1ZOYzhhRHV5eW11WVhBYUU3UDcxQ1lIS1hjSVBPQjlkWURWRWtnUUtGSFNRVWpqLWFKZ2dwSWdYd1Vra3dIUEJFdWJLakZQam9tN3Naa3p0THVOODY3R2U2Q1JGWQ?oc=5)
+
+---
+
+### [Medication and Home Monitoring Followed Separate Patterns in Treated Gestational Hypertension](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSm5pa09kUTlWTHJlNS1iaUxWanJZcVRwb0dvTF8xN2JyU08tRFBCdjJPQWdoYVdhX3phTjZmVEFtb1Q4N2FhU2MzS2tfeUhBWGUyZW1TYkhuV2ZzeF9SaHI2X1hwN0Rwc21RWFZUQzVPVHFjd1VEUU82dHBGTFV0a3cwSmJaeDdpcndpTzNlVmFIQ1dCSVFkUENOeVl2QlJ5ZDJFd3dSX0pRN3VGckYwLVhJVHNJemNYRWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSm5pa09kUTlWTHJlNS1iaUxWanJZcVRwb0dvTF8xN2JyU08tRFBCdjJPQWdoYVdhX3phTjZmVEFtb1Q4N2FhU2MzS2tfeUhBWGUyZW1TYkhuV2ZzeF9SaHI2X1hwN0Rwc21RWFZUQzVPVHFjd1VEUU82dHBGTFV0a3cwSmJaeDdpcndpTzNlVmFIQ1dCSVFkUENOeVl2QlJ5ZDJFd3dSX0pRN3VGckYwLVhJVHNJemNYRWc?oc=5)
+
+---
+
+### [Serum Acetate Linked to Lower Sympathetic Activity in Resistant Hypertension](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0RJMHhyMENqSnpWMXNrckpIazhVeFZneWxnbDNCQzRIYThGZjJQemh1azBNem8zLXZrWVhRazlENTFPUlBqVDdoNDZLczV5bWxoS2RrbzZOTGpMWmNZRjlqM3Jab2JWUERsOGFZakFBTGlETk1RWTRZNDhONWZBdGN5UzJaQ3BBVk1aNERYZTJITF9MV1czOFRaSXVqQURkUTNZ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0RJMHhyMENqSnpWMXNrckpIazhVeFZneWxnbDNCQzRIYThGZjJQemh1azBNem8zLXZrWVhRazlENTFPUlBqVDdoNDZLczV5bWxoS2RrbzZOTGpMWmNZRjlqM3Jab2JWUERsOGFZakFBTGlETk1RWTRZNDhONWZBdGN5UzJaQ3BBVk1aNERYZTJITF9MV1czOFRaSXVqQURkUTNZ?oc=5)
+
+---
+
+### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+---
 
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
@@ -451,96 +551,6 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Pickleball injuries linked to glaucoma risk - NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
-
----
-
-### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
-
----
-
-### [The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
-
-2026-12-15 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
-
----
-
-### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
-
----
-
-### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
-
----
-
-### [Review Finds Uneven Evidence for Senescent Macrophages Across Vascular Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
-
----
-
-### [Santen’s DE-117B Glaucoma Study Reaches a Key Milestone in China](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
 
 ---
 

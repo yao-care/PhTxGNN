@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valsartan. 6 predicted indications."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Valsartan News
@@ -39,6 +39,96 @@ This page combines the AI-predicted indications for Valsartan with the latest he
 </div>
 
 ## Related News (50)
+
+### [Thicker Necks Linked to Higher Diabetes and Hypertension Rates](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5)
+
+---
+
+### [Two-Cohort Study Links Treated, Uncontrolled Hypertension to Higher Risk](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2YxOUd6M29YNHBlZllKSVhNSWZIVGlTbzQ5cWlCaFQtNFZvUFE4R3BUanI5WVBhVHR5cDZXV0gxZjlSWEFPT0huMkNQck4zY3doQzZXMEhub25VUnJjeWQtN0xwZzlvT282MjNpZ21SaEtzbjJsaVBHTlpJTjBoS0FuZ3Vnb2dJbi03eENVdXR1emNUelBpX2JXM0Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2YxOUd6M29YNHBlZllKSVhNSWZIVGlTbzQ5cWlCaFQtNFZvUFE4R3BUanI5WVBhVHR5cDZXV0gxZjlSWEFPT0huMkNQck4zY3doQzZXMEhub25VUnJjeWQtN0xwZzlvT282MjNpZ21SaEtzbjJsaVBHTlpJTjBoS0FuZ3Vnb2dJbi03eENVdXR1emNUelBpX2JXM0Q?oc=5)
+
+---
+
+### [PHILHEALTH GAMOT TO COVER 135 MEDICINES STARTING 2027 
+
+PhilHealth will expand its GAMOT outpatient medicine benefit package to include 135 medicines effective January 1, 2027.
+
+The expanded list covers medicines for various conditions, including infections, hypertension, diabetes, mental health concerns, respiratory illnesses, and pain management.
+
+The benefit package also includes family planning medicines, vaccines, and other supportive therapies.
+
+Members may scan the QR codes in the PhilHealth Region XI announcement to access YAKAP registration and the list of GAMOT providers.
+
+#SunStarSPECIALS  #AllYouNeedToKnow](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbklNOTNEeEZ5OVpydUx1UFB4V3B3LVV1X2p1UFlzRjk1aEpSakZndldUaThrMS0yczlqOWI0NGJTYmxOby1qTWpQTFZ2ZWxfZ3dxOUZ2bXR6SG5XalVoWFpqcHhWYTQzLTBlWjhmTEJCb201VGdCWFJNR2xIdGZrN19vd3lPWVdHVGlZWHpIeXh0dkVjNUdnVF9uaHZLOFR6bzJpQ1JwTzNQZnBMQXNaZk5CaF9SY1NCVVdJU1RzVlp2NmxtY2JMOXdmYms2dFc0LXpCcVNubDBDanM2YjJDaA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbklNOTNEeEZ5OVpydUx1UFB4V3B3LVV1X2p1UFlzRjk1aEpSakZndldUaThrMS0yczlqOWI0NGJTYmxOby1qTWpQTFZ2ZWxfZ3dxOUZ2bXR6SG5XalVoWFpqcHhWYTQzLTBlWjhmTEJCb201VGdCWFJNR2xIdGZrN19vd3lPWVdHVGlZWHpIeXh0dkVjNUdnVF9uaHZLOFR6bzJpQ1JwTzNQZnBMQXNaZk5CaF9SY1NCVVdJU1RzVlp2NmxtY2JMOXdmYms2dFc0LXpCcVNubDBDanM2YjJDaA?oc=5)
+
+---
+
+### [Can Tho City General Hospital launches a program to control hypertension and diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0JMV1BvV1JtSjcwMjhfQWdVU0VFNE9PcGVWZ0lxSXdlNXk4aVZENnV5RGFMb1JjU3picy1jOHBLc2x4Z3Y3eEpxWVdBT0FCX3k4dWZOT2xmV1ZkWTZIeVZaSFFHYkhDVWdWNEpwSExSZkpaZlBfcXNidTk3X1NxYlRRd0NZcnZPTDY0ZWlkWUlyRE5nNVlQWUlEYjl4eHZCVmhmemtkcmNMc25SeHBZNGZNanF4MEp4RUlJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0JMV1BvV1JtSjcwMjhfQWdVU0VFNE9PcGVWZ0lxSXdlNXk4aVZENnV5RGFMb1JjU3picy1jOHBLc2x4Z3Y3eEpxWVdBT0FCX3k4dWZOT2xmV1ZkWTZIeVZaSFFHYkhDVWdWNEpwSExSZkpaZlBfcXNidTk3X1NxYlRRd0NZcnZPTDY0ZWlkWUlyRE5nNVlQWUlEYjl4eHZCVmhmemtkcmNMc25SeHBZNGZNanF4MEp4RUlJ?oc=5)
+
+---
+
+### [Neuropsychiatric Systemic Lupus Erythematosus Presenting as an Isolated Intracranial Hypertension Syndrome - Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE5GOWlmcHR5ZW5jemVqM2Q3WjBXVy1maEJ6a3h2d0czbzk2cjctWmdjN1F4d1YtQUdDbnFjUjhIYUVERmNIMEYtZExLSEk1QmcwQWx1OURqWThkWVM2Z1RvVmg1MHotbVlVdlBoaHJxNGo2aTY4TlhJ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE5GOWlmcHR5ZW5jemVqM2Q3WjBXVy1maEJ6a3h2d0czbzk2cjctWmdjN1F4d1YtQUdDbnFjUjhIYUVERmNIMEYtZExLSEk1QmcwQWx1OURqWThkWVM2Z1RvVmg1MHotbVlVdlBoaHJxNGo2aTY4TlhJ?oc=5)
+
+---
+
+### [New hypertension procedure enters clinical trial in San Antonio - San Antonio Report](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzB5OFBRVTh5UjZYVjd2ZjlzMWFkaFIzMjUyVXpVb2pRZkJ2SW93bGFxeVU3WnRaWjUxdXdUeFdMVDJlWmtySW1yZ1ZOYzhhRHV5eW11WVhBYUU3UDcxQ1lIS1hjSVBPQjlkWURWRWtnUUtGSFNRVWpqLWFKZ2dwSWdYd1Vra3dIUEJFdWJLakZQam9tN3Naa3p0THVOODY3R2U2Q1JGWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [San Antonio Report](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzB5OFBRVTh5UjZYVjd2ZjlzMWFkaFIzMjUyVXpVb2pRZkJ2SW93bGFxeVU3WnRaWjUxdXdUeFdMVDJlWmtySW1yZ1ZOYzhhRHV5eW11WVhBYUU3UDcxQ1lIS1hjSVBPQjlkWURWRWtnUUtGSFNRVWpqLWFKZ2dwSWdYd1Vra3dIUEJFdWJLakZQam9tN3Naa3p0THVOODY3R2U2Q1JGWQ?oc=5)
+
+---
+
+### [Medication and Home Monitoring Followed Separate Patterns in Treated Gestational Hypertension](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSm5pa09kUTlWTHJlNS1iaUxWanJZcVRwb0dvTF8xN2JyU08tRFBCdjJPQWdoYVdhX3phTjZmVEFtb1Q4N2FhU2MzS2tfeUhBWGUyZW1TYkhuV2ZzeF9SaHI2X1hwN0Rwc21RWFZUQzVPVHFjd1VEUU82dHBGTFV0a3cwSmJaeDdpcndpTzNlVmFIQ1dCSVFkUENOeVl2QlJ5ZDJFd3dSX0pRN3VGckYwLVhJVHNJemNYRWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSm5pa09kUTlWTHJlNS1iaUxWanJZcVRwb0dvTF8xN2JyU08tRFBCdjJPQWdoYVdhX3phTjZmVEFtb1Q4N2FhU2MzS2tfeUhBWGUyZW1TYkhuV2ZzeF9SaHI2X1hwN0Rwc21RWFZUQzVPVHFjd1VEUU82dHBGTFV0a3cwSmJaeDdpcndpTzNlVmFIQ1dCSVFkUENOeVl2QlJ5ZDJFd3dSX0pRN3VGckYwLVhJVHNJemNYRWc?oc=5)
+
+---
+
+### [Serum Acetate Linked to Lower Sympathetic Activity in Resistant Hypertension](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0RJMHhyMENqSnpWMXNrckpIazhVeFZneWxnbDNCQzRIYThGZjJQemh1azBNem8zLXZrWVhRazlENTFPUlBqVDdoNDZLczV5bWxoS2RrbzZOTGpMWmNZRjlqM3Jab2JWUERsOGFZakFBTGlETk1RWTRZNDhONWZBdGN5UzJaQ3BBVk1aNERYZTJITF9MV1czOFRaSXVqQURkUTNZ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0RJMHhyMENqSnpWMXNrckpIazhVeFZneWxnbDNCQzRIYThGZjJQemh1azBNem8zLXZrWVhRazlENTFPUlBqVDdoNDZLczV5bWxoS2RrbzZOTGpMWmNZRjlqM3Jab2JWUERsOGFZakFBTGlETk1RWTRZNDhONWZBdGN5UzJaQ3BBVk1aNERYZTJITF9MV1czOFRaSXVqQURkUTNZ?oc=5)
+
+---
 
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
@@ -457,86 +547,6 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
----
-
-### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood</span>
-
-<span class="news-basis">Link: “high blood” → original (approved) indication</span>
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
----
-
-### [Elevated blood pressure, even below hypertension threshold, linked to greater artery damage: Study - CNBC TV18](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdTVwZkhwU2VPOVl4SldlUkk2Q3pCakhnY2loTGdRbDZvb1BTOXpaWU0xeXYyZVdUTlRITXVqOUVTeXRiRmlIZ3BGdHZ1NjBmUXplXzNwSW5rOHlzN3FEQ0U2dHRJWEpNZzA4T1ZYQ0dnRTNwN0dMSmpDV0lZT0Z0alJwYThIUXZEN19Xdk11alVkQjh3LXV2VTdiaU5Eck1ORmFwNkI0aXFzYXVHbFp6MnhqdXMtbFpmekZsdF80RnYyOHE4RFFockFvd9IB0AFBVV95cUxQaTRremwyVWctbzBKZk5IeEtiWnhpQ1VreFNHcHpLYnAzMUVuWnoxSmJCc09vaUJndVRHMjUtUTJxclhXMzB4bnY1LTFEV1JVbHpiSlN0QWxzanpyUnpiSkpEbGJqYzlwQ3djY1ZuTEhKc3JCRWZvOWRzd2Zpa21OY0lSZnNVVDVjdC1aWllFUWwwNXg1Q2tuVUF5cl9SLWRpeTYySjEycmhaTnhTdFRqM282MU9pLXE2M184WExnVnBxeWhjSVJMTS1LYm9hZVVm?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [CNBC TV18](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdTVwZkhwU2VPOVl4SldlUkk2Q3pCakhnY2loTGdRbDZvb1BTOXpaWU0xeXYyZVdUTlRITXVqOUVTeXRiRmlIZ3BGdHZ1NjBmUXplXzNwSW5rOHlzN3FEQ0U2dHRJWEpNZzA4T1ZYQ0dnRTNwN0dMSmpDV0lZT0Z0alJwYThIUXZEN19Xdk11alVkQjh3LXV2VTdiaU5Eck1ORmFwNkI0aXFzYXVHbFp6MnhqdXMtbFpmekZsdF80RnYyOHE4RFFockFvd9IB0AFBVV95cUxQaTRremwyVWctbzBKZk5IeEtiWnhpQ1VreFNHcHpLYnAzMUVuWnoxSmJCc09vaUJndVRHMjUtUTJxclhXMzB4bnY1LTFEV1JVbHpiSlN0QWxzanpyUnpiSkpEbGJqYzlwQ3djY1ZuTEhKc3JCRWZvOWRzd2Zpa21OY0lSZnNVVDVjdC1aWllFUWwwNXg1Q2tuVUF5cl9SLWRpeTYySjEycmhaTnhTdFRqM282MU9pLXE2M184WExnVnBxeWhjSVJMTS1LYm9hZVVm?oc=5)
-
----
-
-### [Telemedicine-Supported Single-Pill Titration Modestly Improves BP Lowering in Treated Hypertension - Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2UyQUpocDlkMG1PeURnV3ZFQldpaVliVGt0aWUwdEtmMWdPN29mbTlJakxhV2MzVVdTZ3h3U1Jreklka2lqb2dTU2duNFBlUnJ6ck84REI1MWEtQ2xSTHBqV2k0MW9vLUNJelBvZWVkTHMwd3V5ODhuYW5wbE0yOGpWOEtIWDNVMGEwNzlaRU5neW5MRkFpdkdmM3c3R3h1V3ZyYm1TWXljc2h6SVhXVlNuZkV2U0RwUm1YREJfTzUzOU9sWEN2VXRkeVh0Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2UyQUpocDlkMG1PeURnV3ZFQldpaVliVGt0aWUwdEtmMWdPN29mbTlJakxhV2MzVVdTZ3h3U1Jreklka2lqb2dTU2duNFBlUnJ6ck84REI1MWEtQ2xSTHBqV2k0MW9vLUNJelBvZWVkTHMwd3V5ODhuYW5wbE0yOGpWOEtIWDNVMGEwNzlaRU5neW5MRkFpdkdmM3c3R3h1V3ZyYm1TWXljc2h6SVhXVlNuZkV2U0RwUm1YREJfTzUzOU9sWEN2VXRkeVh0Zw?oc=5)
-
----
-
-### [‘Know your numbers’: Pressley medical episode highlights hidden hypertension dangers - The Boston Globe](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUZjaGw0YkZtME9KRUNqQUtydVZnNXBQZDJDRUlwWTdWa0dNR0VTYjNXZmFxdm1xQ3lKQnR5eEkyOW03RFM2N2xhMEQ2UWs5WlI5TF9aRkZiVXZkOTZYSTE2R3ZIUUZPeEpHOWx2dHRFRGlCSy1VRFpiTEpCc21MZTdNZDBnbEphQWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Boston Globe](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUZjaGw0YkZtME9KRUNqQUtydVZnNXBQZDJDRUlwWTdWa0dNR0VTYjNXZmFxdm1xQ3lKQnR5eEkyOW03RFM2N2xhMEQ2UWs5WlI5TF9aRkZiVXZkOTZYSTE2R3ZIUUZPeEpHOWx2dHRFRGlCSy1VRFpiTEpCc21MZTdNZDBnbEphQWc?oc=5)
-
----
-
-### [Ayanna Pressley Hospitalized for Severe Hypertension: What Black Women Should Know - EEW Magazine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1k1ZFlFaTF5TDJxNE1wX0xoT1VLRDV3YUVWdGtkMWhWUVRSSGU4MUI1MElXTzVlc2RueGxXTXVrMkRXV0JUTVNVT2NTcVMza3VNb1N4LWI0Q2ttMzJ2NEdRTEp1R1RqOGd3T2hORk10Nkc0SWxGYjU2OVFFbEdhZU9TN2NIeTdOY0hhcGFWZkF1TmZZX2k3OXJ4REl4V29VVHN6SGRqRWpES21JU0NlVFJvRTU0TGFlUm0w?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EEW Magazine](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1k1ZFlFaTF5TDJxNE1wX0xoT1VLRDV3YUVWdGtkMWhWUVRSSGU4MUI1MElXTzVlc2RueGxXTXVrMkRXV0JUTVNVT2NTcVMza3VNb1N4LWI0Q2ttMzJ2NEdRTEp1R1RqOGd3T2hORk10Nkc0SWxGYjU2OVFFbEdhZU9TN2NIeTdOY0hhcGFWZkF1TmZZX2k3OXJ4REl4V29VVHN6SGRqRWpES21JU0NlVFJvRTU0TGFlUm0w?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Anemia Linked to Higher Intracranial Hypertension Risk](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObWtvSEE2ajJhdTgwbm9YdVBvREJadTg2VW14LS1IQmpkUTY3OXpHT182ZXNkcUozVU4yZDl5aF8yZ2FHQWNQS3hyb3d2cnRMckgxcEZjenloQ1IxQTNBRVEyRWNlNWp0N1V6Nkc4eTdwSTMzYUxVX3pDZEpXbHVTMWlmQi02TE1USXgw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObWtvSEE2ajJhdTgwbm9YdVBvREJadTg2VW14LS1IQmpkUTY3OXpHT182ZXNkcUozVU4yZDl5aF8yZ2FHQWNQS3hyb3d2cnRMckgxcEZjenloQ1IxQTNBRVEyRWNlNWp0N1V6Nkc4eTdwSTMzYUxVX3pDZEpXbHVTMWlmQi02TE1USXgw?oc=5) · [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
-
----
-
-### [Rep. Ayanna Pressley Hospitalized: 5 Sneaky Signs of High Blood Pressure - Woman's World](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWlrck11bThQUldjYjJpTV9JVEhXODFjMk5oTzZMRkI1T3k3Mm1PMWdtNnhQS0Z2VkRfNGZBbWVXcU9CSXp6NmhjczUwa2V6ZzFrREZEWURjYzVqaF9ZVnFDVHVKTFFqOFBvWXRydU8ycXdEXy1OaHAyemg2QmdSSFZBeEFkd1dLWDRkWXdhWHJ3R3NqZERIU3V6MHZsTWZhOHZ4LWRLMGw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">high blood</span>
-
-<span class="news-basis">Link: “high blood” → original (approved) indication</span>
-
-Source: [Woman's World](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWlrck11bThQUldjYjJpTV9JVEhXODFjMk5oTzZMRkI1T3k3Mm1PMWdtNnhQS0Z2VkRfNGZBbWVXcU9CSXp6NmhjczUwa2V6ZzFrREZEWURjYzVqaF9ZVnFDVHVKTFFqOFBvWXRydU8ycXdEXy1OaHAyemg2QmdSSFZBeEFkd1dLWDRkWXdhWHJ3R3NqZERIU3V6MHZsTWZhOHZ4LWRLMGw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Terazosin. 10 predicted indications."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Terazosin News
@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Terazosin with the latest he
 
 ## Related News (50)
 
+### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+---
+
+### [John Cena Reveals His Latest Hair Loss Treatment After Two Hair Transplants](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWxoWW5Bc0YwMUdYLWRXU1hEQjFsU3VaU0dheldZN2dPRTk2MTBIa0NnOG1wM2d3ancxd3dFU0lSQXJVWlEwYjlIakhNdjlJX1otWjFOaXRqTlZVb3dNcTlmUl9xYWFlU3lxbDVQZ1YwWWRSam5zbVhnb1BBWUdvQWdoZUhPR2JuR0NOQnNyZDdmcU1FNklaTXFxaGZXWmV4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWxoWW5Bc0YwMUdYLWRXU1hEQjFsU3VaU0dheldZN2dPRTk2MTBIa0NnOG1wM2d3ancxd3dFU0lSQXJVWlEwYjlIakhNdjlJX1otWjFOaXRqTlZVb3dNcTlmUl9xYWFlU3lxbDVQZ1YwWWRSam5zbVhnb1BBWUdvQWdoZUhPR2JuR0NOQnNyZDdmcU1FNklaTXFxaGZXWmV4?oc=5)
+
+---
+
+### [124,000+ Reviews! Shoppers 40+ With Hair Loss Say This $10 Rosemary Oil Works ‘Like Magic’](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTd2MmEzY1hPdS13MEg5aVUzRkY0OV9fUE9KLUN3dWc0UmYyaE1COEJIcktMNEt4eGF3bkp4UXBia1BjZlE2NWRpdlQzRUlvUXpBaUtwZWczNWFlYk1NRjFQajRhNEdxbWhaM1gzZlhabXVOYTJWSzBLVmdHRGVnQ0dQc3NqS3ZWdWFOR1pDWDFxVDh2?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTd2MmEzY1hPdS13MEg5aVUzRkY0OV9fUE9KLUN3dWc0UmYyaE1COEJIcktMNEt4eGF3bkp4UXBia1BjZlE2NWRpdlQzRUlvUXpBaUtwZWczNWFlYk1NRjFQajRhNEdxbWhaM1gzZlhabXVOYTJWSzBLVmdHRGVnQ0dQc3NqS3ZWdWFOR1pDWDFxVDh2?oc=5)
+
+---
+
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Terazosin with the latest he
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+---
+
+### [WWE legend John Cena reveals how fans mocking his bald spot pushed him to fight hair loss - The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNW
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXQ5eE55TnB2VkFKV1FjQ0JUWU1xcG14VWM5enBoQV9PdzNpOWtxSmNyOW9OUlFRV3lmYTY5VHpwbnVZbXZuMkhMcTFaREpIUXdDcFUxcWZZWV9ubnV4b1UxdjR3WW9kQjI4OVJ2dkpqb2F4WEZmRUxndFdUR0hYRkJhNVNRV0loeHlPc19fQ1l3VWEzenNPWXVnTG1jUDJQWWxkdTZoVFMtdmJ4XzNTd2M5b0p5dHoxb3Fj?oc=5)
-
----
-
-### [WWE’s Thea Hail Hits Back at Accusations of Faking Alopecia](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGdnblZpZzJyNmVMemswRkNZRlc2c0xvb0taTVE5YjFqR18yaEJpb1k0MEtuaUI3WTR0bDJiYXdMX0NISmt3X2ZBRkxaZUtuREcza2dmLTFBNllxRnlILVRncldpMWY1T3ZlaVVmMmpIQXhYRFVlS2Z4czhOMWlqT2FkX0xIS0FzdzZpcTlsQ0pHWFFsWEHSAZsBQVVfeXFMT0FsZTBvdVJZejFhT0o2S3I2Y2FRY3FraWlWbi1mcVpiTVRjMWcwZ3dBa0hlMl9SWmFwQ3RkWEJDbi12NElXWG1KeDFjTFRhS2MtSVlES0h5a0h1dXNETWhDczJVZFRNRTlHRnMwbGlpMzVrY29DS3B6RGhSZEszQ19nNnRIY1h0QzZjM2lhMldRaFh5RHBRaVQ1YXM?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wrestlezone](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGdnblZpZzJyNmVMemswRkNZRlc2c0xvb0taTVE5YjFqR18yaEJpb1k0MEtuaUI3WTR0bDJiYXdMX0NISmt3X2ZBRkxaZUtuREcza2dmLTFBNllxRnlILVRncldpMWY1T3ZlaVVmMmpIQXhYRFVlS2Z4czhOMWlqT2FkX0xIS0FzdzZpcTlsQ0pHWFFsWEHSAZsBQVVfeXFMT0FsZTBvdVJZejFhT0o2S3I2Y2FRY3FraWlWbi1mcVpiTVRjMWcwZ3dBa0hlMl9SWmFwQ3RkWEJDbi12NElXWG1KeDFjTFRhS2MtSVlES0h5a0h1dXNETWhDczJVZFRNRTlHRnMwbGlpMzVrY29DS3B6RGhSZEszQ19nNnRIY1h0QzZjM2lhMldRaFh5RHBRaVQ1YXM?oc=5)
-
----
-
-### [Thea Hail Shuts Down Accusations She’s Faking Alopecia for WWE Storyline - Ringside News](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWg3bTNDQWZUT2hldjYtZXRnSzFIQm4yYWd2OGJIRzZnQTIzbmNkZWZhajdWVE9pVm9ZZjVEWnhLNGRKN2NzMlROZWtQUWUxbEs4XzhEeHRoUjg4NEZ0TTNWNlktZlpoanJIdFVYY2FTR01jdDh4d1dXbE5Qc1ZFcFZFd3FRMG10WUE4dFdEbzY1VUg3dFlJd3B5RFBFdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Ringside News](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWg3bTNDQWZUT2hldjYtZXRnSzFIQm4yYWd2OGJIRzZnQTIzbmNkZWZhajdWVE9pVm9ZZjVEWnhLNGRKN2NzMlROZWtQUWUxbEs4XzhEeHRoUjg4NEZ0TTNWNlktZlpoanJIdFVYY2FTR01jdDh4d1dXbE5Qc1ZFcFZFd3FRMG10WUE4dFdEbzY1VUg3dFlJd3B5RFBFdw?oc=5)
-
----
-
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
----
-
-### [Healthcare Barriers Experienced By Diverse Patients With Alopecia Areata | Derm Immuno Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 25 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 28 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,41 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (25)
+## Related News (28)
+
+### [Thicker Necks Linked to Higher Diabetes and Hypertension Rates](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5)
+
+2026-12-21
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5)
+
+---
+
+### [PHILHEALTH GAMOT TO COVER 135 MEDICINES STARTING 2027 
+
+PhilHealth will expand its GAMOT outpatient medicine benefit package to include 135 medicines effective January 1, 2027.
+
+The expanded list covers medicines for various conditions, including infections, hypertension, diabetes, mental health concerns, respiratory illnesses, and pain management.
+
+The benefit package also includes family planning medicines, vaccines, and other supportive therapies.
+
+Members may scan the QR codes in the PhilHealth Region XI announcement to access YAKAP registration and the list of GAMOT providers.
+
+#SunStarSPECIALS  #AllYouNeedToKnow](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbklNOTNEeEZ5OVpydUx1UFB4V3B3LVV1X2p1UFlzRjk1aEpSakZndldUaThrMS0yczlqOWI0NGJTYmxOby1qTWpQTFZ2ZWxfZ3dxOUZ2bXR6SG5XalVoWFpqcHhWYTQzLTBlWjhmTEJCb201VGdCWFJNR2xIdGZrN19vd3lPWVdHVGlZWHpIeXh0dkVjNUdnVF9uaHZLOFR6bzJpQ1JwTzNQZnBMQXNaZk5CaF9SY1NCVVdJU1RzVlp2NmxtY2JMOXdmYms2dFc0LXpCcVNubDBDanM2YjJDaA?oc=5)
+
+2026-12-21
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbklNOTNEeEZ5OVpydUx1UFB4V3B3LVV1X2p1UFlzRjk1aEpSakZndldUaThrMS0yczlqOWI0NGJTYmxOby1qTWpQTFZ2ZWxfZ3dxOUZ2bXR6SG5XalVoWFpqcHhWYTQzLTBlWjhmTEJCb201VGdCWFJNR2xIdGZrN19vd3lPWVdHVGlZWHpIeXh0dkVjNUdnVF9uaHZLOFR6bzJpQ1JwTzNQZnBMQXNaZk5CaF9SY1NCVVdJU1RzVlp2NmxtY2JMOXdmYms2dFc0LXpCcVNubDBDanM2YjJDaA?oc=5)
+
+---
+
+### [Can Tho City General Hospital launches a program to control hypertension and diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0JMV1BvV1JtSjcwMjhfQWdVU0VFNE9PcGVWZ0lxSXdlNXk4aVZENnV5RGFMb1JjU3picy1jOHBLc2x4Z3Y3eEpxWVdBT0FCX3k4dWZOT2xmV1ZkWTZIeVZaSFFHYkhDVWdWNEpwSExSZkpaZlBfcXNidTk3X1NxYlRRd0NZcnZPTDY0ZWlkWUlyRE5nNVlQWUlEYjl4eHZCVmhmemtkcmNMc25SeHBZNGZNanF4MEp4RUlJ?oc=5)
+
+2026-12-21
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0JMV1BvV1JtSjcwMjhfQWdVU0VFNE9PcGVWZ0lxSXdlNXk4aVZENnV5RGFMb1JjU3picy1jOHBLc2x4Z3Y3eEpxWVdBT0FCX3k4dWZOT2xmV1ZkWTZIeVZaSFFHYkhDVWdWNEpwSExSZkpaZlBfcXNidTk3X1NxYlRRd0NZcnZPTDY0ZWlkWUlyRE5nNVlQWUlEYjl4eHZCVmhmemtkcmNMc25SeHBZNGZNanF4MEp4RUlJ?oc=5)
+
+---
 
 ### [Diabetes Drug Offers New Hope for Cardiovascular Protection - خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
 

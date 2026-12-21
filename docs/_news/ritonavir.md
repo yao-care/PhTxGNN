@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ritonavir News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 
 ## Related News (50)
 
+### [Possible hepatitis A exposure reported at downtown Winnipeg facility - Winnipeg Sun](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXZJdEpSMFZNUDdZOXJEVGtOeWNyQjg4NHd6Ykdhd05FV2xTSjh3QUJjN2VORFQzcmpzOThWNDBBbWliTlRFNGJhelRfdFlHUEJHV052UlVFTkFQRVFtbHlXTVc4UE1wcHJnUDF5M3RtTGktbUFBLVJWNktmUnFxOERjSmRzTkRwZGdBVE56YURPaFR4TDJ1ZktCcEtrZk1MemdKNU9zZGJHeF85MGZ1ZGw2NDN4U3RIcHNRT0g3MEZkZHRxUUVSVzc4djBMUU5DazZlYzN5dHQ3c0Jub00tRk0xTHBudw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Winnipeg Sun](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXZJdEpSMFZNUDdZOXJEVGtOeWNyQjg4NHd6Ykdhd05FV2xTSjh3QUJjN2VORFQzcmpzOThWNDBBbWliTlRFNGJhelRfdFlHUEJHV052UlVFTkFQRVFtbHlXTVc4UE1wcHJnUDF5M3RtTGktbUFBLVJWNktmUnFxOERjSmRzTkRwZGdBVE56YURPaFR4TDJ1ZktCcEtrZk1MemdKNU9zZGJHeF85MGZ1ZGw2NDN4U3RIcHNRT0g3MEZkZHRxUUVSVzc4djBMUU5DazZlYzN5dHQ3c0Jub00tRk0xTHBudw?oc=5)
+
+---
+
 ### [Hepatitis A Public Notification #4 - possible exposure to at Candace House, Wpg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">hepatitis</span>
@@ -44,6 +54,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [DiscoverWestman](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+---
+
+### [Hepatitis A Public Notification #4 - possible exposure to at Candace House, Wpg](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEhJZ2xIa254SGk4RFpmb21LT2tFdUZRNUFIRUZPUnMyN01VVHhXUmRVNlIyN3ZKVHlCZ0NEc3U1OExOcUdOUTBySHBBVUY5Zm9jOUZDbWMxdXAyeExBWHlOVmlaUncwRC1nUDVHVEVaQjlKVk43OXBtX3liQjJ2Qk9VM2dnc180alh6SWFqandwaFk4TUtSQ21SQUdLdEh3RDJ0MHZtcERRaEN1NmJTSEtPWC1GSGZq?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [DiscoverWestman](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEhJZ2xIa254SGk4RFpmb21LT2tFdUZRNUFIRUZPUnMyN01VVHhXUmRVNlIyN3ZKVHlCZ0NEc3U1OExOcUdOUTBySHBBVUY5Zm9jOUZDbWMxdXAyeExBWHlOVmlaUncwRC1nUDVHVEVaQjlKVk43OXBtX3liQjJ2Qk9VM2dnc180alh6SWFqandwaFk4TUtSQ21SQUdLdEh3RDJ0MHZtcERRaEN1NmJTSEtPWC1GSGZq?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi1AFBVV95cU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmRwUDQ0d1VvZjRlLVQtVEh4OW5zdW8yZ19BMWI3LTc5Y1UzZFBTbFlEX0ppLTkzQXl3elp3YkR4S3V5LWE1MDlDbjFuU2h3eUhwOXdzcjY4ZHh5ZFFXM21ENTRRblhwbmZNYjgxcG1Vd0tvUWpJY25MdGs2eDIxQVVlZmxWNGF5UWFrZzY2ZXRGYnlQQzZsbkljT3BRUXE5dWw5ZWw0TkxuSFJFYVE?oc=5)
-
----
-
-### [NYC Hepatitis B Cases Fall 16% in 2025](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
-
----
-
-### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hepatitis</span> <span class="news-indication-tag">chronic hepatitis B</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
 
 ---
 

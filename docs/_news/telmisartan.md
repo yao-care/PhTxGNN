@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Telmisartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [High Heart Rate, CV Risks and Outcomes: Recent Updates & Practical Appraisal on Telmisartan and... - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOFo2c2JuZzFWSnl5eU9xYWhjWmdQeVNobHVOdjAwVGRoT0N6d1hhZTNFUEZEVWpnYU1ib1VqdGtaaElzM1hXMlFmMDN6OW9fR2RUVGNtd3A4WVhwUDVLZ2xyM2t6S2FrbHBqUGVJbFN0elF5UUlOMVN3clhfamlzWHhLYmpLellFc0JvejJ2SlRrUS05NGVUNDdzVDhWTnJUbzJ5RmZBZklvQmtuaEF3aHhoVy1MYm1PLWhGWEpXTC1vWGpsT0NUMzVwZTc4SUY1MFUxRFZZcE0xejFwMkw5WWRJRXBnVmtfaW53ZEdVa9IB9AFBVV95cUxNNUJNcFl4RzI2b3hfZEF6UFdRclphY3p5eTRBOXRScktNT1VsdmowT1JEVEQtQnUwYlgtS3FiNzE4cnZ2TVJweG83eTdCYk04RnFFejY0c0ZfMHQ0dkhhWGR1NEVUTWhvVHgxUVRnb29aRjhHaU5jbG05YkpmVEFJaUVRQ0VUM251Z3Ffb1o4am9fV0VPblk1dVF4cE13WEJUYmZNWWZZRjhYdW5wbENUTnBaRzhta3RNeHV5X1Zra0lSQ1g2TXJ5ZlEwWDd1S21SZEdhUGpmQTNVTGlzcWFrUmJjaG85cXREWGhJU1lNMDE2LXhN?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Telmisartan</span>
+
+<span class="news-basis">Link: “telmisartan” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOFo2c2JuZzFWSnl5eU9xYWhjWmdQeVNobHVOdjAwVGRoT0N6d1hhZTNFUEZEVWpnYU1ib1VqdGtaaElzM1hXMlFmMDN6OW9fR2RUVGNtd3A4WVhwUDVLZ2xyM2t6S2FrbHBqUGVJbFN0elF5UUlOMVN3clhfamlzWHhLYmpLellFc0JvejJ2SlRrUS05NGVUNDdzVDhWTnJUbzJ5RmZBZklvQmtuaEF3aHhoVy1MYm1PLWhGWEpXTC1vWGpsT0NUMzVwZTc4SUY1MFUxRFZZcE0xejFwMkw5WWRJRXBnVmtfaW53ZEdVa9IB9AFBVV95cUxNNUJNcFl4RzI2b3hfZEF6UFdRclphY3p5eTRBOXRScktNT1VsdmowT1JEVEQtQnUwYlgtS3FiNzE4cnZ2TVJweG83eTdCYk04RnFFejY0c0ZfMHQ0dkhhWGR1NEVUTWhvVHgxUVRnb29aRjhHaU5jbG05YkpmVEFJaUVRQ0VUM251Z3Ffb1o4am9fV0VPblk1dVF4cE13WEJUYmZNWWZZRjhYdW5wbENUTnBaRzhta3RNeHV5X1Zra0lSQ1g2TXJ5ZlEwWDd1S21SZEdhUGpmQTNVTGlzcWFrUmJjaG85cXREWGhJU1lNMDE2LXhN?oc=5)
+
+---
 
 ### [Hospitals urged to scan brain bleed patients within 25 minutes under new stroke guideline - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
 
