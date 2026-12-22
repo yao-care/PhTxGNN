@@ -3,9 +3,9 @@ layout: default
 title: "salmonella poisoning (salmonellosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about salmonella poisoning (salmonellosis). 1 articles, 2 related drugs."
+description: "Health news about salmonella poisoning (salmonellosis). 2 articles, 2 related drugs."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # salmonella poisoning (salmonellosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about salmonella poisoning (salmonellosis)?">
-<strong>salmonella poisoning (salmonellosis)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>salmonella poisoning (salmonellosis)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about â€œsalmonella poisoningâ€
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Case Report Links Salmonellosis to Intestinal Hyperammonemia in a Horse](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
+
+---
 
 ### [FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
 

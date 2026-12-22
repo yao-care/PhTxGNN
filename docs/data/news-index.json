@@ -1,7 +1,1352 @@
 {
-  "generated": "2026-12-21T16:20:51.536802+00:00",
-  "count": 1366,
+  "generated": "2026-12-22T01:05:29.533298+00:00",
+  "count": 1389,
   "news": [
+    {
+      "id": "bbc03cac0d86",
+      "title": "MK-801 Alters Six Schizophrenia-Relevant Behaviors in Rodent Studies",
+      "published": "2026-12-22T00:21:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE9lWWNKUEttV1F3dzdaNHM3VUd5R3pqOHpSbVBCdFE5emV3YVNHM2ZqTVBSaXd6R0hvQWtGNFZ5d3pHdzFadnNGUnlZUURWQ01vNVRmT1RfRUlFdW9JZDZrZEF6NEhkS25SYjFxVmVOdWFyU01weEdoang2eGdWUkFJc1B3NUhVV2VHakxGUXdXS1NhNWhkOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c817696512a1",
+      "title": "Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report",
+      "published": "2026-12-22T00:16:43+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8627661a3c0",
+      "title": "Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms",
+      "published": "2026-12-21T20:39:47+00:00",
+      "sources": [
+        {
+          "name": "stupidDOPE",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5"
+        },
+        {
+          "name": "TODAY.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakZHYmd0aExPZFg1ZFl0VlpMVHZKMXhZcnhUV1VQVWs4Um9UdTRqWC1pS291d3I1eGN4NlRuWF9PdzVnWVlfNU9yRFA0c0IxbUdoYkkzeW1raFpFZGFDTkVkc3ZOTXZDQjQwYXNlSlRQanJBdUY5X0E4dkxDN2NsWmc4SmhxNFphS1RBQUNGYS11MHdIVk1nZWM4Wk1KclZvcXpUbV9YT056TXR5Tmk2TWJLWWt1UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a02cc0d8129c",
+      "title": "Experimental mRNA therapy for schizophrenia shows promise",
+      "published": "2026-12-21T21:53:21+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KaHp5dURzZnRJbHFtcGJNaTZBM3dFM2FHTlR4ZWNIUTMtR01DMUFub2h3ZGFDWGczYkNsYmhWV1EtdzBuQ2I3SUdyTlhIenlKSzVzVU45M3RwZ0hC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e8b81db6a56",
+      "title": "Frankie Valli cause of death: pneumonia - 89 A Rádio Rock",
+      "published": "2026-12-21T20:58:19+00:00",
+      "sources": [
+        {
+          "name": "89 A Rádio Rock",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpRMGVfTDJTQ29VdWF1ZDZsZWZyWl9LTEc3UVJEWnVsTDgtWG9VcEQySnZBUXl0UlJfdzRBT21CM2MtN2YyTWYxU2d3Zm1NQVdEblhPYkJzSWRPUW1TU3JRVWR5Y2lGMDFibmtYaFl3THBvMHB0SkQ3RDhTUjN0NmhGc0xvRW11Wnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a696dc8aa162",
+      "title": "Frankie Valli Died of Pneumonia and Respiratory Failure at 92 - Hollywood Unlocked",
+      "published": "2026-12-21T20:34:26+00:00",
+      "sources": [
+        {
+          "name": "Hollywood Unlocked",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFJfb1pFUlJDUkNTRFJlUTdDUDd5V00tcHFUT1Q5UzVFOHM4NDJVbURpdU1kNjF5dlBVbXdSRENUSFp0Wk1lZkJLTG9Rd1d6bDJfaW9Wdng4QWRGbDlWRXZOSmJYOWFUb3BZcG52TlJNRVpaSEd5YUtUbE90RmZnVjhXNWxjSmpTX0F4R19Ec1Bwc1JYNVNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bc282e56e61",
+      "title": "Frankie Valli died of pneumonia due to respiratory failure: Report",
+      "published": "2026-12-21T20:31:49+00:00",
+      "sources": [
+        {
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJLMy1PU2JTOUlPY3dMUzdjSkVRdzlVWFlkdHhtUTRrakFobW9qdXh2alc4TXVPbW5SbGE0NkhySk5uQkRaVWpuM3ZKYXFnbW4zdTZDZ0RUVWRGYS1MOGhLcTh5VG5ma2N4bVBtMmZLZFBpa1JFMWcyYTYyY1ZBY20?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "isoxsuprine",
+              "name": "Isoxsuprine",
+              "url": "/drugs/isoxsuprine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74380719f8a5",
+      "title": "2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News",
+      "published": "2026-12-21T20:26:15+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "639120abe93c",
+      "title": "Schizophrenia Risk Tracks RNA Processing Changes in Neurons",
+      "published": "2026-12-21T19:41:20+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2JqVVBBOFBCWVdNVVpKUFVjVC1RMUJmTGJUVWNzVXlxWlFnUU5Pby1uZkg3UmRETWdEMFVWa3ZmUDdrSGx0emRtbDdMamxUWTV1TkNsR1N1em16QUJxREdXRWYzOExuNGdfUVNFWF9Tdlk1R1ZEWWNOQ2VZMG5fc3FlUC1PNjRNaFpGMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e70294bfc0e",
+      "title": "Vagus Nerve Stimulation in Rheumatoid Arthritis: Neuroimmune Mechanisms, Clinical Evidence, and Implications for Practice",
+      "published": "2026-12-21T18:31:22+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYnBZaXdNOWt4SmNOeWlLaEtoMVNYbTBfV3hGYXZJelBqckNKcVdibm1RaUxCbmc0SjN2LTV4QmpnQm5QWC1DbW02RGl6RXdlQndsbmdLLXpHUmxQajR4RVRFN2lFVnBNQlF3WGMxWXVJRFpVemhjY0ZFTEticmFUNWoycGxoOEJvdFVWWUpTZ0MzclJ5NHRTbnVSX3dxdDRtMnlZdUVId0g0dkNtQjZJNzBialVWZ2lUelpFZ1gtY0JKaXh2MXQwNUFGUnRzUFNiRG5aOXBNU3B4WmR2bmNTTExZb09PUV9R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c53b384ae2f",
+      "title": "Polygenic risk for schizophrenia is associated with alternative polyadenylation as a molecular mechanism contributing to synaptic impairment",
+      "published": "2026-12-21T17:21:12+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WdGttZHY1TkNmOHRSakVSWXNPR3lqTXo1MURxMGVrcGNuRW5wUnZKaEtlSzlzVzNQSEU4UllMeUJIblpMTFFJN1RoREhGdmh6ZHFkOHYwNktMRmMyd1JV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8de11521cec2",
+      "title": "Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai",
+      "published": "2026-12-21T17:20:40+00:00",
+      "sources": [
+        {
+          "name": "Mount Sinai",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c3fdb6d5818",
+      "title": "Case Report Links Salmonellosis to Intestinal Hyperammonemia in a Horse",
+      "published": "2026-12-21T15:55:17+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f9ce3594d3d",
+      "title": "Schizophrenic man who stabbed parents and younger special needs brother to death jailed - Irish Mirror",
+      "published": "2026-12-21T15:12:48+00:00",
+      "sources": [
+        {
+          "name": "Irish Mirror",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT19jN2thUVpkNDhiWXBkaGFtejBDY1pWZlZfZ2VTS3p5aGJfNU9vOTFYSm1FRmFKS24xNUM3cGhzT0FBRjNRbDNlLUMzZ0djRGpZOGVlOGFIdmpwOEhacktyYjl1WFFxdWhPRlM3UzVic0s1cDYyREJtMFJqZU1yTWt6RWJXdTkzQkF2Wmt0UWRfMFROTXlsZm4wQdIBoAFBVV95cUxQVXV2LW1qT0x6U1NKSjNnLVZZRnF5dUpnR3pRR3pJa09VTXEzanFHcTI5Ym5JaW8xTFR0dUpVblZqMWZIX1ppMGluM1lXcWlMVUN3TENsTGcyZjRoRm9IZUhtRVlzOVk2Z2FNM1Q0TVFnRXl1YTl6LURHRWtuaktzd0lxSnBqWUpuRGpzNHJWLXRobWhUOXl6OGJNcENBTmo4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenic",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b7b98e5488c",
+      "title": "Two Heart Failure Models Predict Pulmonary Hypertension in Temporal Validation",
+      "published": "2026-12-21T10:22:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREJkVXVHVkdGczhYT3p0cG1DN0I2eDhSTHFmanZCc1ROVzZzN2dLcXQ0UG1pZmJ4ZlU4d1RMRy1MdnhlaGhHODhWLVJzOTNoSUlIZ1NNTTE1OGQ0NGhsc180NGdkM1hsX1B3UEpJbHNfSFFTSmozRjZaeXdEa2hDRVZBYXBOMlVObWU1eVR2NEgwQzNqVVBOSnYxYmcyVjNwRkFNU3J3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e57b2282ecd1",
+      "title": "Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist",
+      "published": "2026-12-21T08:43:50+00:00",
+      "sources": [
+        {
+          "name": "The Pharmacist",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88a9f1ba7993",
+      "title": "When Schizophrenia Is a Fish: An Occupational Therapist, His Drawings and ChatGPT",
+      "published": "2026-12-21T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80TmlOWDNxMXc4NmEtS0hBZmxXb3gtcDhkaHVlYWt6SVNTaHAzdFA0cXk1RFQ3ZVlZd21r?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f21d965e7c2",
+      "title": "Schizoid (1980)",
+      "published": "2026-12-21T03:22:28+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizoid personality disorder",
+          "keyword": "schizoid",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7e5968241be",
+      "title": "The Military Medical Commission Declared a Man with Schizophreniform Disorder Unfit, but a Year Later He Was Mobilized — The Court Applied the \"Fruit of the Poisonous Tree\" Doctrine - Судово-юридична газета",
+      "published": "2026-12-20T17:53:00+00:00",
+      "sources": [
+        {
+          "name": "Судово-юридична газета",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQWV6LXBvMjdkam9SdWVycHFwNEdDUy02Q2xuN09XUHhFVE1VZ0ZmRE16bnRfZ0J0MWFHSUhSSTF0WTlSNURXTGo4ODVUOXBnVjdGWlZiQVhtcG5TcWREZ2wzNnlFekwyV1Z4Y0Zua0tZckx6UFFLTWNnZDNESm5CdDN5N3plLTlFaUc5LVpQMEdfV1hiSjlNSW1XMUZMQnI5RG1GWTNfMjdpdjRzdUtFWVJrSGFmT3Qya1RtY3EzMl9mVTZhNnZNQ1dIWnFlM3dHVS1Ia2E0TElrci1HRk44S2dKUmVTRGtiZlZ5M2xPdU1hVndPa0thV3MyY3M5NVJva2JsM2lGWTNVREJ1Y3VsdDRjd3FlWVBJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophreniform disorder",
+          "keyword": "schizophreniform disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1e4a3b3cf3f",
+      "title": "Schizophrenic person having mental breakdown at Harris Ave, Albany NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T00:37:12+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGdabndrWVNTZExDcS1CcE9TWUR0MEZublc4WWZHYkZfMTEtNkZDZjdYY3JIOWtXQ0k4WmJxMVBIVkk4N2dKS0tnMzVjY3ZsRmpCcDM1VVU3RE9QX1N4M3hSVXRoTlNIUjdzY29PMWJHNGE4Y05qWTFvemNCd2RFOFFUNXhCTVlaRzBLR1RrbXFPMVNRTTlQcDhjT2RCUzFrUktaVmZMZ3BrdnM1YzVYaVFvMHNuZnlBUDVIUUt1dTRjWV9kaGlhMVNGUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenic",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a68111940cdb",
+      "title": "Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline",
+      "published": "2026-12-20T00:12:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ee880083d95",
+      "title": "A tiny implant could change how doctors treat rheumatoid arthritis - ClickOnDetroit | WDIV Local 4",
+      "published": "2026-12-19T10:00:01+00:00",
+      "sources": [
+        {
+          "name": "ClickOnDetroit | WDIV Local 4",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f1e0fb28352",
+      "title": "Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing",
+      "published": "2026-12-19T07:13:07+00:00",
+      "sources": [
+        {
+          "name": "ET Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e9aea5b07ba4",
+      "title": "Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News",
+      "published": "2026-12-18T19:25:40+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "094d60cc8450",
+      "title": "Schizophrenic woman begs not to be jailed for TV licence blunder - The Telegraph",
+      "published": "2026-12-18T09:07:00+00:00",
+      "sources": [
+        {
+          "name": "The Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHRfX1FDVlVGOUFjc2daR25IbFNTSGQybWZ2eWY2d0wzRzJwMjM4b1BsS1NPYjdVbFUybVFqRldPWDFjSkp5WUstMi1EY1BIX1U4TGZKSVpJekE0OE0xUlY1WTBBdFhSVHcxaEJQQkxvM1lpU0o0TXRZRE1Fc0trN3NNQ19mcGhna0RlRnVISGRiSklHYkdmbFc3OG5qZkQ2N3lTSjItRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenic",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42f32eac895b",
+      "title": "Prostate Cancer Therapeutics Market Outlook Analyzes Industry Opportunities and Growth Trends",
+      "published": "2026-12-18T06:24:54+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a997e1fb4a7f",
+      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome",
+      "published": "2026-12-17T16:49:33+00:00",
+      "sources": [
+        {
+          "name": "Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs syndrome",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f15ab141d95",
+      "title": "RLStop founder answers common questions about restless legs at night",
+      "published": "2026-12-17T15:16:05+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c19d428a4a7",
+      "title": "'I grabbed the knife and stabbed him' - Schizophrenic when he stabbed stepfather 18 times, court hears - Irish Mirror",
+      "published": "2026-12-16T20:08:07+00:00",
+      "sources": [
+        {
+          "name": "Irish Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDVfUnNMcDBxSWFXQmV6QXE3R3NEcjgtekJFVDdKRGdJZlc5cFRtVjNlaDUwN2UwM1I1ZU9BYy1fZGlSQzFxMmZzNU9PXy11OVhCMlBXdUxPSWxvMl9ScC0wRHRnYTB1VmJ0RGJYZ2t3dmtKVEJkQktrdWJMM0czMEJ6Z2lYd9IBiwFBVV95cUxPRFcwa2dPOHpfV2hxdTdYcGs5dl9PSlYzaVZuTW1RQmxVWFlXTXRVVnN0OEhOeTdUdm5ZaV9FSXBmQU8weU9fQm15bzdhQ1l2R1p3dDU5a2VEWHZIakxxbnB0Ymp4NGM2X1laQXBnVWhybW9MZ0lybkEtWER4N1V2aXBvR0twUUgxamZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenic",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55b1c54a8455",
+      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - The Missoulian",
+      "published": "2026-12-16T00:15:00+00:00",
+      "sources": [
+        {
+          "name": "The Missoulian",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5"
+        },
+        {
+          "name": "The Napa Valley Register",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRW40LUdYbXFSZXk4M0U4d0ZpdXNpVmtRV09BTnpPUjFVWkVxRU52VzhiQ196ZkRvOWdTQ3ZUc25kVXNBVGt6b29UNjFSNnVNUE5jbTdUdWRFMmVMRUlLckFtVjF3Vm0tWmkxRUVDTWlmaEdtQnd4WUJvV1pVWHp1RVBzTmxka1k5ZUluYncxb1R6S1lSaURWU04zSVdtNFBCRm81SzZRanpqd25hSTdHMEJqS0dQOWFBSWNXYk9LMFZvemtRU1NrdUt5WlMtTVl1OEZyaW1CTkdQTjVRNWJLS2p6YjZUdTRPcVJnRkdIbWZLdV9wd3ZFajA0YnpXNk9fNEtUbGh5LTNfYktOckNGblVRNUhTLUc1WFRSa19Jc2xzdXJpMnpDdUFuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs syndrome",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1392ecdc4d4",
+      "title": "Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine",
+      "published": "2026-12-16T00:04:52+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Magazine",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "tramadol",
+          "name": "Tramadol",
+          "slug": "tramadol",
+          "url": "/drugs/tramadol/"
+        },
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05709e2ac39c",
+      "title": "Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders",
+      "published": "2026-12-15T20:12:03+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b9fd47a0f2f",
+      "title": "Pyridostigmine-Associated Hyperbromidemia and Pseudohyperchloremia Without Clinical Bromism in a Patient With Myasthenic Crisis: A Case Report",
+      "published": "2026-12-15T18:12:09+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRjRmdzVUT2swYUtGNjd2Sk5VMUxLMEJmb0Y0NVZTX3lYcGhOR1lqMlg0empRa2RrVW1zWDdTWFRONV9xeEZHZ2pVcDdNZU5iWk14Zk5OZFZZTWo4MXZLblpSR1ppUWRvZGlMSXllRFFIZHFSaTYyb1EwRHpkZjEzVEhXQmVOZnFIeVFiUms4NkpFUWRIbC1qQkkyaFMzZEU0MWxxdkxsdzJPa2EwSTRrQXlrQV92bHR0RkxCZ1Q2SlF4cVJ3Ri1JSHlYS25zLXBKUWx2dkFSeDFCOFViMDBtTGU4dHZJVEpZSHBmZE1nLXFLd3E0S08zUm5TajM5S21TWjhscVhyUzdqRkFI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "pyridostigmine",
+          "name": "Pyridostigmine",
+          "slug": "pyridostigmine",
+          "url": "/drugs/pyridostigmine/"
+        }
+      ]
+    },
     {
       "id": "110f884bf365",
       "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge - The Guardian",
@@ -4709,140 +6054,6 @@
       ]
     },
     {
-      "id": "a68111940cdb",
-      "title": "Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline",
-      "published": "2026-12-20T00:12:00+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myositis",
-          "keyword": "myositis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9ee880083d95",
-      "title": "A tiny implant could change how doctors treat rheumatoid arthritis - ClickOnDetroit | WDIV Local 4",
-      "published": "2026-12-19T10:00:01+00:00",
-      "sources": [
-        {
-          "name": "ClickOnDetroit | WDIV Local 4",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rheumatoid arthritis",
-          "keyword": "rheumatoid arthritis",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "fluorescein",
-              "name": "Fluorescein",
-              "url": "/drugs/fluorescein/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "rifapentine",
-              "name": "Rifapentine",
-              "url": "/drugs/rifapentine/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            },
-            {
-              "slug": "warfarin",
-              "name": "Warfarin",
-              "url": "/drugs/warfarin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2f1e0fb28352",
-      "title": "Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing",
-      "published": "2026-12-19T07:13:07+00:00",
-      "sources": [
-        {
-          "name": "ET Manufacturing",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "0c9788a462b7",
       "title": "Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues",
       "published": "2026-12-19T01:15:55+00:00",
@@ -4940,67 +6151,6 @@
         {
           "name": "Bioengineer.org",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e9aea5b07ba4",
-      "title": "Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News",
-      "published": "2026-12-18T19:25:40+00:00",
-      "sources": [
-        {
-          "name": "Pulmonary Hypertension News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5"
         }
       ],
       "keywords": [
@@ -5196,41 +6346,6 @@
       ]
     },
     {
-      "id": "a997e1fb4a7f",
-      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome",
-      "published": "2026-12-17T16:49:33+00:00",
-      "sources": [
-        {
-          "name": "Webull",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs syndrome",
-          "related_drugs": [
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d3c1b3ee29cb",
       "title": "Serum Biomarkers Were Associated With Disability Severity in Cross-Sectional RRMS Study",
       "published": "2026-12-17T15:17:15+00:00",
@@ -5250,41 +6365,6 @@
               "slug": "dactinomycin",
               "name": "Dactinomycin",
               "url": "/drugs/dactinomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0f15ab141d95",
-      "title": "RLStop founder answers common questions about restless legs at night",
-      "published": "2026-12-17T15:16:05+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs",
-          "related_drugs": [
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
             }
           ]
         }
@@ -5409,134 +6489,6 @@
               "url": "/drugs/varenicline/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "55b1c54a8455",
-      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - The Missoulian",
-      "published": "2026-12-16T00:15:00+00:00",
-      "sources": [
-        {
-          "name": "The Missoulian",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5"
-        },
-        {
-          "name": "The Napa Valley Register",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRW40LUdYbXFSZXk4M0U4d0ZpdXNpVmtRV09BTnpPUjFVWkVxRU52VzhiQ196ZkRvOWdTQ3ZUc25kVXNBVGt6b29UNjFSNnVNUE5jbTdUdWRFMmVMRUlLckFtVjF3Vm0tWmkxRUVDTWlmaEdtQnd4WUJvV1pVWHp1RVBzTmxka1k5ZUluYncxb1R6S1lSaURWU04zSVdtNFBCRm81SzZRanpqd25hSTdHMEJqS0dQOWFBSWNXYk9LMFZvemtRU1NrdUt5WlMtTVl1OEZyaW1CTkdQTjVRNWJLS2p6YjZUdTRPcVJnRkdIbWZLdV9wd3ZFajA0YnpXNk9fNEtUbGh5LTNfYktOckNGblVRNUhTLUc1WFRSa19Jc2xzdXJpMnpDdUFuUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs syndrome",
-          "related_drugs": [
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f1392ecdc4d4",
-      "title": "Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine",
-      "published": "2026-12-16T00:04:52+00:00",
-      "sources": [
-        {
-          "name": "Pharmacy Magazine",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "tramadol",
-          "name": "Tramadol",
-          "slug": "tramadol",
-          "url": "/drugs/tramadol/"
-        },
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs",
-          "related_drugs": [
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9b9fd47a0f2f",
-      "title": "Pyridostigmine-Associated Hyperbromidemia and Pseudohyperchloremia Without Clinical Bromism in a Patient With Myasthenic Crisis: A Case Report",
-      "published": "2026-12-15T18:12:09+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRjRmdzVUT2swYUtGNjd2Sk5VMUxLMEJmb0Y0NVZTX3lYcGhOR1lqMlg0empRa2RrVW1zWDdTWFRONV9xeEZHZ2pVcDdNZU5iWk14Zk5OZFZZTWo4MXZLblpSR1ppUWRvZGlMSXllRFFIZHFSaTYyb1EwRHpkZjEzVEhXQmVOZnFIeVFiUms4NkpFUWRIbC1qQkkyaFMzZEU0MWxxdkxsdzJPa2EwSTRrQXlrQV92bHR0RkxCZ1Q2SlF4cVJ3Ri1JSHlYS25zLXBKUWx2dkFSeDFCOFViMDBtTGU4dHZJVEpZSHBmZE1nLXFLd3E0S08zUm5TajM5S21TWjhscVhyUzdqRkFI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "pyridostigmine",
-          "name": "Pyridostigmine",
-          "slug": "pyridostigmine",
-          "url": "/drugs/pyridostigmine/"
         }
       ]
     },
@@ -9183,61 +10135,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "42f32eac895b",
-      "title": "Prostate Cancer Therapeutics Market Outlook Analyzes Industry Opportunities and Growth Trends",
-      "published": "2026-12-18T06:24:54+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
             }
           ]
         }

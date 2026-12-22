@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Clozapine News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
 <li>Tourette syndrome</li>
 <li>trichotillomania</li>
-<li>schizophreniform disorder</li>
+<li class="indication-matched">schizophreniform disorder<span class="indication-tag">📰 schizophreniform disorder</span></li>
 <li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar disorder</span></li>
 <li>major affective disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
@@ -140,6 +140,16 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVFaaHdLS
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
+
+---
+
+### [The Military Medical Commission Declared a Man with Schizophreniform Disorder Unfit, but a Year Later He Was Mobilized — The Court Applied the "Fruit of the Poisonous Tree" Doctrine - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxNQWV6LXBvMjdkam9SdWVycHFwNEdDUy02Q2xuN09XUHhFVE1VZ0ZmRE16bnRfZ0J0MWFHSUhSSTF0WTlSNURXTGo4ODVUOXBnVjdGWlZiQVhtcG5TcWREZ2wzNnlFekwyV1Z4Y0Zua0tZckx6UFFLTWNnZDNESm5CdDN5N3plLTlFaUc5LVpQMEdfV1hiSjlNSW1XMUZMQnI5RG1GWTNfMjdpdjRzdUtFWVJrSGFmT3Qya1RtY3EzMl9mVTZhNnZNQ1dIWnFlM3dHVS1Ia2E0TElrci1HRk44S2dKUmVTRGtiZlZ5M2xPdU1hVndPa0thV3MyY3M5NVJva2JsM2lGWTNVREJ1Y3VsdDRjd3FlWVBJ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizophreniform disorder</span>
+
+<span class="news-basis">Link: “schizophreniform disorder” → predicted indication “schizophreniform disorder” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxNQWV6LXBvMjdkam9SdWVycHFwNEdDUy02Q2xuN09XUHhFVE1VZ0ZmRE16bnRfZ0J0MWFHSUhSSTF0WTlSNURXTGo4ODVUOXBnVjdGWlZiQVhtcG5TcWREZ2wzNnlFekwyV1Z4Y0Zua0tZckx6UFFLTWNnZDNESm5CdDN5N3plLTlFaUc5LVpQMEdfV1hiSjlNSW1XMUZMQnI5RG1GWTNfMjdpdjRzdUtFWVJrSGFmT3Qya1RtY3EzMl9mVTZhNnZNQ1dIWnFlM3dHVS1Ia2E0TElrci1HRk44S2dKUmVTRGtiZlZ5M2xPdU1hVndPa0thV3MyY3M5NVJva2JsM2lGWTNVREJ1Y3VsdDRjd3FlWVBJ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJ
 <span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
-
----
-
-### [Paris Fury Reveals How Tyson's Bipolar Disorder Strained Marriage](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVUjZLeENqWkxOclJzSGc0cUtUT0FFVFJkUHJvNGdySjUzSkR2OTlfZzZhUGczZFRveF9wekpYM2VxTkVPNGxiY01EckQ3cHQ3STE0cEU3MXpOeGdrR1dzRmxNUmkzcG1lYWFLS3ZIVQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVUjZLeENqWkxOclJzSGc0cUtUT0FFVFJkUHJvNGdySjUzSkR2OTlfZzZhUGczZFRveF9wekpYM2VxTkVPNGxiY01EckQ3cHQ3STE0cEU3MXpOeGdrR1dzRmxNUmkzcG1lYWFLS3ZIVQ?oc=5)
 
 ---
 

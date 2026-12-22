@@ -120,7 +120,7 @@
     {
       "url": "/news/amikacin/",
       "title": "Amikacin News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/typhoid-fever/",
@@ -130,7 +130,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/aminophylline/": [
@@ -147,7 +147,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -159,7 +159,7 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/gout/",
@@ -169,7 +169,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/trichotillomania/",
@@ -441,7 +441,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/leprosy/",
@@ -499,12 +499,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Bromocriptine News",
-      "count": 25
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 25
+      "count": 36
     }
   ],
   "/drugs/budesonide/": [
@@ -606,7 +606,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/tuberculosis/",
@@ -630,12 +630,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Cefazolin News",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/pneumonia/",
       "title": "pneumonia News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/endocarditis/",
@@ -856,7 +856,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/tendinitis/",
@@ -889,6 +889,11 @@
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 5
+    },
+    {
+      "url": "/news/schizophreniform-disorder/",
+      "title": "schizophreniform disorder News",
+      "count": 1
     },
     {
       "url": "/news/trichotillomania/",
@@ -1204,7 +1209,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "respiratory failure News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -1312,8 +1317,8 @@
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "COPD (obstructive lung disease) News",
-      "count": 29
+      "title": "chronic obstructive pulmonary disease (obstructive lung disease) News",
+      "count": 30
     },
     {
       "url": "/news/glaucoma/",
@@ -1461,12 +1466,12 @@
     {
       "url": "/news/fluorescein/",
       "title": "Fluorescein News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -1478,7 +1483,7 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/phobic-disorder/",
@@ -1489,6 +1494,11 @@
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 5
+    },
+    {
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 1
     }
   ],
   "/drugs/fluphenazine/": [
@@ -1567,12 +1577,12 @@
     {
       "url": "/news/haloperidol/",
       "title": "Haloperidol News",
-      "count": 25
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 25
+      "count": 36
     }
   ],
   "/drugs/halothane/": [
@@ -1700,7 +1710,7 @@
     {
       "url": "/news/iodixanol/",
       "title": "Iodixanol News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1710,7 +1720,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/iohexol/": [
@@ -1744,7 +1754,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/ioversol/": [
@@ -1766,7 +1776,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/ipratropium/": [
@@ -1846,12 +1856,12 @@
     {
       "url": "/news/isoxsuprine/",
       "title": "Isoxsuprine News",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "respiratory failure News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/vascular-disease/",
@@ -2088,7 +2098,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 17
+      "count": 21
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -2144,7 +2154,7 @@
     {
       "url": "/news/mesalazine/",
       "title": "Mesalazine News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2154,7 +2164,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/seborrheic-keratosis/",
@@ -2205,7 +2215,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 17
+      "count": 21
     }
   ],
   "/drugs/methylphenidate/": [
@@ -2435,7 +2445,7 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/gout/",
@@ -2445,7 +2455,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2467,12 +2477,12 @@
     {
       "url": "/news/nitroglycerin/",
       "title": "Nitroglycerin News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 17
+      "count": 21
     }
   ],
   "/drugs/nitroprusside/": [
@@ -2494,19 +2504,19 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 17
+      "count": 21
     }
   ],
   "/drugs/norepinephrine/": [
     {
       "url": "/news/norepinephrine/",
       "title": "Norepinephrine News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "COPD (obstructive lung disease) News",
-      "count": 29
+      "title": "chronic obstructive pulmonary disease (obstructive lung disease) News",
+      "count": 30
     }
   ],
   "/drugs/octreotide/": [
@@ -2660,12 +2670,12 @@
     {
       "url": "/news/piperacillin/",
       "title": "Piperacillin News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2837,7 +2847,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Rifampicin News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2847,7 +2857,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/tuberculosis/",
@@ -2879,7 +2889,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/tuberculosis/",
@@ -3007,12 +3017,12 @@
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -3058,12 +3068,12 @@
     {
       "url": "/news/selegiline/",
       "title": "Selegiline News",
-      "count": 25
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenic (schizophrenia) News",
-      "count": 25
+      "count": 36
     }
   ],
   "/drugs/sennosides/": [
@@ -3080,6 +3090,18 @@
     {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
+      "count": 1
+    }
+  ],
+  "/drugs/sertraline/": [
+    {
+      "url": "/news/sertraline/",
+      "title": "Sertraline News",
+      "count": 1
+    },
+    {
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
       "count": 1
     }
   ],
@@ -3557,7 +3579,7 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/typhoid-fever/",
@@ -3565,13 +3587,13 @@
       "count": 10
     },
     {
-      "url": "/news/streptococcal-pneumonia/",
-      "title": "pneumococcal pneumonia (streptococcal pneumonia) News",
-      "count": 1
-    },
-    {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
+      "count": 2
+    },
+    {
+      "url": "/news/streptococcal-pneumonia/",
+      "title": "pneumococcal pneumonia (streptococcal pneumonia) News",
       "count": 1
     }
   ],
@@ -3594,7 +3616,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -3618,12 +3640,12 @@
     {
       "url": "/news/warfarin/",
       "title": "Warfarin News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/zolpidem/": [
