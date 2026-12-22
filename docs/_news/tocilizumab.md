@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tocilizumab. 5 predicted indications."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tocilizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tocilizumab?">
-<strong>Tocilizumab</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Tocilizumab</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Back Pain That Eases With Movement May Signal Ankylosing Spondylitis - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
+
+---
+
+### [Axial Spondyloarthritis Treatment Guidelines Updated With NSAIDs as First-Line Therapy](https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2h6SUhkRm9LRDNuaWZtamcwYms0am1xaGpJUlFRMF9DMDN3dXh0cV9jYVBxVHE0NG8yVzN2RVkwanFlb0pWMVJkQlJSam5ZczlYWVB6dHFQSjF1cmVzX2puUmpxVWpSaWV1TVoxVkVKOGNFY0ZtV3pCWEp4QVhpY0FpUFYyVnlreUE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2h6SUhkRm9LRDNuaWZtamcwYms0am1xaGpJUlFRMF9DMDN3dXh0cV9jYVBxVHE0NG8yVzN2RVkwanFlb0pWMVJkQlJSam5ZczlYWVB6dHFQSjF1cmVzX2puUmpxVWpSaWV1TVoxVkVKOGNFY0ZtV3pCWEp4QVhpY0FpUFYyVnlreUE?oc=5)
 
 ---
 

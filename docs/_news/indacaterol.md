@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5)
 
@@ -151,6 +151,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE
 <span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+---
+
+### [Cabaletta Bio Pauses All RESET Trials After Myositis Patient Dies Following CAR-T Infusion - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUGpPcEx0QUpYWXJxVXdiRHRGb2kzampQbEdKUnZsSndVX19jUTB1N1RsdlBBTTJDdVJIMGN2OW80dFJwdHk4VHdabTdCWnl0dWJTOUFHRlZuMVZPbVViSjBUY1hSMkRhTE5KU2N4OURwUGdCckE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUGpPcEx0QUpYWXJxVXdiRHRGb2kzampQbEdKUnZsSndVX19jUTB1N1RsdlBBTTJDdVJIMGN2OW80dFJwdHk4VHdabTdCWnl0dWJTOUFHRlZuMVZPbVViSjBUY1hSMkRhTE5KU2N4OURwUGdCckE?oc=5)
 
 ---
 

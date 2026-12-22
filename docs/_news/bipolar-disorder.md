@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 11 articles, 2 related drugs."
+description: "Health news about bipolar (bipolar disorder). 21 articles, 2 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,87 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (11)
+## Related News (21)
+
+### [Train GPs to spot signs of bipolar to speed up diagnoses, experts urge - The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
+
+2026-12-21
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
+
+---
+
+### [Experts Call for Better Bipolar Training for GPs - Oz Arab Media](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUU55S1l0LURwWXJXeC1HbUp4LUdUbzZBdVlEbWdMQTRETlprYUY2UFVqWFBZdG12bHBmUTk1ZmhtOVFyeFVWQVZ1YjZTV29PNjhOWUMtdlJBNTZsV3M1dVpiUzc2Ni14V2tyci0wMWhoblM5c3JEMG1nRWM3N0tuUXdxeEJVeVUzbEdIdDZEWDVDWXFmanMyMDJlcHpRMjNxcVFKRFpOd2M1aS0xV29xWV91MHBzNGZrakhmcHItTllmaXZIRGZ2UG9pUUd3UFlFSUFYUjBJRjVsRy1rSVVFTkxrLVBlNGFndjlZbVJnMHR5NEZV?oc=5)
+
+2026-12-21
+
+Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUU55S1l0LURwWXJXeC1HbUp4LUdUbzZBdVlEbWdMQTRETlprYUY2UFVqWFBZdG12bHBmUTk1ZmhtOVFyeFVWQVZ1YjZTV29PNjhOWUMtdlJBNTZsV3M1dVpiUzc2Ni14V2tyci0wMWhoblM5c3JEMG1nRWM3N0tuUXdxeEJVeVUzbEdIdDZEWDVDWXFmanMyMDJlcHpRMjNxcVFKRFpOd2M1aS0xV29xWV91MHBzNGZrakhmcHItTllmaXZIRGZ2UG9pUUd3UFlFSUFYUjBJRjVsRy1rSVVFTkxrLVBlNGFndjlZbVJnMHR5NEZV?oc=5)
+
+---
+
+### [Kremlin blasts 'bipolar' Andy Burnham and Wes Streeting over plot to 'screw Russia up' - Daily Star](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM25lbEFwN1d3eXNxSGxTdTE3WlpBYjg0YVh4cHExUldEeGRLR2Vuc0ZqY1pBZEwzdVd2Y1FjckMyS2h5ZzVOdDhtWnVzZld6aXptWTZmUHRaa2lKY0l3bGlUVzZncGtQbHlvTk1IUHc2ZXhCbzZwR1JCZTZLM21KV3VvemdwVEgyVHdtS04tUGN5aHM?oc=5)
+
+2026-12-21
+
+Source: [Daily Star](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM25lbEFwN1d3eXNxSGxTdTE3WlpBYjg0YVh4cHExUldEeGRLR2Vuc0ZqY1pBZEwzdVd2Y1FjckMyS2h5ZzVOdDhtWnVzZld6aXptWTZmUHRaa2lKY0l3bGlUVzZncGtQbHlvTk1IUHc2ZXhCbzZwR1JCZTZLM21KV3VvemdwVEgyVHdtS04tUGN5aHM?oc=5)
+
+---
+
+### ["Psycho recognize Psycho," "Unhinged bipolar fighters" - Fans got crazy as Josh Hokit faces off against Khamzat Chimaev](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRms2MFN0T2NFMy11dW8wUzVRaWF0Y2RIRFM2anp4TGJvcE5BdHRNczZWZDEzSFVnTkhGa2lDZjJDYTZCZGFoSmpiRmg2aGc2QXJxX3hFS19UMEx6UGJZZWNoOVhrdWtDZ09pZTRaQkl3bC10ZUVZWXVZZWVuNVNxT1hIajlVekF4aDR0TzRrTnpLT2lKZUtablJkU3dTb2JzRUdSTjJaQlctTGtMVEJGaV84NTlUenRJRzdsdTh1c2JWdzBKVGhMUjJzRF9VYlE?oc=5)
+
+2026-12-21
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRms2MFN0T2NFMy11dW8wUzVRaWF0Y2RIRFM2anp4TGJvcE5BdHRNczZWZDEzSFVnTkhGa2lDZjJDYTZCZGFoSmpiRmg2aGc2QXJxX3hFS19UMEx6UGJZZWNoOVhrdWtDZ09pZTRaQkl3bC10ZUVZWXVZZWVuNVNxT1hIajlVekF4aDR0TzRrTnpLT2lKZUtablJkU3dTb2JzRUdSTjJaQlctTGtMVEJGaV84NTlUenRJRzdsdTh1c2JWdzBKVGhMUjJzRF9VYlE?oc=5)
+
+---
+
+### [Haile Clacken Bipolar Foundation Holds Eighth Gala in New York - South Florida Caribbean News](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZDVhZnFHOFVIY1JjS1kxNGxYejdfY2hOeFk5UWhoWVNwMEdwNWJCbmtWaTYxMWF2T1ktNDM3ZjhoUVY2MFFBX2FyRGxWa2RoY2sySVlRYkxSdjRWVENmQWhXNGg3RnlvUnVWSnItbzM?oc=5)
+
+2026-12-21
+
+Source: [South Florida Caribbean News](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZDVhZnFHOFVIY1JjS1kxNGxYejdfY2hOeFk5UWhoWVNwMEdwNWJCbmtWaTYxMWF2T1ktNDM3ZjhoUVY2MFFBX2FyRGxWa2RoY2sySVlRYkxSdjRWVENmQWhXNGg3RnlvUnVWSnItbzM?oc=5)
+
+---
+
+### [Early Keto Diet Trials Show Improved Weight and Blood Sugar Markers in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+2026-12-21
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdBM2JZbmswTlI1NW9DR1Bod3djb0YtVDNWM1BlZmF4ZnRzQ1I4VEExNzkzajRFWWc5eURSOHFzVmMyTG11MzJHV2NLbHVHLWtWeE9yUUlBSFZlMENJWm5vU29wRjNKRHZVX1dTR3BEU3NYVmxjVUxmN3VuanZhNWJJRDBoZTU1TEE?oc=5)
+
+---
+
+### [Bipolar Caregivers Describe Adaptation Alongside Persistent Distress](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+2026-12-20
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+---
+
+### [Well-being check for person with bipolar disorder at apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFlHeTJQaWlMd3UzMHpQMnBaNld0X0k4Mnh6dWJfTncyZmwxQUlsNFB1bEN0OVBhSmQ4WFVxMmg5R0QyZTVYRjRYNHplcWlCRjdYWmsxQVROcVFxVUFSZ3FhcUpwZ2MyMEU0TzRKUE5hS2pTOXU4cnRld19SRHBIcWNZWVdBS0h6Nk11eUJTRF9YazE4N2ZQb1VPY3VqRGE0NjdHUldQNVAtYWRsWjdIbDYxVDBjV1U4Nk9yY2ZhZmlHSGNaQVE?oc=5)
+
+---
+
+### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+2026-12-18
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+---
+
+### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
 
 ### [Bipolar Depression Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXdmM1pGMHJYMThlVHlZM3M0VklEU0o1VDJLalJyRzB5TTVkMzFPY01QbkFGLXF6OE01c01zSXVXMXhXbEo5REU4eFBiTFZYdEp3TGcyRlljTWhPMWtGdkJTaXlPV1dzRmh3cG9HVFl0ZWQyWWJHNjIwcGdFczFDNC1vV3RjM0Y0X2pFTzVHU2R6QQ?oc=5)
 

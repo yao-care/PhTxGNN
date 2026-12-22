@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,147 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (25)
+
+### [Ipsen Licenses Corellia's Preclinical Blood Cancer ADC in Up-to-$880M Deal](https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTFlZeHRkbDF4enFwdG5HRXBCVkY3eWF6S2pTTHZqWEdCMDBKeHZfWVlzWFNqUnd0bzBnSlNnWDJldXA5Sk5QX3I1NGdsMGJIN0FDT0RNMFloTlJCX0pkTUd1RGp5SkpqMDhDa0RLQXNvODRnYmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTFlZeHRkbDF4enFwdG5HRXBCVkY3eWF6S2pTTHZqWEdCMDBKeHZfWVlzWFNqUnd0bzBnSlNnWDJldXA5Sk5QX3I1NGdsMGJIN0FDT0RNMFloTlJCX0pkTUd1RGp5SkpqMDhDa0RLQXNvODRnYmc?oc=5)
+
+---
+
+### [Ipsen strengthens ADC pipeline with $880M deal for preclinical blood cancer asset - Fierce Biotech](https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3VOdWxKUUdXT0RDMGp6QVMyWWZYYTZ1Yk1mMnpDTEpEOEZ3c1RiX3AyMnQtdUdPd2NSOFJsNkpPUkRhYmhXYTF4RUVYRU9CZXFvY1dQSmZSaHV3LWFGMHNFc2lYZ2IxbXlYYzB6TjdMa0RBOFFuZEdrV1pITWQwMG1acU9ZTkdHd0pEVUJpUWY2ZHdCWVZ3WWk5Rl92UmtERnhHVXFrOHFaYllUWWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3VOdWxKUUdXT0RDMGp6QVMyWWZYYTZ1Yk1mMnpDTEpEOEZ3c1RiX3AyMnQtdUdPd2NSOFJsNkpPUkRhYmhXYTF4RUVYRU9CZXFvY1dQSmZSaHV3LWFGMHNFc2lYZ2IxbXlYYzB6TjdMa0RBOFFuZEdrV1pITWQwMG1acU9ZTkdHd0pEVUJpUWY2ZHdCWVZ3WWk5Rl92UmtERnhHVXFrOHFaYllUWWc?oc=5)
+
+---
+
+### [Ipsen’s $880M Corellia ADC deal pads blood cancer push](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlB3UlFZRENuejROWkVLREtqTUJ5cktRbUNhVlhtbGh3R3VRUXJzRFpOV1p1bHdKQnlRVm95d20zSm9ncUdtSjBXV2djcEZlRGpaa3F3a21KRkk5UFFCUi1peGt0SFplZ19MS3BlRURYcEp0TkxnTktJZVFtSVdQWVNENlRvMXZEUEJZNE1xNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlB3UlFZRENuejROWkVLREtqTUJ5cktRbUNhVlhtbGh3R3VRUXJzRFpOV1p1bHdKQnlRVm95d20zSm9ncUdtSjBXV2djcEZlRGpaa3F3a21KRkk5UFFCUi1peGt0SFplZ19MS3BlRURYcEp0TkxnTktJZVFtSVdQWVNENlRvMXZEUEJZNE1xNA?oc=5)
+
+---
+
+### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+---
+
+### [Ipsen makes $880M bet on Corellia's preclinical blood cancer ADC - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tQTFtaWFBZlhjT1BrM253NlBzWHkwRzBhQXVYbnB1b3Y4SmZES0M1bHpPektkQTBkZlNTZ241bmJGSXJWQW12Ui1ZZFNBb0pqNWtR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tQTFtaWFBZlhjT1BrM253NlBzWHkwRzBhQXVYbnB1b3Y4SmZES0M1bHpPektkQTBkZlNTZ241bmJGSXJWQW12Ui1ZZFNBb0pqNWtR?oc=5)
+
+---
+
+### [Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M - Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2VDUXY2V3RNWm5vdFZncjVfT3h4THNMUUdzbmR5OUk5OUhxRTNyNzRhcDlSQnVVWVlBTDFzLVFGSGhOMjJVNTYzTng2YWJUV01Db2xESFlzNHJtY3JOV0tlMUE4XzZqQnI1YXd5VDhBdFdjMWlxdmpTalhIem1jTUlfYmRQeXI4WS1KbVVseHZ1Y0sxMmZTVmMwRzJSdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2VDUXY2V3RNWm5vdFZncjVfT3h4THNMUUdzbmR5OUk5OUhxRTNyNzRhcDlSQnVVWVlBTDFzLVFGSGhOMjJVNTYzTng2YWJUV01Db2xESFlzNHJtY3JOV0tlMUE4XzZqQnI1YXd5VDhBdFdjMWlxdmpTalhIem1jTUlfYmRQeXI4WS1KbVVseHZ1Y0sxMmZTVmMwRzJSdw?oc=5)
+
+---
+
+### [Jin Sung Beats Blood Cancer, Cancels Vocal Cord Surgery Fearing Voice Loss](https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXJmS1BCTGxFY3JxM1l3YXB2eWo4ZHJJeTBBM3E3NF9WSVdpMUR6a19tOF8xdUpWZnlqeEtfSFlLWmxScmdXNlgxVGk1QkRESkprSzN0VDJydHdxQzhtNjVubTNpb2wtNGxLc0M0RXl0VmcweHF4WmhUcS00TExZd2lCbw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXJmS1BCTGxFY3JxM1l3YXB2eWo4ZHJJeTBBM3E3NF9WSVdpMUR6a19tOF8xdUpWZnlqeEtfSFlLWmxScmdXNlgxVGk1QkRESkprSzN0VDJydHdxQzhtNjVubTNpb2wtNGxLc0M0RXl0VmcweHF4WmhUcS00TExZd2lCbw?oc=5)
+
+---
+
+### [Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5)
+
+---
+
+### [Blood cancer patients talk about the symptoms that helped them detect the disease.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3Q4TWdCQTRDS0J6X1RPRm4yNnVYanNCNW9VckMzZ2lCMXRHcXE4UW10VjJhaVJxMzl3LTF1d2NpX2x6Tlkxd0JsaHVuOHFQRVJRS0dxSTVtMVhiYVdxOXVORFhUazBXN1JRZTJqOFBYX1hhT05NZXVpcDlLT0xjN0dxMmp2MkZKTUVTMXltZUE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3Q4TWdCQTRDS0J6X1RPRm4yNnVYanNCNW9VckMzZ2lCMXRHcXE4UW10VjJhaVJxMzl3LTF1d2NpX2x6Tlkxd0JsaHVuOHFQRVJRS0dxSTVtMVhiYVdxOXVORFhUazBXN1JRZTJqOFBYX1hhT05NZXVpcDlLT0xjN0dxMmp2MkZKTUVTMXltZUE?oc=5)
+
+---
+
+### [Lore Gruenbaum: Second Grant to Blood Cancer United to Advance Agentic AI in Clinical Trials](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5)
+
+---
+
+### [Johnson & Johnson (JNJ) Reported New Blood Cancer And Rare Disease Breakthroughs - Simply Wall St](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUC04QldSblhfZGlqWV9EY1g3cF9TUXpWYlNKcnRIYnlOc05yeXllNno5UExGWEFsMmVCcEVLdkoxNW9CbkxYZkFEb2ZWSUJjak9uMjNycHRZeEI5RVNTR1V0VTlqZUp2eFp3U3NvVmFrTWtJeGVoam5QOXdoNFhjSjJuclFObFFpOWRpN3NtaWtoTDlQWl83UUVjVmR0bFFHNThvYjlNVmxBUkJPQlUtRDhncTc4QkZBcWxVdmN2Q1V3R3ppQ2dNUDVZUnNIN2FrbG14LWlSV2ZDZHE1X1pJ0gHkAUFVX3lxTE1mLVVUamFaQ0NlelVkSjlSRFFYZFVEMHJaaXk2SXkyV1loT0xBZzRZSUhEZmR4enBULWszeDlMRmM0VXZ6V3hHNllQemV1dF9IMkhrOHNWcDF0Y2poWVVZZU83UzRGaUc3VGR4aV9CZER1ZkhELUhKS3BZQlhhVWcweDQtQ0ZRMFRLVmlkYjFtbVhpSUNnUTVoVFV4MFJ3RkJ3UkNUWWRId2gxVW9CRlNBVDZERHZ3b0xIOF9EeWFsTWdhZC1ZTjM1d1MwMlB2LXJrOHJlSlBHaHhhUUNYeWNnWEplZg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Simply Wall St](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUC04QldSblhfZGlqWV9EY1g3cF9TUXpWYlNKcnRIYnlOc05yeXllNno5UExGWEFsMmVCcEVLdkoxNW9CbkxYZkFEb2ZWSUJjak9uMjNycHRZeEI5RVNTR1V0VTlqZUp2eFp3U3NvVmFrTWtJeGVoam5QOXdoNFhjSjJuclFObFFpOWRpN3NtaWtoTDlQWl83UUVjVmR0bFFHNThvYjlNVmxBUkJPQlUtRDhncTc4QkZBcWxVdmN2Q1V3R3ppQ2dNUDVZUnNIN2FrbG14LWlSV2ZDZHE1X1pJ0gHkAUFVX3lxTE1mLVVUamFaQ0NlelVkSjlSRFFYZFVEMHJaaXk2SXkyV1loT0xBZzRZSUhEZmR4enBULWszeDlMRmM0VXZ6V3hHNllQemV1dF9IMkhrOHNWcDF0Y2poWVVZZU83UzRGaUc3VGR4aV9CZER1ZkhELUhKS3BZQlhhVWcweDQtQ0ZRMFRLVmlkYjFtbVhpSUNnUTVoVFV4MFJ3RkJ3UkNUWWRId2gxVW9CRlNBVDZERHZ3b0xIOF9EeWFsTWdhZC1ZTjM1d1MwMlB2LXJrOHJlSlBHaHhhUUNYeWNnWEplZg?oc=5)
+
+---
+
+### [Blood cancer: Recognizing the signs and causes of the disease.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlFwNXc0UmlEMVlBaTNSeUlfLXJIRklvclFpVGgzVEtOUF9lMVV6dHdQbFNJak41ekJPUEJ6VEJxQTRfWkdOajRwdkF2U1VKb3owWTVBbE1YU25CYUdlU05HNzhYRFlEb3ZDdVF3YWw4alR0V2VJNEIwZzhOSU01TEREVjlQOXM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlFwNXc0UmlEMVlBaTNSeUlfLXJIRklvclFpVGgzVEtOUF9lMVV6dHdQbFNJak41ekJPUEJ6VEJxQTRfWkdOajRwdkF2U1VKb3owWTVBbE1YU25CYUdlU05HNzhYRFlEb3ZDdVF3YWw4alR0V2VJNEIwZzhOSU01TEREVjlQOXM?oc=5)
+
+---
+
+### [Director of the Leukemia Center speaks about blood cancer treatment.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
+
+---
+
+### [E. Anders Kolb։ Reflecting on Blood Cancer United’s Research and Initiatives at ASH 2026](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
+
+---
 
 ### [Four papers published in the scientific journal Blood to harmonize blood cancer classification — News-Medical](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN2pGWUFUa0hHbGg0dEM1VmFYUHNrNUFTRUdRUjNScHozakRUajBfRWxySVphWTY1T2ppdE5mOWI0SnVtZFNVQm5YdHZaZklJUERDVVltZVNERzVKZUlRMU8tNkJYRU9rT29PeHZ5TmVRQ1dXR1llbjBoV3puNm5JVUdlWFBmb2taRkVickRnSGowdk5qV2JxbG44ZXdrYkxoSHFWTVJVRFlTRV9kcG1ZQzJlMXVGb0lGeklLY3ZJLXFmNjJsdVFWUGNlSFdyN2hpSDRrTzhQOFVRRXNB?oc=5)
 

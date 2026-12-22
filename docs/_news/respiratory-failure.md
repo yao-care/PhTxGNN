@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 3 articles, 2 related drugs."
+description: "Health news about respiratory failure. 8 articles, 2 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>respiratory failure</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+2026-12-21
+
+Source: [stupidDOPE](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5) · [TODAY.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPakZHYmd0aExPZFg1ZFl0VlpMVHZKMXhZcnhUV1VQVWs4Um9UdTRqWC1pS291d3I1eGN4NlRuWF9PdzVnWVlfNU9yRFA0c0IxbUdoYkkzeW1raFpFZGFDTkVkc3ZOTXZDQjQwYXNlSlRQanJBdUY5X0E4dkxDN2NsWmc4SmhxNFphS1RBQUNGYS11MHdIVk1nZWM4Wk1KclZvcXpUbV9YT056TXR5Tmk2TWJLWWt1UQ?oc=5)
+
+---
+
+### [Frankie Valli Died of Pneumonia and Respiratory Failure at 92 - Hollywood Unlocked](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFJfb1pFUlJDUkNTRFJlUTdDUDd5V00tcHFUT1Q5UzVFOHM4NDJVbURpdU1kNjF5dlBVbXdSRENUSFp0Wk1lZkJLTG9Rd1d6bDJfaW9Wdng4QWRGbDlWRXZOSmJYOWFUb3BZcG52TlJNRVpaSEd5YUtUbE90RmZnVjhXNWxjSmpTX0F4R19Ec1Bwc1JYNVNn?oc=5)
+
+2026-12-21
+
+Source: [Hollywood Unlocked](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFJfb1pFUlJDUkNTRFJlUTdDUDd5V00tcHFUT1Q5UzVFOHM4NDJVbURpdU1kNjF5dlBVbXdSRENUSFp0Wk1lZkJLTG9Rd1d6bDJfaW9Wdng4QWRGbDlWRXZOSmJYOWFUb3BZcG52TlJNRVpaSEd5YUtUbE90RmZnVjhXNWxjSmpTX0F4R19Ec1Bwc1JYNVNn?oc=5)
+
+---
+
+### [Frankie Valli died of pneumonia due to respiratory failure: Report](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJLMy1PU2JTOUlPY3dMUzdjSkVRdzlVWFlkdHhtUTRrakFobW9qdXh2alc4TXVPbW5SbGE0NkhySk5uQkRaVWpuM3ZKYXFnbW4zdTZDZ0RUVWRGYS1MOGhLcTh5VG5ma2N4bVBtMmZLZFBpa1JFMWcyYTYyY1ZBY20?oc=5)
+
+2026-12-21
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJLMy1PU2JTOUlPY3dMUzdjSkVRdzlVWFlkdHhtUTRrakFobW9qdXh2alc4TXVPbW5SbGE0NkhySk5uQkRaVWpuM3ZKYXFnbW4zdTZDZ0RUVWRGYS1MOGhLcTh5VG5ma2N4bVBtMmZLZFBpa1JFMWcyYTYyY1ZBY20?oc=5)
+
+---
+
+### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+2026-12-20
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
+
+### [Patient with respiratory failure transported from ER to hospital room, Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
+
+---
 
 ### [A 63-year-old woman is in critical condition due to respiratory failure after coming into contact with her grandchild who had influenza A.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlh0T1lGR1dHOWdTRGsxUUZhZlp4ZmxTWE5mU0JhVFNKZDVETXpCajJKSkpUT1B0YlQ0LXZBc0Jqc2JISDBxeHVtYkpIQzlJdzBKaTk4X290Q3dVQnRRel8ySVhuYjMyV0FranAtYlRyalFRc0c1M2NSanRaeVhGVTJqcDlGU0tqUTBERVpmWDJkRjBrUlIwNDhLck1DajQ?oc=5)
 

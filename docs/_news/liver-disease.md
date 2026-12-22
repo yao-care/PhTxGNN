@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about hepatitis (liver disease). 50 articles, 4 related drugs."
 permalink: /news/liver-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # hepatitis (liver disease) News
@@ -35,11 +35,27 @@ This page brings together the latest health news about “hepatitis” and lists
 
 ## Related News (50)
 
+### [Possible hepatitis A exposure reported at downtown Winnipeg facility - Winnipeg Sun](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXZJdEpSMFZNUDdZOXJEVGtOeWNyQjg4NHd6Ykdhd05FV2xTSjh3QUJjN2VORFQzcmpzOThWNDBBbWliTlRFNGJhelRfdFlHUEJHV052UlVFTkFQRVFtbHlXTVc4UE1wcHJnUDF5M3RtTGktbUFBLVJWNktmUnFxOERjSmRzTkRwZGdBVE56YURPaFR4TDJ1ZktCcEtrZk1MemdKNU9zZGJHeF85MGZ1ZGw2NDN4U3RIcHNRT0g3MEZkZHRxUUVSVzc4djBMUU5DazZlYzN5dHQ3c0Jub00tRk0xTHBudw?oc=5)
+
+2026-12-20
+
+Source: [Winnipeg Sun](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXZJdEpSMFZNUDdZOXJEVGtOeWNyQjg4NHd6Ykdhd05FV2xTSjh3QUJjN2VORFQzcmpzOThWNDBBbWliTlRFNGJhelRfdFlHUEJHV052UlVFTkFQRVFtbHlXTVc4UE1wcHJnUDF5M3RtTGktbUFBLVJWNktmUnFxOERjSmRzTkRwZGdBVE56YURPaFR4TDJ1ZktCcEtrZk1MemdKNU9zZGJHeF85MGZ1ZGw2NDN4U3RIcHNRT0g3MEZkZHRxUUVSVzc4djBMUU5DazZlYzN5dHQ3c0Jub00tRk0xTHBudw?oc=5)
+
+---
+
 ### [Hepatitis A Public Notification #4 - possible exposure to at Candace House, Wpg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
 
 2026-12-19
 
 Source: [DiscoverWestman](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOElBa2hKTnR0bV9mVU1zSUtNODNObGloUTNpZFhIYzRhYVBHTnNTUkZPcElwRGNjaGVlUVhtQVVXN2YwMzFmbC1rcjBmUDM2dTd1dkFVV0lUcmVkWEx1bkl6YXEtOFBCemEzVHo4RDNmay1zQjRYdXZqYVZkUmtzLWlKVGM2UGppUUZBa1pyQzM5S1JEUEFRNFk3dWZCckZzOVpSTWEwZ0hYdG4tYTJYd3RpRQ?oc=5)
+
+---
+
+### [Hepatitis A Public Notification #4 - possible exposure to at Candace House, Wpg](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEhJZ2xIa254SGk4RFpmb21LT2tFdUZRNUFIRUZPUnMyN01VVHhXUmRVNlIyN3ZKVHlCZ0NEc3U1OExOcUdOUTBySHBBVUY5Zm9jOUZDbWMxdXAyeExBWHlOVmlaUncwRC1nUDVHVEVaQjlKVk43OXBtX3liQjJ2Qk9VM2dnc180alh6SWFqandwaFk4TUtSQ21SQUdLdEh3RDJ0MHZtcERRaEN1NmJTSEtPWC1GSGZq?oc=5)
+
+2026-12-19
+
+Source: [DiscoverWestman](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEhJZ2xIa254SGk4RFpmb21LT2tFdUZRNUFIRUZPUnMyN01VVHhXUmRVNlIyN3ZKVHlCZ0NEc3U1OExOcUdOUTBySHBBVUY5Zm9jOUZDbWMxdXAyeExBWHlOVmlaUncwRC1nUDVHVEVaQjlKVk43OXBtX3liQjJ2Qk9VM2dnc180alh6SWFqandwaFk4TUtSQ21SQUdLdEh3RDJ0MHZtcERRaEN1NmJTSEtPWC1GSGZq?oc=5)
 
 ---
 
@@ -72,6 +88,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiak
 2026-12-17
 
 Source: [QNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
+
+---
+
+### [Liver Disease Often Diagnosed At Advanced Stage - The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
+
+2026-12-16
+
+Source: [The National Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZG14YTNVTThMc3U5Vml2YzhjbG1UX2daUUR5bDFlT2xNWjBXejJwNVNqQlpTY3VYY3NuNVVOck53bkV5NkJ4Q3NSN2xkM1BOWXh3RVNsSFBTTThEZEJfdnFkWkh1WTcyNVEyWmdjRGI1THdpTUtCZTctVGhXeGNlc2dCYldERlh0b2Fn?oc=5)
 
 ---
 
@@ -408,30 +432,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2F
 2026-12-04
 
 Source: [Qazinform](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UdIBjwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UQ?oc=5)
-
----
-
-### [Hepatitis B warning after record number diagnosed with deadly virus as health officials issue urgent alert - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
-
-2026-12-04
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcDRnMjRDUWxScVJvTDhybEhpMjZ6ODNxZURoRHBWcUV2R1plMWYtMDNoa2s2ZlZ4eEUxTlN1aVRTd1h2M0ItbW5rdUNSMFAzWXlyamgzdmhMRDdWQnk0d05SaTB2a21WQzZIbVZXY1hQSGR1Z1UyTUk0QVd4U1VNMGtTOEnSAYwBQVVfeXFMTldkc2V2VUxrUmRPd2VBUnhWcldwT1ZCVEwyUzJqXzh5ekdsU3VkYXNzLURSUk8xeDU0TFZsdTlJa1NTd1Eyci1NQnk4ZjhRSUxJbGh5WVZkNmxKSUpUTXBLNGE2WTI2VjJKTHBORXJBY2VkRzl0MTRGaVZveVMzdzA5YlFpN1FrNFktZGw?oc=5)
-
----
-
-### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
-2026-12-03
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [England Records 15287 Hepatitis B Diagnoses in 2025](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1naHlmc1Z1TElGcXFTdEVuUGpQMlRKb1hLVUpOMHdlYVo1ZmxLNlhJV1FCWFZSLV96dEVibERKUXB1UUM5X2Z4TjJqNXVGV2JtbDB4V1NIMFNHR3NKLV9nYzItSW1Qbnc4?oc=5)
-
-2026-12-03
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1naHlmc1Z1TElGcXFTdEVuUGpQMlRKb1hLVUpOMHdlYVo1ZmxLNlhJV1FCWFZSLV96dEVibERKUXB1UUM5X2Z4TjJqNXVGV2JtbDB4V1NIMFNHR3NKLV9nYzItSW1Qbnc4?oc=5)
 
 ---
 

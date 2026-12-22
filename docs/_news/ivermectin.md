@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [BREAKING: The Most Comprehensive IVERMECTIN–MEBENDAZOLE Cancer Paper to Date Is Now PEER-REVIEWED and PUBLISHED - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc2ROanhnX2Vtc2hERHJiTUxaSlpEVEVERXJPd19Wd3oxS1pwWGF4UEh0anZjOE9xelR1TUVnM1RaS2ZxWTJSM2V1LTdZX3J4LVpMQ3VSenhPN3l4eGxtNVNBNkhmckk1QzJiWlFKM002MUplZ01naEdVaEtmVmlueDE2NW4zejRzWUM0STVTWngwcTk0bDNuZmxnbV84WG9LemRnclpzN0NiWEs2OWlTM2ZHTE0xajdBWkg1ejRBaGVtcXEtM2w4bXh0RmdBWWktbEotOFBBc0RwdEN3bnlfdFNBUQ?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Ivermectin</span> <span class="news-drug-tag">Mebendazole</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “ivermectin” → the news mentions this drug</span>
+
+Source: [Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc2ROanhnX2Vtc2hERHJiTUxaSlpEVEVERXJPd19Wd3oxS1pwWGF4UEh0anZjOE9xelR1TUVnM1RaS2ZxWTJSM2V1LTdZX3J4LVpMQ3VSenhPN3l4eGxtNVNBNkhmckk1QzJiWlFKM002MUplZ01naEdVaEtmVmlueDE2NW4zejRzWUM0STVTWngwcTk0bDNuZmxnbV84WG9LemRnclpzN0NiWEs2OWlTM2ZHTE0xajdBWkg1ejRBaGVtcXEtM2w4bXh0RmdBWWktbEotOFBBc0RwdEN3bnlfdFNBUQ?oc=5)
+
+---
 
 ### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
 

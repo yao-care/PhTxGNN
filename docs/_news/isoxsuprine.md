@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <li>benign prostatic hyperplasia (disease)</li>
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
-<li>blue toe syndrome</li>
+<li class="indication-matched">blue toe syndrome<span class="indication-tag">📰 blue toe syndrome</span></li>
 <li>atheroembolism of kidney</li>
 <li class="indication-matched">hemangioendothelioma<span class="indication-tag">📰 hemangioendothelioma</span></li>
 <li>angiodysplasia of stomach</li>
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (19)
+
+### [Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [stupidDOPE](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5) · [TODAY.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPakZHYmd0aExPZFg1ZFl0VlpMVHZKMXhZcnhUV1VQVWs4Um9UdTRqWC1pS291d3I1eGN4NlRuWF9PdzVnWVlfNU9yRFA0c0IxbUdoYkkzeW1raFpFZGFDTkVkc3ZOTXZDQjQwYXNlSlRQanJBdUY5X0E4dkxDN2NsWmc4SmhxNFphS1RBQUNGYS11MHdIVk1nZWM4Wk1KclZvcXpUbV9YT056TXR5Tmk2TWJLWWt1UQ?oc=5)
+
+---
+
+### [Frankie Valli Died of Pneumonia and Respiratory Failure at 92 - Hollywood Unlocked](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFJfb1pFUlJDUkNTRFJlUTdDUDd5V00tcHFUT1Q5UzVFOHM4NDJVbURpdU1kNjF5dlBVbXdSRENUSFp0Wk1lZkJLTG9Rd1d6bDJfaW9Wdng4QWRGbDlWRXZOSmJYOWFUb3BZcG52TlJNRVpaSEd5YUtUbE90RmZnVjhXNWxjSmpTX0F4R19Ec1Bwc1JYNVNn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Hollywood Unlocked](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFJfb1pFUlJDUkNTRFJlUTdDUDd5V00tcHFUT1Q5UzVFOHM4NDJVbURpdU1kNjF5dlBVbXdSRENUSFp0Wk1lZkJLTG9Rd1d6bDJfaW9Wdng4QWRGbDlWRXZOSmJYOWFUb3BZcG52TlJNRVpaSEd5YUtUbE90RmZnVjhXNWxjSmpTX0F4R19Ec1Bwc1JYNVNn?oc=5)
+
+---
+
+### [Frankie Valli died of pneumonia due to respiratory failure: Report](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJLMy1PU2JTOUlPY3dMUzdjSkVRdzlVWFlkdHhtUTRrakFobW9qdXh2alc4TXVPbW5SbGE0NkhySk5uQkRaVWpuM3ZKYXFnbW4zdTZDZ0RUVWRGYS1MOGhLcTh5VG5ma2N4bVBtMmZLZFBpa1JFMWcyYTYyY1ZBY20?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJLMy1PU2JTOUlPY3dMUzdjSkVRdzlVWFlkdHhtUTRrakFobW9qdXh2alc4TXVPbW5SbGE0NkhySk5uQkRaVWpuM3ZKYXFnbW4zdTZDZ0RUVWRGYS1MOGhLcTh5VG5ma2N4bVBtMmZLZFBpa1JFMWcyYTYyY1ZBY20?oc=5)
+
+---
+
+### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
+
+### [Patient with respiratory failure transported from ER to hospital room, Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
+
+---
 
 ### [AnGes Begins Rolling BLA Submission for Gene Therapy to Treat Vascular Disease Limb Ischemia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1vdE1WWlVFbm9TNVo1RjdVNFFtQmNIeXFhcXdlaldCV19WamliZEI0N1h5SzItMXUzSkZNeGRKaTA0cC1DaUpERG5MR2FxZlItOXA2NGtZLUNVZVlGQmprd3VFallvMTd2eHJwVjdtSDNUeGVGSEZBalpycV84ZUkzNjBsWnk3cVN0VWR3dmxqTzk5dWYtRS1zNHkxLVVhYVU0?oc=5)
 
@@ -61,6 +111,16 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1vdE1
 <span class="news-basis">Link: “vascular disease” → original (approved) indication</span>
 
 Source: [kalkine.ca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTU9qcUQwT0ptRVBlcm5kWWFKMW9lTHp3X2w5eTJ0dDJCUUFRYzhTWnFudzVGRUpFYXR5Rkt1TDFRSnB2aHMwR3RuNnZCa1M1LWRPZDE1TkFwRXFMeUV6NU9LV2tZcmwtVElKSEVqbC1ObU9tN25CMnRPZVY4a3JZNjdhVWZKX3ZSeVlETzk1UGhFbFpaOGJyeXVNdG1YWW9MWFdJVXdiOTFPNkl2ek84VFFidDZiX1lTSG9mTDUtR3BkUQ?oc=5)
+
+---
+
+### [Blue Toe Syndrome in a Patient With Syphilis](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0cxcWpsa21jVXFod2JSZWZJRW95cUJmSnBYMHowd0F4ZW91N3dZR2ZvSXFsZTV3dlhWclJER0ZKN1hmbFlYRHNXOTRfVDhjSmhjd1VLQXZQUEFZSlREa1VvYVN0VnFKUlpsNWFUU0l1T3NWbTRRd1F5Tm5Uams2RGZtemN3RUxnQk1VNUhJdmRWS0pFcWJNNURHYkdzMW40UEExRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blue toe syndrome</span>
+
+<span class="news-basis">Link: “blue toe syndrome” → predicted indication “blue toe syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0cxcWpsa21jVXFod2JSZWZJRW95cUJmSnBYMHowd0F4ZW91N3dZR2ZvSXFsZTV3dlhWclJER0ZKN1hmbFlYRHNXOTRfVDhjSmhjd1VLQXZQUEFZSlREa1VvYVN0VnFKUlpsNWFUU0l1T3NWbTRRd1F5Tm5Uams2RGZtemN3RUxnQk1VNUhJdmRWS0pFcWJNNURHYkdzMW40UEExRQ?oc=5)
 
 ---
 

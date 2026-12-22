@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 9 articles, 1 related drugs."
+description: "Health news about pneumonia. 14 articles, 1 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>pneumonia</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [Frankie Valli cause of death: pneumonia - 89 A Rádio Rock](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpRMGVfTDJTQ29VdWF1ZDZsZWZyWl9LTEc3UVJEWnVsTDgtWG9VcEQySnZBUXl0UlJfdzRBT21CM2MtN2YyTWYxU2d3Zm1NQVdEblhPYkJzSWRPUW1TU3JRVWR5Y2lGMDFibmtYaFl3THBvMHB0SkQ3RDhTUjN0NmhGc0xvRW11Wnc?oc=5)
+
+2026-12-21
+
+Source: [89 A Rádio Rock](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpRMGVfTDJTQ29VdWF1ZDZsZWZyWl9LTEc3UVJEWnVsTDgtWG9VcEQySnZBUXl0UlJfdzRBT21CM2MtN2YyTWYxU2d3Zm1NQVdEblhPYkJzSWRPUW1TU3JRVWR5Y2lGMDFibmtYaFl3THBvMHB0SkQ3RDhTUjN0NmhGc0xvRW11Wnc?oc=5)
+
+---
+
+### [Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+2026-12-21
+
+Source: [stupidDOPE](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5) · [TODAY.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPakZHYmd0aExPZFg1ZFl0VlpMVHZKMXhZcnhUV1VQVWs4Um9UdTRqWC1pS291d3I1eGN4NlRuWF9PdzVnWVlfNU9yRFA0c0IxbUdoYkkzeW1raFpFZGFDTkVkc3ZOTXZDQjQwYXNlSlRQanJBdUY5X0E4dkxDN2NsWmc4SmhxNFphS1RBQUNGYS11MHdIVk1nZWM4Wk1KclZvcXpUbV9YT056TXR5Tmk2TWJLWWt1UQ?oc=5)
+
+---
+
+### [Frankie Valli Died of Pneumonia and Respiratory Failure at 92 - Hollywood Unlocked](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFJfb1pFUlJDUkNTRFJlUTdDUDd5V00tcHFUT1Q5UzVFOHM4NDJVbURpdU1kNjF5dlBVbXdSRENUSFp0Wk1lZkJLTG9Rd1d6bDJfaW9Wdng4QWRGbDlWRXZOSmJYOWFUb3BZcG52TlJNRVpaSEd5YUtUbE90RmZnVjhXNWxjSmpTX0F4R19Ec1Bwc1JYNVNn?oc=5)
+
+2026-12-21
+
+Source: [Hollywood Unlocked](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFJfb1pFUlJDUkNTRFJlUTdDUDd5V00tcHFUT1Q5UzVFOHM4NDJVbURpdU1kNjF5dlBVbXdSRENUSFp0Wk1lZkJLTG9Rd1d6bDJfaW9Wdng4QWRGbDlWRXZOSmJYOWFUb3BZcG52TlJNRVpaSEd5YUtUbE90RmZnVjhXNWxjSmpTX0F4R19Ec1Bwc1JYNVNn?oc=5)
+
+---
+
+### [Frankie Valli died of pneumonia due to respiratory failure: Report](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJLMy1PU2JTOUlPY3dMUzdjSkVRdzlVWFlkdHhtUTRrakFobW9qdXh2alc4TXVPbW5SbGE0NkhySk5uQkRaVWpuM3ZKYXFnbW4zdTZDZ0RUVWRGYS1MOGhLcTh5VG5ma2N4bVBtMmZLZFBpa1JFMWcyYTYyY1ZBY20?oc=5)
+
+2026-12-21
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJLMy1PU2JTOUlPY3dMUzdjSkVRdzlVWFlkdHhtUTRrakFobW9qdXh2alc4TXVPbW5SbGE0NkhySk5uQkRaVWpuM3ZKYXFnbW4zdTZDZ0RUVWRGYS1MOGhLcTh5VG5ma2N4bVBtMmZLZFBpa1JFMWcyYTYyY1ZBY20?oc=5)
+
+---
+
+### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+2026-12-20
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
 
 ### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 
