@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Frankie Valli cause of death: pneumonia - 89 A Rádio Rock](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpRMGVfTDJTQ29VdWF1ZDZsZWZyWl9LTEc3UVJEWnVsTDgtWG9VcEQySnZBUXl0UlJfdzRBT21CM2MtN2YyTWYxU2d3Zm1NQVdEblhPYkJzSWRPUW1TU3JRVWR5Y2lGMDFibmtYaFl3THBvMHB0SkQ3RDhTUjN0NmhGc0xvRW11Wnc?oc=5)
 
@@ -89,6 +89,16 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWS1XdkJ
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
+
+### [Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → original (approved) indication</span>
+
+Source: [IDSA](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [IDSA](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5)
+
+---
 
 ### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
 

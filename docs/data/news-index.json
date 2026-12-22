@@ -1,7 +1,1285 @@
 {
-  "generated": "2026-12-22T14:42:55.861847+00:00",
-  "count": 1399,
+  "generated": "2026-12-22T23:38:23.254523+00:00",
+  "count": 1430,
   "news": [
+    {
+      "id": "a36eaf4214ba",
+      "title": "California Confirms Rare Childhood Cancer Cluster in Ladera Ranch, Cause Remains Unknown",
+      "published": "2026-12-22T22:20:20+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3ozcVg1a19pYWxUTHVVRTRhdjNJZE4zUU42cmR4ZEIwN0Zsa2gxYVhlRkpZMk5vdDR4UG5ZMnB3d0RvQUI3WURZamZDcWxwWWkxaGNVdTFSa3RQaW1jckV5THo5Z3ZEdl96c0dNeHY1QUg1V2RQMDE2ZURNRklvbHoyU1JueFNleFlBUVZfd1NHaUZXZmM5SHAxNGRkR2xIVk51eEhkdHE3WE10VXpmb0lzUEo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5a6c5290c48",
+      "title": "Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled - Fox News",
+      "published": "2026-12-22T20:34:45+00:00",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35f71df5c9ba",
+      "title": "Study finds inherited eye disease variants across unexpected dog breeds",
+      "published": "2026-12-22T19:23:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33baea6ecd67",
+      "title": "Cal DOGE Director Jenny Rae Le Roux Exposes New Child Cancer Cluster in California - California Globe",
+      "published": "2026-12-22T18:03:14+00:00",
+      "sources": [
+        {
+          "name": "California Globe",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ290RElXRHc0QTI0MlJ5cXNtTEo1eDVkN01scUdKMWlkTHR0WWViaFItWHFFRmFYUVpraEhfaVlvdGVhRHNGOF8tQWlwZXJjMG5PZ01YOFpTTlBRa2pEaEVEWjJjRXBnN2M2S2k3R1B6MVJ2bzJ0ZGx1MlZWQnZsU3FvWXZTUGR5anNkYjRIaXBieURpMFJuaGhSVmR2SHZta0FJc2V1NWM0eGo1aDBrY0c0Q2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71852f90c3cf",
+      "title": "CA parents make emotional plea for solution to rare cancer cluster affecting children",
+      "published": "2026-12-22T14:05:37+00:00",
+      "sources": [
+        {
+          "name": "NewsNation",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64db340c723d",
+      "title": "Why California Health Officials Confirmed a Rare Ewing Sarcoma Cancer Cluster Among Children in Ladera Ranch",
+      "published": "2026-12-22T13:18:21+00:00",
+      "sources": [
+        {
+          "name": "Engineerine",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "etoposide",
+              "name": "Etoposide",
+              "url": "/drugs/etoposide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "760a1b44c346",
+      "title": "Dog owners fear pets' eye condition linked to Years dog food",
+      "published": "2026-12-22T12:34:39+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b95db0d66347",
+      "title": "Whole-genome sequencing helps resolve inherited eye conditions in Korean family study - London Daily News",
+      "published": "2026-12-22T10:58:48+00:00",
+      "sources": [
+        {
+          "name": "London Daily News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUXRKTzFlSHNpZjVnLUxONUFIeWQ4TEZSdE1idVA0aUFUek9tNURFOEJmUDc2VVNkU3FVdmRNSXc2Vksza2ZuZnZnLXpGemRNenFPeXZqa1NJa3lmbkozdjNvVG85WFFBRVBUeG1jc0QzQldMd1RCTHNNeTdXN2hqQXZKWEk2TkdnQmpDellURXVhTm1sdzFjd250cTA4X3p3eUZCRm44QlNXRzVGdTB1b0JoMUZRUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a62b96e3cb8",
+      "title": "Rare Eye Disease Coincided With Schizoaffective Symptoms in One Patient",
+      "published": "2026-12-22T09:36:36+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWZwWWh2TnF5V0tEeHA0d0ppNkJkMnBQTnZ4TnhfSk5ZY3dmR3JiS3d0Y0NiUUxtSTAzaHJuU2U5MzZYR3Fzem9RYWhsXzU2SFVQWGxiSHZ5Z1Yzb3cyUXB6UGRLRlVLbWxXa292N2xtTzB2NEpNdzRnMWhDajlJd2FJd2JNbGtBU3BndlVGeUtTVm1GTnlyUWlBVHk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8e5a1734564",
+      "title": "Ewing sarcoma: Information and resources for families - CHOC - Children's Health Hub",
+      "published": "2026-12-22T08:12:59+00:00",
+      "sources": [
+        {
+          "name": "CHOC - Children's Health Hub",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "etoposide",
+              "name": "Etoposide",
+              "url": "/drugs/etoposide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a978ba260c68",
+      "title": "California health officials confirm rare childhood cancer cluster in Ladera Ranch as residents seek answers - ABC7 Los Angeles",
+      "published": "2026-12-22T06:49:16+00:00",
+      "sources": [
+        {
+          "name": "ABC7 Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFh3NW1HZ2IyM3NDSEFqaVpSeTVSTlNISDlsWVBfeWF6QU44czU3Zi0wdWlUaE96LXh4dVR2VkdEVTZoZTZHRXhvdWZUVTlsVUJTdWx4MVZ5RTFKZUJ4MWRhNmhaMzk4ckZNZURWVzhvSkFxU2tJYWtUeXNHNWtSem5KY2J6YlNQSFVTSG1mTmIyX2hoQ19LZ2wyWkYwc01fYWfSAacBQVVfeXFMUElsNGtaUzlEZ3hKdzY1TnpXeFRKS1NrZjVFZHVackxhMV9NV0xLaVoySDhjaEZueVNoM0VIZ2hMZU5VYVN6RW1sMV80WTdjQnMtRUZwWWYxQ0E1czE2TkF2X0paT3JPckRhSGVNUUFNMmZJRGtHWGJXN3MtdUtNb2paMnBONDh6SXJuaWhhQ1BuOERsNGFoREVETE5kbXNoR0NrNnA4SVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3bc46fe7a33a",
+      "title": "TMS Research in Functional Movement Disorders Has Shifted Toward Treatment",
+      "published": "2026-12-22T05:56:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorders",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99374d0068d3",
+      "title": "Riverside County Families Seek Answers After Six Young People Diagnosed With Rare Cancer",
+      "published": "2026-12-22T00:55:16+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0ZXaVJDRFAySEZNQ1ZybXZvVDlzODFibFRBWlJqMUxPbElWT0o5eFZQVGRzUm8wOEYyXzVWeDcwSXlpb181N3RHdU82RG80dkhTeVl6NHhFcUotZFdNWTRZNlF2dGh4XzI2RmFfenhWMWJ5UEdjb1JnUkNYSHNjX2lqQ1RhRXBEVFhyOVF6c2d3VVg5cTZJdGpHd2EzaURCbHNKT3E4NUpTRXVoVGw1ekE1bkkwZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48e99bb1c520",
+      "title": "10-year-old with bone cancer raises more than $5K making beaded badge reels",
+      "published": "2026-12-21T23:52:04+00:00",
+      "sources": [
+        {
+          "name": "InForum",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVUVnRHMwUWEyb3dCbVc1U2FfSkZsODFGZjY0aFRRTmhRZUU3aUo1MDJVSnhIQS1SWnFodU5FSUZ2cnBHQnBSdjZJZ0VuUVh0ZktTR3hIczhFYXpuT2dyRVJrUjNxa3M0WE9ObUJaWjRYMEVOSVFKMjZ2QVNvdXVKczZXbjEwbnd2akVRSGRDa294Y3g2WTJBNjQ3N1k4M3JtVEdVMzZ1QkVMZkJL?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef7bedf02cf8",
+      "title": "California confirms Ewing sarcoma cancer cluster among children and teens in Ladera Ranch - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T22:04:34+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1Y0c3dMaEdXbnMxOWJnS1NhTEpNdjNTcHVNeGNuTFo3SjZhMUlNd0JJUHZVUlJsM1FiTzJOa0pMTDFtUVd6cjhSR2ttdVVNY2dyVjhDM2U0NTRwSEdlRHpxZ2NqUmxHazFmb1VJS3VxTU92TDcwUkhFUTVNM2FaOE9EbkpmazhjZnJDZGVRUTdiMUNXN2RHNlNUVGpnMlpxWEZscExXQUZUbXM0VUQ0SW1wczdxZTBuSllvRUM4UndmeTAwVTVNclVSUGNMR28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "etoposide",
+              "name": "Etoposide",
+              "url": "/drugs/etoposide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "655fd54340f9",
+      "title": "MMR Showed Higher Distant Wart Clearance in a Review of 17 Trials",
+      "published": "2026-12-21T21:06:21+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e74b6d49f53",
+      "title": "What Does a Breast Cancer Lump Actually Feel Like?",
+      "published": "2026-12-21T17:47:05+00:00",
+      "sources": [
+        {
+          "name": "GreaterGood",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdrdkRCRHRsYktSWDA5Z0dxNlBQd3R0bnk5OEJJRExjcF9Bb1lfN2hmSEhLQ0VVVWlPbG04RnhieV9tU1ktd1daN2dWRGNXTE5INDk2aGs0Q2lkZ2pUaXh3Q1NfRm5zbFJvakkyYndVMmFLZy02SnNFTXJoVGdJek82dnl0Z0UzZXRINU1BRWNUSm40?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "breast cancer",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "irinotecan",
+              "name": "Irinotecan",
+              "url": "/drugs/irinotecan/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79702f2c88b4",
+      "title": "Paley Gets Funding to Study Gut-Eye Disease Link - Mirage News",
+      "published": "2026-12-21T17:04:00+00:00",
+      "sources": [
+        {
+          "name": "Mirage News",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHpoUWR0bERIdEtCWXRhbWNiVDhpajhiQUtrUnR6aFVxeFNzT2JPNU1xMUlfa3J5c0tvdVJ3dnFkREpBM3h1ZmxQZTliRG9ucDV0SXVjaTRtMjItMkNhZDhpSDlZYVA4N1dNOHZCajAxTjk4cGFtVnNQS0F4Uy1FVlN0ZDNoQWtVQWR1Xw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e030a9c253c",
+      "title": "Paley receives funding to study connection between gut inflammation, eye disease",
+      "published": "2026-12-21T17:01:00+00:00",
+      "sources": [
+        {
+          "name": "WashU",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjlrU0FpTG9nc1RNLUVORUpMS2xvektDcFlhLXlEeVpuV19pRVhZNnc5TDFjNmtVME1CMDNwLXdQa0s4czNSN2E4VjFmVUVxQ1l2TEZ4cFhrR1EwWWdLRjFSVk9PTktUVGQ3SWNPcTVvQTNyU2JnZ2l1TVdqdWlmbEZXU3MxY2E2ZWxqTWRNV040NXhCdEgyVmM2QlFEVUZvMTlXU2otN2RnOG5vTFN5c1Bnbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "806cab2a98f0",
+      "title": "Healthier habits linked to lower risk of some age-related eye diseases",
+      "published": "2026-12-21T09:29:01+00:00",
+      "sources": [
+        {
+          "name": "Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BSjRPLTVGS1RzU0JQU19QV2dZUHZJOUFqT1VHMTY1ZnotOGd6WktSZ0tfRnlyT0RSQVJv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye diseases",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d422de95def6",
+      "title": "FDA Requires GLP-1 Labels to Warn of Rare Eye Condition",
+      "published": "2026-12-20T12:52:56+00:00",
+      "sources": [
+        {
+          "name": "findarticles.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMU9fZWNTNHJFUVFCY1NtRS1hOHo4VDhlTFhNM21VOVBXd3NnbTU3WUdiYlFFYWQyNS1PLW5iMnh6MXR0eXpYa0pFT0FBcmJ1RGxNanJBdWFjaHNFZklnZ3E2d28weV9nOGVEdkhEeFlDekxyU3BEdC1ua3dCWklRX21Ya0d1dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f028025a6ee",
+      "title": "Malaria drug resistance in Ghana: The silent threat we must confront before our medicines fail",
+      "published": "2026-12-20T07:35:42+00:00",
+      "sources": [
+        {
+          "name": "MyJoyOnline",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3dOZ1V5blgxMS1iTUszdjhxYmVyaXowVmlRSHBlXzc2T1NoNG1WTDF6bFdUckxNUThhcWl6dTRpX2xmWjBnWUthb0x4MHYxdHMyblBKX1Q0R3ZkR0VKcmtRTm16WWViQVRyWjhzVGpvNUpCVFphYVVtQmtXTzNGWEQxTzZKaWNwb2xPcGhuV01vbzN2b21TLTRzRHVzS2lNdzdvZjZEMXdvSHBQdDBqemljZG5PbHFMMndqdlRPOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e5fe6cf679f",
+      "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-19T11:13:40+00:00",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1da47ae309ec",
+      "title": "Lil’ Kim’s Daughter Royal Reign Had Surgery for an Eye Condition She Was Born With - NewsBreak: Local News & Alerts",
+      "published": "2026-12-18T23:30:07+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzk1NnBjem5sZUh2ZEpFay1ZYmxnVWlNYVdNT3NMLXBGTzBUdmQwQzNfcjY1TUNkaVVzVEs3QjBmQ1lNMWFkUXFTQ1c1UU1RWUhybElFM0xvbFdpay1JeF8yejdVMV9mdnFTWUV6NVBtWG5FaFdMaDM5UWE0ZzFxT0hITHJHLTJFMDlISlhIWUJXYVc5UGdwVTJ0VDVWdzdCWUVxWmhEMXcwM1pHalBLckN5cVJhZUNBQUtHMTZJblVzSlRyVUhyWlctZW9ITUp5Tnd1MXRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "364ac52aca13",
+      "title": "Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery",
+      "published": "2026-12-18T19:01:29+00:00",
+      "sources": [
+        {
+          "name": "IDSA",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fadd112832b",
+      "title": "Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star",
+      "published": "2026-12-18T17:06:38+00:00",
+      "sources": [
+        {
+          "name": "The Union Star",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "enlarged heart",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4910a6dd4f9e",
+      "title": "Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care",
+      "published": "2026-12-18T15:47:53+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f26c0b460fe4",
+      "title": "Fibromyalgia Scoring With 2016 ACR Criteria and Overlapping Pain - The American Journal of Managed Care",
+      "published": "2026-12-18T15:47:53+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "570c0378401f",
+      "title": "EVERSANA INTOUCH teams up with RDH12 Alliance and Eyes on the Future to fight rare eye disease in kids",
+      "published": "2026-12-18T14:23:35+00:00",
+      "sources": [
+        {
+          "name": "PharmaLive",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71379feffee6",
+      "title": "First UK patients given laser procedure that could slash glaucoma treatment time - London Evening Standard",
+      "published": "2026-12-18T13:54:49+00:00",
+      "sources": [
+        {
+          "name": "London Evening Standard",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXZ1S0NtV3RGQWdObllxR1hjVjhEc0VvV0wtb28wcDhNcXkyb2RVdzJQbUN0NnNXRDhBTGNPRGpOSzFkQUM1RndzNzA4VzVZU0VWd2o4U2hCT04xaW5CWW9rRlE4VGM4WThHY0lib1BlNnBrY29EX0R2RVo3cXM1TldENEdzVmV1cE4ydUhBU2RfNnV2amxKbUxJOEVnNWJtZ0dZTkpCMUVudlJHRzF0RUpxdnp4akFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15d3ed7fea60",
+      "title": "Dublin fitness teacher urges regular checks after living with eye condition for 20 years - Irish Independent",
+      "published": "2026-12-17T11:59:00+00:00",
+      "sources": [
+        {
+          "name": "Irish Independent",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNem81bldfX1hHX3NIeHdweTZGSUl1ZVptR0RFT3JFamtVNDNQdFFWZHE5WE0zSDJyaTJkdlZ2WVI5SmJ5VzBLemNoLV9WbTRTSk5mbTJMMnhDUjc0UkRmcTJjLTlHcTcwb1NudUVCVkFNLWcxcmZ4MnZyNFpVazJlYjRranA4MWR3MEdHdjlIWlRkOHpSUlRBdzdVUkp1MVllS1BOMXowTm9jVENSYmY1NUJGaGZjdFNIT24tLVZkY29Rb2RyY1dLU0YwclRLYUNDenMzWWFFRUJld203STVBbVZuaVM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "063c325e89e9",
+      "title": "How Iowa jackalopes helped scientists prevent cancer - Little Village Magazine",
+      "published": "2026-12-16T21:56:09+00:00",
+      "sources": [
+        {
+          "name": "Little Village Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FNkJTMlBaaVp3dk1aX2pfME5WcnpyLWlOWkowbWNaOE8yU3U0b3FzTGhFNjBZZWFNaUtUeVBuZkQ2ZHl1eVNhdW1xMEhZSzlYb3lDdklFNFFuZzdIV1BtOFc4bHkxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f726748fbc6",
+      "title": "Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "paratyphoid fever",
+          "keyword": "paratyphoid fever",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5bb9d5239b63",
       "title": "AstraZeneca Reshapes Drug Pipeline After Cancer Trial Setback",
@@ -491,63 +1769,6 @@
               "slug": "fluoxetine",
               "name": "Fluoxetine",
               "url": "/drugs/fluoxetine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f726748fbc6",
-      "title": "Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)",
-      "published": "2026-12-16T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "paratyphoid fever",
-          "keyword": "paratyphoid fever",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "colistin",
-              "name": "Colistin",
-              "url": "/drugs/colistin/"
-            },
-            {
-              "slug": "meropenem",
-              "name": "Meropenem",
-              "url": "/drugs/meropenem/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "typhoid fever",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -6209,61 +7430,6 @@
           "name": "liver disease",
           "keyword": "hepatitis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "063c325e89e9",
-      "title": "How Iowa jackalopes helped scientists prevent cancer - Little Village Magazine",
-      "published": "2026-12-16T21:56:09+00:00",
-      "sources": [
-        {
-          "name": "Little Village Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FNkJTMlBaaVp3dk1aX2pfME5WcnpyLWlOWkowbWNaOE8yU3U0b3FzTGhFNjBZZWFNaUtUeVBuZkQ2ZHl1eVNhdW1xMEhZSzlYb3lDdklFNFFuZzdIV1BtOFc4bHkxQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
         }
       ]
     },

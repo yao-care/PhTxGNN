@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Hydroxyurea News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroxyurea?">
-<strong>Hydroxyurea</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
+<strong>Hydroxyurea</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [What Does a Breast Cancer Lump Actually Feel Like?](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdrdkRCRHRsYktSWDA5Z0dxNlBQd3R0bnk5OEJJRExjcF9Bb1lfN2hmSEhLQ0VVVWlPbG04RnhieV9tU1ktd1daN2dWRGNXTE5INDk2aGs0Q2lkZ2pUaXh3Q1NfRm5zbFJvakkyYndVMmFLZy02SnNFTXJoVGdJek82dnl0Z0UzZXRINU1BRWNUSm40?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdrdkRCRHRsYktSWDA5Z0dxNlBQd3R0bnk5OEJJRExjcF9Bb1lfN2hmSEhLQ0VVVWlPbG04RnhieV9tU1ktd1daN2dWRGNXTE5INDk2aGs0Q2lkZ2pUaXh3Q1NfRm5zbFJvakkyYndVMmFLZy02SnNFTXJoVGdJek82dnl0Z0UzZXRINU1BRWNUSm40?oc=5)
+
+---
 
 ### [Early-Stage, Triple-Negative Breast Cancer Patients May Benefit From Personalized Therapy Based on Their Tumor’s Immune Activity | Newswise](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjRPcGtQcTZDQnhsdDdVUzZrUkNfWi1IV0JxTFdNUTZjVnhva0xXWTl1aHdYYVhyVWlxaGFRLXlXS2xza3J3bmEwdXJZMzZIRFNlRjRWTW51bXZ1TlRXUHkzNmdsTnpqNjdrNkNfSU9YcWM0OG80MXZkT1BWNVVoNC1Ka0kxNk1qQkx0czVIWGZCbE9FblZZNHoyVmQyTU1oOFhMbFFUdE9Tc0JxYlhPVE5CdUViSjhoaTdwTC1JOTN2bDRBVWdsVTZaWjlJYTVqYTlGVllydkNBcG54RGVHamU2LUtqUGVYc3FqVzhuSjBFdzDSAfMBQVVfeXFMUDY0T3BrUHE2Q0J4bHQ3VVM2a1JDX1otSFdCcUxXTVE2Y1Z4b2tMV1k5dWh3WGFYclVpcWhhUS15V0tsc2tyd25hMHVyWTM2SERTZUY0Vk1udW12dU5UV1B5MzZnbE56ajY3azZDX0lPWHFjNDhvNDF2ZE9QVjVVaDQtSmtJMTZNakJMdHM1SFhmQmxPRW5WWTR6MlZkMk1NaDhYTGxRVHRPU3NCcWJYT1ROQnVFYko4aGk3cEwtSTkzdmw0QVVnbFU2Wlo5SWE1amE5RlZZcnZDQXBueERlR2plNi1LalBlWHNxalc4bkowRXcw?oc=5)
 

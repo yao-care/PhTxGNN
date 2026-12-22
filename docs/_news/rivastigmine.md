@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
 
@@ -72,6 +72,16 @@ Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+---
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time - London Evening Standard](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXZ1S0NtV3RGQWdObllxR1hjVjhEc0VvV0wtb28wcDhNcXkyb2RVdzJQbUN0NnNXRDhBTGNPRGpOSzFkQUM1RndzNzA4VzVZU0VWd2o4U2hCT04xaW5CWW9rRlE4VGM4WThHY0lib1BlNnBrY29EX0R2RVo3cXM1TldENEdzVmV1cE4ydUhBU2RfNnV2amxKbUxJOEVnNWJtZ0dZTkpCMUVudlJHRzF0RUpxdnp4akFR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [London Evening Standard](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXZ1S0NtV3RGQWdObllxR1hjVjhEc0VvV0wtb28wcDhNcXkyb2RVdzJQbUN0NnNXRDhBTGNPRGpOSzFkQUM1RndzNzA4VzVZU0VWd2o4U2hCT04xaW5CWW9rRlE4VGM4WThHY0lib1BlNnBrY29EX0R2RVo3cXM1TldENEdzVmV1cE4ydUhBU2RfNnV2amxKbUxJOEVnNWJtZ0dZTkpCMUVudlJHRzF0RUpxdnp4akFR?oc=5)
 
 ---
 

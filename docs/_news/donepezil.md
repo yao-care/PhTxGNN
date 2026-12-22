@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [TMS Research in Functional Movement Disorders Has Shifted Toward Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+2026-12-22 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+---
 
 ### [Lung cancer in non-smokers, heart disease, dementia: What air pollution may be doing to your body - The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxObEp2VEVSRk52Z05FcGdlTTVWU2hpd3BmOUhRQ05LT2JSLVFDRTZ1WjBBbFRpSC1DOHB3OFE1RjY1YjN4STBXeUo3d1JObVYydF92MXFfVWtVSmJocWZBQTY1Mm02Z0JLX2hhNFhIQjVRUWljQkRJQlVCZmJHWEl1R2xGSnYtZ3BrUlMtVXI1R0kwMUNDSGJEUWNRNDhJTG9sWkZYWDFmSGRpYnVnaHViaGxsWkhtcGQtYTdMaVo1ZXdGcS1LY09SWkVkcjYteDjSAdYBQVVfeXFMTjQ3NFJDWmJSb1h2amNudWFuZjBCZ3BfR1Vsb3p0TFkzOGVtZVZ6RUdkeE1fWmZJaVdPdlZHRHlHcnMyZEtRUDdtY2Z0X3VXS2ZhVHZXN2wwZVJZT3NtNDdoSkM0YVpPOUZpSFFRbTctQ1B6NUZnc3NwcTdSQ1RaVC05MldUd2RlR290aHZNZ1pFZVd0TTFCLVNPdUh3S09HQnZHa01nV1Azby1FTnVaOTZZMWxTZFloWTBOU0w0OG15WWpEWE5tZG9CcU5yeEZYMkduS3pwQQ?oc=5)
 

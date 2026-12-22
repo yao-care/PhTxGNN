@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "eye conditions (eye disease) News"
+title: "eye condition (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye conditions (eye disease). 9 articles, 1 related drugs."
+description: "Health news about eye condition (eye disease). 21 articles, 1 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
-# eye conditions (eye disease) News
+# eye condition (eye disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about eye conditions (eye disease)?">
-<strong>eye conditions (eye disease)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
+<strong>eye condition (eye disease)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “eye conditions” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “eye condition” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,103 @@ This page brings together the latest health news about “eye conditions” and 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (21)
+
+### [Study finds inherited eye disease variants across unexpected dog breeds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
+
+---
+
+### [Dog owners fear pets' eye condition linked to Years dog food](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5)
+
+2026-12-22
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTFloVVBzdUtkbnpWNTJrUjV3d1lwS1NWWXg0ZWZqcEhTX2VwLW1LbWVoR1hRcHN6dXlZNFVFOGdfOXRGeENXd0hZWXlMbU8yWkRRNHhPU1VheTQ?oc=5)
+
+---
+
+### [Whole-genome sequencing helps resolve inherited eye conditions in Korean family study - London Daily News](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUXRKTzFlSHNpZjVnLUxONUFIeWQ4TEZSdE1idVA0aUFUek9tNURFOEJmUDc2VVNkU3FVdmRNSXc2Vksza2ZuZnZnLXpGemRNenFPeXZqa1NJa3lmbkozdjNvVG85WFFBRVBUeG1jc0QzQldMd1RCTHNNeTdXN2hqQXZKWEk2TkdnQmpDellURXVhTm1sdzFjd250cTA4X3p3eUZCRm44QlNXRzVGdTB1b0JoMUZRUQ?oc=5)
+
+2026-12-22
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUXRKTzFlSHNpZjVnLUxONUFIeWQ4TEZSdE1idVA0aUFUek9tNURFOEJmUDc2VVNkU3FVdmRNSXc2Vksza2ZuZnZnLXpGemRNenFPeXZqa1NJa3lmbkozdjNvVG85WFFBRVBUeG1jc0QzQldMd1RCTHNNeTdXN2hqQXZKWEk2TkdnQmpDellURXVhTm1sdzFjd250cTA4X3p3eUZCRm44QlNXRzVGdTB1b0JoMUZRUQ?oc=5)
+
+---
+
+### [Rare Eye Disease Coincided With Schizoaffective Symptoms in One Patient](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWZwWWh2TnF5V0tEeHA0d0ppNkJkMnBQTnZ4TnhfSk5ZY3dmR3JiS3d0Y0NiUUxtSTAzaHJuU2U5MzZYR3Fzem9RYWhsXzU2SFVQWGxiSHZ5Z1Yzb3cyUXB6UGRLRlVLbWxXa292N2xtTzB2NEpNdzRnMWhDajlJd2FJd2JNbGtBU3BndlVGeUtTVm1GTnlyUWlBVHk?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWZwWWh2TnF5V0tEeHA0d0ppNkJkMnBQTnZ4TnhfSk5ZY3dmR3JiS3d0Y0NiUUxtSTAzaHJuU2U5MzZYR3Fzem9RYWhsXzU2SFVQWGxiSHZ5Z1Yzb3cyUXB6UGRLRlVLbWxXa292N2xtTzB2NEpNdzRnMWhDajlJd2FJd2JNbGtBU3BndlVGeUtTVm1GTnlyUWlBVHk?oc=5)
+
+---
+
+### [Paley Gets Funding to Study Gut-Eye Disease Link - Mirage News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHpoUWR0bERIdEtCWXRhbWNiVDhpajhiQUtrUnR6aFVxeFNzT2JPNU1xMUlfa3J5c0tvdVJ3dnFkREpBM3h1ZmxQZTliRG9ucDV0SXVjaTRtMjItMkNhZDhpSDlZYVA4N1dNOHZCajAxTjk4cGFtVnNQS0F4Uy1FVlN0ZDNoQWtVQWR1Xw?oc=5)
+
+2026-12-21
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHpoUWR0bERIdEtCWXRhbWNiVDhpajhiQUtrUnR6aFVxeFNzT2JPNU1xMUlfa3J5c0tvdVJ3dnFkREpBM3h1ZmxQZTliRG9ucDV0SXVjaTRtMjItMkNhZDhpSDlZYVA4N1dNOHZCajAxTjk4cGFtVnNQS0F4Uy1FVlN0ZDNoQWtVQWR1Xw?oc=5)
+
+---
+
+### [Paley receives funding to study connection between gut inflammation, eye disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjlrU0FpTG9nc1RNLUVORUpMS2xvektDcFlhLXlEeVpuV19pRVhZNnc5TDFjNmtVME1CMDNwLXdQa0s4czNSN2E4VjFmVUVxQ1l2TEZ4cFhrR1EwWWdLRjFSVk9PTktUVGQ3SWNPcTVvQTNyU2JnZ2l1TVdqdWlmbEZXU3MxY2E2ZWxqTWRNV040NXhCdEgyVmM2QlFEVUZvMTlXU2otN2RnOG5vTFN5c1Bnbw?oc=5)
+
+2026-12-21
+
+Source: [WashU](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjlrU0FpTG9nc1RNLUVORUpMS2xvektDcFlhLXlEeVpuV19pRVhZNnc5TDFjNmtVME1CMDNwLXdQa0s4czNSN2E4VjFmVUVxQ1l2TEZ4cFhrR1EwWWdLRjFSVk9PTktUVGQ3SWNPcTVvQTNyU2JnZ2l1TVdqdWlmbEZXU3MxY2E2ZWxqTWRNV040NXhCdEgyVmM2QlFEVUZvMTlXU2otN2RnOG5vTFN5c1Bnbw?oc=5)
+
+---
+
+### [Healthier habits linked to lower risk of some age-related eye diseases](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BSjRPLTVGS1RzU0JQU19QV2dZUHZJOUFqT1VHMTY1ZnotOGd6WktSZ0tfRnlyT0RSQVJv?oc=5)
+
+2026-12-21
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BSjRPLTVGS1RzU0JQU19QV2dZUHZJOUFqT1VHMTY1ZnotOGd6WktSZ0tfRnlyT0RSQVJv?oc=5)
+
+---
+
+### [FDA Requires GLP-1 Labels to Warn of Rare Eye Condition](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMU9fZWNTNHJFUVFCY1NtRS1hOHo4VDhlTFhNM21VOVBXd3NnbTU3WUdiYlFFYWQyNS1PLW5iMnh6MXR0eXpYa0pFT0FBcmJ1RGxNanJBdWFjaHNFZklnZ3E2d28weV9nOGVEdkhEeFlDekxyU3BEdC1ua3dCWklRX21Ya0d1dw?oc=5)
+
+2026-12-20
+
+Source: [findarticles.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMU9fZWNTNHJFUVFCY1NtRS1hOHo4VDhlTFhNM21VOVBXd3NnbTU3WUdiYlFFYWQyNS1PLW5iMnh6MXR0eXpYa0pFT0FBcmJ1RGxNanJBdWFjaHNFZklnZ3E2d28weV9nOGVEdkhEeFlDekxyU3BEdC1ua3dCWklRX21Ya0d1dw?oc=5)
+
+---
+
+### [FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5)
+
+2026-12-19
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5)
+
+---
+
+### [Lil’ Kim’s Daughter Royal Reign Had Surgery for an Eye Condition She Was Born With - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzk1NnBjem5sZUh2ZEpFay1ZYmxnVWlNYVdNT3NMLXBGTzBUdmQwQzNfcjY1TUNkaVVzVEs3QjBmQ1lNMWFkUXFTQ1c1UU1RWUhybElFM0xvbFdpay1JeF8yejdVMV9mdnFTWUV6NVBtWG5FaFdMaDM5UWE0ZzFxT0hITHJHLTJFMDlISlhIWUJXYVc5UGdwVTJ0VDVWdzdCWUVxWmhEMXcwM1pHalBLckN5cVJhZUNBQUtHMTZJblVzSlRyVUhyWlctZW9ITUp5Tnd1MXRR?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzk1NnBjem5sZUh2ZEpFay1ZYmxnVWlNYVdNT3NMLXBGTzBUdmQwQzNfcjY1TUNkaVVzVEs3QjBmQ1lNMWFkUXFTQ1c1UU1RWUhybElFM0xvbFdpay1JeF8yejdVMV9mdnFTWUV6NVBtWG5FaFdMaDM5UWE0ZzFxT0hITHJHLTJFMDlISlhIWUJXYVc5UGdwVTJ0VDVWdzdCWUVxWmhEMXcwM1pHalBLckN5cVJhZUNBQUtHMTZJblVzSlRyVUhyWlctZW9ITUp5Tnd1MXRR?oc=5)
+
+---
+
+### [EVERSANA INTOUCH teams up with RDH12 Alliance and Eyes on the Future to fight rare eye disease in kids](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+2026-12-18
+
+Source: [PharmaLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+---
+
+### [Dublin fitness teacher urges regular checks after living with eye condition for 20 years - Irish Independent](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNem81bldfX1hHX3NIeHdweTZGSUl1ZVptR0RFT3JFamtVNDNQdFFWZHE5WE0zSDJyaTJkdlZ2WVI5SmJ5VzBLemNoLV9WbTRTSk5mbTJMMnhDUjc0UkRmcTJjLTlHcTcwb1NudUVCVkFNLWcxcmZ4MnZyNFpVazJlYjRranA4MWR3MEdHdjlIWlRkOHpSUlRBdzdVUkp1MVllS1BOMXowTm9jVENSYmY1NUJGaGZjdFNIT24tLVZkY29Rb2RyY1dLU0YwclRLYUNDenMzWWFFRUJld203STVBbVZuaVM?oc=5)
+
+2026-12-17
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNem81bldfX1hHX3NIeHdweTZGSUl1ZVptR0RFT3JFamtVNDNQdFFWZHE5WE0zSDJyaTJkdlZ2WVI5SmJ5VzBLemNoLV9WbTRTSk5mbTJMMnhDUjc0UkRmcTJjLTlHcTcwb1NudUVCVkFNLWcxcmZ4MnZyNFpVazJlYjRranA4MWR3MEdHdjlIWlRkOHpSUlRBdzdVUkp1MVllS1BOMXowTm9jVENSYmY1NUJGaGZjdFNIT24tLVZkY29Rb2RyY1dLU0YwclRLYUNDenMzWWFFRUJld203STVBbVZuaVM?oc=5)
+
+---
 
 ### [DWP confirms 46 eye conditions that could qualify for up to £778 - Wales Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOU5xM1RhWktKYndYTmRMWng5RE9sTnpwLThhT2x3ZkpGOEp6akdROWFLRjVJUmVxaUF6Wk1jX3JTMUdlVjdhQmVuRHZEQnJrME0ycDkyQWZINm5udGMxTXJLZ19sQkktTDVQSlhmRFVzejBORVFWcEJ1X3JYZ3JjcWlSeUVPVWZmTXdoS2N30gGTAUFVX3lxTE9WUnYxVnUyYzU4TkliV0VkMmp4ZXlkR2g3VUNCdXhSYVdUSkNxUEhvajhtUzV2cFhheUtUN1lVbWVVUlUySC1QWlBCTGduMW9PcG5xT2tuZG15N0RXbGJkMWtTSlFoeUswTmt0NTMxbDBSTks0b0JCRFRUM2dqdmtfTFNJV0ZMN0ZVWVBtT21TOXZ6SQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 5 articles, 1 related drugs."
+description: "Health news about wart (common wart). 6 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # wart (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [MMR Showed Higher Distant Wart Clearance in a Review of 17 Trials](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5)
+
+---
 
 ### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA1V3ZVeGgweTlCbzNKQkgtSUhpYzFIVHZWT05FZEZfRzhSb2FQZEpxS2NfWlNYellxbHVfS0xOaUlNaXJSQnoyMUNoUWs0LW9oYzhSb3EzN0N2VTQ4WFRMYzBtQTktWlpFbEZGWUplbTI2TktmaDMya1ZZZnRVX3prUFlhNWFuaG9TYWhHOGo1RlY5TE51eEFVaU9qVFlF?oc=5)
 
