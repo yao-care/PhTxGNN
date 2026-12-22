@@ -13,7 +13,7 @@
 ## Site data
 
 - Drug dataset: Philippine National Formulary Essential Medicines List, 8th Edition (2022) (Department of Health; a formulary, not a registration database) — https://www.doh.gov.ph/philippine-national-formulary
-- Evidence levels of the 348 drug reports: L1 5 · L2 18 · L3 15 · L4 26 · L5 271 · N/A 13 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 353 drug reports: L1 5 · L2 18 · L3 15 · L4 26 · L5 276 · N/A 13 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Key pages

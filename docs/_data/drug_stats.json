@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-04",
-  "total_drugs": 348,
+  "generated": "2026-12-21",
+  "total_drugs": 353,
   "level_counts": {
     "L1": 5,
     "L2": 18,
     "L3": 15,
     "L4": 26,
-    "L5": 271
+    "L5": 276
   },
   "all_drugs": [
     {
@@ -484,6 +484,12 @@
       "indication_count": 7
     },
     {
+      "name": "Cyproterone",
+      "slug": "cyproterone",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Cyproterone Acetate",
       "slug": "cyproterone_acetate",
       "level": "L4",
@@ -770,6 +776,12 @@
       "slug": "fentanyl",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Ferrous",
+      "slug": "ferrous",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Ferrous Gluconate",
@@ -1228,6 +1240,12 @@
       "indication_count": 3
     },
     {
+      "name": "Medroxyprogesterone",
+      "slug": "medroxyprogesterone",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
       "name": "Medroxyprogesterone Acetate",
       "slug": "medroxyprogesterone_acetate",
       "level": "L3",
@@ -1238,6 +1256,12 @@
       "slug": "mefenamic_acid",
       "level": "L2",
       "indication_count": 6
+    },
+    {
+      "name": "Megestrol",
+      "slug": "megestrol",
+      "level": "L5",
+      "indication_count": 7
     },
     {
       "name": "Megestrol Acetate",
@@ -1802,6 +1826,12 @@
       "slug": "sirolimus",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Sodium",
+      "slug": "sodium",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Sodium Acetate",

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-06",
-  "total_count": 348,
+  "generated": "2026-12-21",
+  "total_count": 353,
   "source": "PhTxGNN",
   "drugs": [
     {
@@ -794,6 +794,16 @@
       "url": "/drugs/cycloserine/"
     },
     {
+      "slug": "cyproterone",
+      "name": "Cyproterone",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cyproterone/"
+    },
+    {
       "slug": "cyproterone-acetate",
       "name": "Cyproterone Acetate",
       "evidence_level": "L4",
@@ -1272,6 +1282,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fentanyl/"
+    },
+    {
+      "slug": "ferrous",
+      "name": "Ferrous",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ferrous/"
     },
     {
       "slug": "ferrous-gluconate",
@@ -2034,6 +2054,16 @@
       "url": "/drugs/mecobalamin/"
     },
     {
+      "slug": "medroxyprogesterone",
+      "name": "Medroxyprogesterone",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/medroxyprogesterone/"
+    },
+    {
       "slug": "medroxyprogesterone-acetate",
       "name": "Medroxyprogesterone Acetate",
       "evidence_level": "L3",
@@ -2052,6 +2082,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mefenamic-acid/"
+    },
+    {
+      "slug": "megestrol",
+      "name": "Megestrol",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/megestrol/"
     },
     {
       "slug": "megestrol-acetate",
@@ -2992,6 +3032,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sirolimus/"
+    },
+    {
+      "slug": "sodium",
+      "name": "Sodium",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sodium/"
     },
     {
       "slug": "sodium-acetate",

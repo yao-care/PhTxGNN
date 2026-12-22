@@ -14,17 +14,17 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 ## Site data
 
 - Drug dataset: Philippine National Formulary Essential Medicines List, 8th Edition (2022) (Department of Health; a formulary, not a registration database) — https://www.doh.gov.ph/philippine-national-formulary
-- Evidence levels of the 348 drug reports: L1 5 · L2 18 · L3 15 · L4 26 · L5 271 · N/A 13 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 353 drug reports: L1 5 · L2 18 · L3 15 · L4 26 · L5 276 · N/A 13 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Main content
 
 - `/` Home
 - `/drugs/` Drugs
-- `/evidence-high/` High Evidence (L1-L2) — L1-L2 drug repurposing candidates in PhTxGNN, supported by clinical trials or systematic reviews.
+- `/evidence-high/` High Evidence (L1-L2) — 23 medicines at evidence level L1–L2 on this site (Philippines), e.g. Acetylcysteine, Dapsone, Ketamine, with the main predicted new indication, local PNF entries and review-log entries for each.
 - `/clinical-trial-evidence/` Philippine Drugs with Trial Evidence for a New Use — Philippine National Formulary medicines whose TxGNN-predicted new indication has clinical-trial evidence (L1-L2): indication, level, registered trials.
-- `/evidence-medium/` Moderate Evidence (L3-L4) — L3-L4 drug repurposing candidates in PhTxGNN, backed by observational or preclinical evidence.
-- `/evidence-low/` Model Prediction Only (L5) — L5 candidates in PhTxGNN: model prediction only, with no clinical or literature evidence yet.
+- `/evidence-medium/` Moderate Evidence (L3-L4) — 41 medicines at evidence level L3–L4 on this site (Philippines), e.g. Alprazolam, Calcipotriol, Clobetasol, with the main predicted new indication, local PNF entries and review-log entries for each.
+- `/evidence-low/` Model Prediction Only (L5) — 276 medicines at evidence level L5 on this site (Philippines), e.g. Isoniazid, Ethinylestradiol, Zidovudine, with the main predicted new indication, local PNF entries and review-log entries for each.
 - `/methodology/` Methodology — How PhTxGNN produces and validates predictions: TxGNN deep learning prediction, evidence collection, L1-L5 grading, and decision recommendations.
 - `/guide/` User Guide — PhTxGNN user guide: how to look up drugs, read evidence levels and interpret recommendations.
 - `/sources/` Data Sources — Data sources behind PhTxGNN: the Philippine National Formulary, TxGNN, ClinicalTrials.gov, PubMed and DrugBank.

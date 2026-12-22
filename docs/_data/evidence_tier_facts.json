@@ -749,14 +749,14 @@
   }
  },
  "low": {
-  "count": 271,
+  "count": 276,
   "by_level": {
-   "L5": 271
+   "L5": 276
   },
-  "with_current": 269,
+  "with_current": 274,
   "none_current": 0,
   "without_data": 2,
-  "with_reviews": 270,
+  "with_reviews": 272,
   "rows": [
    {
     "t": "Isoniazid",
@@ -924,6 +924,17 @@
     "x": 0
    },
    {
+    "t": "Ferrous",
+    "u": "/drugs/ferrous/",
+    "l": "L5",
+    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Ferrous Gluconate",
     "u": "/drugs/ferrous-gluconate/",
     "l": "L5",
@@ -988,6 +999,17 @@
     "r": 3,
     "rs": "Removed: \"The product is also not currently registered in the Philippines\"",
     "x": 0
+   },
+   {
+    "t": "Sodium",
+    "u": "/drugs/sodium/",
+    "l": "L5",
+    "i": "congenital prothrombin deficiency",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Telmisartan",
@@ -1681,6 +1703,17 @@
     "r": 3,
     "rs": "Removed: \"Clarification of the cancelled registration status and the availability of any marketed product\"",
     "x": 0
+   },
+   {
+    "t": "Cyproterone",
+    "u": "/drugs/cyproterone/",
+    "l": "L5",
+    "i": "migraine disorder",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Dacarbazine",
@@ -2693,6 +2726,28 @@
     "r": 2,
     "rs": "Removed: \"and of why the registration was cancelled\"",
     "x": 0
+   },
+   {
+    "t": "Medroxyprogesterone",
+    "u": "/drugs/medroxyprogesterone/",
+    "l": "L5",
+    "i": "breast fibrocystic disease",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data for this drug are not available in the data compiled for this report\"…",
+    "x": null
+   },
+   {
+    "t": "Megestrol",
+    "u": "/drugs/megestrol/",
+    "l": "L5",
+    "i": "hereditary breast ovarian cancer syndrome",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data for megestrol are not available in the data compiled for this report\"…",
+    "x": null
    },
    {
     "t": "Megestrol Acetate",

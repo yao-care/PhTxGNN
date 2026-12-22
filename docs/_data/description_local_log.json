@@ -281,6 +281,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "cyproterone": {
+      "tail": "In the Philippines: 1 PNF entry",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "danazol": {
       "tail": "In the Philippines: 1 PNF entry",
       "original": "Approved use: Not recorded in the local data",
@@ -420,6 +425,11 @@
       "tail": "In the Philippines: 1 PNF entry",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "ferrous": {
+      "tail": "In the Philippines: 2 PNF entries",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "ferrous_gluconate": {
       "tail": "In the Philippines: 2 PNF entries",
@@ -641,6 +651,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "medroxyprogesterone": {
+      "tail": "In the Philippines: 1 PNF entry",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "medroxyprogesterone_acetate": {
       "tail": "In the Philippines: 1 PNF entry",
       "original": "Approved use: Not recorded in the local data",
@@ -650,6 +665,11 @@
       "tail": "In the Philippines: 1 PNF entry",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "megestrol": {
+      "tail": "In the Philippines: 1 PNF entry",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "megestrol_acetate": {
       "tail": "In the Philippines: 1 PNF entry",
@@ -915,6 +935,11 @@
       "tail": "In the Philippines: 1 PNF entry",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "sodium": {
+      "tail": "In the Philippines: 2 PNF entries",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "sodium_acetate": {
       "tail": "In the Philippines: not in the Philippine National Formulary in this data",
@@ -2569,6 +2594,769 @@
       "date": "2026-11-19",
       "from": "\"Zolpidem: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Zolpidem: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-21",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-21",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-21",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-21",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-21",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-21",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-21",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-21",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-21",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-21",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-21",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-21",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-21",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-21",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-21",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-21",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-21",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-21",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-21",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-21",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium: predicted new indication Congenital prothrombin deficiency (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproterone.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproterone: predicted new indication Migraine disorder (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous.md",
+      "date": "2026-12-22",
+      "from": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ferrous: predicted new indication Vitamin B12- and folate-independent constitutional megaloblastic anemia (evidence level L5). In the Philippines: 2 PNF entries\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/medroxyprogesterone.md",
+      "date": "2026-12-22",
+      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L5). In the Philippines: 1 PNF entry\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/megestrol.md",
+      "date": "2026-12-22",
+      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the Philippines: 1 PNF entry\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

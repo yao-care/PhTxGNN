@@ -1,6 +1,6 @@
 {
   "generated": "2026-09-19",
-  "drug_count": 348,
+  "drug_count": 353,
   "drugs": [
     {
       "slug": "abacavir",
@@ -872,6 +872,17 @@
       "url": "/drugs/cycloserine/"
     },
     {
+      "slug": "cyproterone",
+      "name": "Cyproterone",
+      "keywords": {
+        "en": [
+          "cyproterone"
+        ],
+        "local": []
+      },
+      "url": "/drugs/cyproterone/"
+    },
+    {
       "slug": "cyproterone-acetate",
       "name": "Cyproterone Acetate",
       "keywords": {
@@ -1398,6 +1409,17 @@
         "local": []
       },
       "url": "/drugs/fentanyl/"
+    },
+    {
+      "slug": "ferrous",
+      "name": "Ferrous",
+      "keywords": {
+        "en": [
+          "ferrous"
+        ],
+        "local": []
+      },
+      "url": "/drugs/ferrous/"
     },
     {
       "slug": "ferrous-gluconate",
@@ -2236,6 +2258,17 @@
       "url": "/drugs/mecobalamin/"
     },
     {
+      "slug": "medroxyprogesterone",
+      "name": "Medroxyprogesterone",
+      "keywords": {
+        "en": [
+          "medroxyprogesterone"
+        ],
+        "local": []
+      },
+      "url": "/drugs/medroxyprogesterone/"
+    },
+    {
       "slug": "medroxyprogesterone-acetate",
       "name": "Medroxyprogesterone Acetate",
       "keywords": {
@@ -2256,6 +2289,17 @@
         "local": []
       },
       "url": "/drugs/mefenamic-acid/"
+    },
+    {
+      "slug": "megestrol",
+      "name": "Megestrol",
+      "keywords": {
+        "en": [
+          "megestrol"
+        ],
+        "local": []
+      },
+      "url": "/drugs/megestrol/"
     },
     {
       "slug": "megestrol-acetate",
@@ -3290,6 +3334,17 @@
         "local": []
       },
       "url": "/drugs/sirolimus/"
+    },
+    {
+      "slug": "sodium",
+      "name": "Sodium",
+      "keywords": {
+        "en": [
+          "sodium"
+        ],
+        "local": []
+      },
+      "url": "/drugs/sodium/"
     },
     {
       "slug": "sodium-acetate",
@@ -6856,6 +6911,7 @@
         "fosfomycin",
         "meropenem",
         "oxacillin",
+        "sodium",
         "sodium-acetate"
       ],
       "related_basis": {
@@ -6896,6 +6952,12 @@
           }
         ],
         "oxacillin": [
+          {
+            "name": "epiglottitis",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "epiglottitis",
             "level": "L5"
@@ -7323,6 +7385,7 @@
         "bromazepam",
         "clonidine",
         "clopidogrel",
+        "cyproterone",
         "cyproterone-acetate",
         "dobutamine",
         "fluticasone",
@@ -7371,6 +7434,12 @@
         "clopidogrel": [
           {
             "name": "migraine disorder",
+            "level": "L5"
+          }
+        ],
+        "cyproterone": [
+          {
+            "name": "Migraine disorder",
             "level": "L5"
           }
         ],
@@ -7508,6 +7577,7 @@
         "aminophylline",
         "atropine",
         "clopidogrel",
+        "cyproterone",
         "cyproterone-acetate",
         "fluticasone",
         "lynestrenol",
@@ -7540,6 +7610,12 @@
           }
         ],
         "clopidogrel": [
+          {
+            "name": "migraine with brainstem aura",
+            "level": "L5"
+          }
+        ],
+        "cyproterone": [
           {
             "name": "migraine with brainstem aura",
             "level": "L5"
@@ -7739,6 +7815,7 @@
       ],
       "related_drugs": [
         "aminophylline",
+        "cyproterone",
         "cyproterone-acetate",
         "digoxin",
         "fluorescein",
@@ -7755,6 +7832,12 @@
       ],
       "related_basis": {
         "aminophylline": [
+          {
+            "name": "Prinzmetal angina",
+            "level": "L5"
+          }
+        ],
+        "cyproterone": [
           {
             "name": "Prinzmetal angina",
             "level": "L5"
@@ -8309,12 +8392,19 @@
       },
       "related_drugs": [
         "amiodarone",
+        "cyproterone",
         "cyproterone-acetate",
         "fluorescein",
         "warfarin"
       ],
       "related_basis": {
         "amiodarone": [
+          {
+            "name": "heparin cofactor 2 deficiency",
+            "level": "L5"
+          }
+        ],
+        "cyproterone": [
           {
             "name": "heparin cofactor 2 deficiency",
             "level": "L5"
@@ -9626,6 +9716,7 @@
         "cefoxitin",
         "ceftazidime",
         "meropenem",
+        "sodium",
         "sodium-acetate"
       ],
       "related_basis": {
@@ -9654,6 +9745,12 @@
           }
         ],
         "meropenem": [
+          {
+            "name": "Ureaplasma urethritis",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "Ureaplasma urethritis",
             "level": "L5"
@@ -10581,11 +10678,18 @@
       },
       "related_drugs": [
         "ascorbic-acid",
+        "ferrous",
         "ferrous-gluconate",
         "vitamin-a"
       ],
       "related_basis": {
         "ascorbic-acid": [
+          {
+            "name": "non-syndromic esophageal malformation",
+            "level": "L5"
+          }
+        ],
+        "ferrous": [
           {
             "name": "non-syndromic esophageal malformation",
             "level": "L5"
@@ -10645,6 +10749,7 @@
       "related_drugs": [
         "ascorbic-acid",
         "desmopressin",
+        "sodium",
         "sodium-acetate",
         "vasopressin",
         "vitamin-a"
@@ -10659,6 +10764,12 @@
         "desmopressin": [
           {
             "name": "congenital prothrombin deficiency",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
+          {
+            "name": "Congenital prothrombin deficiency",
             "level": "L5"
           }
         ],
@@ -10693,6 +10804,7 @@
       },
       "related_drugs": [
         "ascorbic-acid",
+        "ferrous",
         "ferrous-gluconate",
         "folic-acid",
         "nystatin",
@@ -10700,6 +10812,12 @@
       ],
       "related_basis": {
         "ascorbic-acid": [
+          {
+            "name": "biotin metabolic disease",
+            "level": "L5"
+          }
+        ],
+        "ferrous": [
           {
             "name": "biotin metabolic disease",
             "level": "L5"
@@ -11376,6 +11494,7 @@
         "aztreonam",
         "ceftazidime",
         "meropenem",
+        "sodium",
         "sodium-acetate"
       ],
       "related_basis": {
@@ -11392,6 +11511,12 @@
           }
         ],
         "meropenem": [
+          {
+            "name": "gonococcal urethritis",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "gonococcal urethritis",
             "level": "L5"
@@ -11419,6 +11544,7 @@
       "related_drugs": [
         "aztreonam",
         "fosfomycin",
+        "sodium",
         "sodium-acetate"
       ],
       "related_basis": {
@@ -11429,6 +11555,12 @@
           }
         ],
         "fosfomycin": [
+          {
+            "name": "xanthogranulomatous pyelonephritis",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "xanthogranulomatous pyelonephritis",
             "level": "L5"
@@ -14736,14 +14868,22 @@
       ],
       "related_drugs": [
         "calcipotriol",
+        "cyproterone",
         "cyproterone-acetate",
         "etonogestrel",
         "letrozole",
+        "medroxyprogesterone",
         "medroxyprogesterone-acetate",
         "warfarin"
       ],
       "related_basis": {
         "calcipotriol": [
+          {
+            "name": "breast fibrocystic disease",
+            "level": "L5"
+          }
+        ],
+        "cyproterone": [
           {
             "name": "breast fibrocystic disease",
             "level": "L5"
@@ -14764,6 +14904,12 @@
         "letrozole": [
           {
             "name": "breast fibrocystic disease",
+            "level": "L5"
+          }
+        ],
+        "medroxyprogesterone": [
+          {
+            "name": "Breast fibrocystic disease",
             "level": "L5"
           }
         ],
@@ -14936,6 +15082,7 @@
         "nitrofurantoin",
         "piperacillin",
         "rifabutin",
+        "sodium",
         "sodium-acetate"
       ],
       "related_basis": {
@@ -14976,6 +15123,12 @@
           }
         ],
         "rifabutin": [
+          {
+            "name": "sclerosing cholangitis",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "sclerosing cholangitis",
             "level": "L5"
@@ -17659,12 +17812,19 @@
         "local": []
       },
       "related_drugs": [
+        "cyproterone",
         "cyproterone-acetate",
         "fluorescein",
         "mycophenolic-acid",
         "warfarin"
       ],
       "related_basis": {
+        "cyproterone": [
+          {
+            "name": "antithrombin deficiency type 2",
+            "level": "L5"
+          }
+        ],
         "cyproterone-acetate": [
           {
             "name": "antithrombin deficiency type 2",
@@ -17701,11 +17861,18 @@
         "local": []
       },
       "related_drugs": [
+        "cyproterone",
         "cyproterone-acetate",
         "fluorescein",
         "warfarin"
       ],
       "related_basis": {
+        "cyproterone": [
+          {
+            "name": "factor 5 excess with spontaneous thrombosis",
+            "level": "L5"
+          }
+        ],
         "cyproterone-acetate": [
           {
             "name": "factor 5 excess with spontaneous thrombosis",
@@ -17741,11 +17908,18 @@
         "blood clotting disorder"
       ],
       "related_drugs": [
+        "cyproterone",
         "cyproterone-acetate",
         "fluorescein",
         "warfarin"
       ],
       "related_basis": {
+        "cyproterone": [
+          {
+            "name": "thrombophilia",
+            "level": "L5"
+          }
+        ],
         "cyproterone-acetate": [
           {
             "name": "thrombophilia",
@@ -18134,6 +18308,7 @@
         "danazol",
         "etonogestrel",
         "levonorgestrel",
+        "medroxyprogesterone",
         "medroxyprogesterone-acetate"
       ],
       "related_basis": {
@@ -18150,6 +18325,12 @@
           }
         ],
         "levonorgestrel": [
+          {
+            "name": "apocrine adenosis of breast",
+            "level": "L5"
+          }
+        ],
+        "medroxyprogesterone": [
           {
             "name": "apocrine adenosis of breast",
             "level": "L5"
@@ -18176,6 +18357,7 @@
         "danazol",
         "etonogestrel",
         "levonorgestrel",
+        "medroxyprogesterone",
         "medroxyprogesterone-acetate"
       ],
       "related_basis": {
@@ -18192,6 +18374,12 @@
           }
         ],
         "levonorgestrel": [
+          {
+            "name": "blunt duct adenosis of breast",
+            "level": "L5"
+          }
+        ],
+        "medroxyprogesterone": [
           {
             "name": "blunt duct adenosis of breast",
             "level": "L5"
@@ -20625,6 +20813,7 @@
       "related_drugs": [
         "etonogestrel",
         "letrozole",
+        "medroxyprogesterone",
         "medroxyprogesterone-acetate",
         "warfarin"
       ],
@@ -20636,6 +20825,12 @@
           }
         ],
         "letrozole": [
+          {
+            "name": "benign mammary dysplasia",
+            "level": "L5"
+          }
+        ],
+        "medroxyprogesterone": [
           {
             "name": "benign mammary dysplasia",
             "level": "L5"
@@ -20840,9 +21035,16 @@
         "local": []
       },
       "related_drugs": [
+        "ferrous",
         "ferrous-gluconate"
       ],
       "related_basis": {
+        "ferrous": [
+          {
+            "name": "Vitamin B12- and folate-independent constitutional megaloblastic anemia",
+            "level": "L5"
+          }
+        ],
         "ferrous-gluconate": [
           {
             "name": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
@@ -20866,9 +21068,16 @@
         "vitamin deficiency"
       ],
       "related_drugs": [
+        "ferrous",
         "ferrous-gluconate"
       ],
       "related_basis": {
+        "ferrous": [
+          {
+            "name": "vitamin deficiency disorder",
+            "level": "L5"
+          }
+        ],
         "ferrous-gluconate": [
           {
             "name": "vitamin deficiency disorder",
@@ -21536,10 +21745,17 @@
       },
       "related_drugs": [
         "fosfomycin",
+        "sodium",
         "sodium-acetate"
       ],
       "related_basis": {
         "fosfomycin": [
+          {
+            "name": "uterine inflammatory disease",
+            "level": "L5"
+          }
+        ],
+        "sodium": [
           {
             "name": "uterine inflammatory disease",
             "level": "L5"
@@ -21669,10 +21885,17 @@
       },
       "related_drugs": [
         "goserelin",
+        "medroxyprogesterone",
         "medroxyprogesterone-acetate"
       ],
       "related_basis": {
         "goserelin": [
+          {
+            "name": "renal hypoplasia, bilateral",
+            "level": "L5"
+          }
+        ],
+        "medroxyprogesterone": [
           {
             "name": "renal hypoplasia, bilateral",
             "level": "L5"
@@ -24584,9 +24807,16 @@
         "BRCA mutation"
       ],
       "related_drugs": [
+        "megestrol",
         "megestrol-acetate"
       ],
       "related_basis": {
+        "megestrol": [
+          {
+            "name": "Hereditary breast ovarian cancer syndrome",
+            "level": "L5"
+          }
+        ],
         "megestrol-acetate": [
           {
             "name": "hereditary breast ovarian cancer syndrome",
@@ -24610,9 +24840,16 @@
         "borderline ovarian tumour"
       ],
       "related_drugs": [
+        "megestrol",
         "megestrol-acetate"
       ],
       "related_basis": {
+        "megestrol": [
+          {
+            "name": "borderline epithelial tumor of ovary",
+            "level": "L5"
+          }
+        ],
         "megestrol-acetate": [
           {
             "name": "borderline epithelial tumor of ovary",
@@ -24636,9 +24873,16 @@
         "malignant mixed mullerian tumour"
       ],
       "related_drugs": [
+        "megestrol",
         "megestrol-acetate"
       ],
       "related_basis": {
+        "megestrol": [
+          {
+            "name": "uterine carcinosarcoma",
+            "level": "L5"
+          }
+        ],
         "megestrol-acetate": [
           {
             "name": "uterine carcinosarcoma",
@@ -24664,9 +24908,16 @@
         "choriocarcinoma"
       ],
       "related_drugs": [
+        "megestrol",
         "megestrol-acetate"
       ],
       "related_basis": {
+        "megestrol": [
+          {
+            "name": "placenta cancer",
+            "level": "L5"
+          }
+        ],
         "megestrol-acetate": [
           {
             "name": "placenta cancer",
@@ -24690,9 +24941,16 @@
         "clear cell ovarian cancer"
       ],
       "related_drugs": [
+        "megestrol",
         "megestrol-acetate"
       ],
       "related_basis": {
+        "megestrol": [
+          {
+            "name": "ovarian clear cell adenocarcinoma",
+            "level": "L5"
+          }
+        ],
         "megestrol-acetate": [
           {
             "name": "ovarian clear cell adenocarcinoma",
@@ -24716,9 +24974,16 @@
         "cancer of the ovary"
       ],
       "related_drugs": [
+        "megestrol",
         "megestrol-acetate"
       ],
       "related_basis": {
+        "megestrol": [
+          {
+            "name": "ovarian cancer",
+            "level": "L5"
+          }
+        ],
         "megestrol-acetate": [
           {
             "name": "ovarian cancer",
@@ -24746,9 +25011,16 @@
         "dysgerminoma"
       ],
       "related_drugs": [
+        "megestrol",
         "megestrol-acetate"
       ],
       "related_basis": {
+        "megestrol": [
+          {
+            "name": "malignant dysgerminomatous germ cell tumor of ovary",
+            "level": "L5"
+          }
+        ],
         "megestrol-acetate": [
           {
             "name": "malignant dysgerminomatous germ cell tumor of ovary",
@@ -26923,9 +27195,16 @@
         "indigestion"
       ],
       "related_drugs": [
+        "sodium",
         "sodium-acetate"
       ],
       "related_basis": {
+        "sodium": [
+          {
+            "name": "dyspepsia",
+            "level": "L5"
+          }
+        ],
         "sodium-acetate": [
           {
             "name": "dyspepsia",

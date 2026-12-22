@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Drug Repurposing Predictions — Philippines
-description: "TxGNN drug repurposing reports for 348 medicines in the Philippine National Formulary, with evidence levels L1–L5 from clinical trials and literature."
-last_modified_at: 2026-11-04
+description: "TxGNN drug repurposing reports for 353 medicines in the Philippine National Formulary, with evidence levels L1–L5 from clinical trials and literature."
+last_modified_at: 2026-12-21
 nav_order: 1
 ---
 

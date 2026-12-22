@@ -3,18 +3,18 @@
   "id": "phtxgnn-index",
   "type": "collection",
   "timestamp": "2026-03-02T18:30:01.090527",
-  "total": 2268,
+  "total": 2309,
   "entry": [
     {
       "resource": {
         "resourceType": "MedicationKnowledge",
-        "count": 348
+        "count": 353
       }
     },
     {
       "resource": {
         "resourceType": "ClinicalUseDefinition",
-        "count": 1920
+        "count": 1956
       }
     }
   ]
