@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "anastrozole",
-        "display": "DB01217"
+        "code": "DB01217",
+        "display": "Anastrozole"
       }
     ],
     "text": "anastrozole"

@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "sennosides",
-        "display": "DB11365"
+        "code": "DB11365",
+        "display": "Sennosides"
       }
     ],
     "text": "sennosides"

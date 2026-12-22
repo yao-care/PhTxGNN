@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "nitroprusside",
-        "display": "DB00325"
+        "code": "DB00325",
+        "display": "Nitroprusside"
       }
     ],
     "text": "nitroprusside"

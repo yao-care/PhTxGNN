@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca/drugs",
-        "code": "acyclovir",
-        "display": "DB00787"
+        "code": "DB00787",
+        "display": "Acyclovir"
       }
     ],
     "text": "acyclovir"
