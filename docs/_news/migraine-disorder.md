@@ -3,9 +3,9 @@ layout: default
 title: "migraine (migraine disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about migraine (migraine disorder). 34 articles, 24 related drugs."
+description: "Health news about migraine (migraine disorder). 34 articles, 25 related drugs."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # migraine (migraine disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about migraine (migraine disorder)?">
-<strong>migraine (migraine disorder)</strong> currently has <strong>34 news articles</strong> and 24 related drugs.
+<strong>migraine (migraine disorder)</strong> currently has <strong>34 news articles</strong> and 25 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,6 +31,7 @@ This page brings together the latest health news about “migraine” and lists 
 <li><a href="{{ '/drugs/bromazepam/' | relative_url }}">Bromazepam</a></li>
 <li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
 <li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/cyproterone/' | relative_url }}">Cyproterone</a></li>
 <li><a href="{{ '/drugs/dobutamine/' | relative_url }}">Dobutamine</a></li>
 <li><a href="{{ '/drugs/fluticasone/' | relative_url }}">Fluticasone</a></li>
 <li><a href="{{ '/drugs/isoflurane/' | relative_url }}">Isoflurane</a></li>

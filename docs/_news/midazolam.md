@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>33 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
 
 ### [Fading AI Anxiety Lifts Asian Stock Markets](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVZfVmphQUdmcFh5ZjR1MzZGZXJvcG8telh5YzlKdmJvdi1zRmpOMkVTemcyM29jLVdPM25naUNyZDVVTHF1cnZTbVRPNTUweGhTWkdwb1ZpU09DMEhpbEhLQWwyRlZXX1l5UDRBUC0wMzNPb3VTTzJJOWtrYWhPS2RBOVlpbVRucUVocERuQlNoRkdiazhVOGxSa3M?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colistin. 10 predicted indications."
 permalink: /news/colistin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Colistin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <li>Chagas cardiomyopathy</li>
 <li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
 <li>infective urethral stricture</li>
-<li>paratyphoid fever</li>
+<li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic sinusitis</span></li>
 <li>chronic ethmoidal sinusitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paratyphoid fever</span> <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “paratyphoid fever” → predicted indication “paratyphoid fever” (L5)</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+---
 
 ### [Analysis of the Atypical Hemolytic Uremic Syndrome Treatment Market Reveals Major Growth Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzZ5dl9VbG81UTRQZ3BQT3U4VThrdmRXR0xSTWdCQl9JNmFkZzY5TjE1bjh6TnZucjdDYUYtVldTcjYzRFI2S2RKM3QydEZ2V0UzMnlJODE4N0Z4Wmh4RkZIU0gzTjBWOGpXTGRNUnRuQ0dtNGVKM1NFN3AxeVhCMWZreFpTaU9vcUxFaFNzREo0YUlCSWQ2ZWIwUjE?oc=5)
 

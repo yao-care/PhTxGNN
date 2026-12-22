@@ -103,7 +103,7 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/gout/",
@@ -114,23 +114,33 @@
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 9
+    },
+    {
+      "url": "/news/disorder-of-phenylalanine-metabolism/",
+      "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
+      "count": 1
     }
   ],
   "/drugs/amikacin/": [
     {
       "url": "/news/amikacin/",
       "title": "Amikacin News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
       "count": 2
+    },
+    {
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
+      "count": 1
     }
   ],
   "/drugs/aminophylline/": [
@@ -934,7 +944,7 @@
     {
       "url": "/news/colistin/",
       "title": "Colistin News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/sinusitis/",
@@ -950,6 +960,11 @@
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 3
+    },
+    {
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
+      "count": 1
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -977,6 +992,18 @@
       "url": "/news/conjunctivitis/",
       "title": "conjunctivitis News",
       "count": 2
+    }
+  ],
+  "/drugs/cyproterone/": [
+    {
+      "url": "/news/cyproterone/",
+      "title": "Cyproterone News",
+      "count": 34
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "migraine (migraine disorder) News",
+      "count": 34
     }
   ],
   "/drugs/cytarabine/": [
@@ -1483,12 +1510,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "phobia (phobic disorder) News",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2072,6 +2099,18 @@
       "count": 2
     }
   ],
+  "/drugs/megestrol/": [
+    {
+      "url": "/news/megestrol/",
+      "title": "Megestrol News",
+      "count": 17
+    },
+    {
+      "url": "/news/ovarian-cancer/",
+      "title": "ovarian cancer News",
+      "count": 17
+    }
+  ],
   "/drugs/melphalan/": [
     {
       "url": "/news/melphalan/",
@@ -2132,7 +2171,7 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/lyme-disease/",
@@ -2143,6 +2182,11 @@
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
       "count": 9
+    },
+    {
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
+      "count": 1
     },
     {
       "url": "/news/bacterial-arthritis/",
@@ -2263,12 +2307,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Midazolam News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/anxiety/",
@@ -3156,6 +3200,23 @@
       "count": 2
     }
   ],
+  "/drugs/sodium/": [
+    {
+      "url": "/news/sodium/",
+      "title": "Sodium News",
+      "count": 11
+    },
+    {
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
+      "count": 9
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 2
+    }
+  ],
   "/drugs/sofosbuvir/": [
     {
       "url": "/news/sofosbuvir/",
@@ -3579,17 +3640,22 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
       "count": 2
+    },
+    {
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
+      "count": 1
     },
     {
       "url": "/news/streptococcal-pneumonia/",

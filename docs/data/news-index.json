@@ -1,7 +1,583 @@
 {
-  "generated": "2026-12-22T01:05:29.533298+00:00",
-  "count": 1389,
+  "generated": "2026-12-22T14:42:55.861847+00:00",
+  "count": 1399,
   "news": [
+    {
+      "id": "5bb9d5239b63",
+      "title": "AstraZeneca Reshapes Drug Pipeline After Cancer Trial Setback",
+      "published": "2026-12-22T14:18:40+00:00",
+      "sources": [
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmLWx5NVVHbkpNUFN6WFBjOHc1dzVNWVdiZDdFaWlKdG85ZUxuQXhJMEQ2Q005NFBldFlwbzhOYjVFWUdDd2xIa3BpOU9FOUpsblNCZlB4Rk4td3V2MHBFQ08ycDNwTDE3VlJYUXV1a0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02aefe003ed1",
+      "title": "AstraZeneca Discontinues Volrustomig Clinical Development Programme, Including Phase III Trials in HNSCC, Cervical Cancer and Mesothelioma",
+      "published": "2026-12-22T14:07:00+00:00",
+      "sources": [
+        {
+          "name": "Minichart",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0fc1b38a8c3b",
+      "title": "AstraZeneca drops cancer bispecific volrustomig",
+      "published": "2026-12-22T13:31:19+00:00",
+      "sources": [
+        {
+          "name": "Pharmaphorum",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVhSFlEd3VRSy1fc3N2am9yVTZlY1FBdlRwZFdWWVA0NU45anBYNzBLSjdZcXh4V241REVMc2FTV0NPSXlzaGNiYmZoXzVrTHBJOVN0RW9BTno5bFUxTmV2aVQ0RzhPMXUwZ3lITnoyS041RjM2X0h1eEVaWTFURkFrQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02c1f2104592",
+      "title": "Single-Center Study Builds ICU Sepsis Risk Model for Liver Cancer",
+      "published": "2026-12-22T06:21:33+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkFwU0ZuS2FUa1NiOEtOeWtlZjRKckFvSFloM2E2UjczUDFtVVpGRUdpckpHb09EN1dSQ0Z4TVczNjBTLWJQbjNkaUJTYndCRDY3aWNMeW52WXdubnlybm1HTHNDZFdxZnp2U3lHUmlfcEpYZXVFVzZCQm1yS1J4b1IwbXJBZFczamFyUXM2Q2NELTlX?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b87e32799c25",
+      "title": "\"Smoking Ends in Lung Cancer\": Cigarette Health Warnings Strengthened and Newly Applied",
+      "published": "2026-12-22T04:35:41+00:00",
+      "sources": [
+        {
+          "name": "news.sbs.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7b53f86abb8",
+      "title": "Young people with anxiety disorders have older brains - Mare Online",
+      "published": "2026-12-21T16:21:09+00:00",
+      "sources": [
+        {
+          "name": "Mare Online",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e806577bacd3",
+      "title": "Phenylketonuria (PKU), Cefalo: \"Today it is possible to build a full and active life\" - jiji press",
+      "published": "2026-12-20T21:53:01+00:00",
+      "sources": [
+        {
+          "name": "jiji press",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disorder of phenylalanine metabolism",
+          "keyword": "phenylketonuria",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62547f204dbb",
+      "title": "From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals",
+      "published": "2026-12-19T10:22:10+00:00",
+      "sources": [
+        {
+          "name": "Neurology® Journals",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "636161114abe",
+      "title": "Even after receiving all the HPV vaccines, regular cervical cancer screenings are still necessary.",
+      "published": "2026-12-18T08:40:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lZRVFPd1lteEtKRFpiSXJBZkRySjBrNlpnN1BrNldMZE12dE1kb3cwcEJhY3BscG41R0FzSm1Dbk9QSzN6ZlVobTQwYjhjaUkweDhxYXhlQnBROTJKU0Fmd3JPVVdiZ2l2SWN5UXhRalFkeTBidlNHZXFBMEtNUDZxTGdrenppek9OQ0JlcHROOGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14621ffe5932",
+      "title": "Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T16:46:37+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62d2e832f1a9",
+      "title": "Elvira’s TOP 5 Dark and Twisted Phobias #elvirastwistedcircus #elviramarquez #phobias #darkandtwisted #horrorqueen - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T00:59:58+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmcyQVpZaTFKVzhyTVVzWW04T2Z5bzdKS2ZCV1NoYXVfNl8yWXN1d01zV2wzYXg5bDAwaE5mNXRUa2oxQVZQcmZCd21lcmN0enBzb2FzMGZVVUU1WENjVll5YW5GSC1QaUN1V1dscTBlZmpqbDRtaUhLWlpubFZrRDNKak1JVmg2WTRpNkJPbGhIWWRnNjFfVi1TYnJGYUoyZFZtX19lcVNvRkxpMmsweEcyV2Q4ZmU4UFFBUmVHUWZGdnNrY0oxTEdIZzhxMnJpWEdIbnB4M1VIWHNDTE5fOW0yRE01Y2VRMk5ucWlGbkhBVlVxd1ZDclgtT3JKWXdMTVJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5000c06bdc4d",
+      "title": "Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK",
+      "published": "2026-12-16T11:57:16+00:00",
+      "sources": [
+        {
+          "name": "HuffPost UK",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f726748fbc6",
+      "title": "Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "paratyphoid fever",
+          "keyword": "paratyphoid fever",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42214042a9f2",
+      "title": "Brain differences may predict specific phobias in autistic children",
+      "published": "2026-12-16T02:48:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFZFWVNvMndyMFZWVXNvSm1fMmV5WXZUVnVxeHptZWkwOFdjMmNBQWFISVNkWDB1V2JyX3U0VmVEbHZRdkhDek10dlpVU3NnOEZQVlBIUVdMWHlxOG9HNG5BYUZ3V2JGOF9Ua2l6SFdzbUtKTEk1R3d0cnRMRDVJWTVCT0VMMjRERUwwVjJEQXNiLXN4YWJoTWJxa3B5Q3BKbXJDOFBEcmVMX2tOTzNSM21HQ0Nadw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "bbc03cac0d86",
       "title": "MK-801 Alters Six Schizophrenia-Relevant Behaviors in Rodent Studies",
@@ -3728,6 +4304,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -5267,6 +5848,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -5302,6 +5888,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -5347,6 +5938,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -6285,61 +6881,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "636161114abe",
-      "title": "Even after receiving all the HPV vaccines, regular cervical cancer screenings are still necessary.",
-      "published": "2026-12-18T08:40:05+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lZRVFPd1lteEtKRFpiSXJBZkRySjBrNlpnN1BrNldMZE12dE1kb3cwcEJhY3BscG41R0FzSm1Dbk9QSzN6ZlVobTQwYjhjaUkweDhxYXhlQnBROTJKU0Fmd3JPVVdiZ2l2SWN5UXhRalFkeTBidlNHZXFBMEtNUDZxTGdrenppek9OQ0JlcHROOGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
             }
           ]
         }
@@ -7587,6 +8128,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -9985,36 +10531,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "62547f204dbb",
-      "title": "From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals",
-      "published": "2026-12-19T10:22:10+00:00",
-      "sources": [
-        {
-          "name": "Neurology® Journals",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "phelan-mcdermid syndrome",
-          "related_drugs": [
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
             }
           ]
         }
@@ -17033,46 +17549,6 @@
       ]
     },
     {
-      "id": "14621ffe5932",
-      "title": "Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts",
-      "published": "2026-12-17T15:46:37+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ee34cda32784",
       "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
       "published": "2026-12-17T15:31:00+00:00",
@@ -17432,31 +17908,6 @@
               "slug": "pyrazinamide",
               "name": "Pyrazinamide",
               "url": "/drugs/pyrazinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5000c06bdc4d",
-      "title": "Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK",
-      "published": "2026-12-16T11:57:16+00:00",
-      "sources": [
-        {
-          "name": "HuffPost UK",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
             }
           ]
         }
@@ -19778,6 +20229,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -20069,6 +20525,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -20286,6 +20747,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -20409,6 +20875,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -20868,6 +21339,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -21052,6 +21528,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -21207,6 +21688,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -21330,6 +21816,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -22412,6 +22903,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -23731,7 +24227,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -23823,7 +24325,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -23934,7 +24442,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -24050,7 +24564,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -24136,7 +24656,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -24197,7 +24723,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -24258,7 +24790,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -24344,7 +24882,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -28688,6 +29232,11 @@
               "slug": "rifabutin",
               "name": "Rifabutin",
               "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -33231,7 +33780,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -34745,7 +35300,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -38550,7 +39111,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -45594,6 +46161,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -45717,6 +46289,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -45928,6 +46505,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -46106,6 +46688,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -46495,6 +47082,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -46717,6 +47309,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -46882,6 +47479,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -47223,6 +47825,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -47346,6 +47953,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -47473,6 +48085,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -47596,6 +48213,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -47740,6 +48362,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -48521,7 +49148,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -48582,7 +49215,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -48778,7 +49417,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -48894,7 +49539,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -52663,6 +53314,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -52917,6 +53573,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -53142,6 +53803,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -53317,6 +53983,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -53444,6 +54115,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -53624,6 +54300,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -53906,6 +54587,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -54280,7 +54966,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -54896,6 +55588,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -55021,6 +55718,11 @@
               "url": "/drugs/clopidogrel/"
             },
             {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
               "slug": "dobutamine",
               "name": "Dobutamine",
               "url": "/drugs/dobutamine/"
@@ -55144,6 +55846,11 @@
               "slug": "clopidogrel",
               "name": "Clopidogrel",
               "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
             },
             {
               "slug": "dobutamine",
@@ -55789,6 +56496,11 @@
               "slug": "rifabutin",
               "name": "Rifabutin",
               "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -56907,7 +57619,13 @@
           "type": "indication",
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
-          "related_drugs": []
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
         }
       ]
     },
@@ -58453,6 +59171,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -58508,6 +59231,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -58616,6 +59344,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -58676,6 +59409,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -59177,6 +59915,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -59212,6 +59955,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -59272,6 +60020,11 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
