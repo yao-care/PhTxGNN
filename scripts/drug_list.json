@@ -1,6 +1,6 @@
 {
-  "total": 335,
-  "generated_at": "2026-12-22T05:53:29.032023",
+  "total": 340,
+  "generated_at": "2026-12-22T18:53:30.120937",
   "drugs": [
     {
       "name": "Abacavir",
@@ -1298,6 +1298,26 @@
       "approved_indication": "Pulmonary tuberculosis"
     },
     {
+      "name": "Cyproterone",
+      "file": "cyproterone.md",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "predicted_indication": "",
+      "inn": "Cyproterone acetate",
+      "predicted_indications": [
+        "migraine disorder",
+        "migraine with brainstem aura",
+        "Prinzmetal angina",
+        "antithrombin deficiency type 2",
+        "heparin cofactor 2 deficiency",
+        "factor 5 excess with spontaneous thrombosis",
+        "amenorrhea (disease)",
+        "breast fibrocystic disease",
+        "thrombophilia"
+      ],
+      "approved_indication": "Not recorded in the local data"
+    },
+    {
       "name": "Cyproterone Acetate",
       "file": "cyproterone_acetate.md",
       "evidence_level": "L4",
@@ -2058,6 +2078,21 @@
       "predicted_indications": [
         "nephrogenic syndrome of inappropriate antidiuresis",
         "Tourette syndrome"
+      ],
+      "approved_indication": "Not recorded in the local data"
+    },
+    {
+      "name": "Ferrous",
+      "file": "ferrous.md",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "predicted_indication": "",
+      "inn": "Ferrous gluconate",
+      "predicted_indications": [
+        "vitamin B12- and folate-independent constitutional megaloblastic anemia",
+        "non-syndromic esophageal malformation",
+        "biotin metabolic disease",
+        "vitamin deficiency disorder"
       ],
       "approved_indication": "Not recorded in the local data"
     },
@@ -3319,6 +3354,23 @@
       "approved_indication": "Not recorded in the local data"
     },
     {
+      "name": "Medroxyprogesterone",
+      "file": "medroxyprogesterone.md",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "predicted_indication": "",
+      "inn": "Medroxyprogesterone acetate",
+      "predicted_indications": [
+        "breast fibrocystic disease",
+        "benign mammary dysplasia",
+        "renal hypoplasia, bilateral",
+        "renal hypoplasia (disease)",
+        "blunt duct adenosis of breast",
+        "apocrine adenosis of breast"
+      ],
+      "approved_indication": "Not recorded in the local data"
+    },
+    {
       "name": "Medroxyprogesterone Acetate",
       "file": "medroxyprogesterone_acetate.md",
       "evidence_level": "L3",
@@ -3351,6 +3403,24 @@
         "migraine with brainstem aura"
       ],
       "approved_indication": ""
+    },
+    {
+      "name": "Megestrol",
+      "file": "megestrol.md",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "predicted_indication": "",
+      "inn": "Megestrol acetate",
+      "predicted_indications": [
+        "hereditary breast ovarian cancer syndrome",
+        "borderline epithelial tumor of ovary",
+        "uterine carcinosarcoma",
+        "placenta cancer",
+        "ovarian clear cell adenocarcinoma",
+        "ovarian cancer",
+        "malignant dysgerminomatous germ cell tumor of ovary"
+      ],
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Megestrol Acetate",
@@ -4818,6 +4888,27 @@
         "benign PEComa",
         "lung PEComa",
         "vulva sarcoma"
+      ],
+      "approved_indication": "Not recorded in the local data"
+    },
+    {
+      "name": "Sodium",
+      "file": "sodium.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Sodium acetate",
+      "predicted_indications": [
+        "congenital prothrombin deficiency",
+        "epiglottitis",
+        "urinary tract infection (disease)",
+        "sclerosing cholangitis",
+        "gonococcal urethritis",
+        "Ureaplasma urethritis",
+        "dyspepsia",
+        "uterine inflammatory disease",
+        "gastroparesis (disease)",
+        "xanthogranulomatous pyelonephritis"
       ],
       "approved_indication": "Not recorded in the local data"
     },
