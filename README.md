@@ -19,12 +19,12 @@ Drug repurposing predictions for medicines in the Philippine National Formulary 
 
 | Item | Count |
 |------|------|
-| **Drug Reports** | 348 |
+| **Drug Reports** | 353 |
 | **Total Predictions** | 829,607 |
 | **Unique Drugs** | 462 |
 | **Unique Indications** | 16,854 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 348 MK / 1,920 CUD |
+| **FHIR Resources** | 353 MK / 1,956 CUD |
 
 ### Evidence Level Distribution
 
@@ -34,7 +34,7 @@ Drug repurposing predictions for medicines in the Philippine National Formulary 
 | **L2** | 18 | Single RCT or multiple Phase 2 |
 | **L3** | 15 | Observational studies |
 | **L4** | 26 | Preclinical / mechanistic studies |
-| **L5** | 271 | Computational prediction only |
+| **L5** | 276 | Computational prediction only |
 | **N/A** | 13 | Known uses only (no new prediction) |
 
 ### By Source
