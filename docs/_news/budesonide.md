@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (22)
+
+### [Decoding The Neuroscience Of Chronic Itch In Atopic Dermatitis - Eurasia Review](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFM3QjczRmN6V09FdUY1c0NfU0tOZnRJN3NoUGg1OXBoS2V0aUlXVHJmb1hYMWliT2VLNmpIZ0FQVnFTT3N4TFpDQWs5U0prUnFqTGZYX0NsbUdFTDdBMkZVT3hUcFVOb1ZhVC13cU0yR1VtOVd6eldzMEFXZEtTNXowZlozbXR6OU1EOU90ZHFRR3luTlJrV05sUEtfOUdQQ2VocQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Eurasia Review](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFM3QjczRmN6V09FdUY1c0NfU0tOZnRJN3NoUGg1OXBoS2V0aUlXVHJmb1hYMWliT2VLNmpIZ0FQVnFTT3N4TFpDQWs5U0prUnFqTGZYX0NsbUdFTDdBMkZVT3hUcFVOb1ZhVC13cU0yR1VtOVd6eldzMEFXZEtTNXowZlozbXR6OU1EOU90ZHFRR3luTlJrV05sUEtfOUdQQ2VocQ?oc=5)
+
+---
+
+### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+---
+
+### [Biologics in Pregnancy: Safety Considerations for Psoriasis and Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+---
+
+### [Atopic Dermatitis Doubles Herpes Simplex Risk Independent of Treatment, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVFfVmJGNE56Uzg0SEFSY2hKb3NGZW9STXBOUHpzV0podlBOTExFV25YVzZZalVKZkxWRGVBck11UTNfQXhEVkxCaUxJb25VbjB4RjM1cFcyX2tHdDM5MG9CNTBlSC1jS3k4WmZyZDU3aEZ1V09zOTBZdnpDZ0FfZ2N6ZVFaNDNXaHlmaXhlYlJOb01URlE3ZUhKWERzcmExMERzXzBFWDRGVzBybWZOS25QSkJxTWtlWDJQdDBkTm1jLWktY0lsTGVrbHdILTlsV2Fr0gHYAUFVX3lxTE90SWtWVmtqWDR3TGNVb2RJOFFGcGJCLUx5MmFrLW1uZkVMZUtTM05xMngwTlFvN2FjTnZrWTEwVkRhZmc4TEdlc2pXSFdVdE55NHZBNllCMW4yRnplRzdha1R4aXhrbnFNQURhQTdiR3B6QTk1Q0I5TG14NXFleW4xbWxOVWR1UDh6UHVVaGxINjZlWmFlYXVZUDhHbEdVc2d1Q0M0dF8tU2dpdjVLZ3E3QjlzRk9nM3hrclpiYjhURjl2U2F5R1lVZGRLRVJIX0J3bjZrZW5QcA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVFfVmJGNE56Uzg0SEFSY2hKb3NGZW9STXBOUHpzV0podlBOTExFV25YVzZZalVKZkxWRGVBck11UTNfQXhEVkxCaUxJb25VbjB4RjM1cFcyX2tHdDM5MG9CNTBlSC1jS3k4WmZyZDU3aEZ1V09zOTBZdnpDZ0FfZ2N6ZVFaNDNXaHlmaXhlYlJOb01URlE3ZUhKWERzcmExMERzXzBFWDRGVzBybWZOS25QSkJxTWtlWDJQdDBkTm1jLWktY0lsTGVrbHdILTlsV2Fr0gHYAUFVX3lxTE90SWtWVmtqWDR3TGNVb2RJOFFGcGJCLUx5MmFrLW1uZkVMZUtTM05xMngwTlFvN2FjTnZrWTEwVkRhZmc4TEdlc2pXSFdVdE55NHZBNllCMW4yRnplRzdha1R4aXhrbnFNQURhQTdiR3B6QTk1Q0I5TG14NXFleW4xbWxOVWR1UDh6UHVVaGxINjZlWmFlYXVZUDhHbEdVc2d1Q0M0dF8tU2dpdjVLZ3E3QjlzRk9nM3hrclpiYjhURjl2U2F5R1lVZGRLRVJIX0J3bjZrZW5QcA?oc=5)
+
+---
+
+### [Decoding the neuroscience of chronic itch in atopic dermatitis - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxONzFJWVpqUjFxbng1aWljU2xTam0tLWpfZ1JjVkRiN2dKMThKQVBTMFQ2S3RJVlYyeFF0dDhvZGZVYWhlc1JCWXpVYkJwbEdXUkFCYmFaTGJHMWdXTWJ0akN1ZHptaTB4bUJCT1RwNEVMWkZvbGRrekdLMXo3VXRoY2VjMFFTT2pMRHRpeElhUGR2Vlc5UXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxONzFJWVpqUjFxbng1aWljU2xTam0tLWpfZ1JjVkRiN2dKMThKQVBTMFQ2S3RJVlYyeFF0dDhvZGZVYWhlc1JCWXpVYkJwbEdXUkFCYmFaTGJHMWdXTWJ0akN1ZHptaTB4bUJCT1RwNEVMWkZvbGRrekdLMXo3VXRoY2VjMFFTT2pMRHRpeElhUGR2Vlc5UXc?oc=5) · [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pM1ZmWjQ3aXR0Um5rMUVwYUZKak1GcGlJbjNOZzZRemVLQWI5TWtsR0tHYk43RUZpRnRjSk9KdmREN0NWdTZ1SXpBaUFLSWFoYmdRMDl5RVpyYjh1?oc=5)
+
+---
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+---
 
 ### ["Thought it was a skin tag": Nick Ferrari reveals how a routine This Morning visit led to his skin cancer diagnosis - Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
 

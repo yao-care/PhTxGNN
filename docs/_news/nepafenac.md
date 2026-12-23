@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Study finds inherited eye disease variants across unexpected dog breeds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
 
@@ -141,6 +141,16 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 <span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzk1NnBjem5sZUh2ZEpFay1ZYmxnVWlNYVdNT3NMLXBGTzBUdmQwQzNfcjY1TUNkaVVzVEs3QjBmQ1lNMWFkUXFTQ1c1UU1RWUhybElFM0xvbFdpay1JeF8yejdVMV9mdnFTWUV6NVBtWG5FaFdMaDM5UWE0ZzFxT0hITHJHLTJFMDlISlhIWUJXYVc5UGdwVTJ0VDVWdzdCWUVxWmhEMXcwM1pHalBLckN5cVJhZUNBQUtHMTZJblVzSlRyVUhyWlctZW9ITUp5Tnd1MXRR?oc=5)
+
+---
+
+### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
 
 ---
 

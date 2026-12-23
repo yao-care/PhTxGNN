@@ -47,6 +47,16 @@ Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95c
 
 ---
 
+### [Level 1 EMTs' Scope of Practice Expanded... Intramuscular Epinephrine Injections From Ampoules Allowed](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KRTFGdnFGNldGQnpabU1wa0JzN1MwSGt2eFhFcHotZFpJc1VjaEp4Q09XUXZhbHQtcHRhRTNCZG1HWTliNy1MZVBhOWg4YjR4d0M5V3BlSWluMzFGbHgtclQ0aW4?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Epinephrine</span>
+
+<span class="news-basis">Link: “epinephrine” → the news mentions this drug</span>
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KRTFGdnFGNldGQnpabU1wa0JzN1MwSGt2eFhFcHotZFpJc1VjaEp4Q09XUXZhbHQtcHRhRTNCZG1HWTliNy1MZVBhOWg4YjR4d0M5V3BlSWluMzFGbHgtclQ0aW4?oc=5)
+
+---
+
 ### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
 
 2026-12-22 <span class="news-indication-tag">glaucoma</span>
@@ -532,16 +542,6 @@ Source: [COPD News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxQe
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
-
----
-
-### [Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
 
 ---
 

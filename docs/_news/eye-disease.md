@@ -3,9 +3,9 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 21 articles, 1 related drugs."
+description: "Health news about eye condition (eye disease). 22 articles, 1 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # eye condition (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Study finds inherited eye disease variants across unexpected dog breeds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
 
@@ -109,6 +109,14 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 2026-12-18
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzk1NnBjem5sZUh2ZEpFay1ZYmxnVWlNYVdNT3NMLXBGTzBUdmQwQzNfcjY1TUNkaVVzVEs3QjBmQ1lNMWFkUXFTQ1c1UU1RWUhybElFM0xvbFdpay1JeF8yejdVMV9mdnFTWUV6NVBtWG5FaFdMaDM5UWE0ZzFxT0hITHJHLTJFMDlISlhIWUJXYVc5UGdwVTJ0VDVWdzdCWUVxWmhEMXcwM1pHalBLckN5cVJhZUNBQUtHMTZJblVzSlRyVUhyWlctZW9ITUp5Tnd1MXRR?oc=5)
+
+---
+
+### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+2026-12-18
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
 
 ---
 

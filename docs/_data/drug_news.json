@@ -286,17 +286,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/conjunctivitis/",
@@ -521,12 +521,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -1501,12 +1501,12 @@
     {
       "url": "/news/fluocinonide/",
       "title": "Fluocinonide News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 11
+      "count": 19
     }
   ],
   "/drugs/fluorescein/": [
@@ -1663,12 +1663,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 12
+      "count": 20
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 11
+      "count": 19
     }
   ],
   "/drugs/hydroxyurea/": [
@@ -1735,12 +1735,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 34
+      "count": 37
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/myositis/",
@@ -1830,12 +1830,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/pharyngitis/",
@@ -2327,12 +2327,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Midazolam News",
-      "count": 34
+      "count": 44
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 33
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
@@ -2368,12 +2368,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Montelukast News",
-      "count": 13
+      "count": 19
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/bronchitis/",
@@ -2451,12 +2451,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/lagophthalmos/",
@@ -2763,24 +2763,24 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 11
+      "count": 19
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 11
+      "count": 19
     }
   ],
   "/drugs/primaquine/": [
@@ -3098,12 +3098,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/pharyngitis/",
@@ -3120,12 +3120,12 @@
     {
       "url": "/news/salmeterol/",
       "title": "Salmeterol News",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 11
+      "count": 17
     }
   ],
   "/drugs/selegiline/": [
@@ -3371,17 +3371,17 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Tacrolimus News",
-      "count": 26
+      "count": 32
+    },
+    {
+      "url": "/news/atopic-eczema/",
+      "title": "atopic dermatitis (atopic eczema) News",
+      "count": 17
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "dandruff (seborrheic dermatitis) News",
       "count": 15
-    },
-    {
-      "url": "/news/atopic-eczema/",
-      "title": "atopic dermatitis (atopic eczema) News",
-      "count": 11
     }
   ],
   "/drugs/tamoxifen/": [
@@ -3492,12 +3492,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3585,12 +3585,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/tramadol/": [

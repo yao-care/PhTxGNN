@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <li>ganglioneuroblastoma (disease)</li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
 <li>retroperitoneal neoplasm</li>
-<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
+<li>neuroblastoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">View full drug report →</a></p>
@@ -280,6 +280,16 @@ Source: [InForum](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVUVnRHMwU
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1Y0c3dMaEdXbnMxOWJnS1NhTEpNdjNTcHVNeGNuTFo3SjZhMUlNd0JJUHZVUlJsM1FiTzJOa0pMTDFtUVd6cjhSR2ttdVVNY2dyVjhDM2U0NTRwSEdlRHpxZ2NqUmxHazFmb1VJS3VxTU92TDcwUkhFUTVNM2FaOE9EbkpmazhjZnJDZGVRUTdiMUNXN2RHNlNUVGpnMlpxWEZscExXQUZUbXM0VUQ0SW1wczdxZTBuSllvRUM4UndmeTAwVTVNclVSUGNMR28?oc=5)
+
+---
+
+### [Celebs Who Have Shared Their Cancer Journeys - E! News](https://news.google.com/rss/articles/CBMiakFVX3lxTE45N190ZF9sci1jZjBmNl9IQ3NOekNaTXFzR2JLaFFLdmk2T1h1RTJ5c0NhRld3UFJnYlNFd1RKNkloSUlkaHBaeHcyZVpHeXduWUJYMGhPRVlRdVFuNkh5ZkNmazk0ajRNbHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [E! News](https://news.google.com/rss/articles/CBMiakFVX3lxTE45N190ZF9sci1jZjBmNl9IQ3NOekNaTXFzR2JLaFFLdmk2T1h1RTJ5c0NhRld3UFJnYlNFd1RKNkloSUlkaHBaeHcyZVpHeXduWUJYMGhPRVlRdVFuNkh5ZkNmazk0ajRNbHc?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUY
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
-
----
-
-### [Experimental mRNA Vaccine Shrank Neuroblastoma Tumors About 70% in Mice, but No Child Has Received It Yet - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
 
 ---
 

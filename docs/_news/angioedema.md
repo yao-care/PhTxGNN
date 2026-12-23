@@ -3,7 +3,7 @@ layout: default
 title: "angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about angioedema. 13 articles, 1 related drugs."
+description: "Health news about angioedema. 14 articles, 1 related drugs."
 permalink: /news/angioedema/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>angioedema</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [New US patient survey finds lasting benefits with use of approved HAE drug - Angioedema News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpTc2JwamM4clEtZzNIYTg1eFl1ZU5sTGhPYVFfWmQwTlFKaGljZUhNMEJvdS16QWFuZndXQVo5MmJGR3ZLWGw1eko3UWszMGNaM3UyTkxFTEEtd0NKNloxNktFdzhVQVgwQWwyQXVxU0ZlbTF0TEVxN3pmNjgteUFmZ3Q0OVJaS1ludnlhZGdfVEFHNzkyVEU0N01pSXRpNGVTR2V3?oc=5)
 
@@ -61,6 +61,14 @@ Source: [IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://n
 2026-12-17
 
 Source: [Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUENLOWFwNzh4WUU1V2xHXzhkTjM1a1dwNFRQa1cyWWdvUkpzYkVTazN4ZnE4SmdKZ3lUa0ZsdnRmblBDZnFRYUZmUHBsZ19BWFJkTTh3YzFxV2g5NHlpdXZYWG0za1FjZWIycFR3VFJQc1ZKajMyMm9Oa2tqeXhVcTlVbHNBWFJBVXlkUTUwTENhQzIyeGo4Sw?oc=5)
+
+---
+
+### [Hereditary Angioedema: AIFA Approves Donidalorsen Treatment - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmZRZWpSOHFQSF84SnRySVBQTXduNVg4Y2xoczJOUXpQNDFXX2xPbFNtbkJMcXdPS0E3MkVXUzI0X2l4ZWhtZmpOdkMwR2labGhoLXlncl9nZ0g3QkVObThZcnBEbHJBekhsRnVWRWxodGRJMFFwU2Y1WmZuSlZ1ZkhLLXo?oc=5)
+
+2026-12-17
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmZRZWpSOHFQSF84SnRySVBQTXduNVg4Y2xoczJOUXpQNDFXX2xPbFNtbkJMcXdPS0E3MkVXUzI0X2l4ZWhtZmpOdkMwR2labGhoLXlncl9nZ0g3QkVObThZcnBEbHJBekhsRnVWRWxodGRJMFFwU2Y1WmZuSlZ1ZkhLLXo?oc=5)
 
 ---
 
