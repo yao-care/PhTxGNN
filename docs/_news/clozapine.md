@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Clozapine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Targeted DBS May Improve Tic Severity in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+---
 
 ### [Train GPs to spot signs of bipolar to speed up diagnoses, experts urge - The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
 
@@ -530,16 +540,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [Person with bipolar disorder may have bleeding at residence, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoflurane. 7 predicted indications."
 permalink: /news/isoflurane/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Isoflurane News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Isoflurane with the latest h
 </div>
 
 ## Related News (50)
+
+### [Targeted DBS May Improve Tic Severity in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+---
 
 ### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
 
@@ -542,16 +552,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTG
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
 
 ---
 

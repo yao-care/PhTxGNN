@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ioversol. 9 predicted indications."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ioversol News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
+
+---
 
 ### [Vagus Nerve Stimulation in Rheumatoid Arthritis: Neuroimmune Mechanisms, Clinical Evidence, and Implications for Practice](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYnBZaXdNOWt4SmNOeWlLaEtoMVNYbTBfV3hGYXZJelBqckNKcVdibm1RaUxCbmc0SjN2LTV4QmpnQm5QWC1DbW02RGl6RXdlQndsbmdLLXpHUmxQajR4RVRFN2lFVnBNQlF3WGMxWXVJRFpVemhjY0ZFTEticmFUNWoycGxoOEJvdFVWWUpTZ0MzclJ5NHRTbnVSX3dxdDRtMnlZdUVId0g0dkNtQjZJNzBialVWZ2lUelpFZ1gtY0JKaXh2MXQwNUFGUnRzUFNiRG5aOXBNU3B4WmR2bmNTTExZb09PUV9R?oc=5)
 
@@ -323,6 +333,16 @@ Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxO
 
 ---
 
+### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+---
+
 ### [Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
@@ -520,26 +540,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQS
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0ViQkNuWU9YVmRmVnFYSjBGbHloVFZKalgxUko4aVFMZlY2TUJaUXkwWWlDRGV1LUpsdUlrQVZtVko5V1lfZGZQOE1IMDBoaHFEQVJlQ0dacmFIWW4xcjZzV1M5VnYwLVEtcVo1STI2RS1Pdmg4eWhJaTlhWmZaS05HY3cxbE9aUWhTc0xvdzU2ZFlOVGhHY09rMm9MeGxWVDg4S21jV3lSaFF6WkQyUmFuVk5raEFmTUE?oc=5)
-
----
-
-### [WWE NXT Star Thea Hail Opens Up About Alopecia Struggle - Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlVvZHlocnd4bi1SRHE1TzdJVmxwQXdXT2daTTVNdV9pUHVoUkR0T3JtQzcxekJqX0RHMHg3dS03SW1iTVR5MDUzQlptWjRHWDk0dDZ2NXNpOEV0XzFCNXRzWmlKSDVPSVZCa0s4QmQyRy1VYzM1ZXJ3aWV0akRCeHBoSHBmckVo?oc=5)
-
-2026-12-14 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlVvZHlocnd4bi1SRHE1TzdJVmxwQXdXT2daTTVNdV9pUHVoUkR0T3JtQzcxekJqX0RHMHg3dS03SW1iTVR5MDUzQlptWjRHWDk0dDZ2NXNpOEV0XzFCNXRzWmlKSDVPSVZCa0s4QmQyRy1VYzM1ZXJ3aWV0akRCeHBoSHBmckVo?oc=5)
-
----
-
-### [WWE NXT Star Thea Hail Opens Up About Alopecia Struggle - Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halothane. 6 predicted indications."
 permalink: /news/halothane/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Halothane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Halothane?">
-<strong>Halothane</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
+<strong>Halothane</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <p><a href="{{ '/drugs/halothane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Targeted DBS May Improve Tic Severity in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+---
 
 ### [Train GPs to spot signs of bipolar to speed up diagnoses, experts urge - The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
 

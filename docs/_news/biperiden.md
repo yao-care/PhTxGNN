@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biperiden. 10 predicted indications."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Biperiden News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Biperiden?">
-<strong>Biperiden</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Biperiden</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Biperiden with the latest he
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Navigating the Holidays with ADHD: Six Expert Tips for a Less Stressful Season - The Manila Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUQ2LU1ZMnNJWmpuTldhTjJKcVlMM2JIcGRVNnlGek5IMTlQWlA3VTBRazl4a1VYaWMydzVJRnRWbHZGQjdHYU05Z1hmV0NKblVKYWZycUNoV0JJQ1B5MUhVRWpBVGFOR1p2QVBYdTBNanZJeG1TVjVLdUVQQmlUNFkxV3dMVnpmVXcxdDJUVl9DOURNOGh0VHhOc3FEN0ZGWEd2a0RERGNiQUUzQTJMTjM1TmM3Q0FlXzBDclNGMzhLbWk3SzQ1ZlN1aHUzUkFWTjAwYTF5Qnl3anBLdkZuazBlN1lCQdIB6wFBVV95cUxNaHJISzVSMFQyU2k1VVRtcU9JT3NUNGV6dU9Ca1J2djVwYmlvWUhac2d5X2RHU1RKUVZLemxBYnhvN3pOeXBFVWNhT1l6SUhkT1MzRHphaU1CRWlJTTRBOWZudDNxZ1dkZFpqY3BtUnJRWi1UVGtCZVVaVXcyNHoyLUVCd01rVTdVTENHeW5aNjN2d0N3UXdlSTExaXVsQ3RFLU1JQzZkcURsdV9xdC1ZRl95c3JCQjdmZU95WGw5VTFkVmstYTY3S1NQTkgydUtEWjg2ZU9HNHY0SmJ2Q2dvOTUyLVlPY3oxU1FB?oc=5)
 
@@ -91,6 +91,16 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+---
+
+### [How did transverse myelitis affect Yinka Shonibare’s life and career?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
 
 ---
 

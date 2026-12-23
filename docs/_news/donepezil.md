@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (33)
 
 ### [TMS Research in Functional Movement Disorders Has Shifted Toward Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
 
@@ -49,6 +49,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+---
+
+### [Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+---
+
+### [Tardive Dyskinesia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnV1Zk16QUV5cVRiSHFsWjdJdmNuZkZtdk5YMTlSMEt1RVZ3Tm10Q0h3NE84NU1DMDRRYVJHNXhsdFZKQ3lqVmNSRWJWbmVpQXRNN29aTmY2alNWQjBaTXFpbG9saW9DTVhnbVNRSDNCbF8ySl95VkdtR0M3U25FMW1qVXg0R1RwR1c3UlFEZ2xIUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnV1Zk16QUV5cVRiSHFsWjdJdmNuZkZtdk5YMTlSMEt1RVZ3Tm10Q0h3NE84NU1DMDRRYVJHNXhsdFZKQ3lqVmNSRWJWbmVpQXRNN29aTmY2alNWQjBaTXFpbG9saW9DTVhnbVNRSDNCbF8ySl95VkdtR0M3U25FMW1qVXg0R1RwR1c3UlFEZ2xIUQ?oc=5)
 
 ---
 
@@ -69,6 +89,26 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cU
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+---
+
+### [Addressing Stigma and Daily Function in Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+---
+
+### [Closing Gaps in Tardive Dyskinesia Screening and Risk Assessment - Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
 
 ---
 

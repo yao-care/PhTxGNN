@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-23
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [When Do You Need a Z-Pak? What to Know About Azithromycin - Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Azithromycin</span>
+
+<span class="news-basis">Link: “azithromycin” → the news mentions this drug</span>
+
+Source: [Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
 
