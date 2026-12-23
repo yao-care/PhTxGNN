@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>trichotillomania</li>
 <li>Prinzmetal angina</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>Tourette syndrome</li>
 <li>migraine with brainstem aura</li>
 <li>obsolete bundle branch block</li>
@@ -99,6 +99,16 @@ Source: [New Mexico State University](https://news.google.com/rss/articles/CBMi8
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+---
+
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 ---
 
@@ -543,16 +553,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NM
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
----
-
-### [Smartphone-based training could help prevent migraines, study finds](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWZYbVROVEFBcnZnMTVTOVA3aVBROWRlbHBPNExkdnA3MW1SNEVBSndwWDdKVEo4aTBxSnBORUQweF9nYWVGLWdXb0J6QWhmTW1YSWY5VWdvVkJYV1dDVkZFSVJQWkhSMkphMTJnTjVvUFFkb1c1VF80ZjctVEhyTlBPREs3dFkyRHNjMTM1VHQtVWdwdkVRejh3OVRPSkFkTDhSWmE4cTZWaEJfTFNCY2Rn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWZYbVROVEFBcnZnMTVTOVA3aVBROWRlbHBPNExkdnA3MW1SNEVBSndwWDdKVEo4aTBxSnBORUQweF9nYWVGLWdXb0J6QWhmTW1YSWY5VWdvVkJYV1dDVkZFSVJQWkhSMkphMTJnTjVvUFFkb1c1VF80ZjctVEhyTlBPREs3dFkyRHNjMTM1VHQtVWdwdkVRejh3OVRPSkFkTDhSWmE4cTZWaEJfTFNCY2Rn?oc=5)
 
 ---
 

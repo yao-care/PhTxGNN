@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Terazosin with the latest he
 
 ## Related News (50)
 
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
+
+### [Nouveau Hair & Wigs helps women with cancer and hair loss feel beautiful - Post and Courier](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUFEbTFSWmFxakNDSkhNd1ItNURlWS1COXFCMUo0MnFNY0RLNkFDVUdmaGd4dWRTOWc2eVdlQ3NpalZTc04zUjNiLXdEX0NDSC1tbXp0ZWxsZ3Z0dE1obnQ5aW96cFdVMGFNeTJ2d2Zwdy1Dc1VMN3NCZWU1ZFFIVnJpRV9pN29sZzVOaUdEcENmT2hMWWtPR0ZXb1ZoLUFINGNKUHRVSFAtNFFOSUJkczVpTXhYb01kUFVsdjd6RW90VTR4TjBuOC1jQ3JTaFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Post and Courier](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUFEbTFSWmFxakNDSkhNd1ItNURlWS1COXFCMUo0MnFNY0RLNkFDVUdmaGd4dWRTOWc2eVdlQ3NpalZTc04zUjNiLXdEX0NDSC1tbXp0ZWxsZ3Z0dE1obnQ5aW96cFdVMGFNeTJ2d2Zwdy1Dc1VMN3NCZWU1ZFFIVnJpRV9pN29sZzVOaUdEcENmT2hMWWtPR0ZXb1ZoLUFINGNKUHRVSFAtNFFOSUJkczVpTXhYb01kUFVsdjd6RW90VTR4TjBuOC1jQ3JTaFE?oc=5)
+
+---
+
+### [Why One Mother Uses This Leave-In Conditioner ‘Religiously’ For Postpartum Hair Loss](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043Wm9FMVdWd05PSHVmejg4dzAyTmY3VjktSTNYRnZtT3ZubUhlaU1CTDJoazNfZFJtZUxVQVBIamdGR0VQMVdjelhPcG1ORDU4cnZwWmZDbDZ4QUxOUk9MUWc2RC1NTUpSTWJVRnBvN0tGbU85bmZKSWdYdEFwN0hRcW1ua1VyQVRSTDRPR2RGUHNUekYxdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Parents](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043Wm9FMVdWd05PSHVmejg4dzAyTmY3VjktSTNYRnZtT3ZubUhlaU1CTDJoazNfZFJtZUxVQVBIamdGR0VQMVdjelhPcG1ORDU4cnZwWmZDbDZ4QUxOUk9MUWc2RC1NTUpSTWJVRnBvN0tGbU85bmZKSWdYdEFwN0hRcW1ua1VyQVRSTDRPR2RGUHNUekYxdw?oc=5)
+
+---
+
 ### [What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hair loss</span>
@@ -71,6 +101,16 @@ Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkN
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Unboxholics](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4LTA1cjJsRjJFZnBMRElNOEs4X21sUjc2MjVEbVhzMWlrUWk2VmwyOElZRW1aNTREanhYN3RGdlJHVkhBdXlabUM4SnBXSnBUWVVRUU9FMmQ1ZDhHcjB4a1RXb2pSeW0zRzcwZ3RzeEFjNjZRUnlJclhqblRRZEp6cGtSbWNWODM3WlkwMk9PM1AtTmVMNHpXWEg0U1JpNlRVa3BqR21OYW5nWVdYZGZNV21KbFg3?oc=5)
+
+---
+
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
-
----
-
-### [Thea Hail denies faking alopecia, says she has lost about 40 percent of her hair](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
----
-
-### [Why Did WWE Star Thea Hail Shave Her Head? Her Battle With Alopecia Explained - Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RGeFVSd3Q3MGVzRl9iamQtU2Z4TnZfdVJYa3M4YkZrNWNXZTQ4YUtSY0QwSTNBNW1adzVZQmw2WW5FcmNpMnZHci1STTBSY0lLWDQyZzR3MkhpblplYmVnMWVHaDdORFBEc2p2ZVFiM2lUVVVWdVc2bXAzNFBEaHVkVU9jUUk?oc=5)
-
-2026-12-12 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RGeFVSd3Q3MGVzRl9iamQtU2Z4TnZfdVJYa3M4YkZrNWNXZTQ4YUtSY0QwSTNBNW1adzVZQmw2WW5FcmNpMnZHci1STTBSY0lLWDQyZzR3MkhpblplYmVnMWVHaDdORFBEc2p2ZVFiM2lUVVVWdVc2bXAzNFBEaHVkVU9jUUk?oc=5)
-
----
-
-### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 
 ---
 

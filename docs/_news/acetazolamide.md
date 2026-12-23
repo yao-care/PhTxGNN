@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
+
+---
 
 ### [Elderly woman with bowel obstruction at Nazareth apartment, Nazareth PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUFNpd0ZXNWxZTktFa09NRmZoTk5GU0Zld3ZKaXJ4UGxVQkVQNkI1aUJ1S0d6TkJtV3FKOVgyVTFKeDh1WG9HaThDQlNxOGIyOE5nOWluV3BSNW9LeG1rZjZMWG01MTdBMDI3WjM3dG9zOC1Vc2paeXlBckN0eXdON3RRTW1XU3l4aVBwV1VfSVBKd0VVX0xvTWNjMEJZc0hlb2drQUdLSmRRb1F6OWtTT19fZmoxTzVfRkhub0JuY1JVNlhNSXpTT2N3elRrZw?oc=5)
 

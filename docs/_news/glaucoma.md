@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 28 articles, 3 related drugs."
+description: "Health news about glaucoma. 34 articles, 3 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
+<strong>glaucoma</strong> currently has <strong>34 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,55 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (34)
+
+### [Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+2026-12-23
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+---
+
+### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+2026-12-22
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+---
+
+### [Glaucoma Severity Linked to Eye-Movement Pressure Changes](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
+
+---
+
+### [An expanding therapeutic galaxy in glaucoma](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XOFY0NG9SSDMxWmJoY0VweXhtWklsSEZJSFoxc28tOXh1Snp3SGVoaDNvaVhIV2FuVEpIZEMyWjNKUjUzX1RBMmRiR1BlZFpWZ0U4QnhadWdEc3RHUUxhU2kzd1FULUJQallqNmZ3OFROVkRTVkRpMnhWSFFKdGM?oc=5)
+
+2026-12-22
+
+Source: [EyeWorld](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XOFY0NG9SSDMxWmJoY0VweXhtWklsSEZJSFoxc28tOXh1Snp3SGVoaDNvaVhIV2FuVEpIZEMyWjNKUjUzX1RBMmRiR1BlZFpWZ0U4QnhadWdEc3RHUUxhU2kzd1FULUJQallqNmZ3OFROVkRTVkRpMnhWSFFKdGM?oc=5)
+
+---
+
+### [Press Record Episode 4: Navigating OCT challenges in glaucoma care - Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFB2Z1g1ZXpjWG5uMTV6bGhXNFBPTVJZNzZnTUhjZHpTeU91Ulp4V2tBWDBNcWxabHZOQ3c3RHlEMUJIa2hkN1N0b0pkN1ZzbEJaVVQxTmhoLXFrNWQ4NlhFV3FIYzlITlZwc202dFpyRU9zb3JFVWNyODdqRC1scjJyS0wwVjREWXFOX2MwSVg?oc=5)
+
+2026-12-22
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFB2Z1g1ZXpjWG5uMTV6bGhXNFBPTVJZNzZnTUhjZHpTeU91Ulp4V2tBWDBNcWxabHZOQ3c3RHlEMUJIa2hkN1N0b0pkN1ZzbEJaVVQxTmhoLXFrNWQ4NlhFV3FIYzlITlZwc202dFpyRU9zb3JFVWNyODdqRC1scjJyS0wwVjREWXFOX2MwSVg?oc=5)
+
+---
+
+### [AI Chatbots Give Unreliable Glaucoma Advice, Including Unsupported Drinks for Lowering Eye Pressure](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZeEhPYlN1ZUcxV0xEVDNhRHJ0UkRWWFVmMExmUzNXVGFuMTJpbTBmM3RISUxPQVVkMlZrSUNuQlpfOEdodEMwMG9CTDJ3eHRoVURZZ3pUckRUZXNxMTVCeVRDMFk0RVVkMmZ5cU1mT0RiYUhHeHBmY3ZBOFBld1V3VkV1QktvVkE?oc=5)
+
+2026-12-22
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZeEhPYlN1ZUcxV0xEVDNhRHJ0UkRWWFVmMExmUzNXVGFuMTJpbTBmM3RISUxPQVVkMlZrSUNuQlpfOEdodEMwMG9CTDJ3eHRoVURZZ3pUckRUZXNxMTVCeVRDMFk0RVVkMmZ5cU1mT0RiYUhHeHBmY3ZBOFBld1V3VkV1QktvVkE?oc=5)
+
+---
 
 ### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
 

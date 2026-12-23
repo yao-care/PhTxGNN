@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 32 articles, 1 related drugs."
+description: "Health news about anxiety (anxiety disorder). 33 articles, 1 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Home Tonometry Reduces Patient Anxiety and Boosts Ophthalmologist Confidence: Study Sheds Light - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
+
+2026-12-23
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
+
+---
 
 ### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 

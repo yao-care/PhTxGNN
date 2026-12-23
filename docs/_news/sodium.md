@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Stay Well: I suffer from indigestion. How can I minimise it and what do I do if it flares up? - Irish Independent](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmZzV3pMZzZwbFFDcXpZejBDY19jTFZqenpiWTBHZFdvV09RT0VPT1FmS0pPR3lEYjk2X1BRb0ZSZmJTSjdEVndWekU2UHliRDFDdkc4SE1keUpBaTZpYk1qQm8xSVJkMW9YUjlkc0hISHJoSEdXNXJLdmpmMkVKSVBtZ01lVzZtbFpueEwwNHplVTctdVBxWEstM2xEemtLQUxUYm94MUJMVEthLUswSzYwN1ZKYlZjZGlXYkNHajBhS2ZVZ1hOZmhjN01DN2lCUUJ0RVozRVFGR25Nemc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmZzV3pMZzZwbFFDcXpZejBDY19jTFZqenpiWTBHZFdvV09RT0VPT1FmS0pPR3lEYjk2X1BRb0ZSZmJTSjdEVndWekU2UHliRDFDdkc4SE1keUpBaTZpYk1qQm8xSVJkMW9YUjlkc0hISHJoSEdXNXJLdmpmMkVKSVBtZ01lVzZtbFpueEwwNHplVTctdVBxWEstM2xEemtLQUxUYm94MUJMVEthLUswSzYwN1ZKYlZjZGlXYkNHajBhS2ZVZ1hOZmhjN01DN2lCUUJ0RVozRVFGR25Nemc?oc=5)
+
+---
 
 ### [The ‘old wives tales’ that are science-backed from indigestion to immunity - The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+---
+
+### [Bloated? Yoga instructors reveal 6 poses that get rid of indigestion quickly - Woman & Home](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3RXZmlsU3ZIR1hoSEhZNGVRWWdJSWZtQ3BYMm9GeEZBWlZyTU9yT3FlV0RzQ1hneDhtOXBSNldsdWVGUjVvaXZxU3BjYkwyd1JfczQ1c1pPTTFiQ3RBaXZ6X2ZLQm1ldFdVR1JaRE5ta2s?oc=5)
+
+2026-12-22 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Woman & Home](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3RXZmlsU3ZIR1hoSEhZNGVRWWdJSWZtQ3BYMm9GeEZBWlZyTU9yT3FlV0RzQ1hneDhtOXBSNldsdWVGUjVvaXZxU3BjYkwyd1JfczQ1c1pPTTFiQ3RBaXZ6X2ZLQm1ldFdVR1JaRE5ta2s?oc=5)
 
 ---
 
