@@ -194,7 +194,7 @@
     "i": "hypertensive disorder",
     "lt": 3,
     "lv": 3,
-    "r": 5,
+    "r": 6,
     "rs": "Removed: \"although the drug is marketed in the Philippines with all three licenses valid\"",
     "x": 0
    },
@@ -756,7 +756,7 @@
   "with_current": 274,
   "none_current": 0,
   "without_data": 2,
-  "with_reviews": 272,
+  "with_reviews": 273,
   "rows": [
    {
     "t": "Isoniazid",
@@ -1007,7 +1007,7 @@
     "i": "congenital prothrombin deficiency",
     "lt": 2,
     "lv": 2,
-    "r": 0,
+    "r": 1,
     "rs": "",
     "x": null
    },

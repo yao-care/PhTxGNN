@@ -21,10 +21,11 @@
   "items_current": 418
  },
  "reviews": {
-  "records": 804,
-  "pages": 340,
-  "public_pages_with_records": 338,
+  "records": 806,
+  "pages": 341,
+  "public_pages_with_records": 339,
   "by_action": {
+   "annotate": 2,
    "correct": 481,
    "mechanism": 323
   }
@@ -111,6 +112,15 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Potassium",
+   "u": "/drugs/potassium/",
+   "l": "L2",
+   "lt": 3,
+   "lv": 3,
+   "r": 6,
+   "i": "hypertensive disorder"
+  },
+  {
    "t": "Nystatin",
    "u": "/drugs/nystatin/",
    "l": "L5",
@@ -118,15 +128,6 @@
    "lv": 1,
    "r": 5,
    "i": "disease of orbital region"
-  },
-  {
-   "t": "Potassium",
-   "u": "/drugs/potassium/",
-   "l": "L2",
-   "lt": 3,
-   "lv": 3,
-   "r": 5,
-   "i": "hypertensive disorder"
   },
   {
    "t": "Ranitidine",

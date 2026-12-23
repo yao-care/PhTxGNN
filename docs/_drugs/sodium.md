@@ -72,6 +72,12 @@ Other predictions for this entry (such as dyspepsia and gastroparesis) did retur
 
 ## Philippines Market Information
 
+<!-- review:begin ph-moiety-20261223-sodium-1 -->
+
+> **Review note (2026-12-23)**: This page covers the active moiety (sodium itself). The registration table below also lists products of its salts (sodium chloride and sodium sulfate), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product. Source: [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn).
+
+<!-- review:end ph-moiety-20261223-sodium-1 -->
+
 <!-- licenses:begin -->
 
 | PNF entry (active ingredient) | Routes in the PNF |
@@ -104,6 +110,19 @@ The prediction has no supporting trials or publications, no defined mechanism, a
 - Mechanism of action data for that compound
 - Package insert warnings and contraindications for the Philippine products
 - Any preclinical or clinical study that directly examines this compound in congenital prothrombin deficiency
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-23 | ## Philippines Market Information | Annotated | [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

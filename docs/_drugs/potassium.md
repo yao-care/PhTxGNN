@@ -121,6 +121,12 @@ Only the trials most relevant to potassium as the intervention are listed. Sever
 
 ## Philippines Market Information
 
+<!-- review:begin ph-moiety-20261223-potassium-1 -->
+
+> **Review note (2026-12-23)**: This page covers the active moiety (potassium itself). The registration table below also lists products of its salts (potassium chloride and potassium phosphate), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product. Source: [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn).
+
+<!-- review:end ph-moiety-20261223-potassium-1 -->
+
 No approved indication text is recorded.
 
 <!-- review:begin ph-lic-20261106-potassium-2 -->
@@ -191,6 +197,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "Regulatory clarification of the cancelled market status and the missing original indication" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "although the drug is marketed in the Philippines with all three licenses valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available for this drug in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+| 2026-12-23 | ## Philippines Market Information | Annotated | [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn) |
 
 <!-- review:end log -->
 
