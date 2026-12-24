@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Clozapine News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <li>Tourette syndrome</li>
 <li>trichotillomania</li>
 <li class="indication-matched">schizophreniform disorder<span class="indication-tag">📰 schizophreniform disorder</span></li>
-<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar disorder</span></li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar</span></li>
 <li>major affective disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -42,6 +42,116 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Successful Continuation of Lithium Throughout Pregnancy and the Postpartum Period in a Woman With Severe Bipolar Disorder and Recurrent Postpartum Relapse: A Case Report](https://news.google.com/rss/articles/CBMisAJBVV95cUxQRkxHbTdqY3lDUkwxdkV4c2F5NWp5REU3T25RSUVPUGdCRkRaYUgtekN3dzJ2UzVCdUNNNlZ5Zzl4ZjJxdXRvVUt3UVdzd1pVd2JwNkFOOTJmZXhHVFFJc25xclpkV01SQVUzeGpJdzd4TXFMX2JZUUJsejZqdVpEazlKcDFkUDRSVHotZHNQLTZYSXJJWlZ1a2M0bVZiWXRCeFBBQjAxc2FjcVBqejJUWEl2WkxMT0ljaUZXS1hWYVhxYmNnRm93Z1dFUUlqOG03QzQ2Ym5KbmMzaVJ2TGZxVUdCdG9fbHFMb1owQi1ZNGdRc3lvT3diY3RUdXNxMXpFQUtocmd3WFpiZUdzb2RJNmhFa2FYMVNEbDFTWnZETzhOZGtEeUlsMy1sNVZIaEE4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxQRkxHbTdqY3lDUkwxdkV4c2F5NWp5REU3T25RSUVPUGdCRkRaYUgtekN3dzJ2UzVCdUNNNlZ5Zzl4ZjJxdXRvVUt3UVdzd1pVd2JwNkFOOTJmZXhHVFFJc25xclpkV01SQVUzeGpJdzd4TXFMX2JZUUJsejZqdVpEazlKcDFkUDRSVHotZHNQLTZYSXJJWlZ1a2M0bVZiWXRCeFBBQjAxc2FjcVBqejJUWEl2WkxMT0ljaUZXS1hWYVhxYmNnRm93Z1dFUUlqOG03QzQ2Ym5KbmMzaVJ2TGZxVUdCdG9fbHFMb1owQi1ZNGdRc3lvT3diY3RUdXNxMXpFQUtocmd3WFpiZUdzb2RJNmhFa2FYMVNEbDFTWnZETzhOZGtEeUlsMy1sNVZIaEE4?oc=5)
+
+---
+
+### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+---
+
+### [Vyvanse: Why Popular ADHD Medication Is Called The 'Divorce Drug' - Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
+
+---
+
+### [Westland caller requests rescue after not taking bipolar medication, Westland MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlN0b205NXdPd29qQ210YW50eGYtV3ZJbDlINVY1b1FscWJDeXpTdTY5amFjcXRiM2FtWWFBMjZSUjFkWlBxemhkai1vdFJ6TTFyUWVlaEtiVFJlblVJaGV6d1p5VXRfdGNOSEtqQW9ZUFdscEJnaEl5SzAzR2dBQzFwVS1zdFExLW9HVkVaSmdjUThfXzJZWDMzYURFVnpzYnZ0NFdZM1NJTTNiTmJhQmdnUmpvZkRIclFYcGJqc3dGU1Rwb2d0OUNTdHJjZ01hSVRrekdXcG8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlN0b205NXdPd29qQ210YW50eGYtV3ZJbDlINVY1b1FscWJDeXpTdTY5amFjcXRiM2FtWWFBMjZSUjFkWlBxemhkai1vdFJ6TTFyUWVlaEtiVFJlblVJaGV6d1p5VXRfdGNOSEtqQW9ZUFdscEJnaEl5SzAzR2dBQzFwVS1zdFExLW9HVkVaSmdjUThfXzJZWDMzYURFVnpzYnZ0NFdZM1NJTTNiTmJhQmdnUmpvZkRIclFYcGJqc3dGU1Rwb2d0OUNTdHJjZ01hSVRrekdXcG8?oc=5)
+
+---
+
+### [Brain recordings reveal a double hit behind listening struggles in children with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwSEdYWVZjZk1kSTZsbU41QXV4bFlkb0h6ZENfWUJVMVpzYXdNZmYxVl9ReXFJUXdaaHpJZWpMVWI0dnRmc2RUQ2VCQ0w0dmJUSG9rSEJHVGdGbHdoclRhbVRnaDB6MzlXbjNnNi16QU8wdE45Q1ZyTkxTZXhEQ1BSRnRfZDlJMUUzbkxlejZxS2piMHo2eFdERWozTEhaQU8wZXVNOU5yYzJZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwSEdYWVZjZk1kSTZsbU41QXV4bFlkb0h6ZENfWUJVMVpzYXdNZmYxVl9ReXFJUXdaaHpJZWpMVWI0dnRmc2RUQ2VCQ0w0dmJUSG9rSEJHVGdGbHdoclRhbVRnaDB6MzlXbjNnNi16QU8wdE45Q1ZyTkxTZXhEQ1BSRnRfZDlJMUUzbkxlejZxS2piMHo2eFdERWozTEhaQU8wZXVNOU5yYzJZ?oc=5)
+
+---
+
+### [Recent Release, "Inside the Mind of Bipolar," from Christian Faith Publishing Author Crystal D. Damron, Offers an Intimate Account of Living with Bipolar Disorder](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5eHNCS0c2VUlwcDJvRUx4aElYcm1PZmctSGJWOFdzWVpLR01PQ3Q5Sk9Eb2lJVDRnV2NIRDlCV3JIbzM3VENXbS1YLXV3elAy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [PR.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5eHNCS0c2VUlwcDJvRUx4aElYcm1PZmctSGJWOFdzWVpLR01PQ3Q5Sk9Eb2lJVDRnV2NIRDlCV3JIbzM3VENXbS1YLXV3elAy?oc=5)
+
+---
+
+### [WMass filmmaker’s ‘BrainStorm’ explores life with bipolar disorder](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3BWWEFIYVN1U0tLdFFyMmUzSm1sTm9hYWxTdERsZDBqYlRJc1dMQmp2ZldvWk9Vc0RUS2VHVmVxWXZ2eS1SUjVoeDFJVHBjV2ZXaFlDQUxzOTdFVjBzZ0l2ZVU3enpfeTFWbXN2UDM0RmlWd2VUT0JSU01GU3lMNk5idDZaRXdLQ1FzVWYwZXoxb0lPM0ljTmdjUDFRMGoyTDJMcXgzRURzaDhHQWhlbi1JdVdPY3BZcnpxRDEwNUVCTEk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [MassLive](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3BWWEFIYVN1U0tLdFFyMmUzSm1sTm9hYWxTdERsZDBqYlRJc1dMQmp2ZldvWk9Vc0RUS2VHVmVxWXZ2eS1SUjVoeDFJVHBjV2ZXaFlDQUxzOTdFVjBzZ0l2ZVU3enpfeTFWbXN2UDM0RmlWd2VUT0JSU01GU3lMNk5idDZaRXdLQ1FzVWYwZXoxb0lPM0ljTmdjUDFRMGoyTDJMcXgzRURzaDhHQWhlbi1JdVdPY3BZcnpxRDEwNUVCTEk?oc=5)
+
+---
+
+### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+---
+
+### [The Self-Diagnosis Trap: Why Everyone On Social Media Thinks They Have ADHD](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Herzindagi](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5)
+
+---
+
+### [With one visible puberty change, girls' ADHD traits predict later rule-breaking more than twice as strongly, researchers find](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0ckNBWGJ2bDI2QVhPeFMzZVFMTTRGbGc4RGY2TG1HS1F4bEwwNGhFckFDWnZuNWlQc001b0xMcmEzY2VrUGNrMjd3WmsySHQ1NHVHbW9MVFVjSnJwMFNrZWFnR0huanh1a2h0Qlp1Ukk3NjZlVXRaQjNtTVJwd0dmTElWWHpiamdrV2Nmc3o1Y0JIX3NYVl9pNUlndERNTURJRklJUTNfYmxUVmxsWEdIcXRkS1pnbi1qekJsMUprQ0lRcTQtN1JpQnI4QW1tRVp2TVBoaGlEMjJscg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0ckNBWGJ2bDI2QVhPeFMzZVFMTTRGbGc4RGY2TG1HS1F4bEwwNGhFckFDWnZuNWlQc001b0xMcmEzY2VrUGNrMjd3WmsySHQ1NHVHbW9MVFVjSnJwMFNrZWFnR0huanh1a2h0Qlp1Ukk3NjZlVXRaQjNtTVJwd0dmTElWWHpiamdrV2Nmc3o1Y0JIX3NYVl9pNUlndERNTURJRklJUTNfYmxUVmxsWEdIcXRkS1pnbi1qekJsMUprQ0lRcTQtN1JpQnI4QW1tRVp2TVBoaGlEMjJscg?oc=5)
+
+---
+
+### [Targeted DBS May Improve Tic Severity in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+---
 
 ### [Train GPs to spot signs of bipolar to speed up diagnoses, experts urge - The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZtN3BMSm1IZ3pBRGpyckFtRGktZFZsd1NuLTV6cFlBd3U1UFFhSWcwb2xQckVfbjlWU2Jpck9QU2JPd05kSnRCcEpwU3phOUZrOGlDcW9fbnMydkJJQ2ZQUmg4OFBfWlBKREZaZjcxbXQ5M3JtMXEyT3FieVhvUlk0TDBkT0xxbWZyUGFR?oc=5)
 
@@ -133,16 +243,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVFaaHdLS
 
 ---
 
-### [Vyvanse: Why Popular ADHD Medication Is Called The 'Divorce Drug' - Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
-
----
-
 ### [The Military Medical Commission Declared a Man with Schizophreniform Disorder Unfit, but a Year Later He Was Mobilized — The Court Applied the "Fruit of the Poisonous Tree" Doctrine - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxNQWV6LXBvMjdkam9SdWVycHFwNEdDUy02Q2xuN09XUHhFVE1VZ0ZmRE16bnRfZ0J0MWFHSUhSSTF0WTlSNURXTGo4ODVUOXBnVjdGWlZiQVhtcG5TcWREZ2wzNnlFekwyV1Z4Y0Zua0tZckx6UFFLTWNnZDNESm5CdDN5N3plLTlFaUc5LVpQMEdfV1hiSjlNSW1XMUZMQnI5RG1GWTNfMjdpdjRzdUtFWVJrSGFmT3Qya1RtY3EzMl9mVTZhNnZNQ1dIWnFlM3dHVS1Ia2E0TElrci1HRk44S2dKUmVTRGtiZlZ5M2xPdU1hVndPa0thV3MyY3M5NVJva2JsM2lGWTNVREJ1Y3VsdDRjd3FlWVBJ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">schizophreniform disorder</span>
@@ -170,6 +270,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa
 <span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFlHeTJQaWlMd3UzMHpQMnBaNld0X0k4Mnh6dWJfTncyZmwxQUlsNFB1bEN0OVBhSmQ4WFVxMmg5R0QyZTVYRjRYNHplcWlCRjdYWmsxQVROcVFxVUFSZ3FhcUpwZ2MyMEU0TzRKUE5hS2pTOXU4cnRld19SRHBIcWNZWVdBS0h6Nk11eUJTRF9YazE4N2ZQb1VPY3VqRGE0NjdHUldQNVAtYWRsWjdIbDYxVDBjV1U4Nk9yY2ZhZmlHSGNaQVE?oc=5)
+
+---
+
+### [Female driver with dog having manic episode on highway, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+---
+
+### [Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
 
 ---
 
@@ -420,126 +540,6 @@ Source: [Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV9
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
-
----
-
-### [Specific Movement Patterns Linked to ADHD Symptoms in Children - Optometry Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUtqZU9Seng5QWlOMEZWbXNGcHFFdXlxT2RBVkh1bXRCLVg1bHdSS3cxUDhpYUdsNEFkZ01HMVlvM3pRYklmaERpNGFaaEdickpUVUNaT2JFWm11aGkzN0ozWjd0c19FUFVfNjkwam4zbDc0alhrZUJqeWZDVzVMdDE1bC0wUDY1MDZ1V0x4dEZ1ZVo4ZjZkUGpjTjlzM3kzRmxZ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUtqZU9Seng5QWlOMEZWbXNGcHFFdXlxT2RBVkh1bXRCLVg1bHdSS3cxUDhpYUdsNEFkZ01HMVlvM3pRYklmaERpNGFaaEdickpUVUNaT2JFWm11aGkzN0ozWjd0c19FUFVfNjkwam4zbDc0alhrZUJqeWZDVzVMdDE1bC0wUDY1MDZ1V0x4dEZ1ZVo4ZjZkUGpjTjlzM3kzRmxZ?oc=5)
-
----
-
-### [newsGP - Extra 90 WA GPs begin ADHD training](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzZVbGtJanBNSnhqUHp4bjd0VDZXMUJ5S0pkTTNPMHBiRlhDTFlELTBJUWpmdXFvcGk2ekk5dnZOZWJ4RTR2UU9xQU5MNnBvblp1V3JEdnJMNmpYMnFMaVJEMkhiazdiZkp2QnVzVjNwSXNWUWJuS01MUWRwVnVSVnp5UVRvZW1o?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [RACGP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzZVbGtJanBNSnhqUHp4bjd0VDZXMUJ5S0pkTTNPMHBiRlhDTFlELTBJUWpmdXFvcGk2ekk5dnZOZWJ4RTR2UU9xQU5MNnBvblp1V3JEdnJMNmpYMnFMaVJEMkhiazdiZkp2QnVzVjNwSXNWUWJuS01MUWRwVnVSVnp5UVRvZW1o?oc=5)
-
----
-
-### [WA could receive 90 more ADHD-trained GPs - Medical Republic](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1pPQnJCQnNNOXFxWEZ1bWtZRXhIWFZjZTY2ekNRdEZHbThHei1zLXVRWGpGZlQySlIwakVZdUM4YlliSHB6bnZhTVowZTNrajNkeWh5Y29vejdaLV9RSjJsbTdNT1Z5VmJIOHJDWG1MazBzZHF2MV9fVFR3UXZtTldkVXBWMmpOR01v?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Medical Republic](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1pPQnJCQnNNOXFxWEZ1bWtZRXhIWFZjZTY2ekNRdEZHbThHei1zLXVRWGpGZlQySlIwakVZdUM4YlliSHB6bnZhTVowZTNrajNkeWh5Y29vejdaLV9RSjJsbTdNT1Z5VmJIOHJDWG1MazBzZHF2MV9fVFR3UXZtTldkVXBWMmpOR01v?oc=5)
-
----
-
-### [WA to expand ADHD training for GPs - Inside State Government](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQVpFblJnLUd4UHJGa3ZCem5fcEVLTmU0WTZYMVRsWW81WThzelhHQTFmZUk0eUpocVZQWEVGc1R5eTBObU5OMS05OHhkNVZIWnFteU9rRTVCUmJaYWt3eHpGVmNGUUhWN25NanMtTHl6WFNBWDVGZ2lYUEtkUHE5Mkln?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Inside State Government](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQVpFblJnLUd4UHJGa3ZCem5fcEVLTmU0WTZYMVRsWW81WThzelhHQTFmZUk0eUpocVZQWEVGc1R5eTBObU5OMS05OHhkNVZIWnFteU9rRTVCUmJaYWt3eHpGVmNGUUhWN25NanMtTHl6WFNBWDVGZ2lYUEtkUHE5Mkln?oc=5)
-
----
-
-### [More WA GPs Train to Deliver ADHD Care - Mirage News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYmNrSlhtZlVTVElubTB5elhNa2dadTVpTm9nZjhacTVFbzVmVkIySi0tVDJDazlEOEx5ckVSZHRFbl8tRWMwWUt1UEFHak5IU013Mnpla3FRQ2s5ekVheUhldDROSjhlZm5oNTdyTVZsMzk1Nzd1aTc0dk9kbXM?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYmNrSlhtZlVTVElubTB5elhNa2dadTVpTm9nZjhacTVFbzVmVkIySi0tVDJDazlEOEx5ckVSZHRFbl8tRWMwWUt1UEFHak5IU013Mnpla3FRQ2s5ekVheUhldDROSjhlZm5oNTdyTVZsMzk1Nzd1aTc0dk9kbXM?oc=5)
-
----
-
-### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
----
-
-### [TNI WhatsApp Group Poll: Bipolar Political System in India - The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
-
-2026-12-12 <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
-
----
-
-### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
----
-
-### [A 31-Year-Old Illinois Man With Severe Tourette Syndrome Says Humana Denied Deep Brain Stimulation as Experimental, and a Judge Upheld the Denial After 30 Medications Failed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
-
----
-
-### [female with bipolar disorder in crisis at apartment, Jersey City NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDByMjZuNlRTcGlzazZjQlo2bDdON3hZZ0hYREN5d1lwWXc4WUgtTThHTkxtOWpEUW16QWNyelhfaE9reElhc1EzMDNCT0xpa3lEVXZmblF1UUdpQVFUeUY2QjZvQlowbk5aQktWX01SdGJyaXlTdmZlWkozY3c4N3M0NXNfQ29qUGpLX3A3SmVqVjgtSTA1bDYxTWdFLTdwSl9YYTFfdzl1bWNHbEtrZEpvQXc0MTlrYlFRZ19aLU1TZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDByMjZuNlRTcGlzazZjQlo2bDdON3hZZ0hYREN5d1lwWXc4WUgtTThHTkxtOWpEUW16QWNyelhfaE9reElhc1EzMDNCT0xpa3lEVXZmblF1UUdpQVFUeUY2QjZvQlowbk5aQktWX01SdGJyaXlTdmZlWkozY3c4N3M0NXNfQ29qUGpLX3A3SmVqVjgtSTA1bDYxTWdFLTdwSl9YYTFfdzl1bWNHbEtrZEpvQXc0MTlrYlFRZ19aLU1TZw?oc=5)
-
----
-
-### [Column: Understanding my ADHD helped me come into my own - The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [Person with bipolar disorder may have bleeding at residence, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhRVUhYeWpHX1pZVlNsTTF4ekZEM0JrZE5DSXBnZkpMOE1hTU9oYzM2dHdSUkdWYlhaRlFzSjhNMll5Y2sxanRuSWZ0dWd2dTA3cnZNMklQZTdsTG05aXNGRlZjUnA2bUIzV0RQeFAwUkFqcDQ0LUM3aHcxYUc5VUFtS0V3WXM1UlZTbmFnQ3JOcjQ1aFh2cVo0eDlIVXNIcEI1ajJrWEZwR3VnamZOY0w3RFFYXzMyVk4wY3hzRkVYMkI5dlNF?oc=5)
 
 ---
 

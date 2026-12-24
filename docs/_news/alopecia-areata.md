@@ -3,9 +3,9 @@ layout: default
 title: "alopecia areata News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alopecia areata. 11 articles, 4 related drugs."
+description: "Health news about alopecia areata. 19 articles, 4 related drugs."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # alopecia areata News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about alopecia areata?">
-<strong>alopecia areata</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
+<strong>alopecia areata</strong> currently has <strong>19 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,71 @@ This page brings together the latest health news about “alopecia areata” and
 </ul>
 </div>
 
-## Related News (11)
+## Related News (19)
+
+### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
+
+2026-12-23
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
+
+---
+
+### [Nektar’s rezpegaldesleukin enters the phase 3 ZENITH AA trial for severe-to-very-severe alopecia areata - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
+
+2026-12-23
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
+
+---
+
+### [Nektar Launches Pivotal Phase 3 Trial of Rezpegaldesleukin in Severe Alopecia Areata - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
+
+2026-12-23
+
+Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
+
+---
+
+### [Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
+
+2026-12-22
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
+
+---
+
+### [Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
+
+2026-12-22
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
+
+---
+
+### [Nektar Therapeutics Starts Phase 3 Trial of Alopecia Areata Drug Candidate](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
+
+2026-12-22
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
+
+---
+
+### [Nektar Starts Phase 3 Rezpegaldesleukin Trial in Alopecia Areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
+
+2026-12-22
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
+
+---
+
+### [Nektar Therapeutics Announces Start Of Phase 3 Zenith Aa Study Evaluating Rezpegaldesleukin In Severe-To-Very-Severe Alopecia Areata](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
+
+2026-12-22
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
+
+---
 
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 

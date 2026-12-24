@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tetracycline. 4 predicted indications."
 permalink: /news/tetracycline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-23
 ---
 
 # Tetracycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tetracycline?">
-<strong>Tetracycline</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Tetracycline</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Tetracycline with the latest
 <p><a href="{{ '/drugs/tetracycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+---
 
 ### [Sinus Dilation Devices Market To 2035: Chronic Sinusitis Burden Supports Growth - News and Statistics](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
 

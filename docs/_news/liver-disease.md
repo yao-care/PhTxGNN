@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about hepatitis (liver disease). 50 articles, 4 related drugs."
 permalink: /news/liver-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # hepatitis (liver disease) News
@@ -34,6 +34,62 @@ This page brings together the latest health news about “hepatitis” and lists
 </div>
 
 ## Related News (50)
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
+
+### [Viral Infections May Trigger Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2xoZHlWOVBJX2x6d01vWlB0bTBYb3NlS3JOZXBFX0p6VDk0ZG1kWi0xTWdmdVNCLXlZSWlnUG9zV2VTd2NkZFBpM2VlZW0xekRxbmpEajdGaGl1dVRUWnFocUFhS1NReG5HbUg5VGFua1NBTmtUWWFWTmFtM2FUUU9ROG1xMGotbDlCX0d6M0dObVA3dThiWA?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2xoZHlWOVBJX2x6d01vWlB0bTBYb3NlS3JOZXBFX0p6VDk0ZG1kWi0xTWdmdVNCLXlZSWlnUG9zV2VTd2NkZFBpM2VlZW0xekRxbmpEajdGaGl1dVRUWnFocUFhS1NReG5HbUg5VGFua1NBTmtUWWFWTmFtM2FUUU9ROG1xMGotbDlCX0d6M0dObVA3dThiWA?oc=5)
+
+---
+
+### [NYC Reports First Drop in Chronic Hepatitis B Cases in Five Years - Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
+
+2026-12-23
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
+
+---
+
+### [Top 5 Hepatitis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
+
+2026-12-22
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YkVVVEkzNFlHYWpHTXYzQWNsd1c3aDN4cmdBRFBvN2FOVkN3RVJfbGJpRjEzaVh0S3hkLTNpcG5FTU1GQjYyQTIzWWo1ZUpzR2tLVmI4ZkJQQU1DR3J3MkFVcUhjSU1s?oc=5)
+
+---
+
+### [North Lebanon Outpatients Show High Hepatitis A Antibody Prevalence](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkRRaWd1amNyRjlRazlRR0JIWEhQLVhaQkkxdW1qX0ZodkI0QkE1SHBycUdtZGlqVTZEemRLQ1B4Y29ZQ21YdFlCMmdicXRLRngxb2tCMXJkaURFZ0Z5aEpIVU1NU2M4R2VQdFo1OWhjeDhUa1dYZFhVUlhoYU5MaWVac1g5Z2x3d0gyZTdRWFY4Z0JUNk9v?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkRRaWd1amNyRjlRazlRR0JIWEhQLVhaQkkxdW1qX0ZodkI0QkE1SHBycUdtZGlqVTZEemRLQ1B4Y29ZQ21YdFlCMmdicXRLRngxb2tCMXJkaURFZ0Z5aEpIVU1NU2M4R2VQdFo1OWhjeDhUa1dYZFhVUlhoYU5MaWVac1g5Z2x3d0gyZTdRWFY4Z0JUNk9v?oc=5)
+
+---
+
+### [Keralam’s hepatitis puzzle: Sanitation, immunity and animal exposure under scrutiny - The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ210bkhMbC0zVmhiS3JZWDlQZWQ1TzB0WU9rT2ZfRkZJQzFCeW9XaWVPdXpyNlVhS05EcWlVcVJYSThodXBWYklKVENILW1OeTlWU0g4WHVSektLb002TEd3VkszSGZxQzdWX2NiZDh3TDlkUzhsaWRUUHhpeUlRNlpleGhDakNqc01UeFl3aUtIcEF3WGk2UFFVRDdVVkQ3NE5DajBQRGQtd2RsZDZzOExtS0dLQQ?oc=5)
+
+2026-12-22
+
+Source: [The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ210bkhMbC0zVmhiS3JZWDlQZWQ1TzB0WU9rT2ZfRkZJQzFCeW9XaWVPdXpyNlVhS05EcWlVcVJYSThodXBWYklKVENILW1OeTlWU0g4WHVSektLb002TEd3VkszSGZxQzdWX2NiZDh3TDlkUzhsaWRUUHhpeUlRNlpleGhDakNqc01UeFl3aUtIcEF3WGk2UFFVRDdVVkQ3NE5DajBQRGQtd2RsZDZzOExtS0dLQQ?oc=5)
+
+---
+
+### [Hepatitis A Market Poised for Healthy Growth Through 2036 as Vaccination Programmes Expand - DelveInsight](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVIwdjcwZFlHakxvTy11c0JMZUZZdzRySEJFMVI0Q25xWU9UaGZ6VXpGUkxkR01UZEdFVy0tT012X2hxcEFmd2ZkaVRRa3phMEZVQkpwOHYtd2xBcWtQcjlMazNNRHdrTHF5NmVYVDZSbDl3OW11dGUxRGhNUk5DZXd4aHZzNFdldkd3XzY3RjJFeFlKNFZPQWdUZHM?oc=5)
+
+2026-12-21
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVIwdjcwZFlHakxvTy11c0JMZUZZdzRySEJFMVI0Q25xWU9UaGZ6VXpGUkxkR01UZEdFVy0tT012X2hxcEFmd2ZkaVRRa3phMEZVQkpwOHYtd2xBcWtQcjlMazNNRHdrTHF5NmVYVDZSbDl3OW11dGUxRGhNUk5DZXd4aHZzNFdldkd3XzY3RjJFeFlKNFZPQWdUZHM?oc=5)
+
+---
 
 ### [Possible hepatitis A exposure reported at downtown Winnipeg facility - Winnipeg Sun](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXZJdEpSMFZNUDdZOXJEVGtOeWNyQjg4NHd6Ykdhd05FV2xTSjh3QUJjN2VORFQzcmpzOThWNDBBbWliTlRFNGJhelRfdFlHUEJHV052UlVFTkFQRVFtbHlXTVc4UE1wcHJnUDF5M3RtTGktbUFBLVJWNktmUnFxOERjSmRzTkRwZGdBVE56YURPaFR4TDJ1ZktCcEtrZk1MemdKNU9zZGJHeF85MGZ1ZGw2NDN4U3RIcHNRT0g3MEZkZHRxUUVSVzc4djBMUU5DazZlYzN5dHQ3c0Jub00tRk0xTHBudw?oc=5)
 
@@ -376,62 +432,6 @@ Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dz
 2026-12-08
 
 Source: [StreetInsider](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
-
----
-
-### [Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B - PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
-
-2026-12-08
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5)
-
----
-
-### [9 in 10 people living with HIV or hepatitis B report legal problems, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
-
-2026-12-08
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFIzZWxFR3p4VXJHY3F1MmhuNDh4OHctX01fVHY3MGk0d2p6aWp2bTBuOXp4MnRqU1hoZzl6UTFhVHdoMnpZdWZkd05zeGFWdmZRUVBldGdJb1hOT2d1NHVnV0Q4cldKeWU0a1IwNFJXa0I3YlloNW9nbUczVXYzWHVYNWZSdw?oc=5)
-
----
-
-### [A soldier was diagnosed twice with liver cirrhosis, but the military medical commission did not change the fitness conclusion: the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
-
-2026-12-08
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUxuWFBrandxSjJnelZxZFJRSnY1T2YzLUdEMXZqc2VUZmtfOEd2Z1ZyNHUzWVBsS1Q2NXpUNnNPVVNYNnh3STZCR2Q4VXdGbGNVNEtIeFBxODBpUUZ2alhqYTdmbE1BdjEzZEZYZjZHLU5Bd0xVNEpIVmdJdUROeVpjM0d3bGZMdlZ1S1JKY2k3aC16WE4tZHNPU0QwaFg1eTJmclg4Q2t1TDdxTmlmdk9iY3pLbExFakhsMEJFcjhGQmNvek1NVXV3ZHY1WkZ0UXVXVnpaRlJwNkNFY3ZpcUFtVFhWQQ?oc=5)
-
----
-
-### [Nine in ten people living with HIV or hepatitis B report legal problems](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjhCOHJQbnBfTkhnTmpQVmJwSGItd1Jodzd6bGg1VjB3TlI2RU1vXzM0RDlyWW9ZWnZhSWppZkFHUnhVcEVRXzdJYUVYdUUycTBVSVhmbHc0cGxsdmV3d2Foa3lFWEtWUDJocWpsU1Y4WHI5em1SV2Q3OU80dExDR0hLMFRNQzhhUHN1bE53NVBWc01leVZWZjRPbW8yX2Qx?oc=5)
-
-2026-12-07
-
-Source: [OUTinPerth](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjhCOHJQbnBfTkhnTmpQVmJwSGItd1Jodzd6bGg1VjB3TlI2RU1vXzM0RDlyWW9ZWnZhSWppZkFHUnhVcEVRXzdJYUVYdUUycTBVSVhmbHc0cGxsdmV3d2Foa3lFWEtWUDJocWpsU1Y4WHI5em1SV2Q3OU80dExDR0hLMFRNQzhhUHN1bE53NVBWc01leVZWZjRPbW8yX2Qx?oc=5)
-
----
-
-### [Multi-center validation of a machine learning powered FIB-6 index for ruling out advanced fibrosis in autoimmune hepatitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
-
-2026-12-06
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW8wOU9VZGlPbmgzODNtMUQyZVJyVFZSanBLRHJuR2VHd1VXOHB2YXZjbEk5WW1ablYwOXB0QlE4eW5VcmRCQ2VZaXhEejk3ZEtIMUdORS1n?oc=5)
-
----
-
-### [Mayo Clinic AI Flags Liver Disease Complications](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2FyNVpYczdNM0VHMFRsZGtrWTE0UkFCYlBIUGhrQ2FBMlpDdi04UG5wY3FXb2xzVHFBTmZ6THVWbHhsbXpPMXNhU2VGYlg0Z3o3cWJFTjJtRV96QjdRXzVsczJXU1NKM0lSZGoxdXRKTGZyUHZRWGlubndNem9fdVFNN1RDeDVhbGpLRjhuWFhwNHVmOGhiTjdhaGczN2pEbWZn?oc=5)
-
-2026-12-04
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVuQ2FyNVpYczdNM0VHMFRsZGtrWTE0UkFCYlBIUGhrQ2FBMlpDdi04UG5wY3FXb2xzVHFBTmZ6THVWbHhsbXpPMXNhU2VGYlg0Z3o3cWJFTjJtRV96QjdRXzVsczJXU1NKM0lSZGoxdXRKTGZyUHZRWGlubndNem9fdVFNN1RDeDVhbGpLRjhuWFhwNHVmOGhiTjdhaGczN2pEbWZn?oc=5)
-
----
-
-### [England reports record hepatitis B diagnoses in 2025](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UdIBjwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UQ?oc=5)
-
-2026-12-04
-
-Source: [Qazinform](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UdIBjwFBVV95cUxQZVZoendRdHdfMzllMkkwbmRfRFpIUHBEZThVUnNrR3VMaEtMa0N0cmsxTGxNYnBkSG9SU2d0aEtsX3VxQnQ3NWlLc3BnWjlrM2FYekZIeWo4NDIwbHV1VUhWTHBqNGNMaTFkdUV0RVpxSktYUF9QemtBVWtSVUJLNFljY3M4LXpLV2JDaFJ1UQ?oc=5)
 
 ---
 

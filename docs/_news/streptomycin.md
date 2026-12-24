@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
 
@@ -79,6 +79,16 @@ Aranduh noted that tuberculosis remained a major public health challenge in corr
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
+
+---
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
 ---
 

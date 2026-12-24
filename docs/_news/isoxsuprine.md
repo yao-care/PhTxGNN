@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
 
@@ -91,6 +91,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZk
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkt2d0RiQTNpZ1E5djJQQ015cFhaRU5ZSDRVZFVaZHcwOG1MNjFuU1VCdEpjX2pSSFprc3BnRGxNZDRTd25oTThJTWMwRUhUNDJzYS0zcXNzcVVnOEx0d1ljaHlYN19WQUVLbTdQSURTTEwzRDlSU3AxMG11cjV0QUEwMUtDRUI0bmZaVUxUM0syODZzUkJuRzd4bXdmWTVKbjBlR3p4RFFNa2dTZHhodFZpV0RHTWRGeU9uZlM5Nmd4TDRvbWZTVm5pMDRGQXNURGtvWk5wN1pyRTA?oc=5)
+
+---
+
+### [Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">spontaneous coronary artery dissection</span>
+
+<span class="news-basis">Link: “spontaneous coronary artery dissection” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
 
 ---
 

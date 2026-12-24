@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
+
+### [Man with chest pain and high blood sugar en route to hospital, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">high blood sugar</span> <span class="news-indication-tag">high blood</span>
+
+<span class="news-basis">Link: “high blood sugar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
+
+---
 
 ### [Thicker Necks Linked to Higher Diabetes and Hypertension Rates](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5)
 

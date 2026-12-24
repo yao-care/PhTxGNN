@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
 <li>Ureaplasma urethritis</li>
-<li>dyspepsia</li>
+<li class="indication-matched">dyspepsia<span class="indication-tag">📰 indigestion</span></li>
 <li>uterine inflammatory disease</li>
 <li>gastroparesis (disease)</li>
 <li>xanthogranulomatous pyelonephritis</li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">liver disease</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
+
+### [Stay Well: I suffer from indigestion. How can I minimise it and what do I do if it flares up? - Irish Independent](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmZzV3pMZzZwbFFDcXpZejBDY19jTFZqenpiWTBHZFdvV09RT0VPT1FmS0pPR3lEYjk2X1BRb0ZSZmJTSjdEVndWekU2UHliRDFDdkc4SE1keUpBaTZpYk1qQm8xSVJkMW9YUjlkc0hISHJoSEdXNXJLdmpmMkVKSVBtZ01lVzZtbFpueEwwNHplVTctdVBxWEstM2xEemtLQUxUYm94MUJMVEthLUswSzYwN1ZKYlZjZGlXYkNHajBhS2ZVZ1hOZmhjN01DN2lCUUJ0RVozRVFGR25Nemc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmZzV3pMZzZwbFFDcXpZejBDY19jTFZqenpiWTBHZFdvV09RT0VPT1FmS0pPR3lEYjk2X1BRb0ZSZmJTSjdEVndWekU2UHliRDFDdkc4SE1keUpBaTZpYk1qQm8xSVJkMW9YUjlkc0hISHJoSEdXNXJLdmpmMkVKSVBtZ01lVzZtbFpueEwwNHplVTctdVBxWEstM2xEemtLQUxUYm94MUJMVEthLUswSzYwN1ZKYlZjZGlXYkNHajBhS2ZVZ1hOZmhjN01DN2lCUUJ0RVozRVFGR25Nemc?oc=5)
+
+---
+
+### [The ‘old wives tales’ that are science-backed from indigestion to immunity - The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+2026-12-22 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+---
+
+### [Bloated? Yoga instructors reveal 6 poses that get rid of indigestion quickly - Woman & Home](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3RXZmlsU3ZIR1hoSEhZNGVRWWdJSWZtQ3BYMm9GeEZBWlZyTU9yT3FlV0RzQ1hneDhtOXBSNldsdWVGUjVvaXZxU3BjYkwyd1JfczQ1c1pPTTFiQ3RBaXZ6X2ZLQm1ldFdVR1JaRE5ta2s?oc=5)
+
+2026-12-22 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Woman & Home](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3RXZmlsU3ZIR1hoSEhZNGVRWWdJSWZtQ3BYMm9GeEZBWlZyTU9yT3FlV0RzQ1hneDhtOXBSNldsdWVGUjVvaXZxU3BjYkwyd1JfczQ1c1pPTTFiQ3RBaXZ6X2ZLQm1ldFdVR1JaRE5ta2s?oc=5)
+
+---
 
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "tardive dyskinesia (lingual-facial-buccal dyskinesia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 7 articles, 1 related drugs."
+description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 11 articles, 1 related drugs."
 permalink: /news/lingual-facial-buccal-dyskinesia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-23
 ---
 
 # tardive dyskinesia (lingual-facial-buccal dyskinesia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about tardive dyskinesia (lingual-facial-buccal dyskinesia)?">
-<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “tardive dyskinesia” 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (11)
+
+### [Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+2026-12-22
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+---
+
+### [Tardive Dyskinesia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnV1Zk16QUV5cVRiSHFsWjdJdmNuZkZtdk5YMTlSMEt1RVZ3Tm10Q0h3NE84NU1DMDRRYVJHNXhsdFZKQ3lqVmNSRWJWbmVpQXRNN29aTmY2alNWQjBaTXFpbG9saW9DTVhnbVNRSDNCbF8ySl95VkdtR0M3U25FMW1qVXg0R1RwR1c3UlFEZ2xIUQ?oc=5)
+
+2026-12-21
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnV1Zk16QUV5cVRiSHFsWjdJdmNuZkZtdk5YMTlSMEt1RVZ3Tm10Q0h3NE84NU1DMDRRYVJHNXhsdFZKQ3lqVmNSRWJWbmVpQXRNN29aTmY2alNWQjBaTXFpbG9saW9DTVhnbVNRSDNCbF8ySl95VkdtR0M3U25FMW1qVXg0R1RwR1c3UlFEZ2xIUQ?oc=5)
+
+---
+
+### [Addressing Stigma and Daily Function in Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+2026-12-16
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+---
+
+### [Closing Gaps in Tardive Dyskinesia Screening and Risk Assessment - Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+2026-12-16
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+---
 
 ### [Gustavo Alva, MD, on Tardive Dyskinesia, Muscarinic Agents, and the Regional Meeting Model - Psychiatric Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFlFX2lkejBvcUFZeXJIWUdUbDhSU3R4eVhSd1dDM1FuaVhsbkVUaFJVZmpsQldRR1hoaGl1ZzRCdU5MUHZjZTJPVFM2NDJzcVIyV1JGZnlseHFBdVJ1c0N1TTI0T2c1Q1hSQ1ZNWGlzMHdnOFp5Vk9QS3VZbm9BYVY0VC1HMHMtZ1lUdXVYekItWllEYzFvWlZ5NjlGU0d6Z3A3VjNQQUptQkV4WHRILV81S25KQWgtcnVsY3kyUy12UQ?oc=5)
 

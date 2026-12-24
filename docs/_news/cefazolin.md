@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefazolin. 8 predicted indications."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Cefazolin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
+
+### [Periprosthetic Joint Infection Following Coronavirus Disease 2019 Pneumonia: A Case Report](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
+
+---
 
 ### [Frankie Valli cause of death: pneumonia - 89 A Rádio Rock](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpRMGVfTDJTQ29VdWF1ZDZsZWZyWl9LTEc3UVJEWnVsTDgtWG9VcEQySnZBUXl0UlJfdzRBT21CM2MtN2YyTWYxU2d3Zm1NQVdEblhPYkJzSWRPUW1TU3JRVWR5Y2lGMDFibmtYaFl3THBvMHB0SkQ3RDhTUjN0NmhGc0xvRW11Wnc?oc=5)
 

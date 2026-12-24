@@ -3,9 +3,9 @@ layout: default
 title: "toxoplasmosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about toxoplasmosis. 2 articles, 1 related drugs."
+description: "Health news about toxoplasmosis. 5 articles, 1 related drugs."
 permalink: /news/toxoplasmosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # toxoplasmosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about toxoplasmosis?">
-<strong>toxoplasmosis</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>toxoplasmosis</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “toxoplasmosis” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [9 of 11 Men Who Ate Undercooked Venison at a Wisconsin Cabin Weekend Came Down With Toxoplasmosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUXMwU0VfdUt3Q2dmdmtlVGZTVkx5ZDRkQkdTQm9pZWxjYzlZd1gyNlBndU9yUU1nRnZ3R0p5X0pLMnZhT2hIUGRMTjd2SUpMQkc4aDBYdC1LX1o1RDdnTHBFVTh0WV80TVRtTGpYaWg0QmZyT0lHOWNCWXRmZURNd0lHUm5UUl84VmZDeE5QOVlmNlFKNnJVaGxCcFFvVV9OVFhtZTJJaFVZYV9VTGpBcHdSM1hqNXliWmRCQkhhRUM2M0kyRldLRU8tcTBVYm5mRGRkWVdicEdPOWhpQU9vaW9iSEFtVWRRaGJfZkdtS19sRmJYTkE?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUXMwU0VfdUt3Q2dmdmtlVGZTVkx5ZDRkQkdTQm9pZWxjYzlZd1gyNlBndU9yUU1nRnZ3R0p5X0pLMnZhT2hIUGRMTjd2SUpMQkc4aDBYdC1LX1o1RDdnTHBFVTh0WV80TVRtTGpYaWg0QmZyT0lHOWNCWXRmZURNd0lHUm5UUl84VmZDeE5QOVlmNlFKNnJVaGxCcFFvVV9OVFhtZTJJaFVZYV9VTGpBcHdSM1hqNXliWmRCQkhhRUM2M0kyRldLRU8tcTBVYm5mRGRkWVdicEdPOWhpQU9vaW9iSEFtVWRRaGJfZkdtS19sRmJYTkE?oc=5)
+
+---
+
+### [Review Highlights C3’s Role in Mouse Toxoplasmosis Synapse Loss](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzlzZndVZnVJam9PdThkYUxfY0JwMlQtWExvOEQ2eHBjNFRlOGRsYVVrcXIzQ3JsRU1rYVdBRnladmY2QlVwZzloeTVjb1U5ckF2Mk82bGxXMkY3ZGZ3N1FYQWt6Yjh6NkIyZXRMWHVzSmZrbkh3WmZ5V2dQQ1BldzhFeE5EYWw2bUp4VzJtTHo?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzlzZndVZnVJam9PdThkYUxfY0JwMlQtWExvOEQ2eHBjNFRlOGRsYVVrcXIzQ3JsRU1rYVdBRnladmY2QlVwZzloeTVjb1U5ckF2Mk82bGxXMkY3ZGZ3N1FYQWt6Yjh6NkIyZXRMWHVzSmZrbkh3WmZ5V2dQQ1BldzhFeE5EYWw2bUp4VzJtTHo?oc=5)
+
+---
+
+### [Review Finds RH Strains Dominate Congenital Toxoplasmosis Models](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFBxbHpMQXNuM0NjcVo4UVlWOVVQNk5yLUROTnRaOWVuUFJILXVfcmtBZW5ubkVtTVU0Y2hEMGM0OE9lVWp1SkJkeVRvSVJTeWM1WURWUWphblJTQ3prVnlUUmowd2JOT2phOVR5QUc1bW9uNmdHTlBUbkZsbDlzRDFvRGpCdlV6OU1SYk9uSlFsUmM?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFBxbHpMQXNuM0NjcVo4UVlWOVVQNk5yLUROTnRaOWVuUFJILXVfcmtBZW5ubkVtTVU0Y2hEMGM0OE9lVWp1SkJkeVRvSVJTeWM1WURWUWphblJTQ3prVnlUUmowd2JOT2phOVR5QUc1bW9uNmdHTlBUbkZsbDlzRDFvRGpCdlV6OU1SYk9uSlFsUmM?oc=5)
+
+---
 
 ### [Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
 

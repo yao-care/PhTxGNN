@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "substance abuse (substance abuse/dependence) News"
+title: "drug addiction (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about substance abuse (substance abuse/dependence). 19 articles, 1 related drugs."
+description: "Health news about drug addiction (substance abuse/dependence). 24 articles, 1 related drugs."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-23
 ---
 
-# substance abuse (substance abuse/dependence) News
+# drug addiction (substance abuse/dependence) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about substance abuse (substance abuse/dependence)?">
-<strong>substance abuse (substance abuse/dependence)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about drug addiction (substance abuse/dependence)?">
+<strong>drug addiction (substance abuse/dependence)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “substance abuse” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “drug addiction” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “substance abuse” and
 </ul>
 </div>
 
-## Related News (19)
+## Related News (24)
+
+### [Church of Pentecost, NACOC commissions Drop-in Centre to support persons battling drug addiction](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWppcE5wN3JDSTQ1QnFjcHo2bk1zbF84X1phVURsODhSc0txcUpxbHpiTEFPUTFqYk16UjNuajBUcWNKZHdURE9GVFBUSEZPdWtwTjVlbnJOVUFaSEF5NlVrRzVFNzlxT0pOX2p2YzljRGxhLTVMRGtkd1ZKQVhXam8waHJDaTByMFlRaXU2VVdMa2hLT0dOZ3NXU1I0bk1JSE1taUpVREVpb1h1bVVHUXVPZE5Vd21DUHltVWV6dUh6QQ?oc=5)
+
+2026-12-23
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWppcE5wN3JDSTQ1QnFjcHo2bk1zbF84X1phVURsODhSc0txcUpxbHpiTEFPUTFqYk16UjNuajBUcWNKZHdURE9GVFBUSEZPdWtwTjVlbnJOVUFaSEF5NlVrRzVFNzlxT0pOX2p2YzljRGxhLTVMRGtkd1ZKQVhXam8waHJDaTByMFlRaXU2VVdMa2hLT0dOZ3NXU1I0bk1JSE1taUpVREVpb1h1bVVHUXVPZE5Vd21DUHltVWV6dUh6QQ?oc=5)
+
+---
+
+### [NDLEA inaugurates 12-member board, targets stronger fight against drug abuse](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SZm5fRkJrREFnMW5OVmZFSzR5T0UwOGl5R3NYSlpZMzh2ZjZmd3FHeUZ0ZnBNT181MUtmelphUWhvdGVsYXIzdHJ3?oc=5)
+
+2026-12-23
+
+Source: [Nairametrics](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SZm5fRkJrREFnMW5OVmZFSzR5T0UwOGl5R3NYSlpZMzh2ZjZmd3FHeUZ0ZnBNT181MUtmelphUWhvdGVsYXIzdHJ3?oc=5)
+
+---
+
+### [NDLEA board charged to protect youths from growing drug abuse menace - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSml0TTU0eDF1eE9ZMUk3U0ROdGMtWmJyUWV1eHlVLWxoYmt3d1ZTbFJOWm44bm1TSmtQbjZaZkRlZEE2MVZXTGR3dTVicHZwRV9pWXhnT2cwV2VwQ244RkhLX3N4dmMzaEZMWjJuZ1hDU0pPa0FORDBOR2RRczQySmFZRXdQTkZSWVJZa0hqdXEtNzZuSEQ4RnJmRThtdGtJWnMzUDF4OUdXdFhF?oc=5)
+
+2026-12-23
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSml0TTU0eDF1eE9ZMUk3U0ROdGMtWmJyUWV1eHlVLWxoYmt3d1ZTbFJOWm44bm1TSmtQbjZaZkRlZEE2MVZXTGR3dTVicHZwRV9pWXhnT2cwV2VwQ244RkhLX3N4dmMzaEZMWjJuZ1hDU0pPa0FORDBOR2RRczQySmFZRXdQTkZSWVJZa0hqdXEtNzZuSEQ4RnJmRThtdGtJWnMzUDF4OUdXdFhF?oc=5)
+
+---
+
+### [Dr Damoder, Usha International discuss joint action against drug abuse - The Hans India](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWnR3THJXQm9WLThfZk05MnVtdHRPbVlOcllFRngyZWN6QTUxaUhpWmp1ZmJZNUtFRDNXdXgxSjBrYmFFSlZwSm1hb005YTBEM2JCYWdxQW9FZE9LbkdoSU1ab2RVbEI5VkxGbFBheG92Q29QQ1ViTzJnSWp5UGNYZU5Fb2laczZRdnVmYXZCRE54bFJWaW5aeWxQTkNDbnZZRGx5cC13czdtRFM5b2h4MFY2TUNHZDEtdUJWXzlfU21DREwya3fSAcsBQVVfeXFMTWhKMXVSZks1WWNsVDBuSm54OUVJV3dHX2ZKUE11S2s0OTcwTUtyTHR5NkRIUEZwUy1UcVJWLVJWelF3YkRUbENiamw1cXdnU0pMdVNjVkc0QXdPV3RWcmstWENjNVN6Vk9fcDFiVUlRT1UwOEZnaUZfanB0X1M5Uzh0ZEYzY0NzSEhpV0VoMWhXMGpsdXRyNkJfTUNwUlhCV0dOLWQ2VzhxdEtjWXlJWU54cHRCdlkxYjdRdGlEM3hqTnJCUHZNNXRWMEE?oc=5)
+
+2026-12-22
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWnR3THJXQm9WLThfZk05MnVtdHRPbVlOcllFRngyZWN6QTUxaUhpWmp1ZmJZNUtFRDNXdXgxSjBrYmFFSlZwSm1hb005YTBEM2JCYWdxQW9FZE9LbkdoSU1ab2RVbEI5VkxGbFBheG92Q29QQ1ViTzJnSWp5UGNYZU5Fb2laczZRdnVmYXZCRE54bFJWaW5aeWxQTkNDbnZZRGx5cC13czdtRFM5b2h4MFY2TUNHZDEtdUJWXzlfU21DREwya3fSAcsBQVVfeXFMTWhKMXVSZks1WWNsVDBuSm54OUVJV3dHX2ZKUE11S2s0OTcwTUtyTHR5NkRIUEZwUy1UcVJWLVJWelF3YkRUbENiamw1cXdnU0pMdVNjVkc0QXdPV3RWcmstWENjNVN6Vk9fcDFiVUlRT1UwOEZnaUZfanB0X1M5Uzh0ZEYzY0NzSEhpV0VoMWhXMGpsdXRyNkJfTUNwUlhCV0dOLWQ2VzhxdEtjWXlJWU54cHRCdlkxYjdRdGlEM3hqTnJCUHZNNXRWMEE?oc=5)
+
+---
+
+### [NMSU Global Campus ranks No. 2 for online bachelor’s programs in substance abuse counseling - New Mexico State University](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQXBZMFZzY2pPRC1hWGtvM2JBZDZIQUdwMVE3M2RoVlVrRnRyYngzMnVEMlFWb013b1JpVjJxYnVDYmFpeWJ1N0tWa1gzRUFUVmZCWUQzZmxCTTFuOWoxRlJBU3BRUmVndGlwUE0xYVR4NnFGR2hGQ3FKUDFSbV9yVnVFU0l1M3BndktzUzZnMmRDLXJ5cjVqM05IRGdLUWt3b3A1R0VYWGtDbjl3Zl95NndPRDgyTWhsMHllc0JrNmFXaVptLURuMkNFcUgxOHdoaDFjOElidEdDUGtQRkk1R3dOUldoYmFNLVlmTTJ6ZEJPRVk?oc=5)
+
+2026-12-22
+
+Source: [New Mexico State University](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQXBZMFZzY2pPRC1hWGtvM2JBZDZIQUdwMVE3M2RoVlVrRnRyYngzMnVEMlFWb013b1JpVjJxYnVDYmFpeWJ1N0tWa1gzRUFUVmZCWUQzZmxCTTFuOWoxRlJBU3BRUmVndGlwUE0xYVR4NnFGR2hGQ3FKUDFSbV9yVnVFU0l1M3BndktzUzZnMmRDLXJ5cjVqM05IRGdLUWt3b3A1R0VYWGtDbjl3Zl95NndPRDgyTWhsMHllc0JrNmFXaVptLURuMkNFcUgxOHdoaDFjOElidEdDUGtQRkk1R3dOUldoYmFNLVlmTTJ6ZEJPRVk?oc=5)
+
+---
 
 ### [KolaDaisi Varsity Inaugurates Substance Abuse Awareness Club - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUpBcDZFcC0xNHNkejRqVlBpbG5EdkxndHFlMW1LLVVCUXZhcDVoRHRXR3lYMHJDOEp1QW0xYkZ6OXJvVEZibkxIaDJ3eUhpcWFERWYxTDNsVkF1cXRpRXJkcWhzLS1KQk9kOVU3NDVCaUt6VjFWVnlTaUx3Y1NEM0czOTQ2OWgtQl9CNi05RDRHaUhYZlE?oc=5)
 
