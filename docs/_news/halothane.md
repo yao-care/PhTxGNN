@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halothane. 6 predicted indications."
 permalink: /news/halothane/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Halothane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Halothane?">
-<strong>Halothane</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
+<strong>Halothane</strong> currently has <strong>43 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <p><a href="{{ '/drugs/halothane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (43)
+
+### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+---
+
+### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+---
 
 ### [Targeted DBS May Improve Tic Severity in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
 
@@ -127,6 +147,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa
 <span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFlHeTJQaWlMd3UzMHpQMnBaNld0X0k4Mnh6dWJfTncyZmwxQUlsNFB1bEN0OVBhSmQ4WFVxMmg5R0QyZTVYRjRYNHplcWlCRjdYWmsxQVROcVFxVUFSZ3FhcUpwZ2MyMEU0TzRKUE5hS2pTOXU4cnRld19SRHBIcWNZWVdBS0h6Nk11eUJTRF9YazE4N2ZQb1VPY3VqRGE0NjdHUldQNVAtYWRsWjdIbDYxVDBjV1U4Nk9yY2ZhZmlHSGNaQVE?oc=5)
+
+---
+
+### [Female driver with dog having manic episode on highway, Newington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5)
+
+---
+
+### [Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5)
 
 ---
 

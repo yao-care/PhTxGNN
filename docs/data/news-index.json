@@ -1,7 +1,2632 @@
 {
-  "generated": "2026-12-23T23:36:16.247801+00:00",
-  "count": 1559,
+  "generated": "2026-12-24T06:50:31.816045+00:00",
+  "count": 1606,
   "news": [
+    {
+      "id": "ac751a33eb4d",
+      "title": "Communities push for continuity of essential HIV, TB and malaria services - KBC Digital",
+      "published": "2026-12-24T06:28:06+00:00",
+      "sources": [
+        {
+          "name": "KBC Digital",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVJsS1N0MnJLU3Itd0VDZ2RGWVE1ZjRRUnA2Ri1UYWEtNkpxYUF2QkZWU25CdnV3VHBteDhXNGZsMlMyanB4VlhOemRGUFVJRjV5VExtOUF5eDVKVDdUemRRN3FyQkFIVndkcHNPVDBEeEtaWWNBX2JIbmxaOVhneV9FRkNYMFFpdVo4TDN6UGQ4M0NKUS1LNi13Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c65f06c1eae",
+      "title": "Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital",
+      "published": "2026-12-24T05:43:35+00:00",
+      "sources": [
+        {
+          "name": "K24 Digital",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "manic episode",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "fluphenazine",
+              "name": "Fluphenazine",
+              "url": "/drugs/fluphenazine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b686820068f5",
+      "title": "Bio Farma Secures Marketing Authorization for Malaria Vaccine, Strengthens Domestic Research",
+      "published": "2026-12-24T03:52:31+00:00",
+      "sources": [
+        {
+          "name": "www.biofarma.co.id",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRlAwdkRsV2llZzlxdWg2ZWlBUUV3dG5aSm0zM1VzOEVuSTU1am9ZbThqcm1pVXlRTVZQcmwzRWxPWTFrLWNyZkhDNXZrdEktWDl6VlVXV0xqaE9rNHpOODdfaXczQzhWZWw2Z0tuaC16WDFBT1lGdHkzY1FsV3d5dVJ5Z1ZWcmdEZmdnbEY2c2JWU0lkN3VHR0NGX3lqNmJVZno5ek5JcG96a1hPemRBb0VEdG5vYjZtMTN0N1dkSFJjNjFTaU5Iek5YcHN2eXZEZER2YVNPRDk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0a19b1be219",
+      "title": "Malaria Is Back on the Rise: 287 Million Cases, Failing Drugs and a Funding Freeze",
+      "published": "2026-12-24T03:26:12+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkVycktrYjhiVk42SmM3MUZrdzZrVkJrSzZ4T3JRdXB6Yks4enlGajJzeDZOWmhoUkxvWW9IQ3ExSUQyUXVFRkxYNmFJNEp2ZEpQbHRlM0w4RWp3bTJ1WVRtQXlsQktLVkhSaEdzUGtMaU5vRDlZbnRic2xuNGVaallMY1dDeEdOZzI2MGUwaXEyQWotMmxERV8yeTJTN1dCTHIwT19uVm5RNURm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "888dc34105f7",
+      "title": "Christmas: NGOs distribute food, malaria prevention items to vulnerable families in Rivers, Delta - The Guardian Nigeria News",
+      "published": "2026-12-24T03:00:33+00:00",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria News",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORW16VWw5RHZleTlWRGVqQWZ1UXBreHRJVmJoN0MyRnU1eUI5U0pzajNmLXNDd2pUWnE0d1M2M0Q5dXVwQk9qQjRMc3FKb21DVGNWVlppZUFXRFJQQWZuVGJ5SHV1WTk1NEtXY0lVNDJIcWNOZEhBMlhOODVxNUtCWkFZSmJtVFFCVFBRaXM3c01hTDRsOGkya3ZaQ19DRzQyTTZlWUNaVkhhejUwYV9KRVRSVURFODI2TUdlUVZ2YVp2WUFSYU9JeDBraUt4WW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3d2878d0235",
+      "title": "Poverty, poor housing fuel malaria among Nigerian children —Study - Tribune Online",
+      "published": "2026-12-24T02:55:00+00:00",
+      "sources": [
+        {
+          "name": "Tribune Online",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObGRIVVItZGpUdk41RTRoR1FLUkJucHREZkdLeGxyZS1zZmZ4ZGREZEZUQkJzTkMzTzc1cEVjVkN1MlM2N3lKSjBodkVJVDFUS1FWbGRCemhfNjJOUkRMTndNbnd5eF9MY1FzRnJuTU13eWJEaWs1WDl6WEhnY2todWRqN3NSLWFXZDA1VGxLRVZsaWtLSGh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d0bc40ebbe0",
+      "title": "Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues",
+      "published": "2026-12-24T01:30:51+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5525d8e6b8b",
+      "title": "Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care",
+      "published": "2026-12-23T21:24:23+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "relapsing-remitting multiple sclerosis",
+          "keyword": "RRMS",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faf57b3dde3b",
+      "title": "Frankfurt Airport workers die after malaria infection",
+      "published": "2026-12-23T21:13:12+00:00",
+      "sources": [
+        {
+          "name": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a4285b172c4",
+      "title": "President Murmu inaugurates Golden Jubilee Celebrations of National Institute of Malaria Research - DD News",
+      "published": "2026-12-23T19:55:14+00:00",
+      "sources": [
+        {
+          "name": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzlScWJYQmFEQjd2SFZLVWtqUkVhNnlaNldrWGY5bDRXanZjejd2V3pzaEQtd01jQzh4WG1UZWRuZHRYaENnbXRDTGlTeXB3UGFFMjdUeGl5eWJXUFhFV3NJN3hlS1ZUSDV2RXBWejVUMFRPV3NxZlczOXo2YTRUV1hkd2hLYmNIUXRmeDRueDJTNFpOczZtZkhlUXh3OFJ1OFUxdlZaeEZJXzhGRWhLVHVEaDJvTEZfUkl3N0pYMU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a25740d6214f",
+      "title": "Patient-Derived Organoids Reveal Clues to Colorectal Cancer - Mirage News",
+      "published": "2026-12-23T19:08:00+00:00",
+      "sources": [
+        {
+          "name": "Mirage News",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXBrRDRpWi1PcTdhdENsRlBac0pVbzh3ZUpGVGpXekNRNk12VmN2VzJtamotUTFuaXVJTGhmbEJsbkdocXVNVmVQUkpPak5qdTA3RExaV2dZMnpKRDcxVHlzSkFoQmpObHBsNW1Lb05vMWVJNmJTazRpWVlpWVU5d2w3dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cfa89066b7d",
+      "title": "Recurrent Skin Disorder Preceded Diagnosis of Sigmoid Colon Cancer",
+      "published": "2026-12-23T18:16:48+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWFreEVDZWphekVDQ2hiWkl4TDJpZkJ4S2pvaHlRb00xdEViY0ZJY2d0S1JMeklCbTlpWE1wSVRmNUhkRGFIejZTMEtIWFNrbnUxS1pCTUljTF9ZZlY2Q21uM1djVWpyU3YzN2wwU2UzcFhKSTQtQUhSRlZfNnFQSk93U0EzZHRBTEhycy10amFrOE9YaVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8787df0fd583",
+      "title": "Secondary Malignancy After AML Modestly Increased Overall, With Several Exceptions - MedPage Today",
+      "published": "2026-12-23T16:24:34+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FSDFnRnlXemctRjl2aUplR2pubmhnbE9jN2ZRc1FINzY1UFltSFNUOVpxUEc0WWM1TnRfaWs3bV9EOWZ3ZzYtRVpRbVQ4eWFRRktheklDRXRZaEJld3ltRW0zVlRSYk45RFR5R2M3Y3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "malignancy",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69c7b809567c",
+      "title": "Vaccinations, Tafuri: \"Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated\" - jiji press",
+      "published": "2026-12-23T16:10:08+00:00",
+      "sources": [
+        {
+          "name": "jiji press",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococcal disease",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "267dba9ea3b9",
+      "title": "Migraines & challenges for kids to have illnesses taken seriously (Enable: The Disability Podcast)",
+      "published": "2026-12-23T15:29:00+00:00",
+      "sources": [
+        {
+          "name": "Syracuse.com",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTQxbFU0WUg0SGpWb1lsUi1fb1R4LTZhdU50UWp5RkpVSy1qUXlRY04xZ0dVaFdteXJMVWFSeU94RHdPVk12QnZuZUtPa3E3eTZoU0JOaEdFSlR2dUxtOXRWOUM5QmtYY2Z1ZG1wcVhhY1RmdEMxeVNGRThtQ1BieEtzbGs5VDRITXY1cFF4eUFnSV9oa0hhdXI5RGs0YThBTUg5UTc5c1hYRjNFc2IzTURXSDEtMHZBcUZLekVucUtJV0ppSndzbzgxVFQ2RTF2aXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraines",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fcf4b77b976",
+      "title": "Sumit Mukherjee gets $752,000 grant to investigate malaria parasite invasion - The American Bazaar",
+      "published": "2026-12-23T13:15:04+00:00",
+      "sources": [
+        {
+          "name": "The American Bazaar",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWRxVGE0RHpCTWtSaHphWExMdUJEQ2xtWHR2czBDRFhwQTZSWi11VU52emhkTXpibWllQ0JVZmt2QWxBQjV5NW12OHdBZHB4dC1vU0JWQmxVYWZJX2szaFZlXzdmNFd0UXlFTDdoTkRVeUlPeDRULTM4NkNLOWlXNjEyYklSSlBiTTFka0RnMjh0VXhiSWVzM243TnktdERXS2Vla0ZKWHpHNkVkRllyN1VFSC1QaF9qQ2JN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c57adf41570",
+      "title": "Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026",
+      "published": "2026-12-23T12:50:00+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15a2fee8a7ed",
+      "title": "Genome-Wide Association Study Identifies 23 Genetic Variants Linked to Acute Myeloid Leukemia Susceptibility",
+      "published": "2026-12-23T10:46:57+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDZPb0VkM2FMcmxfdGVJc2ZhS2NsdUc0X3JxcnlTSmVyMy1wYW9pMlFTVGZYaXgxbTVteFlkSUlaSUdmTG1wZzFQb0tmaGFSTXNtaDRBMkhLR1JXdEkwbFhfQm9YUlM3TW1IUU5FQWpJenRDcEdmTUFDaXFZcDFLQ3J4STFjMi1hdWsyZUVkTUlfVDF2akdrUko0c0RBdGdpcElVNWpwSENSNjJ2d0RmV2djVlViM0Nzc2otRU5qOWpkTGNyczZ1dGdJdHZmVmV5MXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "691ebc403934",
+      "title": "Review Details How Antimicrobial Resistance Complicates Cancer Care",
+      "published": "2026-12-23T09:29:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQThON0JjMWVVaWR6c2JqdjZIa2tZSk1pOU55VUt5dTY2eDZfYzBiNU1EX2xfbHB4VVdMa280Y25rUzgxbmVUMTlZWTR5TGpsQi1LYVdTR0pubzZrNlRDMW4zTHJ0bTViSC1DX0xtbU9aak1ubEZWc3NKYXZ2dHdNdEV3M3RoN1laclAyN1l3dDNmZFcxOTI4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54967888edf6",
+      "title": "Five Veterans Reported Lower Migraine Burden During Multimodal Care",
+      "published": "2026-12-23T08:49:20+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkdQZGpOMFNKNTI3dlB0Z253ZHY0RHhHRkNiREtydzc5VlMzMG8zdXFxZnBQcnlkdnluVDZMUjN4eFBMbnBCUUh6M3VDb2RIZUZESWVySHNZTWNtVGdnRTZ6a1VvUl9DeThTcDhUUGM4M2M3eUJKTFhTdFZxSlRMODJkTFFhMG9uUEJ4WGhOTzBJMXF2OWpj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45107a057dec",
+      "title": "Single-Qubit Migraine Classifier Transfers Well, but Shows No Quantum Advantage",
+      "published": "2026-12-23T08:29:20+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTFlhTDJaQ0RMLWJyQnNhZzI0NkhKaUN6VDVMZi1OVjRlN0pockhqa1ItYUs4SHh5Z0ZtZkktSlQxLXFlRktKTGdsOXhTV1dRQjJObVBZb3FjTl9Kc1UwRFVDcVBlRVpRdk5LcktZUGJEUEZaMG1la0NhTVloM2d2aEFsMWVrcVk4RXVrR0xtaDZ1S2hjT2tLM0wzZEsxcXFJQ2JvSk1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "81e483b9fc8e",
+      "title": "Intermittent Hypoxia Heightens Migraine-Like Pain in Male Mice",
+      "published": "2026-12-23T08:09:17+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFJLUnVJemVSUG9ETjBUVXRrMnpnN05qRU1Wd1AxbzY2MWw2LWFKU0dCUWk3N3psWkNLUFlfUWsxZ2dRQkZPNFJBeTNiYXdOc3daOHYtNkV5QUpZSTc1S2tMVnkxd3FxWWlCalV6NDJ5ZUZNaVdZOS1ySVB5ZkJ0eFEwNXhsd3dHQkx1SFFFYks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35eaf9cf9895",
+      "title": "Luye Pharma rises on US FDA's nod on trial of movement disorder drug",
+      "published": "2026-12-23T04:18:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUNJZXJfd1JaSWxGQ1ZoOTdRVUd0bjFtUzZoVHVuQzZQTXRSU0RTR3NpUHZlS0ZEWTR5eXpnZWdQMF8xbjZnMVhRMlBGZG1zMHdSRE0ya3Nwallnd3FRNW1yeGJyTVpDbk5NWEFNMGtna0lrSE03Vm1IdUxCamJWWl93bzZoN3d4T040azVJZXRzVHFDUlphNTAycXlTVElLcENmbFlBTmdHNWJzY2ZaQUVVWHhIMTNsaTh1Wk1lMk44MU9zUHJuZjU0N0xsNnFSU2t0MQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorder",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43bba14b5e32",
+      "title": "IBNLiving: Women, children most likely to get migraine",
+      "published": "2026-12-23T03:20:33+00:00",
+      "sources": [
+        {
+          "name": "News18",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5jZ0xBazZMLTkwcjd5WG9UMlFhcWJ2X3pleDhBdzFXNXN1SlhQbXNmT25qY3hWZldrZmVaTzBFeGRtR2Z6LWJQdWEtZGxiY3hMZVlzUUlZS3RWbHFyT0dES2wtZVBvV0FwS3dubmxtbmgzVlB1c3BrWmhwRVRvU1NxbmQ2dFlPRHfSAYoBQVVfeXFMUDVOY2dMQWs2TC05MHI3eVhvVDJRYXFidl96ZXg4QXcxVzVzdUpYUG1zZk9uamN4VmZXa2ZlWk8wRXhkbUdmei1iUHVhLWRsYmN4TGVZc1FJWUt0Vmxxck9HREtsLWVQb1dBcEt3bm5sbW5oM1ZQdXNwa1pocEVUb1NTcW5kNnRZT0R3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4efc5cdb776e",
+      "title": "Education, enhanced benefits can support employees with migraine: experts - Benefits Canada.com",
+      "published": "2026-12-22T19:01:14+00:00",
+      "sources": [
+        {
+          "name": "Benefits Canada.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDlHbnJ5RktYc3FWWTBaZkdiTzB6cEdidkdmLWp2Y2ZZVjl5QjdZRExMN3ZpSFU3akNOVkJuRWNjWkZQdmJuUWh5ZU5NSFhmSlFONjFQWmNsMkN2NXVYU08xTW9UMllpbVZSVHAxVnQ3cUNNWWRzQ0tNanlwRnh3VHc4Y2RfNzlvRUtEek9scU9ZaVcwYkJsWl9PYU0xSnVndEk5V3o3eGxpT0tvY2RSUGJ0STBFcVlTNlVURHRERzE2REFnV0I0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "cyproterone",
+              "name": "Cyproterone",
+              "url": "/drugs/cyproterone/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68654235f771",
+      "title": "Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key",
+      "published": "2026-12-22T16:34:16+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5f34bc76a9b",
+      "title": "Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma",
+      "published": "2026-12-22T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "AboutLawsuits.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary cutaneous t-cell lymphoma",
+          "keyword": "mycosis fungoides",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "mometasone",
+              "name": "Mometasone",
+              "url": "/drugs/mometasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "000c2be29d69",
+      "title": "Patient Characteristics and Malignancy Associations That Raise Suspicion for LEMS",
+      "published": "2026-12-22T12:19:05+00:00",
+      "sources": [
+        {
+          "name": "NeurologyLive",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDNhLXFIbGh2VUpQQTB0TWxQcWltcDhhWXpNSXVkNk15bzJpcFRWWXp5a3diMjlTN050R1NjQWZSWmZIWjJaYWNrajMtRDNTRUFQLVdJb1EycmpYcHlkWkxoTDF6aEpGVXY4TmRpeXl2cmNhRXF3SDRta0ZhWUdtcE9HUGpvc0N6cVZuaVpDcXVzeks2MHJyS1FrN3h6VkkzdlhhMzNBR0NlT2ktakZoajFfX0JjNW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "malignancy",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fe973c83cf1",
+      "title": "Dapsone-Induced Methemoglobinemia: A Case Report",
+      "published": "2026-12-22T12:16:27+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "dapsone",
+          "name": "Dapsone",
+          "slug": "dapsone",
+          "url": "/drugs/dapsone/"
+        },
+        {
+          "type": "indication",
+          "name": "methemoglobinemia",
+          "keyword": "methemoglobinemia",
+          "related_drugs": [
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7eb2fafbfffb",
+      "title": "1990s rock band reunites for one last performance after lead singer diagnosed with cancer",
+      "published": "2026-12-22T11:43:00+00:00",
+      "sources": [
+        {
+          "name": "AL.com",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGREV3hGdEEzYzdoODl0anZTbUozbG9FTUh2b2VuS3lYOFFYREh0Z2UzQnYwT3Bna2MxYnVhRU92QkFFbGlSYk1HR19LQzJmNm91a28tMW9ubklLTy1GZUVoMEtrMnl1S2s0WUZuOHZmTnFYMlNpZlo3TWk4MVVjaVpQdXZaRzFSWHd6MFVrZGp6UG5qemI2UUVGVldqUnNaNnc0LW5UUFNhZFc2WXAxWXUwcVJoS1dBZDFNWHVKM25EV1ZH0gHYAUFVX3lxTE1pdzNZc3JfM2dTUmNQd0VSZHZ0ZXhmNjBXdVJfQTZWTzdJSEV2d05SelZEeWwyTzVyM0JZMkVfOTkwdHFXZThUU2hqUUxtOVJhd2FOaFEyY1dLdXg4MEpzVlN4QXFfcDdlZ0tJUGE3MXc3VDVqMjVqMER4bnBrWUtDWU5qVkV4TGJBSy1SWWdqb01nTlI4bHcwajdMcnBhaVowV3hjaDFnYTJURGRydE1pZ2MxTnEtUTZHRVU5T0N2SU9vVEFSTTRWbC11RWUzT2JzNnZTWXBTbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "537c0bcafc67",
+      "title": "High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T09:26:31+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3bc46fe7a33a",
+      "title": "TMS Research in Functional Movement Disorders Has Shifted Toward Treatment",
+      "published": "2026-12-22T05:56:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorders",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "486dc0383443",
+      "title": "Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials",
+      "published": "2026-12-22T05:09:34+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lingual-facial-buccal dyskinesia",
+          "keyword": "tardive dyskinesia",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42d3f2136639",
+      "title": "Optimizing Treatment Options with Single-Day Movement Disorder Evaluations at Hackensack University Medical Center - Hackensack Meridian Health",
+      "published": "2026-12-22T01:40:13+00:00",
+      "sources": [
+        {
+          "name": "Hackensack Meridian Health",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUZYZWxvQ0RRWmJCUnY4UFhaQWU1eUNkcllodnVQYnRZQkJIM1pEMEprY2Q4bjZlLTM2dTJLU0VDWHdvYlJzNzhkWEdWWEtFNGY5YUFLcXVhUW4zRVB0ZlA0bzd6OFVLT2pvaHFZSzZiZm1wc25mdWFCa2poSXJXUFNwdlRDVHFTUktUaDRYUHVXMmR4QjJpNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorder",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7f4b476bb97",
+      "title": "90s band reunite for ‘one last gig’ after frontman is diagnosed with cancer - The Sun",
+      "published": "2026-12-21T22:46:00+00:00",
+      "sources": [
+        {
+          "name": "The Sun",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmlJdE13WF9FcGpDcXgzTHBYTVoxZFVVSjRiNWJzN1U5Nk9heUdwcENsVWkyOURXdElPNEd5dzBBV2lIZHd6RFJzcE1TRXJwck1DLWxmeERlTEtXRWxOUjJzcDhNU3prZzZXU0JIMjJUVGtFd2p0SkU3SXRCXzR5dEdXQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7756384fd6a9",
+      "title": "Nick Cannon's Narcissistic Personality Disorder Comments May Change How You See His New Series",
+      "published": "2026-12-21T22:16:58+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMmdndndzTkNHcjU0VFFRLS0zWHREM2xEYkh3dEtUZU4zeThSSVJ3bk5MMWt6Y1BmVVlNUlA4TUVnWkFpM3JOZVFaMFRBTDJ5RzhTU2M4VUVSOGFHZWxndERXYjhLUGFGeDRWeG5sVUszdWs0ME5rWEV0WmZITUZYWmxaOXB1azdsdE82R1lMcFlFWmU0ZERKZ2ttdjJSM3JKOVYycWVWdmdSRGZJMHNCQ1hjMXFGbmJTTkVJYzVsUzVEdEhvN3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6db13e58067a",
+      "title": "The FDA greenlit a trial of a notorious bleach-based ‘cancer cure.’ Now what?",
+      "published": "2026-12-21T21:02:37+00:00",
+      "sources": [
+        {
+          "name": "MDLinx",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOckc2VUIzSXNjb2VLalRGbTg3aXR6T0U4bHRKUVNTX1RXYnJZUW83cW5aRVpQLVBjcElKb2NUbVppZEJCeDR4eVRrUmtWZFRBazBwbV9NbFBxRGMzbUhoVzRHWkpPVUpZOGxINE51MmFuaHpVNWlsR2xFcW5lUm5CMXotYkVzQXFhdE5hWmhiRmlBZ1FGUjFHLWpreGpuenNEWFFPWnJzenV0Z2VLMW9VT0xOeFpzcTRlOXZOSGZiZ1RnbkRG?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7c4491c665c",
+      "title": "‘I need help’: Everything Nick Cannon has said about his narcissistic personality disorder - The Tab",
+      "published": "2026-12-21T20:18:37+00:00",
+      "sources": [
+        {
+          "name": "The Tab",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnZFZFdwd2xGc3hMVWd2aVp5ZVlRY1llNGFhNzdoMWxHb3IwbUh6eWhZOVo1bmhsN0xGWnpXaG1IY00wSXZ1REhZSTAwSkF3X3Z0MVRWQzBGNk84MEFmdnpYZmJzTHpUM2hielNIYUg2LW55ZmdjanFlY21vZFZnNEpMZDdxMHFSYWNIWTdnMUR1REJyYTY5czZvNkZoX2xvSnNSVjRoQ2ZPWnlRTGlVcTN5eGJ3VHZ5bnVON1BqMlB4X3JoSjNuVW9EQWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71a737d7eb9e",
+      "title": "Advancing the Future of Parkinson's Research and Care Through The Michael J. Fox Foundation's Edmond J. Safra Fellowship in Movement Disorders - PR Newswire",
+      "published": "2026-12-21T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorders",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fa7b4614089",
+      "title": "The Beekeepers to reunite for one last gig after singer’s cancer diagnosis - Plataforma Media",
+      "published": "2026-12-21T11:44:06+00:00",
+      "sources": [
+        {
+          "name": "Plataforma Media",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjdyYkc1ekUzZklKRWFMYUR5MXlIRTZGSTBvalVyMVJVeUFGOWJPY2RfMm5JYVBaMzAzeUZBNHRjV0FHQ1NCMFJ2bzdLQVo1QnBEWXJ5cjROVmxKSEVPY1NWUlRRVFBxNHBWS3FOb1BmN3ZMOVhJaEVfOXhydU0wTEhqVEZuQ2JRNkVLaEdxWWtEVEJwZ3pTMWJlaEtySTNmOVFGc3Fvajh2eU9lRGpKeTFOY0tQMGtOY3VfcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a72fe4dbe58c",
+      "title": "Monkey fever cases rise to 10 in Shivamogga - The Times of India",
+      "published": "2026-12-20T17:31:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkJtNGdiS2Zzd21jamJ2S2JzQXdtSHVtYTQyT083aWV4UTRWaWh6Zmg3eEt5bXFYREJ1dTZ1dEZ3Mzd4bTkzOFBJV2pUbURrUmVoUTBKc21lNHN6TlBld0trQ2hKbUVqdjFIX043Z2pSOTNnWERnS0ZOYWZMekJjdG41X2VObW5CRjlseFZ0QVl6dXYySjJmczdhaGJmNWlfR0NwbDFfY3RzUnJxVzdDQUNXUGYyOU9a0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b597c5b4559",
+      "title": "Two more monkey fever cases reported in Shivamogga, total rises to 10 - Vartha Bharati",
+      "published": "2026-12-20T08:43:30+00:00",
+      "sources": [
+        {
+          "name": "Vartha Bharati",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjM5OWM5b296ajRmTUxpSnNBNFU2OWlwbWRvakh2YWVfYlh5WE16Q0s4eXozU2FrX1FUYWR0dmxqOGxkREJYTDhDZS1ncHpDTXBDTUFMX05LX3NMbkxpYnVCMm5yNVR6cmZnSlNOYWxTRm9BVGtfTVhWRm9VS1RpcUs0NXAxQWZaUkNfYmtkd0h0UTR3WTdabE5jM3R3T2dVdEk1ZEdKYXNwZzZqLWRNcDVSVXpaeDN2M2840gHAAUFVX3lxTFBOOEs2ajFLbGkzWXZUMXRsYUxjR05SODlsdGpYRDZOalhUaS0wZHBqUkdLaUpJeFRSdWRzdHFNMlJXNlR3c1k0X3N0U0xQNzFpdnY0bU1XNnVmQld2V210WVhYVHNiRl9USTdhRDdSX3BkU1R6YVViRVBPRUgtZktQbkozdG8zZFV5bUpMSmRYQ3ZIRGt0MjRSUnEwY3hOVWlHT3Nod3ZTS3RLMDdSeHU4WHhmZDlOS3FxR2tnUmFCNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a68111940cdb",
+      "title": "Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline",
+      "published": "2026-12-20T00:12:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "300e99adb7ba",
+      "title": "Female driver with dog having manic episode on highway, Newington CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-19T23:30:12+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeURTbkZ0S0xNd3lrZWc2dmQxY0Q3Ql8tbnVRUzJRc0RsTUxOWFNtWEdQejUxWktTX2JrWjR1Skpwd0hhVHdZVTBnNF82VHlWVWQzNkU2VkdQT1hWY1ZCbEV0ZFRrTDNaZkNzdFVubmN6SUs3NkppOHFHeGhaYzh3ZnlvZEdXQmpsSjZJajhHMEM2S0ZoREtyV3htaC15LXJSMzJYYWEyYTVucVh0b0hmdmFXQUo5UkVJVDE4ZzlyVzZQdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "manic episode",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "fluphenazine",
+              "name": "Fluphenazine",
+              "url": "/drugs/fluphenazine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6bffdc929cc0",
+      "title": "Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026",
+      "published": "2026-12-19T21:18:19+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc7ddea4d9c0",
+      "title": "Meningococcal disease is dangerous because its symptoms, such as fever and headache, are easily overlooked.",
+      "published": "2026-12-19T04:49:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococcal disease",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b54fb0084058",
+      "title": "Argenx reports positive Phase 3 data for efgartigimod in myositis",
+      "published": "2026-12-19T01:52:44+00:00",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a026a338165c",
+      "title": "Person having a manic episode with suicidal thoughts, Toledo OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-18T23:53:35+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWUwMC1fbENOaWZQTFhGN2RuY3BoYTRkV19XSmhqUVJEbWdoVEVpR1FzVTZSME9NMkEwaVBkUWRybmtkR2RVNjlvMThVOGRjZGNhcFp4Z25VVTgyd2JVY3BxMEhRQzVKLW9PcGFaODZ6U2RBVmhXc0JlRU5HZjY4c0I3bUdlNFpsdjZCNWRjYlF2cGtKdnBjSmQ3MHNJZVBGX3ZsMjQ5am1DQktBQWJTNjczM2R4amlKWGMydHpNV1Y4bDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "manic episode",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "fluphenazine",
+              "name": "Fluphenazine",
+              "url": "/drugs/fluphenazine/"
+            },
+            {
+              "slug": "halothane",
+              "name": "Halothane",
+              "url": "/drugs/halothane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e0990f1c447",
+      "title": "FDA Approves New Class of Obesity Drug - MedPage Today",
+      "published": "2026-12-18T16:47:54+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5d62f5dd3c6",
+      "title": "Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)",
+      "published": "2026-12-18T13:30:26+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "myelodysplastic syndrome",
+          "keyword": "myelodysplastic syndrome",
+          "related_drugs": [
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "151d22acdeff",
+      "title": "Proactive prevention and control of the risk of meningococcal disease spread.",
+      "published": "2026-12-18T08:03:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococcal disease",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee34cda32784",
+      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
+      "published": "2026-12-17T15:31:00+00:00",
+      "sources": [
+        {
+          "name": "SciTechDaily",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e15004edd25d",
+      "title": "Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - Yahoo Finance UK",
+      "published": "2026-12-17T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzJ3cTZyLWxpYkRzeWpGbU5HV2JtM3QtbU8yLVN5STN3MkVBci02WGY2ek1FTG41WVV1V2FNV1VQbE1TcTdWTkNZdHRIOW40Z1hsX1NJRVN4QVBTMkNPeVhYaV9RYXotQnQ2T3g4bG0yOHFDdWpqdFg2VzNkaFlWbjdzLUQwbFJOeUdhdGpZTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atopic eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "salmeterol",
+              "name": "Salmeterol",
+              "url": "/drugs/salmeterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bfca1d576d9",
+      "title": "MENINGOCOCCAL INFECTION: EXPERTS WARN OF RISK OF SPREAD, RECOMMEND PROACTIVE PREVENTION MEASURES",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjFKX0tzeVk0MmRySmZMVFRZMnJ3aTBQS3JkNnJMQTJaa1QwdDVndzNCbEp3U3pWNFZmN1JlcU93bVlnNTJ4TkJjVXlXRUJvVlZmU0F0UWdkcjNBYVJ2RG0zVmp4ZTFMRGZuQS0wUnVXN2FXUTg1bld4YmRIdUN0VWdfM01WbEFnUEFmRld2Q21oT3pYS0tVbHFaM2t6Q1JQSWdCUmdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningococcal infection",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "999dffea1b32",
       "title": "Cardinal warns of security ‘anxiety’ threatening peace in Hong Kong - The Tablet",
@@ -2363,83 +4988,6 @@
       ]
     },
     {
-      "id": "4c57adf41570",
-      "title": "Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026",
-      "published": "2026-12-23T12:50:00+00:00",
-      "sources": [
-        {
-          "name": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesity",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "586c42d8a5c8",
       "title": "Retrospective Heart Failure Study Links Sacubitril/Valsartan to Lower NT-proBNP",
       "published": "2026-12-23T12:28:48+00:00",
@@ -3634,31 +6182,6 @@
       ]
     },
     {
-      "id": "b54fb0084058",
-      "title": "Argenx reports positive Phase 3 data for efgartigimod in myositis",
-      "published": "2026-12-19T01:52:44+00:00",
-      "sources": [
-        {
-          "name": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myositis",
-          "keyword": "myositis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ad9fd79d9900",
       "title": "Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’",
       "published": "2026-12-18T00:33:51+00:00",
@@ -4778,31 +7301,6 @@
               "slug": "primaquine",
               "name": "Primaquine",
               "url": "/drugs/primaquine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "486dc0383443",
-      "title": "Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials",
-      "published": "2026-12-22T05:09:34+00:00",
-      "sources": [
-        {
-          "name": "Cleveland Clinic Health Essentials",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lingual-facial-buccal dyskinesia",
-          "keyword": "tardive dyskinesia",
-          "related_drugs": [
-            {
-              "slug": "donepezil",
-              "name": "Donepezil",
-              "url": "/drugs/donepezil/"
             }
           ]
         }
@@ -6264,31 +8762,6 @@
               "slug": "oxaliplatin",
               "name": "Oxaliplatin",
               "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3bc46fe7a33a",
-      "title": "TMS Research in Functional Movement Disorders Has Shifted Toward Treatment",
-      "published": "2026-12-22T05:56:30+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "extrapyramidal and movement disease",
-          "keyword": "movement disorders",
-          "related_drugs": [
-            {
-              "slug": "donepezil",
-              "name": "Donepezil",
-              "url": "/drugs/donepezil/"
             }
           ]
         }
@@ -8381,31 +10854,6 @@
               "slug": "selegiline",
               "name": "Selegiline",
               "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a68111940cdb",
-      "title": "Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline",
-      "published": "2026-12-20T00:12:00+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myositis",
-          "keyword": "myositis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
             }
           ]
         }
@@ -23639,61 +26087,6 @@
       ]
     },
     {
-      "id": "ee34cda32784",
-      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
-      "published": "2026-12-17T15:31:00+00:00",
-      "sources": [
-        {
-          "name": "SciTechDaily",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1c39b7ee1032",
       "title": "Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine",
       "published": "2026-12-17T15:20:49+00:00",
@@ -26084,31 +28477,6 @@
         {
           "name": "DNE Africa",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tcF9leVhJVXNVX1NVQW1QbVpTT3pzSVlUYllubndtLWJBX2FBcElSLUMxSXVmTjVFeklOUlJzVmo1RTdTejNZVUVsRFU0aElheEY0RzJYTlBTM2ZsSmdFZUtvUUVULU5jWWVfVHVVQlA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "faf57b3dde3b",
-      "title": "Frankfurt Airport workers die after malaria infection",
-      "published": "2026-12-16T21:47:38+00:00",
-      "sources": [
-        {
-          "name": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5"
         }
       ],
       "keywords": [

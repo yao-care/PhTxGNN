@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 23 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 24 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
 
@@ -109,6 +109,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE03Zm
 2026-12-18
 
 Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
+
+---
+
+### [FDA Approves New Class of Obesity Drug - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
+
+2026-12-18
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
 
 ---
 
