@@ -3,9 +3,9 @@ layout: default
 title: "bronchitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bronchitis. 2 articles, 9 related drugs."
+description: "Health news about bronchitis. 3 articles, 9 related drugs."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-24
 ---
 
 # bronchitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about bronchitis?">
-<strong>bronchitis</strong> currently has <strong>2 news articles</strong> and 9 related drugs.
+<strong>bronchitis</strong> currently has <strong>3 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “bronchitis” and list
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Woman with bronchitis transported to hospital in stable condition, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
 
 ### [KATSEYE's Megan Says She Has Bronchitis, Group Backs Out of Jingle Ball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmZ2VGRiVjBFZnF2U3o2NlJKSFEyTE1BSlhpdnVtMHE4YmRyREtXMzB6cTV0OWtjVWVGNDY2SE1PZV9iblhHdmdyQ0QxSUs1X1NmcXFYRUpHaE40RXJnSkpzcW53YWlNM1YyQnE1NHZ3NTVVODhSZkhfVjhoTGhQamI5THlOT1BqbzZ1TEFBdldveldvSVZhT2pqcFFtTUFZS2lPdlp3RnB5Y2VwOWc?oc=5)
 

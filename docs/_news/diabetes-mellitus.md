@@ -3,7 +3,7 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 29 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 30 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
 
 2026-12-22
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
+
+### [Man with chest pain and high blood sugar en route to hospital, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
 
 ---
 

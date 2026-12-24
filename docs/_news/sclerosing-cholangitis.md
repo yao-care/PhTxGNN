@@ -3,9 +3,9 @@ layout: default
 title: "sclerosing cholangitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sclerosing cholangitis. 2 articles, 9 related drugs."
+description: "Health news about sclerosing cholangitis. 3 articles, 9 related drugs."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # sclerosing cholangitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about sclerosing cholangitis?">
-<strong>sclerosing cholangitis</strong> currently has <strong>2 news articles</strong> and 9 related drugs.
+<strong>sclerosing cholangitis</strong> currently has <strong>3 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “sclerosing cholangitis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 

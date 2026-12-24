@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">liver disease</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
 
 ### [Stay Well: I suffer from indigestion. How can I minimise it and what do I do if it flares up? - Irish Independent](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmZzV3pMZzZwbFFDcXpZejBDY19jTFZqenpiWTBHZFdvV09RT0VPT1FmS0pPR3lEYjk2X1BRb0ZSZmJTSjdEVndWekU2UHliRDFDdkc4SE1keUpBaTZpYk1qQm8xSVJkMW9YUjlkc0hISHJoSEdXNXJLdmpmMkVKSVBtZ01lVzZtbFpueEwwNHplVTctdVBxWEstM2xEemtLQUxUYm94MUJMVEthLUswSzYwN1ZKYlZjZGlXYkNHajBhS2ZVZ1hOZmhjN01DN2lCUUJ0RVozRVFGR25Nemc?oc=5)
 

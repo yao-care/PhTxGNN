@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ioversol. 9 predicted indications."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Ioversol News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
 
 ### [Lizzo Documents Hair Transplant Surgery After Alopecia Struggles: ‘My Biggest Insecurity’ - Us Weekly](https://news.google.com/rss/articles/CBMimwFBVV95cUxNME1zRXdPRVVINEhMX3FWbE9FdXZ3ZmZXQjRQZzUtbW53VzlMSU9OeElKRWN1Z2JPM3ZCSEtxNXRoZS1UdlV2cmgzWFRoN0h0bkc1R2hkYnBKWUUzWEVMdm9HVUJGakJwOXFnWDFvVHFfTmdXSjJHRHpkQjZfeGcySmRxOUNLa0FlbjhZZGhEZ2R2TFFVNk1YSzdsWQ?oc=5)
 
@@ -90,6 +100,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbzY4NUVMaTdUOVlpMUsybFk4UGtlM2NWcGZDRUEzMmFoRFlTUFgzX3RuQTZHc0pKR1Fza1cxVEtvcEg1ZXIzZTYxNldDS1FvN0FhbTJ0SmRkZWtoQVNNdHpqUzVMMlM2YzAtVjNIcWRFcmMzYXpzLXBobmd3ZHcxVW5tdDZFSGpqVUlLYVNWdExMa0lpeXB5N0tlOVVhbXZSS1dtbUFyeGNyU1ZUVHpZTW9n?oc=5)
+
+---
+
+### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+2026-12-23 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
 
 ---
 
@@ -373,6 +393,16 @@ Source: [TODAY.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHFjUUJ
 
 ---
 
+### [A Black man fell in love with a girl and proposed to her. On their engagement day, he tried to kiss her, but she was disgusted by his baldness and the shape of his head. So he decided to go to a hair transplant clinic, and the result was shocking.. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqANBVV95cUxOT3I0djFVOGs1ZmhQeGVoMkpSSWNwVUVlbTFoaERyekFNRkRSdVlOQmJ5ZndEOFFwMVE5WkpIUjhYUG1nRENPV3I1SHdod2lnc2w3V3dfYk1Mc0xYczQwenlxc2VWaW9CQWROVnBBM0ZET0ZFVWl0MHVZdXNvRDJlTkV3OXo1NnRQeUhBRXpBYmZtTDdDNHJGckRjbnoxTVQ4dUlrZXlENElVTEZFSjBFeFFEeEExRDRvdmRJbFF6YzZGckw3V0NJUVZ3TjZxYjJjRVlraXZZRGp4UVJCYUhwckZlWkNSSGpOSW5UQXNidUhjc3drQjRvaHNPdF9PajdZbzZmYzNiN0ctRFhMR0wyWmlzbk13aWYzVTViR3JCWUtFWTcxQTVfemd0WC0tZTByME9FS0QwX25sMkJJNDJoSXdVdkJZTE95aEl5OVpPQXBoeHdHVFJVNnplYXJpNml6MW82RWN6cVV0aUh2aC1peGp1MXVxckFYcGZqaTYyTXNkbDdwbDl0ZEpyZlVhRk03aTM5TW5xNHV3RGtEbXhyWkpWZjNVRk9T?oc=5)
+
+2026-12-18 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqANBVV95cUxOT3I0djFVOGs1ZmhQeGVoMkpSSWNwVUVlbTFoaERyekFNRkRSdVlOQmJ5ZndEOFFwMVE5WkpIUjhYUG1nRENPV3I1SHdod2lnc2w3V3dfYk1Mc0xYczQwenlxc2VWaW9CQWROVnBBM0ZET0ZFVWl0MHVZdXNvRDJlTkV3OXo1NnRQeUhBRXpBYmZtTDdDNHJGckRjbnoxTVQ4dUlrZXlENElVTEZFSjBFeFFEeEExRDRvdmRJbFF6YzZGckw3V0NJUVZ3TjZxYjJjRVlraXZZRGp4UVJCYUhwckZlWkNSSGpOSW5UQXNidUhjc3drQjRvaHNPdF9PajdZbzZmYzNiN0ctRFhMR0wyWmlzbk13aWYzVTViR3JCWUtFWTcxQTVfemd0WC0tZTByME9FS0QwX25sMkJJNDJoSXdVdkJZTE95aEl5OVpPQXBoeHdHVFJVNnplYXJpNml6MW82RWN6cVV0aUh2aC1peGp1MXVxckFYcGZqaTYyTXNkbDdwbDl0ZEpyZlVhRk03aTM5TW5xNHV3RGtEbXhyWkpWZjNVRk9T?oc=5)
+
+---
+
 ### [I’m a Dermatologist and This Is My No. 1 Recommended Hair Loss Treatment](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXFvb0xTMVl5WEt2OEFrWUFHR09EYmVyU0ZqSWhINEQ5ZlZTd2ZnUjVNdGNOUzJ1amlaQ2hnX19wRzgycjVxdmMwZDktWFRMclFQQzE2djNLLVhUVGxKZld6X1NiVk1FdXNWTWFDLV8xX0ZTSHYwVnUyZjRJdGFadkNyUFlvZWhHY2xoOXRxTDZwMWtGeFJScy1GeUxnSnFkQjRJNHYtcVE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">hair loss</span>
@@ -510,36 +540,6 @@ Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
-
----
-
-### [Top 5 Alopecia Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
-
----
-
-### [Grapefruit-based targeted nanoparticles realize effective gene therapy for osteoarthritis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
-
----
-
-### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
 
 ---
 

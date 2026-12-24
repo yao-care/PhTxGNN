@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valsartan. 6 predicted indications."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Valsartan News
@@ -137,6 +137,16 @@ Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZclJKMjhEY0s1a1doWmVrUFZOc0RuWXN1bHVVTXAtQTRsTVBKTm1VaU5qUnlpUVdLS29GaDh2Rk5pclhLU3hQdHJlVTRIdmR2b2JoUkpZY3g1Vlg0R3NNVGtrR0dac1RjMmIxNnFTNVBtVEtYNklwMWRiTkxnSFJ2WjVLVTM3Smd1THlpN3dyd1dmUE9sTHJUVmFvTkdvaWhMMjQ0dzNqZzdvdmZmM20?oc=5)
+
+---
+
+### [Man with chest pain and high blood sugar en route to hospital, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">high blood sugar</span> <span class="news-indication-tag">high blood</span>
+
+<span class="news-basis">Link: “high blood” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1RYNHBBcTJxMnZhdHFGbTZzd0lxM1FwM19XRUF6YW9pWVltS3JLalVPMWJmYVRiS3pKMy1VbHVzMG1WdHpGRWlPdGoxWk84LTZ3dTNzZEI1aXI0QklrT2lSSkdvaG1PSU85SXhmRVdPOFhrRkptb2lSTWEyV0NpVExRTFhJQjBXUVhfM01LYTlHLWliV1N3LTdoTHc0blVCR0FwTWlBNktPQUtXSG9KVEdZaUlXS2tsV0N6ZUx5RDc0Yks2MGlCOHhYOUIxRFVQeDk5Vw?oc=5)
 
 ---
 
@@ -537,16 +547,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 

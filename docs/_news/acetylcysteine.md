@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (26)
+
+### [CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots - Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+---
+
+### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+---
 
 ### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+---
+
+### [39-year-old man with possible blood clots and hip sore, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
 
 ---
 

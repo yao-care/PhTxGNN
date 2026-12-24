@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (43)
+
+### [70-year-old male with chest pain and bowel obstruction, Bay Pines FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
+
+---
+
+### [Early versus delayed surgery versus expectant management for adhesive small bowel obstruction: a systematic review and network meta-analysis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYU4zXzBkVjFtV1RFcDl4YlREY24zVXhIS29hS1dnWnZZVGRrT2Fjc2VidXIzT0pfZHRUakt1aHFFYWdWRlY0TTVqRDhXMkZFaVJlR1NYdFd0UzgzV1JmTUNNQ0w0UTdEelRrTWZ5ZndfU1R4UVNkbWVNUHpVV1ZRUU5VaGgyTHJzR3JYeEtOUENreG12NmRhMG1qTTJMLVdOQ0lySzVxSkpNUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYU4zXzBkVjFtV1RFcDl4YlREY24zVXhIS29hS1dnWnZZVGRrT2Fjc2VidXIzT0pfZHRUakt1aHFFYWdWRlY0TTVqRDhXMkZFaVJlR1NYdFd0UzgzV1JmTUNNQ0w0UTdEelRrTWZ5ZndfU1R4UVNkbWVNUHpVV1ZRUU5VaGgyTHJzR3JYeEtOUENreG12NmRhMG1qTTJMLVdOQ0lySzVxSkpNUQ?oc=5)
+
+---
 
 ### [Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
+
+---
+
+### [52-year-old female transferred for bowel obstruction, Lebanon TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcUtmU0F0eHItaWkzb1ZxdFJPR0FBdENHSWkwM3BpMTRHVU05YTVNajBnZElfU1lZaDRPYlJZVzBGVXFseFJHQ2dkNFhwNmxzNEUyVFVyRy1QdTgyMGF0QU44aXRJNUVNT2ZhSkMtVTRZY3hpS0YwZVA0Y1FSUG9SNm9PUkg3SGE5eXZMRXhQSTFKOUdsMWF2Z25ZVUY0QU5OUlF0dzRtVzNDTVBhbUFFV0tvdFJPb2JCWFVDX1h5VWN3VG54?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcUtmU0F0eHItaWkzb1ZxdFJPR0FBdENHSWkwM3BpMTRHVU05YTVNajBnZElfU1lZaDRPYlJZVzBGVXFseFJHQ2dkNFhwNmxzNEUyVFVyRy1QdTgyMGF0QU44aXRJNUVNT2ZhSkMtVTRZY3hpS0YwZVA0Y1FSUG9SNm9PUkg3SGE5eXZMRXhQSTFKOUdsMWF2Z25ZVUY0QU5OUlF0dzRtVzNDTVBhbUFFV0tvdFJPb2JCWFVDX1h5VWN3VG54?oc=5)
 
 ---
 

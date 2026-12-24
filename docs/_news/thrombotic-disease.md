@@ -3,9 +3,9 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 12 articles, 2 related drugs."
+description: "Health news about blood clots (thrombotic disease). 15 articles, 2 related drugs."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # blood clots (thrombotic disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots - Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+2026-12-24
+
+Source: [Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+---
+
+### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+2026-12-23
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+---
+
+### [39-year-old man with possible blood clots and hip sore, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
+
+---
 
 ### [75-year-old woman with blood clots in catheter at apartment, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
 

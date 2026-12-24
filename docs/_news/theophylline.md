@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
+
+### [CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots - Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+---
+
+### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+---
 
 ### [Tobacco smoke residue can penetrate children’s skin and increase asthma risk](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
 
@@ -57,6 +77,16 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+---
+
+### [39-year-old man with possible blood clots and hip sore, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
 
 ---
 

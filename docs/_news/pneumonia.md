@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 14 articles, 1 related drugs."
+description: "Health news about pneumonia. 15 articles, 1 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>pneumonia</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Periprosthetic Joint Infection Following Coronavirus Disease 2019 Pneumonia: A Case Report](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
+
+---
 
 ### [Frankie Valli cause of death: pneumonia - 89 A Rádio Rock](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpRMGVfTDJTQ29VdWF1ZDZsZWZyWl9LTEc3UVJEWnVsTDgtWG9VcEQySnZBUXl0UlJfdzRBT21CM2MtN2YyTWYxU2d3Zm1NQVdEblhPYkJzSWRPUW1TU3JRVWR5Y2lGMDFibmtYaFl3THBvMHB0SkQ3RDhTUjN0NmhGc0xvRW11Wnc?oc=5)
 

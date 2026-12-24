@@ -3,9 +3,9 @@ layout: default
 title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 36 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 37 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # bile duct cancer (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Where bile duct cancer starts offers clues to which mutations drive its growth - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3NRNzJqYnZBaXRfdldhNnc5bno5LUpzQlQ1T3BvVHBkNUFFaWFYSXZTM2NHYVA1MU9qeE9YS3BoWjcybHN4LUpXNzUtMnNULWZYNGhBcWV2LWdOVUxTa3FISkVlT2JRRE1qVWNlcmF0M1dsYXJTVnFMc2N4MGh3QW5R?oc=5)
+
+2026-12-22
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3NRNzJqYnZBaXRfdldhNnc5bno5LUpzQlQ1T3BvVHBkNUFFaWFYSXZTM2NHYVA1MU9qeE9YS3BoWjcybHN4LUpXNzUtMnNULWZYNGhBcWV2LWdOVUxTa3FISkVlT2JRRE1qVWNlcmF0M1dsYXJTVnFMc2N4MGh3QW5R?oc=5)
+
+---
 
 ### [ABL Bio to receive $6 million after bile duct cancer drug trial](https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjNUMmR5ZDRsQ1M2V0FUNTlzc2VQUFp1MkFkYzN1SVZJX3FlYXpLMnowVngtUzRmSV9NUjRmeVZldnBUYjVQOXV4NEtJUTdTdDd1S2d4TjVTeG0ydl9sclJJXzlaalZxcHJsX2d0bnk2UFRSQ19zSXhiVThqUzd5NNIBlAFBVV95cUxNTkJGdjNHclBINE41RDZiR0wyQWpZMl9GX01ob3ZIREpTY0huWVZIYkc4ZmN5bDJyN1JZX0Jac19VSUtKVVZxZFNPeDlLOFRnQ3ZkU1Y5LTIzeTh3aG1nbS1xdUNiMzJleTBPQUdrQmt5Q2YxM3h0NXRTRXh1Vjg0VTlRdmpHY2dWLVBzMjJwUjRVQi1y?oc=5)
 
