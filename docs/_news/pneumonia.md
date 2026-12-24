@@ -3,7 +3,7 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 15 articles, 1 related drugs."
+description: "Health news about pneumonia. 17 articles, 1 related drugs."
 permalink: /news/pneumonia/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>pneumonia</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Justin's Recovery From Respiratory Failure, and Aspiration Pneumonia - Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+2026-12-22
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+---
+
+### [Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+---
 
 ### [Periprosthetic Joint Infection Following Coronavirus Disease 2019 Pneumonia: A Case Report](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
 

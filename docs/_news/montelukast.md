@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Montelukast?">
-<strong>Montelukast</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
+<strong>Montelukast</strong> currently has <strong>22 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Montelukast with the latest 
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+2026-12-24 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → predicted indication “atopic eczema” (L5)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+---
 
 ### [Decoding The Neuroscience Of Chronic Itch In Atopic Dermatitis - Eurasia Review](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFM3QjczRmN6V09FdUY1c0NfU0tOZnRJN3NoUGg1OXBoS2V0aUlXVHJmb1hYMWliT2VLNmpIZ0FQVnFTT3N4TFpDQWs5U0prUnFqTGZYX0NsbUdFTDdBMkZVT3hUcFVOb1ZhVC13cU0yR1VtOVd6eldzMEFXZEtTNXowZlozbXR6OU1EOU90ZHFRR3luTlJrV05sUEtfOUdQQ2VocQ?oc=5)
 

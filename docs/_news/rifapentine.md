@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 
 ## Related News (50)
 
+### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Tocilizumab</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+---
+
 ### [The Top Breast Cancer News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wWlhXVnBfYkVYLWxaQXB1RDlqNWl3dW9rOTFpSnB0VWRZMjlZVGU0SEJHaFFLUjFpWmd3YUVER1AyWFc3ZERMU2h0a01YS09tTmViZWYyQ0lVR0EySVo0RjBSeXJTVWtDRURGNw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -74,6 +84,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3V
 
 ---
 
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Technology Org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVC1kWEdUb2pwNGRXMVJvY1NWSlo4ck5ua3cyalo3MnJHMVE1NmdsUGh3cXhncWt6b1pfUkFXbWlKWmM5dnBwci1paXo0MzBwVUYzZlh2ZDdBVWVqWXhBSXEzNm5MQnluVXF3MXNFRVJTTU1IdkhRUm52bDlQNlEzQzhWb0h4aVQwQUpBSlhYU2NmaHpmcmFtUHEySXkwR3AyaVYxMmNaMDN6dDd6bXBiUUpvTkRiVFRLMi1xeUx4QQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -101,6 +121,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxObmZZUUhXUFJkQ3hZV3ZiRVdGR1FWNjgwVGp6LV9Ia213NFU4NW9vY3hSU0tmUkZpdXI3d1d6V3N5SDVJMUluRVVIeS12MXB4OFBjdXdGN1VtRGZpVlQxWFhpVE9zVGR4XzlxLWJhU0kwY1dXSU5VeDVwS3NNY0ZraWN0Zzk1UXY5N1dWWFpzWlMtOWU5dWFyQURCYjlIa2xjaXVfYQ?oc=5)
+
+---
+
+### [Patients in Remission Still Reported Fear of Exercise in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
 
 ---
 
@@ -141,6 +171,26 @@ Source: [NYC Health + Hospitals](https://news.google.com/rss/articles/CBMilgJBVV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzI2Um8wSkVTTGRtc2J6XzVEQnV1a3RsRU8yeXBjYnhiWWtybjdTdFhLOS15VXFodzRZd1VOLW5ZYWJQdENKMTVfbk1vRTVWc3gxLXd3YURtM2ZOZ1BFVUFramJSMXpSd0ZlSVU2dDNUaFB3cXY0VzFWRmdmM0NGT3NaOA?oc=5)
+
+---
+
+### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+---
+
+### [Tofacitinib Linked to Early Bone Marker Shifts in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
 
 ---
 
@@ -499,56 +549,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53U1JuUEVHYm
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [ASEAN Main Portal](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5)
-
----
-
-### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
-
-2026-12-14 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">genitourinary tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
-
----
-
-### [LOOKING BACK – HIV/AIDS: Pause for thought](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sT3ZCX19sR3BwU0JKZXZGYUNoZndmQlFQRTJkNjJJWmJNTWRTeEk2Qjc4TWhUME9MaFRRMHBuQ0FheXQ2ZUtCVF9kLXREa0Y5b3hXdDFmVGpnbWVfaktSWE1GMkt0bVBrQ3NmY3hyam5hMTRDZFE3c3hETQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sT3ZCX19sR3BwU0JKZXZGYUNoZndmQlFQRTJkNjJJWmJNTWRTeEk2Qjc4TWhUME9MaFRRMHBuQ0FheXQ2ZUtCVF9kLXREa0Y5b3hXdDFmVGpnbWVfaktSWE1GMkt0bVBrQ3NmY3hyam5hMTRDZFE3c3hETQ?oc=5)
-
----
-
-### [Dublin’s AIDS Memorial Windows Honor Lives Lost and Caregivers](https://news.google.com/rss/articles/CBMid0FVX3lxTFByWGlsamRkNm1LeWlOT3hmdmlqSTVHTjlid1JqZmpaM0xzNlZqWEJVOW5xelBfNnNVUnB6VVo4bF8zaXNqNUpSMDN5aVkzMFBqVWI0N1VmUVJ2Rm5DWlRCZGtkRktUWXVNM3JfUGNJYUFMTkJaWWFr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Gayety](https://news.google.com/rss/articles/CBMid0FVX3lxTFByWGlsamRkNm1LeWlOT3hmdmlqSTVHTjlid1JqZmpaM0xzNlZqWEJVOW5xelBfNnNVUnB6VVo4bF8zaXNqNUpSMDN5aVkzMFBqVWI0N1VmUVJ2Rm5DWlRCZGtkRktUWXVNM3JfUGNJYUFMTkJaWWFr?oc=5)
-
----
-
-### [PROVINCIAL LOCAL AIDS COUNCIL CONVENES TO STRENGTHEN HIV PROGRAM IMPLEMENTATION IN LAGUNA - Provincial Government of Laguna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEdTSFBwUU5qWG1aNWxoQS00LXFZOUZSUG9BX2N4enNXMmt2NVEzRGVpd3NLVEUtLUUxUExDN3hkQXUzdVAyNWVjX0RYbFdzRm9QVlN1R0dhR2U1NzdPclRTYWlXZnE4c2M5Tk1yMWxHWFp2SXJPUnpidTBZMld2dnNPcGpUM1Zqa25PNzl1b3dqNmIxSDFMa3hXM2Y5aGpwdFluQW10WE11UHZFU2dhWW91UHl6aVU?oc=5)
-
-2026-12-13 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Provincial Government of Laguna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEdTSFBwUU5qWG1aNWxoQS00LXFZOUZSUG9BX2N4enNXMmt2NVEzRGVpd3NLVEUtLUUxUExDN3hkQXUzdVAyNWVjX0RYbFdzRm9QVlN1R0dhR2U1NzdPclRTYWlXZnE4c2M5Tk1yMWxHWFp2SXJPUnpidTBZMld2dnNPcGpUM1Zqa25PNzl1b3dqNmIxSDFMa3hXM2Y5aGpwdFluQW10WE11UHZFU2dhWW91UHl6aVU?oc=5)
-
----
-
-### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
 ---
 

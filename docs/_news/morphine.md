@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <li>Tourette syndrome</li>
 <li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>trichotillomania</li>
 <li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 <li>migraine with brainstem aura</li>
@@ -111,6 +111,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOc
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5jZ0xBazZMLTkwcjd5WG9UMlFhcWJ2X3pleDhBdzFXNXN1SlhQbXNmT25qY3hWZldrZmVaTzBFeGRtR2Z6LWJQdWEtZGxiY3hMZVlzUUlZS3RWbHFyT0dES2wtZVBvV0FwS3dubmxtbmgzVlB1c3BrWmhwRVRvU1NxbmQ2dFlPRHfSAYoBQVVfeXFMUDVOY2dMQWs2TC05MHI3eVhvVDJRYXFidl96ZXg4QXcxVzVzdUpYUG1zZk9uamN4VmZXa2ZlWk8wRXhkbUdmei1iUHVhLWRsYmN4TGVZc1FJWUt0Vmxxck9HREtsLWVQb1dBcEt3bm5sbW5oM1ZQdXNwa1pocEVUb1NTcW5kNnRZT0R3?oc=5)
+
+---
+
+### [Restless Legs Syndrome: People feel exhausted but their legs still want to "run" even when they need to rest.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [PC Gamer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzM1SmRN
 <span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
-
----
-
-### [Zavegepant Safety Appears Similar Across Dosing Frequencies in Migraine Trial Analysis](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
 
 ---
 

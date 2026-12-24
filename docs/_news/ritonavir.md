@@ -87,6 +87,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd
 
 ---
 
+### [Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+---
+
 ### [Keralam’s hepatitis puzzle: Sanitation, immunity and animal exposure under scrutiny - The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ210bkhMbC0zVmhiS3JZWDlQZWQ1TzB0WU9rT2ZfRkZJQzFCeW9XaWVPdXpyNlVhS05EcWlVcVJYSThodXBWYklKVENILW1OeTlWU0g4WHVSektLb002TEd3VkszSGZxQzdWX2NiZDh3TDlkUzhsaWRUUHhpeUlRNlpleGhDakNqc01UeFl3aUtIcEF3WGk2UFFVRDdVVkQ3NE5DajBQRGQtd2RsZDZzOExtS0dLQQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hepatitis</span>
@@ -524,16 +534,6 @@ Source: [GOV.UK](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXZPN0lPZk
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMingFBVV95cUxQeHFvYzExOGFMVVJhblFZU2dad0lUeEE3SDhWVnoybURVd3pDV01FSzFIeUNyY0d4YlY2T05BYmwyc3haSTByUGF1Tk1BdmgwWHFsVHhkalZNcFMxWFl6OXk5aVFjajhtcG5yejZBNHp4TERtenlZOFNzdXlUYXUzcGpVSW1seEJmaTFHRmlPeng0RnA5Z2JDcWxFMmVTUQ?oc=5)
-
----
-
-### [Nobel Prize laureate joins HKBU in fight against Hepatitis C - The Standard (HK)](https://news.google.com/rss/articles/CBMiswFBVV95cUxOa29LVWM4LWx2WFRDQWR6Ty1FYzY1NXJtQVh3WTBrdDhUTzZpYnY0SGNTY0NnVTlYaFF5bXN2RU5OTGJ1M3d1ZEUwbUJLMDRUZGRta2MxeXdOSjZxNWpNSzktd1pDVkVZUU5GWVh2NXJaeGRWVGdfNFJjMGVibnRDbnVvbG5HNFhWbTNLNko1aGcydERoT3hXWWpld2Y1WktpX3dQcmdZamFjb3Y5N0tYcFZmMA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiswFBVV95cUxOa29LVWM4LWx2WFRDQWR6Ty1FYzY1NXJtQVh3WTBrdDhUTzZpYnY0SGNTY0NnVTlYaFF5bXN2RU5OTGJ1M3d1ZEUwbUJLMDRUZGRta2MxeXdOSjZxNWpNSzktd1pDVkVZUU5GWVh2NXJaeGRWVGdfNFJjMGVibnRDbnVvbG5HNFhWbTNLNko1aGcydERoT3hXWWpld2Y1WktpX3dQcmdZamFjb3Y5N0tYcFZmMA?oc=5)
 
 ---
 

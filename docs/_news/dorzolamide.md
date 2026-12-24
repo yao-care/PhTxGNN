@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [MNA Had Strongest Discrimination in Respiratory Failure Cohort](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmtCTENkcVB1a0dYTURRU3ljWWJVbXBibWJXTFh4ZUpnVXF6M1dBNjNteG90MV9EQ0tMaGJzTnBOQUhBRUlwWVV6STJ2U3lIQWlsbnBwdUlaWkZIN2hZclgtR3BLVmVmN2FKV0QxajZwTlRCTG13NGFiZEZMYm9qd3NzLUJGUlpjaDlKSW1JOS0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmtCTENkcVB1a0dYTURRU3ljWWJVbXBibWJXTFh4ZUpnVXF6M1dBNjNteG90MV9EQ0tMaGJzTnBOQUhBRUlwWVV6STJ2U3lIQWlsbnBwdUlaWkZIN2hZclgtR3BLVmVmN2FKV0QxajZwTlRCTG13NGFiZEZMYm9qd3NzLUJGUlpjaDlKSW1JOS0?oc=5)
+
+---
+
 ### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">baldness</span>
@@ -88,6 +98,26 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNThDbzhqMHl
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5)
+
+---
+
+### [Adult patient with respiratory failure transferred to ICU, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVWx1ZUFPenBnZmdYa25pQUtOb3QxNmduaVRicHYzeWg4Z1o0ZGJhU19xc0JwUkZDOWRZdnVWcGlSSnMwLWoySU1rdURfQkQyZGktMkJfZFJyRmxtc1dqWC03cW9lVWF4UHhRdWlyUVVsakNENHNVZ3BGV2x2WTVFZ0I1emtOMDdManUtMnJyS1h0MHZUVzBpQ09ZdWlsaW52SHhzSm41NTI3elFDWG95V0RxOGNtTGFFbGVQTkFiQXlkeF91VUVzX3Y4ZXNheTh5dzlMaFhtVXRJM1U0VGdn?oc=5)
+
+---
+
+### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
 
 ---
 
@@ -161,6 +191,26 @@ Source: [Parents](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043W
 
 ---
 
+### [Cyanosis, respiratory failure, pneumothorax, cardiac arrest in a 2-month-old infant.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW96RnFmTW5aQWp6a3hMQkxLYlpweEF4VjdCVlA0bWg0YXlTZDRoSGszdU1vU05xaXR3RWRnME1DZmxxRm5oaWJYem1FalZWaVprWV84QnlOTTAtMHVINk1IZnhMRnNqQW1ITHp1REpfdGdsb0NNVDc0cGF3Q2JicEl2VjZVYXZCTXlIY3VKWEhMMGl2?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW96RnFmTW5aQWp6a3hMQkxLYlpweEF4VjdCVlA0bWg0YXlTZDRoSGszdU1vU05xaXR3RWRnME1DZmxxRm5oaWJYem1FalZWaVprWV84QnlOTTAtMHVINk1IZnhMRnNqQW1ITHp1REpfdGdsb0NNVDc0cGF3Q2JicEl2VjZVYXZCTXlIY3VKWEhMMGl2?oc=5)
+
+---
+
+### [Patient with respiratory failure transported from Greenview, Bowling Green KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRW5VcWVQN0lSVEFKT1pCU3ktMzBkZnBlcjAzYXdXaENqSWt1ZGQ0NlZIbzJsVU1uU2JNMEdjSkI2NlV5ckVIM21HclNmM19ncTBLdThGLTJIVHVNSWJ6NHNtOHNtQ29hRE05S0haS3RSdXJEcWtEekQ3MXRTYjJIQ1hVdG10cW1Ec2JxLVRCTUhwRzNYYnFtUEdUcWhYcnBNUDFXSUJyNjlTb1Z0MXdQT1hyWFFRd0llaFQyRlNzUGIteWFxM3FtWXYwNzBLWG8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRW5VcWVQN0lSVEFKT1pCU3ktMzBkZnBlcjAzYXdXaENqSWt1ZGQ0NlZIbzJsVU1uU2JNMEdjSkI2NlV5ckVIM21HclNmM19ncTBLdThGLTJIVHVNSWJ6NHNtOHNtQ29hRE05S0haS3RSdXJEcWtEekQ3MXRTYjJIQ1hVdG10cW1Ec2JxLVRCTUhwRzNYYnFtUEdUcWhYcnBNUDFXSUJyNjlTb1Z0MXdQT1hyWFFRd0llaFQyRlNzUGIteWFxM3FtWXYwNzBLWG8?oc=5)
+
+---
+
 ### [Nektar Launches Pivotal Phase 3 Trial of Rezpegaldesleukin in Severe Alopecia Areata - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -171,6 +221,16 @@ Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLX
 
 ---
 
+### [Justin's Recovery From Respiratory Failure, and Aspiration Pneumonia - Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+---
+
 ### [Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -178,6 +238,16 @@ Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLX
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
+
+---
+
+### [Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
 
 ---
 
@@ -468,76 +538,6 @@ Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
-
----
-
-### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
-
----
-
-### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
-2026-12-16 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
----
-
-### [ABS-201 Shows Promising Hair Regrowth in Phase 1/2a Pattern Hair Loss Trial - Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
----
-
-### [The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
-
----
-
-### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
-
----
-
-### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
-
----
-
-### [Analysis of the Androgenetic Alopecia Treatment Market Emphasizing Major Players, Trends, and Growth Prospects](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdTlCR21xQmxZWnhwb0I3ZUlZRW82bEQ5Zkk1YjVqVFFGVWtuZWVRc2twcDBmeHJHMWxKRGItQUJteng2a1J3dUdWcWFGTThKb0RuT1dBeW45V2s0MVY2TG5BVHNSXzU0WjROam85NDV3NWVhQjdaOEhWSDJfNUxNOVMyRzFYVlU3RzdJTnlxUWhj?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdTlCR21xQmxZWnhwb0I3ZUlZRW82bEQ5Zkk1YjVqVFFGVWtuZWVRc2twcDBmeHJHMWxKRGItQUJteng2a1J3dUdWcWFGTThKb0RuT1dBeW45V2s0MVY2TG5BVHNSXzU0WjROam85NDV3NWVhQjdaOEhWSDJfNUxNOVMyRzFYVlU3RzdJTnlxUWhj?oc=5)
 
 ---
 

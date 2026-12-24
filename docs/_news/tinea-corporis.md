@@ -3,9 +3,9 @@ layout: default
 title: "ringworm (tinea corporis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ringworm (tinea corporis). 2 articles, 1 related drugs."
+description: "Health news about ringworm (tinea corporis). 3 articles, 1 related drugs."
 permalink: /news/tinea-corporis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ringworm (tinea corporis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about ringworm (tinea corporis)?">
-<strong>ringworm (tinea corporis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>ringworm (tinea corporis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “ringworm” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTNlRC0tVlN2QWVQaHZtbDczY05QTmcyYVVPVmVKbjZlcjk2SHRJYTdNa0JmVW1HbUQ3QjVWME90XzJyb3VvaHdaZC1Nd3FreWRicEtPSkd2R195ZmdkcDRoaE05RFR0Wm55em1DNmo4UUdZeHo5UjJ5aXd0eEVVLWFpWDRwcjBmNl93VEw0Ym95dWdSMGcyQ3Qzekotd2NHaU1hbXo2bVRuWFBJeHlBM014emF5cGhjRjQ1aHpISjFkRG5ReUE?oc=5)
 
 2026-12-21
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTNlRC0tVlN2QWVQaHZtbDczY05QTmcyYVVPVmVKbjZlcjk2SHRJYTdNa0JmVW1HbUQ3QjVWME90XzJyb3VvaHdaZC1Nd3FreWRicEtPSkd2R195ZmdkcDRoaE05RFR0Wm55em1DNmo4UUdZeHo5UjJ5aXd0eEVVLWFpWDRwcjBmNl93VEw0Ym95dWdSMGcyQ3Qzekotd2NHaU1hbXo2bVRuWFBJeHlBM014emF5cGhjRjQ1aHpISjFkRG5ReUE?oc=5)
+
+---
+
+### [Ringworm is no joke, but this is one of those pet-care moments where the whole household gets involved. Foster life means fast learning and plenty of "wait, what do we do now?" - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygJBVV95cUxQNXBGRVFwUVE3SzB3OVJkejAxQnZDMmt1Y05mcXNMRTFod3ZyQU14NWpKZ2ZIMk55SjdPVjlvMWpYb1JLelpZUFZsb2k4Y3VnRm1waVRRVnFsOWFGVFFBTlIxSXdteVZ6WngwQWt6ZDZuWTJjWlg2dWxPUHNsMXd0YTc4dHNPUWlQZ2ctSmdpendXaW42QXh6R205VXByU1JQak1Uamp5ZFBFRktwTXFVOUpLOTVmNV91eFJCaFg1VjVNTGl1NW80VHJXOFZJN2tWTHFwd1k4dkhnenhESDBTa3h4MFVRZkRGRHZqQTFmbTEtckpwRFo2ejM1OVI0NHUxa1Y3dVBmZ2pCcmZjcjFkV3lEdlhsOTVKckR2Wk1YYVFrcXhXNFZRRFNBY0g4OW5RdktmMHJHeXNwaWVtbGJtbUQ5MkduVW1CMWc?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygJBVV95cUxQNXBGRVFwUVE3SzB3OVJkejAxQnZDMmt1Y05mcXNMRTFod3ZyQU14NWpKZ2ZIMk55SjdPVjlvMWpYb1JLelpZUFZsb2k4Y3VnRm1waVRRVnFsOWFGVFFBTlIxSXdteVZ6WngwQWt6ZDZuWTJjWlg2dWxPUHNsMXd0YTc4dHNPUWlQZ2ctSmdpendXaW42QXh6R205VXByU1JQak1Uamp5ZFBFRktwTXFVOUpLOTVmNV91eFJCaFg1VjVNTGl1NW80VHJXOFZJN2tWTHFwd1k4dkhnenhESDBTa3h4MFVRZkRGRHZqQTFmbTEtckpwRFo2ejM1OVI0NHUxa1Y3dVBmZ2pCcmZjcjFkV3lEdlhsOTVKckR2Wk1YYVFrcXhXNFZRRFNBY0g4OW5RdktmMHJHeXNwaWVtbGJtbUQ5MkduVW1CMWc?oc=5)
 
 ---
 
