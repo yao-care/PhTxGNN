@@ -75,6 +75,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd
 
 ---
 
+### [Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+2026-12-22
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+---
+
 ### [Keralam’s hepatitis puzzle: Sanitation, immunity and animal exposure under scrutiny - The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ210bkhMbC0zVmhiS3JZWDlQZWQ1TzB0WU9rT2ZfRkZJQzFCeW9XaWVPdXpyNlVhS05EcWlVcVJYSThodXBWYklKVENILW1OeTlWU0g4WHVSektLb002TEd3VkszSGZxQzdWX2NiZDh3TDlkUzhsaWRUUHhpeUlRNlpleGhDakNqc01UeFl3aUtIcEF3WGk2UFFVRDdVVkQ3NE5DajBQRGQtd2RsZDZzOExtS0dLQQ?oc=5)
 
 2026-12-22
@@ -424,14 +432,6 @@ Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMi3gFBVV9
 2026-12-08
 
 Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5)
-
----
-
-### [Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
-
-2026-12-08
-
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhJYmpldmxscEpub2Rpdmc2ZkJaN3hHQ1A1azFGTzdJU2lzQkY0U0JlVTg3NDBLTjJJVzNlbjNqMGZ0QnlGT19xRXF0VE5xVVdpRHZIZnRXVEMyYU1BMFVqN0M3bUsyekdTa0JES01NQ0xhay1tNWF6ZnIxci0wcnpSN1E2RjQ4Mkg1VE52MkZ0ZmpHdWVrWjRvcmdlbmpJQkY5ODNTX2ZkZ2doUkZWS0dSOVE5MTFOei1pWWtMZVFNdWlCNUpUOUxzVENDUQ?oc=5)
 
 ---
 

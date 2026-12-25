@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary hypertension News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary hypertension. 22 articles, 8 related drugs."
+description: "Health news about pulmonary hypertension. 29 articles, 8 related drugs."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # pulmonary hypertension News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary hypertension?">
-<strong>pulmonary hypertension</strong> currently has <strong>22 news articles</strong> and 8 related drugs.
+<strong>pulmonary hypertension</strong> currently has <strong>29 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,61 @@ This page brings together the latest health news about “pulmonary hypertension
 </ul>
 </div>
 
-## Related News (22)
+## Related News (29)
+
+### [A study linked 10 blood proteins to future pulmonary hypertension—but the test is not ready for patients - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+2026-12-24
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+---
+
+### [New Blood Test May Predict Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
+
+2026-12-24
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
+
+---
+
+### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+2026-12-24
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+---
+
+### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+2026-12-23
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+---
+
+### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+2026-12-23
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
 
 ### [Study reveals how estrogen supports blood vessel growth in pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
 
 2026-12-23
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
+
+---
+
+### [CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
+
+2026-12-22
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
 
 ---
 
@@ -59,6 +107,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS
 2026-12-21
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
+
+---
+
+### [Blood test may help predict pulmonary hypertension risk - Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
+
+2026-12-21
+
+Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
 
 ---
 

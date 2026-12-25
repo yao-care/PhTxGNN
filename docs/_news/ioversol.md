@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 
 ## Related News (50)
 
+### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Tocilizumab</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+---
+
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
 ### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">baldness</span>
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
+
+### [Patients in Remission Still Reported Fear of Exercise in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
 
 ---
 
@@ -100,6 +130,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbzY4NUVMaTdUOVlpMUsybFk4UGtlM2NWcGZDRUEzMmFoRFlTUFgzX3RuQTZHc0pKR1Fza1cxVEtvcEg1ZXIzZTYxNldDS1FvN0FhbTJ0SmRkZWtoQVNNdHpqUzVMMlM2YzAtVjNIcWRFcmMzYXpzLXBobmd3ZHcxVW5tdDZFSGpqVUlLYVNWdExMa0lpeXB5N0tlOVVhbXZSS1dtbUFyeGNyU1ZUVHpZTW9n?oc=5)
+
+---
+
+### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+---
+
+### [Tofacitinib Linked to Early Bone Marker Shifts in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFR
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
-
----
-
-### [Tiny nerve implant offers new option for some people with rheumatoid arthritis - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmJHR3dUVlRyYVptTmxTVms4MFpqSDczRmxkQWs4VnZkS3BvWXZseGdCUExmYS1aa2FweTJVa0RQeUxyZEdXNVQyUnhEMS1EOVRDWnVFVzFyMXlDM003VHVldG5XaE52R2tiang2OWpEc1l1N2FudmpOc2tqbjEwS29KbTQ2eHFNWU9CSk5GMnFHTzNfYWN5bVlVcWxqUUtjckRkenBMNm4tcjB2TVk0TEJQVXVBek9MNWp6LTVobWlrdjd2d0Nz?oc=5)
-
-2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmJHR3dUVlRyYVptTmxTVms4MFpqSDczRmxkQWs4VnZkS3BvWXZseGdCUExmYS1aa2FweTJVa0RQeUxyZEdXNVQyUnhEMS1EOVRDWnVFVzFyMXlDM003VHVldG5XaE52R2tiang2OWpEc1l1N2FudmpOc2tqbjEwS29KbTQ2eHFNWU9CSk5GMnFHTzNfYWN5bVlVcWxqUUtjckRkenBMNm4tcjB2TVk0TEJQVXVBek9MNWp6LTVobWlrdjd2d0Nz?oc=5)
-
----
-
-### [Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
-
----
-
-### [Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
-
----
-
-### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">dandruff</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
-
----
-
-### [Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
 
 ---
 

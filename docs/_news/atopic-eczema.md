@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (atopic eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (atopic eczema). 18 articles, 4 related drugs."
+description: "Health news about atopic dermatitis (atopic eczema). 20 articles, 4 related drugs."
 permalink: /news/atopic-eczema/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # atopic dermatitis (atopic eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (atopic eczema)?">
-<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
+<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+2026-12-24
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+---
+
+### [Shaperon Receives Japanese Patent Grant Decision for Drug Candidates Targeting Atopic Dermatitis and Dry Eye Disease](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+2026-12-24
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+---
 
 ### [Decoding The Neuroscience Of Chronic Itch In Atopic Dermatitis - Eurasia Review](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFM3QjczRmN6V09FdUY1c0NfU0tOZnRJN3NoUGg1OXBoS2V0aUlXVHJmb1hYMWliT2VLNmpIZ0FQVnFTT3N4TFpDQWs5U0prUnFqTGZYX0NsbUdFTDdBMkZVT3hUcFVOb1ZhVC13cU0yR1VtOVd6eldzMEFXZEtTNXowZlozbXR6OU1EOU90ZHFRR3luTlJrV05sUEtfOUdQQ2VocQ?oc=5)
 

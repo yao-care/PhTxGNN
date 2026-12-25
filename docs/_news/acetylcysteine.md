@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+---
+
+### [Shaperon Receives Japanese Patent Grant Decision for Drug Candidates Targeting Atopic Dermatitis and Dry Eye Disease](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+---
 
 ### [CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots - Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
 

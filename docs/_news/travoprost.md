@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Travoprost News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
 <li>neurogenic thoracic outlet syndrome</li>
-<li class="indication-matched">vascular disease<span class="indication-tag">📰 vascular disease</span></li>
+<li>vascular disease</li>
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 spontaneous coronary artery dissection</span></li>
@@ -43,6 +43,116 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [A study linked 10 blood proteins to future pulmonary hypertension—but the test is not ready for patients - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+---
+
+### [PolyU study reveals molecular mechanism of hypertension-induced retinal degeneration and identifies endothelin-2 as therapeutic target to prevent vision loss](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+---
+
+### [New Blood Test May Predict Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
+
+---
+
+### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+---
+
+### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+---
+
+### [Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+---
+
+### [From Engineer to Luxury Lingerie Founder While Battling Glaucoma | Taquiela Wright on Passion & Faith - FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLejdpMUdaeDhZYVhMQ3Zkd2s5cmNJdFJXMDhybUQ3UEpwNjgzYlJlODNramdQTVZtazNORUF4YUNnVUdKTTNpUmhBd0NmOXFMM283WXRjNkVNb1Z5SlHSAWNBVV95cUxOT21Va1kzc3pfSTRzbnpWR3Jua3dEWXdRVWVySG9SSGFQVWJUUkhNVVlBOTZUY1gyeDQzY0x6NTJPUldFRjR1TGhILWhDT2VycHE5YURFeFp0Vjk3R3QxcnU2eTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLejdpMUdaeDhZYVhMQ3Zkd2s5cmNJdFJXMDhybUQ3UEpwNjgzYlJlODNramdQTVZtazNORUF4YUNnVUdKTTNpUmhBd0NmOXFMM283WXRjNkVNb1Z5SlHSAWNBVV95cUxOT21Va1kzc3pfSTRzbnpWR3Jua3dEWXdRVWVySG9SSGFQVWJUUkhNVVlBOTZUY1gyeDQzY0x6NTJPUldFRjR1TGhILWhDT2VycHE5YURFeFp0Vjk3R3QxcnU2eTg?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FsVkJlcVIxdnhONnVCTmxXbmxfRHFuSVp1Q0ZYRjdWaFRzSjlHa2pEajVJOG1UVUZNOTRhTDJPY1A3WTdDWjgzUnVlYjl0SVF5Nmp2MmdyM3RMRkFnUE9BSDJhU01uODBRMVFkM3B3Nml6d0VQenhhQ3ZPSmFHRmhqOHVocWQ3b3pBQ2M3Q2U?oc=5)
+
+---
+
+### [Bausch + Lomb (NYSE:BLCO) Wins FDA Clearance for a Glaucoma Laser and Sharpens Its Vision - Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZfTEY5M1p3TFpOQXA4dGc4V2wyMjV6TUFVSUIzZjB3LU1WS2xpRWU3LVNnaVEzOTBIdU9GcTlpOUhJcEJYN292QzBOV2Y0OUJ0T2RjWFo2Vzk2ZVN2RXVqaGlmWlBaQWlnOXV5VUl0LUpzTkZTVkNWWWtIVlN3Vk5kbzI4ZmcyQ0Izek93bm1NcVR3NDFidlA2V2hZS2p1UEs3WXhUZmQwWnhzb0plNHVHREQ5ZkZjVVBBOW9wTDZyQTRu?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZfTEY5M1p3TFpOQXA4dGc4V2wyMjV6TUFVSUIzZjB3LU1WS2xpRWU3LVNnaVEzOTBIdU9GcTlpOUhJcEJYN292QzBOV2Y0OUJ0T2RjWFo2Vzk2ZVN2RXVqaGlmWlBaQWlnOXV5VUl0LUpzTkZTVkNWWWtIVlN3Vk5kbzI4ZmcyQ0Izek93bm1NcVR3NDFidlA2V2hZS2p1UEs3WXhUZmQwWnhzb0plNHVHREQ5ZkZjVVBBOW9wTDZyQTRu?oc=5)
+
+---
+
+### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+---
+
+### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
+### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+---
 
 ### [Study reveals how estrogen supports blood vessel growth in pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
 
@@ -134,6 +244,16 @@ Source: [HCP Live](https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1NYUWdZ
 
 ---
 
+### [CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
+
+---
+
 ### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
 
 2026-12-22 <span class="news-indication-tag">glaucoma</span>
@@ -211,6 +331,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
+
+---
+
+### [Blood test may help predict pulmonary hypertension risk - Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
 
 ---
 
@@ -324,16 +454,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS
 
 ---
 
-### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
-
----
-
 ### [Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">spontaneous coronary artery dissection</span>
@@ -431,126 +551,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXR
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
-
----
-
-### [Is it resistant hypertension or a case of primary aldosteronism? - New Zealand Doctor](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFdOamlGWlo4SzBPZHNPU0hBSy0yd2ZLZzF2UkVLUVpjdXJ3UHZCdGloS0RJeFVrWVdLQVIwZUVUM3Y0dEhCUm5KOHh4MkZRR1hKa0FWVzRCaVR6QzdXQUhpcHR1ZktyMzdJeklyZzRYZ0RkU29DVnBRbFF4V25sTjI5d3hQXzZxN0Z0VXA1T09EdDhEdGQ5QWRrSGpRbDBxYVJGdmc5ZlJ3RnJaWEE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFdOamlGWlo4SzBPZHNPU0hBSy0yd2ZLZzF2UkVLUVpjdXJ3UHZCdGloS0RJeFVrWVdLQVIwZUVUM3Y0dEhCUm5KOHh4MkZRR1hKa0FWVzRCaVR6QzdXQUhpcHR1ZktyMzdJeklyZzRYZ0RkU29DVnBRbFF4V25sTjI5d3hQXzZxN0Z0VXA1T09EdDhEdGQ5QWRrSGpRbDBxYVJGdmc5ZlJ3RnJaWEE?oc=5)
-
----
-
-### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
-
----
-
-### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
-
----
-
-### [Beyond the Numbers: Individualizing Hypertension Treatment in the Era of New Guidelines - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSmstWU9rQWJNY1hhNzFUMzF1RnpZVUpzZ2d5eU1NRjU0alJDUllNMWZ6a0VOZVVLNVE0dWxMT0o2X3d1UTJRc1N6Vy1xZ1d2bVNSSkpiVnptQTVYS2pvaHdhR2xXVlBnZDJXTzFYUVhGR3I2eXVWWW9SRDJTSm84TGJmMGJoUmtaVkxCMWRPODl4U25xNUJScjRudHFJYmdiNHNwelNCc3lfRF9MaFZkOXJfVnlYTm5WcUVWRzRn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSmstWU9rQWJNY1hhNzFUMzF1RnpZVUpzZ2d5eU1NRjU0alJDUllNMWZ6a0VOZVVLNVE0dWxMT0o2X3d1UTJRc1N6Vy1xZ1d2bVNSSkpiVnptQTVYS2pvaHdhR2xXVlBnZDJXTzFYUVhGR3I2eXVWWW9SRDJTSm84TGJmMGJoUmtaVkxCMWRPODl4U25xNUJScjRudHFJYmdiNHNwelNCc3lfRF9MaFZkOXJfVnlYTm5WcUVWRzRn?oc=5)
-
----
-
-### [Failure to identify elevated blood pressure in children is a critical barrier to pediatric hypertension care - Children's National](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYzRqY2otd2hxQ1draFhtTEprd2xqVEN4M1hHYWlHWkxiN0doY0NmUWM1eUw1MVBFcVFfV0ZkdFFFZ1pSMWF5WVVROGlGZmdrSFhHcE5pSkdXTFdidktXT2s4NVk0aHlvMG9FSVVnVTFEaHlCMVMxeWhtRUZTZTJzM0VpWDBCNXoyZU9pRTFuWFZGOGZXUVh3QXYwQVBadzh5R2pKUGJGNEpXeDBLUEQxdzd4VHM4aXd1NU42TU03U0ltal9seklGMVN0Q2RnQ1U3cFlwVjVqNDZJVmc0al9VMm5pV0UxVEliMVVuNUdEMA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Children's National](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYzRqY2otd2hxQ1draFhtTEprd2xqVEN4M1hHYWlHWkxiN0doY0NmUWM1eUw1MVBFcVFfV0ZkdFFFZ1pSMWF5WVVROGlGZmdrSFhHcE5pSkdXTFdidktXT2s4NVk0aHlvMG9FSVVnVTFEaHlCMVMxeWhtRUZTZTJzM0VpWDBCNXoyZU9pRTFuWFZGOGZXUVh3QXYwQVBadzh5R2pKUGJGNEpXeDBLUEQxdzd4VHM4aXd1NU42TU03U0ltal9seklGMVN0Q2RnQ1U3cFlwVjVqNDZJVmc0al9VMm5pV0UxVEliMVVuNUdEMA?oc=5)
-
----
-
-### [Fresh NCD funding signals hope for hypertension, diabetes care: CSOs - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV84bXVKVU93NUx0LWhEdW5KRlpfTXVwb2FhejUwVHZUUkVpWFFJTEZLUmhPdEdfcUFDZ0ljNUNRN3ZQS05mZjcyd1gxcDVRTlNNbFp2ZnJGRDRFZDhwRDRBWEVSTWx4dE9RSWdZT2EtUVNtYmhWRDJJWTR2N2Z6d1JWeGpyWXlHeGhwUzJRUlRXQzRw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV84bXVKVU93NUx0LWhEdW5KRlpfTXVwb2FhejUwVHZUUkVpWFFJTEZLUmhPdEdfcUFDZ0ljNUNRN3ZQS05mZjcyd1gxcDVRTlNNbFp2ZnJGRDRFZDhwRDRBWEVSTWx4dE9RSWdZT2EtUVNtYmhWRDJJWTR2N2Z6d1JWeGpyWXlHeGhwUzJRUlRXQzRw?oc=5)
-
----
-
-### [Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
-
----
-
-### [Knox County Community Health Center chosen 2026 Million Hearts Hypertension Control champion - Knox Pages](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSE5NNS1LMUZQcUVNeGNXT1R5NmpiTUEyMnA4OXA0YlJsRzBITjU1TW1OYTdvVmNyYWZsZnh5VHNqWWY1T1NiSElfbkZ4R3pscDhkVDFCX2pqdFpSWUdBclY2V3dIVmFudHp1SjduN1lYWWI0ZzZwRC1qUDNUMXNsYUxZSnNVbGduWmw1bTR4SjlSazRoQUtWT2ZQeGdIQUpobl9Ec1BRaHhZVEVib2xSUThaTTY3WUh2bTJBeG9CdHBSdkZZaUx6OHdR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Knox Pages](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSE5NNS1LMUZQcUVNeGNXT1R5NmpiTUEyMnA4OXA0YlJsRzBITjU1TW1OYTdvVmNyYWZsZnh5VHNqWWY1T1NiSElfbkZ4R3pscDhkVDFCX2pqdFpSWUdBclY2V3dIVmFudHp1SjduN1lYWWI0ZzZwRC1qUDNUMXNsYUxZSnNVbGduWmw1bTR4SjlSazRoQUtWT2ZQeGdIQUpobl9Ec1BRaHhZVEVib2xSUThaTTY3WUh2bTJBeG9CdHBSdkZZaUx6OHdR?oc=5)
-
----
-
-### [UAB leads $11.45 million study to optimize telehealth care for rural adults with diabetes and hypertension - The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5)
-
----
-
-### [FG Releases N4.1bn For Hypertension, Diabetes Care - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
-
----
-
-### [AnGes Begins Rolling BLA Submission for Gene Therapy to Treat Vascular Disease Limb Ischemia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1vdE1WWlVFbm9TNVo1RjdVNFFtQmNIeXFhcXdlaldCV19WamliZEI0N1h5SzItMXUzSkZNeGRKaTA0cC1DaUpERG5MR2FxZlItOXA2NGtZLUNVZVlGQmprd3VFallvMTd2eHJwVjdtSDNUeGVGSEZBalpycV84ZUkzNjBsWnk3cVN0VWR3dmxqTzk5dWYtRS1zNHkxLVVhYVU0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1vdE1WWlVFbm9TNVo1RjdVNFFtQmNIeXFhcXdlaldCV19WamliZEI0N1h5SzItMXUzSkZNeGRKaTA0cC1DaUpERG5MR2FxZlItOXA2NGtZLUNVZVlGQmprd3VFallvMTd2eHJwVjdtSDNUeGVGSEZBalpycV84ZUkzNjBsWnk3cVN0VWR3dmxqTzk5dWYtRS1zNHkxLVVhYVU0?oc=5)
-
----
-
-### [First UK patients given laser procedure that could slash glaucoma treatment time - London Evening Standard](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXZ1S0NtV3RGQWdObllxR1hjVjhEc0VvV0wtb28wcDhNcXkyb2RVdzJQbUN0NnNXRDhBTGNPRGpOSzFkQUM1RndzNzA4VzVZU0VWd2o4U2hCT04xaW5CWW9rRlE4VGM4WThHY0lib1BlNnBrY29EX0R2RVo3cXM1TldENEdzVmV1cE4ydUhBU2RfNnV2amxKbUxJOEVnNWJtZ0dZTkpCMUVudlJHRzF0RUpxdnp4akFR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [London Evening Standard](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXZ1S0NtV3RGQWdObllxR1hjVjhEc0VvV0wtb28wcDhNcXkyb2RVdzJQbUN0NnNXRDhBTGNPRGpOSzFkQUM1RndzNzA4VzVZU0VWd2o4U2hCT04xaW5CWW9rRlE4VGM4WThHY0lib1BlNnBrY29EX0R2RVo3cXM1TldENEdzVmV1cE4ydUhBU2RfNnV2amxKbUxJOEVnNWJtZ0dZTkpCMUVudlJHRzF0RUpxdnp4akFR?oc=5)
 
 ---
 

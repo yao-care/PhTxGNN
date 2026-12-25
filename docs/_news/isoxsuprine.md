@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (27)
+
+### [MNA Had Strongest Discrimination in Respiratory Failure Cohort](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmtCTENkcVB1a0dYTURRU3ljWWJVbXBibWJXTFh4ZUpnVXF6M1dBNjNteG90MV9EQ0tMaGJzTnBOQUhBRUlwWVV6STJ2U3lIQWlsbnBwdUlaWkZIN2hZclgtR3BLVmVmN2FKV0QxajZwTlRCTG13NGFiZEZMYm9qd3NzLUJGUlpjaDlKSW1JOS0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmtCTENkcVB1a0dYTURRU3ljWWJVbXBibWJXTFh4ZUpnVXF6M1dBNjNteG90MV9EQ0tMaGJzTnBOQUhBRUlwWVV6STJ2U3lIQWlsbnBwdUlaWkZIN2hZclgtR3BLVmVmN2FKV0QxajZwTlRCTG13NGFiZEZMYm9qd3NzLUJGUlpjaDlKSW1JOS0?oc=5)
+
+---
+
+### [Adult patient with respiratory failure transferred to ICU, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVWx1ZUFPenBnZmdYa25pQUtOb3QxNmduaVRicHYzeWg4Z1o0ZGJhU19xc0JwUkZDOWRZdnVWcGlSSnMwLWoySU1rdURfQkQyZGktMkJfZFJyRmxtc1dqWC03cW9lVWF4UHhRdWlyUVVsakNENHNVZ3BGV2x2WTVFZ0I1emtOMDdManUtMnJyS1h0MHZUVzBpQ09ZdWlsaW52SHhzSm41NTI3elFDWG95V0RxOGNtTGFFbGVQTkFiQXlkeF91VUVzX3Y4ZXNheTh5dzlMaFhtVXRJM1U0VGdn?oc=5)
+
+---
+
+### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+---
+
+### [Cyanosis, respiratory failure, pneumothorax, cardiac arrest in a 2-month-old infant.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW96RnFmTW5aQWp6a3hMQkxLYlpweEF4VjdCVlA0bWg0YXlTZDRoSGszdU1vU05xaXR3RWRnME1DZmxxRm5oaWJYem1FalZWaVprWV84QnlOTTAtMHVINk1IZnhMRnNqQW1ITHp1REpfdGdsb0NNVDc0cGF3Q2JicEl2VjZVYXZCTXlIY3VKWEhMMGl2?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW96RnFmTW5aQWp6a3hMQkxLYlpweEF4VjdCVlA0bWg0YXlTZDRoSGszdU1vU05xaXR3RWRnME1DZmxxRm5oaWJYem1FalZWaVprWV84QnlOTTAtMHVINk1IZnhMRnNqQW1ITHp1REpfdGdsb0NNVDc0cGF3Q2JicEl2VjZVYXZCTXlIY3VKWEhMMGl2?oc=5)
+
+---
+
+### [Patient with respiratory failure transported from Greenview, Bowling Green KY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRW5VcWVQN0lSVEFKT1pCU3ktMzBkZnBlcjAzYXdXaENqSWt1ZGQ0NlZIbzJsVU1uU2JNMEdjSkI2NlV5ckVIM21HclNmM19ncTBLdThGLTJIVHVNSWJ6NHNtOHNtQ29hRE05S0haS3RSdXJEcWtEekQ3MXRTYjJIQ1hVdG10cW1Ec2JxLVRCTUhwRzNYYnFtUEdUcWhYcnBNUDFXSUJyNjlTb1Z0MXdQT1hyWFFRd0llaFQyRlNzUGIteWFxM3FtWXYwNzBLWG8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRW5VcWVQN0lSVEFKT1pCU3ktMzBkZnBlcjAzYXdXaENqSWt1ZGQ0NlZIbzJsVU1uU2JNMEdjSkI2NlV5ckVIM21HclNmM19ncTBLdThGLTJIVHVNSWJ6NHNtOHNtQ29hRE05S0haS3RSdXJEcWtEekQ3MXRTYjJIQ1hVdG10cW1Ec2JxLVRCTUhwRzNYYnFtUEdUcWhYcnBNUDFXSUJyNjlTb1Z0MXdQT1hyWFFRd0llaFQyRlNzUGIteWFxM3FtWXYwNzBLWG8?oc=5)
+
+---
+
+### [Justin's Recovery From Respiratory Failure, and Aspiration Pneumonia - Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk5lRWpxT1Y1V1p0QzQwQmdZUWJvdHczcnhLSEZGOU9HT1R4ZzlORS1kaUw3eGJlV2ZFRWZQb0otWWg0Y2s2UGN4THBFZ0p5bjRfeFNsczJJNGZQVVk4NThDUmgxQ0ZhTzlGb3VIekRhekc2RVIzWHp6V1UySDZYUENtS0g2V2NaTGh5TnM3TGJlX010NjNZZFpVZUg4NVowY0VvX0U0Yk5NVlBFaUJnZFR6NlRCTTNBdW5F?oc=5)
+
+---
+
+### [Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+---
 
 ### [Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
 
