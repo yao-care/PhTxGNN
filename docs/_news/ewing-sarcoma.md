@@ -3,9 +3,9 @@ layout: default
 title: "ewing sarcoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ewing sarcoma. 3 articles, 4 related drugs."
+description: "Health news about ewing sarcoma. 8 articles, 4 related drugs."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # ewing sarcoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ewing sarcoma?">
-<strong>ewing sarcoma</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>ewing sarcoma</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page brings together the latest health news about “ewing sarcoma” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
+
+2026-12-24
+
+Source: [San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5) · [The Press-Enterprise](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYmI5WG9JYUdYdnc2VDhsZzh6Vmp2dlVyNXZkbW9XOXl5M1U2STYtd3dpdTlRNTZKS0Fxcm5OaHBhUWdsaElwcFFmYk1MU1NqdGNGT1VMZEFjLUxxS2hpSGNxbDNjRERMVVpqR0lXOVVCUlZlWTMxX2Qtc3YycHpKcW1jeDBPcm5yb3d2QUZiS1NnbFFBUUE0NklYY0NpNm80UlF4XzBwdFRLbXFoVXVsQ01DNUxmTUpNOFJKSjEzS3EwZw?oc=5)
+
+---
+
+### [California identifies an Ewing sarcoma cluster in Ladera Ranch - Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+2026-12-24
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+---
+
+### [Families raise concerns over Ewing sarcoma cases in Riverside County](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkYzSnRVYmMzRnc1aWlmS0ZWb291WkR2QlhGc0FRRk5OWkFGYlNVSGhzMFFlbjVOVXhwampFWXY3dWNTam1HbDZQZGY1YVpFdWFCa2dRaUx6U3ZJdV9DQmJBRl9JMUdLYmFEUy1TcGNvV3NSV1VTUjF2TXcybHRJVUJVS1h5VEluNzlZ?oc=5)
+
+2026-12-24
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkYzSnRVYmMzRnc1aWlmS0ZWb291WkR2QlhGc0FRRk5OWkFGYlNVSGhzMFFlbjVOVXhwampFWXY3dWNTam1HbDZQZGY1YVpFdWFCa2dRaUx6U3ZJdV9DQmJBRl9JMUdLYmFEUy1TcGNvV3NSV1VTUjF2TXcybHRJVUJVS1h5VEluNzlZ?oc=5)
+
+---
+
+### [Ewing sarcoma cancer concerns in Riverside County - FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Q1ZkNGVodHZFbHJvSW1uRng2T3kwd1d5NmVfNVpudUw0dDg5bTlFY3hsbXFCZDBUT2g3bE1HclJpQl9VWHdLQ0lveWVXNS1wMzNxeFpRUE41T1J10gFiQVVfeXFMTjJjTFZxdC0zWk9XaU9fM1Vfam93Yk5ZSGdrb3RhdFpNMkd4V1ZFa0VZSjZVT3FzSzRWVFplT0hzU0tqbzM2NWhzblNCUTFxemRUaG5odzYwTkp2d3ZZLUZ4TkE?oc=5)
+
+2026-12-23
+
+Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Q1ZkNGVodHZFbHJvSW1uRng2T3kwd1d5NmVfNVpudUw0dDg5bTlFY3hsbXFCZDBUT2g3bE1HclJpQl9VWHdLQ0lveWVXNS1wMzNxeFpRUE41T1J10gFiQVVfeXFMTjJjTFZxdC0zWk9XaU9fM1Vfam93Yk5ZSGdrb3RhdFpNMkd4V1ZFa0VZSjZVT3FzSzRWVFplT0hzU0tqbzM2NWhzblNCUTFxemRUaG5odzYwTkp2d3ZZLUZ4TkE?oc=5)
+
+---
+
+### [Murrieta and Menifee urge Ewing sarcoma cancer probe amid questions into Ladera Ranch cluster - FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0V1Q1FGNE54LXMxRzJBbmJhaENwbGVORnJ0LUN6dmdmcDdiS09xWXhiSGY2LVh3emh4d0txZDFVeElyQ1BvaFpjejVJUFdsR0pqWUpIYVU1SHNhRnlWclZkc01rMDBqbW5aNFNaekZBRFZGYkNTTVJTaE5yWGl2QzJWaGcxUVB2MEl30gGQAUFVX3lxTE9LRjdLMTN1N2FIbXR5ZXctZkdZVTQwTF95Y1N1N09Bd1FDSE9DalF3YmVCS2JTcFl3ejZ0blBQMzBMT3g4TFhpcC1rNXdWVkloX1pwYkQ2RnpqN3BrRklBR3FjWXg5NkZMZVoyUmNuVm0yTDlmNDNVcUxHel9CUlRzdFlUYnlNQ2JYbDZHTUMyYQ?oc=5)
+
+2026-12-23
+
+Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0V1Q1FGNE54LXMxRzJBbmJhaENwbGVORnJ0LUN6dmdmcDdiS09xWXhiSGY2LVh3emh4d0txZDFVeElyQ1BvaFpjejVJUFdsR0pqWUpIYVU1SHNhRnlWclZkc01rMDBqbW5aNFNaekZBRFZGYkNTTVJTaE5yWGl2QzJWaGcxUVB2MEl30gGQAUFVX3lxTE9LRjdLMTN1N2FIbXR5ZXctZkdZVTQwTF95Y1N1N09Bd1FDSE9DalF3YmVCS2JTcFl3ejZ0blBQMzBMT3g4TFhpcC1rNXdWVkloX1pwYkQ2RnpqN3BrRklBR3FjWXg5NkZMZVoyUmNuVm0yTDlmNDNVcUxHel9CUlRzdFlUYnlNQ2JYbDZHTUMyYQ?oc=5)
+
+---
 
 ### [Why California Health Officials Confirmed a Rare Ewing Sarcoma Cancer Cluster Among Children in Ladera Ranch](https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5)
 

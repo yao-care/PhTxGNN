@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sevoflurane. 10 predicted indications."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Sevoflurane News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Sevoflurane with the latest 
 </div>
 
 ## Related News (50)
+
+### [Tonix’s TONMYA Fibromyalgia Treatment Expands Medicare Coverage to 48 Million Lives - citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L4)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+---
 
 ### [Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
 
@@ -545,16 +555,6 @@ Source: [The Joplin Globe](https://news.google.com/rss/articles/CBMiswJBVV95cUxO
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Denmark Refuses General Conditional Reimbursement for Aquipta in Acute Migraine - NAVLIN DAILY](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXZGaFdwUzZhejZ3dG9CVFNNZjlWSjVfdVBzeVN1Nm83WGxxbl9qcFJfQldaOXI3MUVmZ3VHZVVQNndVZXpFSlBHTUR4LVVocHVfMGFLclZWejdFR0VuUnVBQTNHb1IyMG1SNWRTc1lYNkdBdFhkNkl4UmctTEFOOE1yS1ZnUVlMMEM4eGpGeFZQU1RCQ2ZxZ3BhUVNrTGcwTDVwMTBQMzA2RkhOS0pYRkhwMUhwWmpaZ0ZVVF93?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXZGaFdwUzZhejZ3dG9CVFNNZjlWSjVfdVBzeVN1Nm83WGxxbl9qcFJfQldaOXI3MUVmZ3VHZVVQNndVZXpFSlBHTUR4LVVocHVfMGFLclZWejdFR0VuUnVBQTNHb1IyMG1SNWRTc1lYNkdBdFhkNkl4UmctTEFOOE1yS1ZnUVlMMEM4eGpGeFZQU1RCQ2ZxZ3BhUVNrTGcwTDVwMTBQMzA2RkhOS0pYRkhwMUhwWmpaZ0ZVVF93?oc=5)
 
 ---
 

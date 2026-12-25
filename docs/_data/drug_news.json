@@ -47,7 +47,7 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Acetylcysteine News",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -55,13 +55,13 @@
       "count": 15
     },
     {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 5
-    },
-    {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
+      "count": 7
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
       "count": 5
     },
     {
@@ -225,12 +225,17 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
       "count": 5
+    },
+    {
+      "url": "/news/gingivitis/",
+      "title": "gingivitis News",
+      "count": 3
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -245,11 +250,6 @@
     {
       "url": "/news/bacterial-arthritis/",
       "title": "septic arthritis (bacterial arthritis) News",
-      "count": 1
-    },
-    {
-      "url": "/news/gingivitis/",
-      "title": "gingivitis News",
       "count": 1
     }
   ],
@@ -368,12 +368,12 @@
     {
       "url": "/news/aztreonam/",
       "title": "Aztreonam News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -521,12 +521,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/bronchitis/",
@@ -689,12 +689,12 @@
     {
       "url": "/news/ceftazidime/",
       "title": "Ceftazidime News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -1076,17 +1076,17 @@
     {
       "url": "/news/dactinomycin/",
       "title": "Dactinomycin News",
-      "count": 10
+      "count": 15
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "ewing sarcoma News",
+      "count": 8
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
       "title": "RRMS (relapsing-remitting multiple sclerosis) News",
       "count": 7
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "ewing sarcoma News",
-      "count": 3
     }
   ],
   "/drugs/danazol/": [
@@ -1209,7 +1209,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 8
     }
   ],
   "/drugs/donepezil/": [
@@ -1275,7 +1275,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 8
     }
   ],
   "/drugs/doxycycline/": [
@@ -1367,7 +1367,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/obstructive-lung-disease/",
@@ -1445,12 +1445,12 @@
     {
       "url": "/news/etoposide/",
       "title": "Etoposide News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 3
+      "count": 8
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2198,17 +2198,17 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 21
+      "count": 22
+    },
+    {
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
+      "count": 10
     },
     {
       "url": "/news/lyme-disease/",
       "title": "lyme disease News",
       "count": 10
-    },
-    {
-      "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 9
     },
     {
       "url": "/news/paratyphoid-fever/",
@@ -2375,12 +2375,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Montelukast News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/bronchitis/",
@@ -2458,12 +2458,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/lagophthalmos/",
@@ -3040,12 +3040,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     }
   ],
   "/drugs/rocuronium/": [
@@ -3127,12 +3127,12 @@
     {
       "url": "/news/salmeterol/",
       "title": "Salmeterol News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/selegiline/": [
@@ -3200,7 +3200,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "fibromyalgia News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/tendinitis/",
@@ -3241,12 +3241,12 @@
     {
       "url": "/news/sodium/",
       "title": "Sodium News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -3295,12 +3295,12 @@
     {
       "url": "/news/spectinomycin/",
       "title": "Spectinomycin News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/celiac-trunk-compression-syndrome/",
@@ -3383,12 +3383,12 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Tacrolimus News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/atopic-eczema/",
       "title": "atopic dermatitis (atopic eczema) News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -3638,7 +3638,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
