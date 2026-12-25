@@ -67,6 +67,22 @@ A second predicted indication, punctate epithelial keratoconjunctivitis (score 0
 
 ---
 
+<!-- review:begin ph-lt-20261225-mupirocin-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Mupirocin as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01943136](https://clinicaltrials.gov/study/NCT01943136) | The Efficacy and Safety of Topical Papaya (Carica Papaya) Leaf Extract 1% Ointment Versus Mupirocin 2% Ointment in the Treatment of Limited Impetigo:… | Phase 1 | Unknown | 128 | St. Luke's Medical Center | 2013-08 |
+| [NCT07064161](https://clinicaltrials.gov/study/NCT07064161) | Efficacy of Hydrocolloid Dressing vs. Topical Antibiotic on Wound Healing of Post-Punch Biopsy Wounds | N/A | Completed | 60 | University of Santo Tomas Hospital | 2024-01-29 – 2024-10-07 |
+| [NCT06046937](https://clinicaltrials.gov/study/NCT06046937) | Monolaurin Ointment Versus Mupirocin Ointment | Early Phase 1 | Completed | 40 | V. Luna Medical Center | 2023-06-01 – 2023-07-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-mupirocin-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -127,6 +143,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "In addition, the only Philippines registration is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Clarification of the regulatory status, since the only registration is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pirnuo (mupirocin) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89c43f7b-1a88-45bf-a356-07518d4e7870) |
+| 2026-12-25 | Registered trials in the Philippines: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

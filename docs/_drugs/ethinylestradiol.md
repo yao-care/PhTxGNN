@@ -66,6 +66,20 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin ph-lt-20261225-ethinylestradiol-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Ethinylestradiol as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01076582](https://clinicaltrials.gov/study/NCT01076582) | Comparative Trial in Hormone Withdrawal Associated Symptoms | Phase 3 | Completed | 592 | Manila · Pasig | 2010-04 – 2011-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 1 trial found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-ethinylestradiol-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -109,11 +123,12 @@ The prediction rests only on a high model score, with no trials or publications 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
+| 2026-12-25 | Registered trials in the Philippines: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

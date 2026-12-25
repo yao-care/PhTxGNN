@@ -88,6 +88,20 @@ For the related indication of duodenal ulcer, further trials were identified (fo
 
 For the related duodenal ulcer prediction, RCTs also support efficacy, including [7569755](https://pubmed.ncbi.nlm.nih.gov/7569755/) (pantoprazole vs ranitidine in acute duodenal ulcer) and [8180294](https://pubmed.ncbi.nlm.nih.gov/8180294/) (pooled analysis showing better healing than ranitidine at 2 and 4 weeks).
 
+<!-- review:begin ph-lt-20261225-pantoprazole-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Pantoprazole as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Batangas · Cebu City · City of Muntinlupa and 10 more | 2013-02-28 – 2021-06-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 1 trial found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-pantoprazole-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -146,6 +160,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The only Philippine registration is cancelled, so availability is the main practical barrier" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Verify product availability and registration status in the Philippines, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
+| 2026-12-25 | Registered trials in the Philippines: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

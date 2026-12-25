@@ -81,6 +81,21 @@ Currently no related clinical trials registered.
 | [32779249](https://pubmed.ncbi.nlm.nih.gov/32779249/) | 2020 | Retrospective study | J Eur Acad Dermatol Venereol | Continuation rates of azathioprine, methotrexate and cyclosporine as steroid-sparing agents in 138 patients with chronic disease |
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | Mechanistic study | J Cosmet Dermatol | Altered serum and tissue TNF-α levels as a possible mechanism of oral pulse steroids |
 
+<!-- review:begin ph-lt-20261225-prednisolone-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Prednisolone as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Cebu City · Manila · Quezon City | 2012-12 – 2015-01 |
+| [NCT07172659](https://clinicaltrials.gov/study/NCT07172659) | Efficacy and Safety Study of Dovramilast in People With Leprosy Type 2 Reaction | Phase 2 | Recruiting | 45 | Philippine General Hospital, University of the Philippines, Manila | 2026-10-12 – 2028-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-prednisolone-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -146,6 +161,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "There are no registered trials, relapse after withdrawal is common, and the only Philippines registration is cancelled, so use should stay r" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | Registered trials in the Philippines: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

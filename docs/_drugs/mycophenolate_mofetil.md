@@ -87,6 +87,21 @@ Small clinical studies support this biological plausibility. One case series (PM
 | [20840478](https://pubmed.ncbi.nlm.nih.gov/20840478/) | 2010 | Retrospective study | Am J Transplant | Kidney transplantation in 27 HIV-infected patients using MMF-based immunosuppression |
 | [39396546](https://pubmed.ncbi.nlm.nih.gov/39396546/) | 2025 | Case report | Trop Doctor | Complete renal response of IgA vasculitis to steroid plus MMF in an HIV patient |
 
+<!-- review:begin ph-lt-20261225-mycophenolate_mofetil-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Mycophenolate Mofetil as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01499355](https://clinicaltrials.gov/study/NCT01499355) | BIIB023 Proof-of-Concept Study in Participants With Lupus Nephritis | Phase 2 | Terminated | 276 | Research Site | 2012-07 – 2015-12 |
+| [NCT01930890](https://clinicaltrials.gov/study/NCT01930890) | BIIB023 Long-Term Extension Study in Subjects With Lupus Nephritis | Phase 2 | Terminated | 87 | Research Site | 2013-11 – 2016-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -146,6 +161,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "In the Philippines, the only registration is cancelled, and the package insert data are unavailable, so safety screening cannot proceed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-25 | Registered trials in the Philippines: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

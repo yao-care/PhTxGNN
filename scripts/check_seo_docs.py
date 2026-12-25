@@ -837,6 +837,13 @@ errors += _news_links_errors()
 from build_news_synonyms import check as _news_syn_errors  # noqa: E402
 errors += _news_syn_errors()
 
+
+# 在地試驗表（2026-12-25；說明見 scripts/build_local_trials.py 與母 repo .claude/local_trials_lib.py）：
+# 每一列的試驗機構都要在本站國別、表格＝依紀錄重算、索引說有試驗的頁一定要有表（或相反）、同頁不得兩個同名標題
+import build_local_trials as _blt  # noqa: E402
+import local_trials_lib as _ltl  # noqa: E402
+errors += _ltl.gate_errors(_blt.CFG)
+
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")
     for e in errors:

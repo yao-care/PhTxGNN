@@ -82,6 +82,24 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin ph-lt-20261225-celecoxib-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Celecoxib as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00346216](https://clinicaltrials.gov/study/NCT00346216) | Prospective Randomized Evaluation Of Celecoxib Integrated Safety Vs Ibuprofen Or Naproxen | Phase 4 | Completed | 24081 | Mary Mediatrix Medical Center · De La Salle Health Sciences Institute · Chong Hua Hospital and 5 more | 2006-10-04 – 2016-04-12 |
+| [NCT00807846](https://clinicaltrials.gov/study/NCT00807846) | A Study To Evaluate The Effects Of Celecoxib (Celebrex®) Or Naproxen On Blood Pressure In Pediatric Subjects | Phase 4 | Completed | 201 | Philippine General Hospital · University of Santo Tomas Hospital | 2009-09 – 2012-12 |
+| [NCT00549549](https://clinicaltrials.gov/study/NCT00549549) | Celebrex In Acute Gouty Arthritis Study | Phase 3 | Completed | 402 | Pfizer Investigational Site | 2008-02 – 2009-12 |
+| [NCT00639483](https://clinicaltrials.gov/study/NCT00639483) | Efficacy and Safety of Celecoxib as Add-on Therapy to Risperidone Versus Risperidone Alone in Patients With Schizophrenia | Phase 2 | Completed | 270 | Pfizer Investigational Site | 2003-03 – 2004-01 |
+| [NCT00038103](https://clinicaltrials.gov/study/NCT00038103) | Open-Label Study Of Exemestane With Or Without Celecoxib In Postmenopausal Women With ABC Having Progressed On Tamoxifen | Phase 2 | Completed | 111 | Pfizer Investigational Site | 2002-01 – 2008-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-celecoxib-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -127,6 +145,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "The local data lists one registration for the single-ingredient product, and the market status is recorded as marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vyscoxa (celecoxib) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5094d47e-f791-4190-9397-b7500143a74d) |
+| 2026-12-25 | Registered trials in the Philippines: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

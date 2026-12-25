@@ -67,6 +67,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin ph-lt-20261225-gemcitabine-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Gemcitabine as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT03682068](https://clinicaltrials.gov/study/NCT03682068) | Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unr… | Phase 3 | Active Not Recruiting | 1246 | Research Site | 2018-09-27 – 2027-06-01 |
+| [NCT00981058](https://clinicaltrials.gov/study/NCT00981058) | First-line Treatment of Participants With Stage IV Squamous Non-Small Cell Lung Cancer With Necitumumab and Gemcitabine-Cisplatin | Phase 3 | Completed | 1093 | ImClone Investigational Site | 2010-01-07 – 2024-05-30 |
+| [NCT03732677](https://clinicaltrials.gov/study/NCT03732677) | Durvalumab+ Gemcitabine/Cisplatin (Neoadjuvant Treatment) and Durvalumab (Adjuvant Treatment) in Patients With MIBC | Phase 3 | Active Not Recruiting | 1063 | Research Site | 2018-11-16 – 2027-11-08 |
+| [NCT06841354](https://clinicaltrials.gov/study/NCT06841354) | A Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Triple-Negat… | Phase 3 | Recruiting | 1000 | Mary Mediatrix Medical Center ( Site 5702) · Manila Doctors Hospital ( Site 5701) · THE MEDICAL CITY ILOILO ( Site 5704) | 2025-03-16 – 2030-05-18 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT03800134](https://clinicaltrials.gov/study/NCT03800134) | A Study of Neoadjuvant/Adjuvant Durvalumab for the Treatment of Patients With Resectable Non-small Cell Lung Cancer | Phase 3 | Active Not Recruiting | 825 | Research Site | 2018-12-06 – 2028-09-11 |
+| [NCT04700124](https://clinicaltrials.gov/study/NCT04700124) | Perioperative Enfortumab Vedotin (EV) Plus Pembrolizumab (MK-3475) Versus Neoadjuvant Chemotherapy for Cisplatin-Eligible Muscle Invasive Bladder Canc… | Phase 3 | Active Not Recruiting | 808 | THE MEDICAL CITY ILOILO-The Medical City Iloilo - Clinical and Translational Research Institute-Ilo ( Site 0801) | 2021-04-21 – 2028-05-18 |
+| [NCT03088540](https://clinicaltrials.gov/study/NCT03088540) | Study of REGN 2810 Compared to Platinum-Based Chemotherapies in Participants With Metastatic Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Completed | 712 | Clinical Study Site · Clinical Study Site 1 · Clinical Study Site 2 and 2 more | 2017-05-29 – 2025-04-18 |
+| [NCT06103864](https://clinicaltrials.gov/study/NCT06103864) | A Phase III Study of Dato-DXd With or Without Durvalumab Compared With Investigator's Choice of Chemotherapy in Combination With Pembrolizumab in Pati… | Phase 3 | Recruiting | 625 | Research Site | 2023-11-23 – 2030-09-30 |
+| [NCT06467357](https://clinicaltrials.gov/study/NCT06467357) | Phase 3 Study of T-DXd and Rilvegostomig Versus SoC in Advanced HER2-expressing Biliary Tract Cancer | Phase 3 | Recruiting | 620 | Research Site | 2024-08-12 – 2029-05-16 |
+| [NCT00883779](https://clinicaltrials.gov/study/NCT00883779) | A Study of Tarceva (Erlotinib) or Placebo in Combination With Platinum-Based Therapy as First Line Treatment in Patients With Advanced or Recurrent No… | Phase 3 | Completed | 451 | Manila · Pasig · Quezon City | 2009-04 – 2014-12 |
+| [NCT02043288](https://clinicaltrials.gov/study/NCT02043288) | Combination Therapy With NC-6004 and Gemcitabine Versus Gemcitabine Alone in Pancreatic Cancer | Phase 3 | Completed | 310 | Makati Medical Center | 2014-01 – 2019-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 14 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-gemcitabine-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -134,6 +159,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-06 | Removed: "This single-ingredient licence is valid. dosage form or" | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "for PNF-xxxx" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | Registered trials in the Philippines: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

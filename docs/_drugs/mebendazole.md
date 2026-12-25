@@ -71,6 +71,20 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [7072899](https://pubmed.ncbi.nlm.nih.gov/7072899/) | 1982 | Case report | The American Journal of Tropical Medicine and Hygiene | Report of human proliferative sparganosis in Venezuela. The patient had acne-like skin lesions as a symptom of a parasitic infection. It does not test mebendazole for acne and offers no support for the prediction. |
 
+<!-- review:begin ph-lt-20261225-mebendazole-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Mebendazole as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT06800248](https://clinicaltrials.gov/study/NCT06800248) | Efficacy and Safety of Emodepside in Participants With Soil-transmitted Helminth Infections | Phase 3 | Not Yet Recruiting | 315 | Siargao Island Medical Center | 2026-11-06 – 2027-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 1 trial found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-mebendazole-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -128,6 +142,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The drug is marketed in this country, with 1 of 1 licenses currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Clarification of the cancelled registration status and the availability of a suitable formulation (including any topical route)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vermox (mebendazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a720c424-517a-461b-8e13-6c37caf8aa3f) |
+| 2026-12-25 | Registered trials in the Philippines: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

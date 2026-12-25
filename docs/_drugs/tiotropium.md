@@ -82,6 +82,31 @@ None of the publications addresses respiratory malformation directly.
 | [33787023](https://pubmed.ncbi.nlm.nih.gov/33787023/) | 2021 | Case report | Rev Fac Cienc Med (Córdoba) | COVID-19 in a young patient with pectus excavatum |
 | [40850565](https://pubmed.ncbi.nlm.nih.gov/40850565/) | 2025 | Preclinical | Chem Biol Interact | Mechanisms of ventilatory dysfunction in mice exposed to an organophosphorus nerve agent |
 
+<!-- review:begin ph-lt-20261225-tiotropium-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Tiotropium as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.63001 Boehringer Ingelheim Investigational Site · 352.2046.63009 Boehringer Ingelheim Investigational Site · 352.2046.63003 Boehringer Ingelheim Investigational Site and 5 more | 2009-02 – 2013-07 |
+| [NCT00394485](https://clinicaltrials.gov/study/NCT00394485) | Tiotropium + Procaterol vs Tiotropium + Placebo in COPD Patients | Phase 4 | Terminated | 50 | Philippine General Hospital | 2006-05 – 2008-04 |
+| [NCT01126437](https://clinicaltrials.gov/study/NCT01126437) | Comparison of Tiotropium in the HandiHaler Versus the Respimat in Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 17183 | 205.452.63004 Boehringer Ingelheim Investigational Site · 205.452.63002 Boehringer Ingelheim Investigational Site · 205.452.63003 Boehringer Ingelheim Investigational Site and 5 more | 2010-05 – 2013-05 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.63007 Boehringer Ingelheim Investigational Site · 1237.19.63001 Boehringer Ingelheim Investigational Site · 1237.19.63003 Boehringer Ingelheim Investigational Site and 4 more | 2015-01-13 – 2017-03-29 |
+| [NCT00144339](https://clinicaltrials.gov/study/NCT00144339) | Evaluation of the Long- Term Effects of Spiriva on Lung Function in COPD Patients | Phase 3 | Completed | 5993 | 205.235.2301 Philippine General Hospital · 205.235.2305 University of Santo Tomas Hospital · 205.235.2302 Philippine Heart Center and 2 more | 2002-12 |
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+| [NCT01120691](https://clinicaltrials.gov/study/NCT01120691) | Effect of QVA149 Versus NVA237 and Tiotropium on Chronic Obstructive Pulmonary Disorder (COPD) Exacerbations | Phase 3 | Completed | 2224 | Novartis Investigative Site | 2010-04 – 2012-07 |
+| [NCT01202188](https://clinicaltrials.gov/study/NCT01202188) | A Study to Assess the Efficacy, Safety and Tolerability of Once-daily (q.d.) QVA149 in Patients With Moderate to Severe Chronic Obstructive Pulmonary… | Phase 3 | Completed | 2144 | Novartis Investigative Site | 2010-09 – 2012-03 |
+| [NCT00846586](https://clinicaltrials.gov/study/NCT00846586) | Efficacy and Safety of Indacaterol Plus Tiotropium Versus Tiotropium Alone in Patients With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 1134 | Novartis Investigator Site | 2009-03 – 2010-03 |
+| [NCT01613326](https://clinicaltrials.gov/study/NCT01613326) | Efficacy, Safety, and Tolerability of NVA237 Compared to Tiotropium in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 657 | Novartis Investigative Site | 2012-06 – 2013-01 |
+| [NCT01277523](https://clinicaltrials.gov/study/NCT01277523) | Efficacy and Safety of 2 Doses of Tiotropium Respimat Compared to Placebo in Adolescents With Severe Persistent Asthma | Phase 3 | Completed | 392 | 205.456.09001 Boehringer Ingelheim Investigational Site · 205.456.09002 Boehringer Ingelheim Investigational Site | 2011-01 – 2013-10 |
+| [NCT01634113](https://clinicaltrials.gov/study/NCT01634113) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo in 1 to 5 Year Old Patients With Persistent… | Phase 2 | Completed | 102 | 205.443.09001 Boehringer Ingelheim Investigational Site · 205.443.09002 Boehringer Ingelheim Investigational Site | 2012-07 – 2014-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-tiotropium-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -123,6 +148,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "However, this is established on-label use rather than true repurposing, and the only Philippines registration is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
+| 2026-12-25 | Registered trials in the Philippines: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -74,6 +74,23 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [30055152](https://pubmed.ncbi.nlm.nih.gov/30055152/) | 2018 | Outbreak report | American Journal of Ophthalmology | Outbreak of microsporidial keratoconjunctivitis linked to contaminated swimming pool water in Taiwan; does not evaluate levofloxacin as a treatment |
 
+<!-- review:begin ph-lt-20261225-levofloxacin-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Levofloxacin as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT04403334](https://clinicaltrials.gov/study/NCT04403334) | Postoperative Safety Outcomes of Intraoperative Intracameral Preservative-Free Moxifloxacin Versus Levofloxacin | Phase 4 | Completed | 114 | Peregrine Eye and Laser Instittute | 2018-01-02 – 2018-04-28 |
+| [NCT03474198](https://clinicaltrials.gov/study/NCT03474198) | Two-month Regimens Using Novel Combinations to Augment Treatment Effectiveness for Drug-sensitive Tuberculosis | Phase 2/3 | Completed | 675 | Perpetual Succour Hospital · De La Salle Health Sciences Institute · Lung Center Philippines and 3 more | 2018-03-21 – 2022-01-20 |
+| [NCT00453349](https://clinicaltrials.gov/study/NCT00453349) | A Trial Comparing Moxifloxacin Versus Levofloxacin Plus Metronidazole In Uncomplicated Pelvic Inflammatory Disease | Phase 3 | Completed | 460 | Manila | 2007-01 – 2008-05 |
+| [NCT03828201](https://clinicaltrials.gov/study/NCT03828201) | Efficacy and Tolerability of Bedaquiline, Delamanid, Levofloxacin, Linezolid, and Clofazimine to Treat MDR-TB | Phase 2 | Active Not Recruiting | 271 | TB-HIV Innovations & Clinical Research Foundation Corp | 2022-06-07 – 2027-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-levofloxacin-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +132,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "Levofloxacin's only Philippines registration is cancelled, and label safety data could not be obtained" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "that is registered in the Philippines" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: levofloxacin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5) |
+| 2026-12-25 | Registered trials in the Philippines: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

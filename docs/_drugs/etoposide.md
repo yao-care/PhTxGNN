@@ -132,6 +132,22 @@ Literature for the other candidates (primary pulmonary lymphoma, vaginal botryoi
 
 ---
 
+<!-- review:begin ph-lt-20261225-etoposide-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Etoposide as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00002823](https://clinicaltrials.gov/study/NCT00002823) | Combination Chemotherapy Compared With No Treatment Following Surgery in Treating Patients With Non-small Cell Lung Cancer | Phase 3 | Completed | 3300 | Lung Centre of the Philippines | 1995-02 |
+| [NCT05298423](https://clinicaltrials.gov/study/NCT05298423) | Study of Pembrolizumab/Vibostolimab (MK-7684A) in Combination With Concurrent Chemoradiotherapy Followed by Pembrolizumab/Vibostolimab Versus Concurre… | Phase 3 | Completed | 610 | THE MEDICAL CITY-Cancer Research Center ( Site 3200) · Veterans Memorial Medical Center-Section of Oncology ( Site 3201) | 2022-05-03 – 2026-06-15 |
+| [NCT03519971](https://clinicaltrials.gov/study/NCT03519971) | Study of Durvalumab Given With Chemoradiation Therapy in Patients With Unresectable Non-small Cell Lung Cancer | Phase 3 | Completed | 328 | Research Site | 2018-03-29 – 2026-03-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-etoposide-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -203,6 +219,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "Re-registration or an alternative supply route in the Philippines, since the only licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "The Philippines registration is cancelled, so there is currently no marketed product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
+| 2026-12-25 | Registered trials in the Philippines: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

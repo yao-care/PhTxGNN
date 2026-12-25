@@ -95,6 +95,24 @@ The Phase 3 label on this trial does not translate into direct evidence for the 
 
 ---
 
+<!-- review:begin ph-lt-20261225-tamoxifen-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Tamoxifen as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT00201851](https://clinicaltrials.gov/study/NCT00201851) | Adjuvant Oophorectomy and Tamoxifen in Premenopausal Women With Hormone Receptor-Positive Breast Cancer | Phase 3 | Completed | 740 | Vicente Soto Memorial Medical Center · East Avenue Medical Center · Philippine General Hospital and 2 more | 2004-01 – 2013-05 |
+| [NCT00002777](https://clinicaltrials.gov/study/NCT00002777) | Exemestane Compared With Tamoxifen in Treating Women With Locally Recurrent or Metastatic Breast Cancer | Phase 3 | Completed | 342 | Chong Hua Medical Arts Center | 1996-05 |
+| [NCT00293540](https://clinicaltrials.gov/study/NCT00293540) | Luteal vs Follicular Surgical Oophorectomy and Tamoxifen in Premenopausal Women With Metastatic Hormone Receptor Positive Breast Cancer | Phase 3 | Completed | 249 | East Avenue Medical Center · Jose Reyes · Philippines General Hospital and 2 more | 2006-02 – 2015-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-tamoxifen-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -175,6 +193,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The product is marketed in the Philippines, with 1 valid licence out of 1" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "A regulatory assessment of the cancelled Philippines registration" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-25 | Registered trials in the Philippines: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

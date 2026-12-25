@@ -67,6 +67,24 @@ Currently no related clinical trials registered for this disease.
 
 Currently no related literature available for this disease.
 
+<!-- review:begin ph-lt-20261225-indacaterol-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Indacaterol as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+| [NCT01202188](https://clinicaltrials.gov/study/NCT01202188) | A Study to Assess the Efficacy, Safety and Tolerability of Once-daily (q.d.) QVA149 in Patients With Moderate to Severe Chronic Obstructive Pulmonary… | Phase 3 | Completed | 2144 | Novartis Investigative Site | 2010-09 – 2012-03 |
+| [NCT00846586](https://clinicaltrials.gov/study/NCT00846586) | Efficacy and Safety of Indacaterol Plus Tiotropium Versus Tiotropium Alone in Patients With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 1134 | Novartis Investigator Site | 2009-03 – 2010-03 |
+| [NCT01727141](https://clinicaltrials.gov/study/NCT01727141) | A 12 Week Treatment, Multi-center, Randomized, Double-blind, Parallel-group, Placebo and Active Controlled Study to Assess the Efficacy, Safety, and T… | Phase 3 | Completed | 1042 | Novartis Investigative Site | 2012-11 – 2014-02 |
+| [NCT02892019](https://clinicaltrials.gov/study/NCT02892019) | Efficacy and Safety of Indacaterol Acetate Delivered Via the Concept1 Inhalation Device in Children Greater or Equal to 6 and Less Than 12 Years of Ag… | Phase 2 | Completed | 79 | Novartis Investigative Site | 2017-04-18 – 2019-07-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-indacaterol-1 -->
+
 ## Philippines Market Information
 
 <!-- review:begin ph-lic-20261106-indacaterol-1 -->
@@ -115,6 +133,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "The local licence record for this drug (PNF-xxxx, Indacaterol, single-ingredient) carries no recorded dosage form or approved indication tex" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-12-01 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+| 2026-12-25 | Registered trials in the Philippines: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

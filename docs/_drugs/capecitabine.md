@@ -82,6 +82,31 @@ Currently no related literature available.
 
 <!-- review:end ph-lic-20261106-capecitabine-2 -->
 
+<!-- review:begin ph-lt-20261225-capecitabine-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Capecitabine as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Makati Medical Center ( Site 1609) · THE MEDICAL CITY ( Site 1602) | 2025-06-30 – 2034-12-29 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Metro Davao Medical and Research Center ( Site 2202) · ST. LUKE'S MEDICAL CENTER-Medicine ( Site 2200) | 2024-04-14 – 2032-06-11 |
+| [NCT00399035](https://clinicaltrials.gov/study/NCT00399035) | Cediranib (AZD2171, RECENTIN™) in Addition to Chemotherapy in Patients With Untreated Metastatic Colorectal Cancer | Phase 3 | Completed | 1254 | Research Site | 2006-11 – 2016-08 |
+| [NCT05568095](https://clinicaltrials.gov/study/NCT05568095) | A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Can… | Phase 3 | Completed | 1040 | Research Site | 2022-11-21 – 2026-08-28 |
+| [NCT03221426](https://clinicaltrials.gov/study/NCT03221426) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants With Gastric or Gastroesophageal Junction (GEJ) Ad… | Phase 3 | Completed | 1007 | St. Luke s Medical Center ( Site 0622) | 2017-10-09 – 2025-04-23 |
+| [NCT00829166](https://clinicaltrials.gov/study/NCT00829166) | A Study of Trastuzumab Emtansine Versus Capecitabine + Lapatinib in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 991 | Diliman, Quezon City · Quezon City, Luzon | 2009-02 – 2015-09 |
+| [NCT00080301](https://clinicaltrials.gov/study/NCT00080301) | Novel Epothilone Plus Capecitabine Versus Capecitabine Alone in Patients With Advanced Breast Cancer | Phase 3 | Completed | 752 | Local Institution | 2003-09 – 2008-03 |
+| [NCT05374512](https://clinicaltrials.gov/study/NCT05374512) | A Study of Dato-DXd Versus Investigator's Choice Chemotherapy in Patients With Locally Recurrent Inoperable or Metastatic Triple-negative Breast Cance… | Phase 3 | Active Not Recruiting | 644 | Research Site | 2022-05-16 – 2026-12-31 |
+| [NCT00373113](https://clinicaltrials.gov/study/NCT00373113) | A Clinical Trial Comparing Efficacy And Safety Of Sunitinib And Capecitabine | Phase 3 | Terminated | 482 | Pfizer Investigational Site | 2006-11 – 2011-06 |
+| [NCT04895358](https://clinicaltrials.gov/study/NCT04895358) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy for HR+/HER2- Locally Recurrent Inoperable or Metastatic Breast Ca… | Phase 3 | Active Not Recruiting | 342 | East Avenue Medical Center ( Site 0802) · CARDINAL SANTOS MEDICAL CENTER-Research Room ( Site 0800) | 2021-06-18 – 2027-12-18 |
+| [NCT01450696](https://clinicaltrials.gov/study/NCT01450696) | A Study of Herceptin (Trastuzumab) in Combination With Cisplatin/Capecitabine Chemotherapy in Participants With Human Epidermal Growth Factor Receptor… | Phase 3 | Terminated | 296 | Manila · Pasig | 2011-12 – 2015-08 |
+| [NCT02338245](https://clinicaltrials.gov/study/NCT02338245) | Study of ASLAN001 in Combination With Capecitabine in MBC That Has Failed on Prior Trastuzumab | Phase 2 | Completed | 200 | Philippines | 2014-12-29 – 2016-08-25 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-capecitabine-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -141,6 +166,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-06 | Removed: "The Philippine record is a single-ingredient product with a valid status" | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "for licence PNF-xxxx" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
+| 2026-12-25 | Registered trials in the Philippines: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

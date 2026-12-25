@@ -74,6 +74,31 @@ For context, other lower-ranked predictions had only indirectly related trials, 
 
 Currently no related literature available for polyclonal hyperviscosity syndrome.
 
+<!-- review:begin ph-lt-20261225-moxifloxacin-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Moxifloxacin as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00656747](https://clinicaltrials.gov/study/NCT00656747) | Moxifloxacin Versus Amoxicillin Clavulanic Acid in Treatment of Acute Exacerbation of Chronic Bronchitis | Phase 4 | Completed | 1372 | Manila · Quezon City | 2008-03 – 2010-12 |
+| [NCT04403334](https://clinicaltrials.gov/study/NCT04403334) | Postoperative Safety Outcomes of Intraoperative Intracameral Preservative-Free Moxifloxacin Versus Levofloxacin | Phase 4 | Completed | 114 | Peregrine Eye and Laser Instittute | 2018-01-02 – 2018-04-28 |
+| [NCT01968733](https://clinicaltrials.gov/study/NCT01968733) | Efficacy and Safety Study of Intravenous to Oral Solithromycin (CEM-101) Compared to Intravenous to Oral Moxifloxacin in Treatment of Patients With Co… | Phase 3 | Completed | 863 | Lipa City · EDSA Caloocan City · Cebu City and 2 more | 2013-11 – 2015-09 |
+| [NCT02531438](https://clinicaltrials.gov/study/NCT02531438) | Omadacycline vs Moxifloxacin for the Treatment of CABP (EudraCT #2013-004071-13) | Phase 3 | Completed | 774 | Site 555 · 552 · 554 and 2 more | 2015-11 – 2017-03-10 |
+| [NCT02813694](https://clinicaltrials.gov/study/NCT02813694) | Study to Compare Lefamulin to Moxifloxacin for the Treatment of Adults With Pneumonia | Phase 3 | Completed | 738 | Site 2053 · Site 2055 · Site 2052 and 3 more | 2016-08 – 2018-01 |
+| [NCT02559310](https://clinicaltrials.gov/study/NCT02559310) | Study to Compare Lefamulin to Moxifloxacin (With or Without Linezolid) for the Treatment of Adults With Pneumonia | Phase 3 | Completed | 551 | Site 2005 · Site 2003 · Site 2004 and 2 more | 2015-09 – 2017-05 |
+| [NCT07209761](https://clinicaltrials.gov/study/NCT07209761) | A Study of Quabodepistat-containing Regimens for the Treatment of Drug-resistant Pulmonary Tuberculosis | Phase 3 | Recruiting | 532 | Silang Specialist Medical Center · Tropical Disease Foundation · Lung Center Of The Philippines and 1 more | 2025-10-16 – 2028-09-29 |
+| [NCT00453349](https://clinicaltrials.gov/study/NCT00453349) | A Trial Comparing Moxifloxacin Versus Levofloxacin Plus Metronidazole In Uncomplicated Pelvic Inflammatory Disease | Phase 3 | Completed | 460 | Manila | 2007-01 – 2008-05 |
+| [NCT03338621](https://clinicaltrials.gov/study/NCT03338621) | Trial to Evaluate the Efficacy, Safety and Tolerability of BPaMZ in Drug-Sensitive (DS-TB) Adult Patients and Drug-Resistant (DR-TB) Adult Patients | Phase 2/3 | Completed | 455 | Lung Center of Philippines · Tropical Disease Foundation | 2018-07-30 – 2022-06-10 |
+| [NCT00254566](https://clinicaltrials.gov/study/NCT00254566) | A Trial To Evaluate Two Antibiotics For The Treatment Of Acute Exacerbation Of Chronic Bronchitis (AECB) | Phase 3 | Completed | 398 | Pfizer Investigational Site | 2006-02 – 2008-08 |
+| [NCT02342886](https://clinicaltrials.gov/study/NCT02342886) | Shortening Treatment by Advancing Novel Drugs | Phase 3 | Completed | 284 | Philippine General Hospital · Vincent Balang · Lung Center of Philippines | 2015-02 – 2018-05 |
+| [NCT07595042](https://clinicaltrials.gov/study/NCT07595042) | A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB) | Phase 2 | Not Yet Recruiting | 900 | TB HIV Innovations and Clinical Research Foundation Corp. (Site #: 31981) | 2027-06-30 – 2030-10-23 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 12 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-moxifloxacin-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -124,6 +149,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-06 | Removed: "This is a single-ingredient registration. The record contains no approved indication text, so the indications listed above come from the TxG" | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
+| 2026-12-25 | Registered trials in the Philippines: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

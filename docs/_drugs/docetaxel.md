@@ -86,6 +86,30 @@ Clinical experience supports this, but most of it is in combination. Gemcitabine
 | [19727011](https://pubmed.ncbi.nlm.nih.gov/19727011/) | 2009 | Clinical experience | J Pediatr Hematol Oncol | Gemcitabine plus docetaxel in relapsed or refractory pediatric sarcomas |
 | [26154614](https://pubmed.ncbi.nlm.nih.gov/26154614/) | 2015 | Preclinical | Pediatr Blood Cancer | Pediatric Preclinical Testing Program comparison of cabazitaxel and docetaxel in vitro and in vivo |
 
+<!-- review:begin ph-lt-20261225-docetaxel-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Docetaxel as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | University Of Santo Tomas · Rizal Medical Center · Veterans Memorial Medical Ctr | 2011-11-08 – 2024-11-28 |
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Cebu Doctors University Hospital | 2008-04 – 2014-07 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | San Juan de Dios Hospital;Oncology Unit · East Avenue Medical Center | 2014-01-31 – 2021-06-04 |
+| [NCT00076388](https://clinicaltrials.gov/study/NCT00076388) | Iressa Versus Docetaxel (Taxotere) | Phase 3 | Completed | 1440 | Research Site | 2004-02 – 2007-10 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Cebu Cancer Institute; Perpetual Succour Hospital · Cardinal Santos Medical Center | 2010-07-31 – 2016-09-16 |
+| [NCT03221426](https://clinicaltrials.gov/study/NCT03221426) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants With Gastric or Gastroesophageal Junction (GEJ) Ad… | Phase 3 | Completed | 1007 | St. Luke s Medical Center ( Site 0622) | 2017-10-09 – 2025-04-23 |
+| [NCT00567190](https://clinicaltrials.gov/study/NCT00567190) | A Study to Evaluate Pertuzumab + Trastuzumab + Docetaxel vs. Placebo + Trastuzumab + Docetaxel in Previously Untreated HER2-Positive Metastatic Breast… | Phase 3 | Completed | 808 | Cebu Cancer Institute; Perpetual Succour Hospital · Veterans Memorial Medical Center; Oncology · St Luke'S Medical Centre; Oncology | 2008-02-12 – 2018-11-23 |
+| [NCT03084237](https://clinicaltrials.gov/study/NCT03084237) | Compare Efficacy, Safety and Immunogenicity of HLX02 and Herceptin in Previously Untreated HER2 +Overexpressing Metastatic Breast Cancer | Phase 3 | Completed | 652 | Metro Davao Medical and Research Center, Inc. · Cardinal Santos Medical Center · Manila Doctors Hospital and 2 more | 2016-11 – 2021-09-28 |
+| [NCT06074588](https://clinicaltrials.gov/study/NCT06074588) | Sacituzumab Tirumotecan (MK-2870) Versus Chemotherapy in Previously Treated Advanced or Metastatic Nonsquamous Non-small Cell Lung Cancer (NSCLC) With… | Phase 3 | Active Not Recruiting | 556 | THE MEDICAL CITY ILOILO-The Medical City Iloilo - Clinical and Translational Research Institute-Ilo ( Site 3600) · Manila Doctors Hospital-Clinical Trial Office ( Site 3604) · Asian Hospital and Medical Center ( Site 3605) and 3 more | 2023-11-12 – 2030-03-11 |
+| [NCT00781612](https://clinicaltrials.gov/study/NCT00781612) | A Safety Extension Study of Trastuzumab Emtansine in Participants Previously Treated With Trastuzumab Emtansine Alone or in Combination With Other Ant… | Phase 2 | Active Not Recruiting | 378 | Cebu Cancer Institute · Veterans Memorial Medical Ctr · Cardinal Santos Medical Center | 2008-10-16 – 2027-06-30 |
+| [NCT00565448](https://clinicaltrials.gov/study/NCT00565448) | Docetaxel in Combination With Cisplatin-5-fluorouracil for the Induction Treatment of Nasopharyngeal Carcinoma in Children and Adolescents | Phase 2 | Completed | 75 | Investigational Site Number 608002 | 2007-11 – 2012-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 11 trials found, 11 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-docetaxel-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -148,6 +172,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
 | 2026-12-01 | “…for the locally marketed product” → from the DOH-FDA Philippines | Corrected | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-25 | Registered trials in the Philippines: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

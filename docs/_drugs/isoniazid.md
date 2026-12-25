@@ -85,6 +85,29 @@ None of the publications is an RCT. Those most relevant to the predicted indicat
 | [10084173](https://pubmed.ncbi.nlm.nih.gov/10084173/) | 1999 | Case report + review | Rev Rhum (Engl Ed) | Polyarthritis after intravesical BCG immunotherapy, review of 26 cases |
 | [8136810](https://pubmed.ncbi.nlm.nih.gov/8136810/) | 1993 | Case series | Rev Rhum (Ed Fr) | Polyarthritis in 4 patients after intravesical BCG for bladder carcinoma |
 
+<!-- review:begin ph-lt-20261225-isoniazid-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Isoniazid as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT03568383](https://clinicaltrials.gov/study/NCT03568383) | Protecting Households On Exposure to Newly Diagnosed Index Multidrug-Resistant Tuberculosis Patients | Phase 3 | Completed | 5832 | TB HIV Innovations and Clinical Research Foundation Corp. | 2019-06-13 – 2026-11-17 |
+| [NCT03474198](https://clinicaltrials.gov/study/NCT03474198) | Two-month Regimens Using Novel Combinations to Augment Treatment Effectiveness for Drug-sensitive Tuberculosis | Phase 2/3 | Completed | 675 | Perpetual Succour Hospital · De La Salle Health Sciences Institute · Lung Center Philippines and 3 more | 2018-03-21 – 2022-01-20 |
+| [NCT00130247](https://clinicaltrials.gov/study/NCT00130247) | Tuberculosis Treatment Shortening Trial | Phase 3 | Completed | 394 | Makati Medical Center | 2002-04-08 – 2008-11-28 |
+| [NCT02342886](https://clinicaltrials.gov/study/NCT02342886) | Shortening Treatment by Advancing Novel Drugs | Phase 3 | Completed | 284 | Philippine General Hospital · Vincent Balang · Lung Center of Philippines | 2015-02 – 2018-05 |
+| [NCT07595042](https://clinicaltrials.gov/study/NCT07595042) | A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB) | Phase 2 | Not Yet Recruiting | 900 | TB HIV Innovations and Clinical Research Foundation Corp. (Site #: 31981) | 2027-06-30 – 2030-10-23 |
+| [NCT06192160](https://clinicaltrials.gov/study/NCT06192160) | Trial of Novel Regimens for the Treatment of Pulmonary Tuberculosis | Phase 2 | Suspended | 341 | 31981, TB HIV Innovations and Clinical Research Foundation Corp. | 2025-03-11 – 2028-01-03 |
+| [NCT05383742](https://clinicaltrials.gov/study/NCT05383742) | Trial of a Six-Month Regimen of High-Dose Rifampicin, High-Dose Isoniazid, Linezolid, and Pyrazinamide Versus a Standard Nine-Month Regimen for the Tr… | Phase 2 | Recruiting | 330 | TB HIV Innovations and Clinical Research Foundation Corp (Site ID: 31981) | 2023-12-07 – 2030-03-05 |
+| [NCT04504851](https://clinicaltrials.gov/study/NCT04504851) | Rosuvastatin Evaluation as a Tuberculosis Treatment Adjunct | Phase 2 | Unknown | 154 | Tropical Disease Foundation · De La Salle Health Sciences Institute · Lung Center Philippines | 2020-08-12 – 2021-03-31 |
+| [NCT05971602](https://clinicaltrials.gov/study/NCT05971602) | Efficacy and Safety Evaluation of Two to Four Months of Treatment With the Combination Regimens of DBOS and PBOS in Adults With Pulmonary Tuberculosis | Phase 2 | Terminated | 93 | Tropical Disease Foundation · Lung Center of the Philippines · Silang Specialist Medical Center | 2023-07-26 – 2025-02-06 |
+| [NCT01311505](https://clinicaltrials.gov/study/NCT01311505) | Bioequivalence Study Comparing Rifampicin In A Fixed-Dose Combination (Rifampicin+Isoniazid, Myrin© 2) And The Reference Drug (Rifampicin, Rimactane®) | Phase 1 | Completed | 21 | Pfizer Investigational Site | 2011-04 – 2011-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-isoniazid-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -150,6 +173,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "Clarify the regulatory pathway given that the only registration (PNF-xxxx) is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "The Philippines registration is cancelled, and s" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
+| 2026-12-25 | Registered trials in the Philippines: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

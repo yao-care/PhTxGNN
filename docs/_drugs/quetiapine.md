@@ -92,6 +92,28 @@ One of the reports (PMID 11212595) describes quetiapine *worsening* obsessive-co
 
 ---
 
+<!-- review:begin ph-lt-20261225-quetiapine-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Quetiapine as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00314184](https://clinicaltrials.gov/study/NCT00314184) | Quetiapine Fumarate Bipolar Maintenance Monotherapy | Phase 3 | Completed | 1255 | Research Site | 2005-03 – 2007-07 |
+| [NCT00206141](https://clinicaltrials.gov/study/NCT00206141) | Seroquel in Bipolar Depression Versus Lithium | Phase 3 | Completed | 672 | Research Site | 2005-08 – 2007-05 |
+| [NCT00314210](https://clinicaltrials.gov/study/NCT00314210) | Safety and Efficacy Maintenance Study of Quetiapine SR to Treat GAD Patients. | Phase 3 | Completed | 575 | Research Site | 2006-03 – 2007-08 |
+| [NCT00206115](https://clinicaltrials.gov/study/NCT00206115) | SR-Registration Study 1, ROW: Efficacy and Safety of Seroquel® in the Treatment of Patients With Schizophrenia | Phase 3 | Completed | 535 | Research Site | 2004-11 – 2005-12 |
+| [NCT00351169](https://clinicaltrials.gov/study/NCT00351169) | Efficacy of Seroquel SR in Combination With an Antidepressant in Treatment of Major Depressive Disorder | Phase 3 | Completed | 450 | Research Site | 2006-05 – 2007-06 |
+| [NCT00227305](https://clinicaltrials.gov/study/NCT00227305) | Quetiapine Fumarate (SEROQUEL) in the Treatment of Adolescent Patients With Schizophrenia and Bipolar I Disorder | Phase 3 | Completed | 381 | Research Site | 2004-08 – 2007-12 |
+| [NCT00704509](https://clinicaltrials.gov/study/NCT00704509) | Efficacy of Bifeprunox in Patients With Schizophrenia | Phase 3 | Terminated | 346 | PH004 · PH001 · PH002 and 2 more | 2008-06 – 2009-11 |
+| [NCT00090324](https://clinicaltrials.gov/study/NCT00090324) | Quetiapine Fumarate (SEROQUEL) Compared to Placebo in the Treatment of Adolescent Patients With Schizophrenia | Phase 3 | Completed | 249 | Research Site | 2004-09 – 2007-06 |
+| [NCT00622245](https://clinicaltrials.gov/study/NCT00622245) | Efficacy and Safety of Lu AA34893 in Patients With Bipolar Depression | Phase 2 | Terminated | 166 | PH002 · PH003 · PH001 | 2008-01 – 2009-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 9 trials found, 9 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-quetiapine-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -159,6 +181,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-12-01 | Removed: "One registration is on record, and it is valid (1 valid registration of 1)" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Quetiapine is marketed in the Philippines, with 1 valid registration of 1 on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
+| 2026-12-25 | Registered trials in the Philippines: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

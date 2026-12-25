@@ -68,6 +68,21 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin ph-lt-20261225-lansoprazole-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Lansoprazole as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT03050359](https://clinicaltrials.gov/study/NCT03050359) | Comparison of TAK-438 (Vonoprazan) to Lansoprazole in the Treatment of Duodenal Ulcer Participants With or Without Helicobacter Pylori Infection | Phase 3 | Completed | 533 | Cebu Doctors University Hospital · St. Luke's Medical Center Global City · De La Salle University Medical Center and 3 more | 2017-04-05 – 2019-07-19 |
+| [NCT03050307](https://clinicaltrials.gov/study/NCT03050307) | Comparison of TAK-438 (Vonoprazan) to Lansoprazole in the Treatment of Gastric Ulcer Participants With or Without Helicobacter Pylori Infection | Phase 3 | Completed | 234 | Cebu Doctors University Hospital · St. Luke's Medical Center Global City · De La Salle University Medical Center and 3 more | 2017-04-17 – 2020-05-26 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 2 trials found, 2 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-lansoprazole-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -106,11 +121,12 @@ The prediction has no supporting clinical trials or publications, and duodenal o
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prevacid (lansoprazole) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71ba78cb-7e46-43eb-9425-fa130f537f84) |
+| 2026-12-25 | Registered trials in the Philippines: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,22 @@ Currently no related literature available for retinal dystrophy.
 
 ---
 
+<!-- review:begin ph-lt-20261225-paliperidone-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Paliperidone as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01193153](https://clinicaltrials.gov/study/NCT01193153) | A Study to Evaluate the Efficacy of Paliperidone Palmitate in the Prevention of Relapse of the Symptoms of Schizoaffective Disorder | Phase 3 | Completed | 667 | Cebu · Davao City · Iloilo City and 1 more | 2010-09 – 2013-10 |
+| [NCT01051531](https://clinicaltrials.gov/study/NCT01051531) | A Safety, Tolerability, and Treatment Response Study of Paliperidone Palmitate Administered to Patients With Schizophrenia | Phase 3 | Completed | 546 | Pasig · Pasig National Capitol Region | 2010-04-22 – 2013-05-17 |
+| [NCT00412373](https://clinicaltrials.gov/study/NCT00412373) | Evaluation of Effectiveness and Safety of Flexible-dose Paliperidone Extended Release in Patients With Schizoaffective Disorder. | Phase 3 | Completed | 307 | Davao City · Mandaluyong · Manila and 1 more | 2006-12 – 2008-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-paliperidone-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -159,6 +175,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "Clarification of why the local registration was cancelled, and of the available dosage forms" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "dosage form or for this registration" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
+| 2026-12-25 | Registered trials in the Philippines: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

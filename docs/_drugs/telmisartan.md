@@ -60,6 +60,23 @@ According to the Mechanism of Action section of the US FDA-approved prescribing 
 
 Prinzmetal angina is caused by spasm of the coronary arteries. A plausible link is ARB-mediated vasodilation and improved endothelial function, and telmisartan is also reported to have partial PPARγ activity. However, this link is speculative. No trials or publications were retrieved to show that telmisartan prevents or treats coronary vasospasm. The prediction therefore rests on the model score alone.
 
+<!-- review:begin ph-lt-20261225-telmisartan-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Telmisartan as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.0702 De La Salle University Medical Center · 502.373.0700 Philippine General Hospital · 502.373.0701 Manila Doctors Hospital, Room 3 Annex and 3 more | 2001-11 |
+| [NCT00865020](https://clinicaltrials.gov/study/NCT00865020) | Efficacy and Safety of Aliskiren 300 mg Compared to Telmisartan 80 mg After 1 Week of Treatment Withdrawal | Phase 4 | Completed | 822 | Investigative Site | 2009-03 – 2010-06 |
+| [NCT00558428](https://clinicaltrials.gov/study/NCT00558428) | Telmisartan/Amlodipine (80/5) vs. Telmisartan/Amlodipine (40/5) vs. Amlodipine 10 or 5 in Resistant Hypertension | Phase 3 | Completed | 1098 | 1235.5.63006 Boehringer Ingelheim Investigational Site · 1235.5.63001 Boehringer Ingelheim Investigational Site · 1235.5.63002 Boehringer Ingelheim Investigational Site and 5 more | 2007-10 |
+| [NCT00614380](https://clinicaltrials.gov/study/NCT00614380) | Open Label Study Telmisartan and Amlodipine in Hypertension | Phase 3 | Completed | 976 | 1235.7.63006 Boehringer Ingelheim Investigational Site · 1235.7.63001 Boehringer Ingelheim Investigational Site · 1235.7.63002 Boehringer Ingelheim Investigational Site and 5 more | 2008-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-telmisartan-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -133,6 +150,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The only Philippines registration is cancelled, and label-based safety data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Confirmation of current regulatory and market availability, since the only registration found is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
+| 2026-12-25 | Registered trials in the Philippines: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

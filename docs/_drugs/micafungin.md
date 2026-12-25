@@ -80,6 +80,20 @@ Currently no related clinical trials registered.
 | [29109159](https://pubmed.ncbi.nlm.nih.gov/29109159/) | 2018 | Cohort | Antimicrob Agents Chemother | Multi-institutional study showing overtreatment of asymptomatic candiduria, which guidelines do not recommend treating with antifungals |
 | [39781278](https://pubmed.ncbi.nlm.nih.gov/39781278/) | 2025 | Epidemiology / susceptibility study | Ther Adv Infect Dis | Distribution and antifungal susceptibility of Candida species in vulvovaginal candidiasis and UTI in Hanoi, Vietnam |
 
+<!-- review:begin ph-lt-20261225-micafungin-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Micafungin as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00815516](https://clinicaltrials.gov/study/NCT00815516) | Study to Compare the Efficacy and Safety of Micafungin Versus Conventional Amphotericin B for the Treatment of Neonatal Candidiasis | Phase 3 | Terminated | 30 | Philippine General Hospital | 2013-02 – 2014-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 1 trial found, 1 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-micafungin-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -136,6 +150,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The only Philippines registration is cancelled, and no label safety data were available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Clarification of the cancelled registration status and the current availability of micafungin in the Philippines" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
+| 2026-12-25 | Registered trials in the Philippines: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

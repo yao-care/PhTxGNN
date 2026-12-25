@@ -73,6 +73,30 @@ Currently no related literature available.
 
 <!-- review:end ph-lic-20261106-dexamethasone-1 -->
 
+<!-- review:begin ph-lt-20261225-dexamethasone-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Dexamethasone as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT07543458](https://clinicaltrials.gov/study/NCT07543458) | Treatments for Moderate and Severe Dengue | Phase 3 | Not Yet Recruiting | 8800 | San Lazaro Hospital | 2027-03-01 – 2031-07-31 |
+| [NCT00366834](https://clinicaltrials.gov/study/NCT00366834) | Intravenous And Oral Casopitant (GW679769) For The Prevention Of Chemotherapy Induced Nausea And Vomiting | Phase 3 | Completed | 1840 | GSK Investigational Site | 2006-07 – 2009-10 |
+| [NCT00431236](https://clinicaltrials.gov/study/NCT00431236) | A Study of the Drug Casopitant for the Prevention of Nausea Caused By Cisplatin-Based Highly Emetogenic Chemotherapy | Phase 3 | Completed | 810 | GSK Investigational Site | 2006-11-06 – 2007-10-09 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT00168324](https://clinicaltrials.gov/study/NCT00168324) | A Study of the Safety and Efficacy of a New Treatment for Macular Edema Resulting From Retinal Vein Occlusion | Phase 3 | Completed | 599 | Makati | 2004-10-01 – 2008-10-01 |
+| [NCT00452569](https://clinicaltrials.gov/study/NCT00452569) | Efficacy and Safety Study of 3 Thalidomide Doses for the Treatment of Relapsed Refractory Multiple Myeloma | Phase 3 | Completed | 499 | Department of Internal Medicine - Baguio General Hospital & Medical Center · Chong Hua Hospital · Doctors Clinic Makati Medical Center and 3 more | 2006-02-01 – 2009-01-01 |
+| [NCT00168389](https://clinicaltrials.gov/study/NCT00168389) | A Study of the Safety and Efficacy of a New Treatment for Diabetic Macular Edema | Phase 3 | Completed | 494 | Rockwell Center, Makati | 2005-02 – 2012-06 |
+| [NCT02121262](https://clinicaltrials.gov/study/NCT02121262) | A Safety and Efficacy Study of Dexamethasone Versus Laser Photocoagulation in Participants With Diabetic Macular Edema | Phase 3 | Completed | 284 | Asian Eye Institute · Peregrine Eye and Laser Institute | 2016-01-08 – 2019-11-01 |
+| [NCT00104403](https://clinicaltrials.gov/study/NCT00104403) | Study Of Prevention of Chemo-Induced Nausea and Vomiting Caused By Moderately Emetogenic Chemotherapy | Phase 2 | Completed | 722 | GSK Investigational Site | 2004-12 – 2006-01 |
+| [NCT00169572](https://clinicaltrials.gov/study/NCT00169572) | Study for The Prevention Of Nausea in Cancer Patients Receiving Highly Emetogenic Cisplatin Based Chemotherapy | Phase 2 | Completed | 492 | GSK Investigational Site | 2005-02 |
+| [NCT00775411](https://clinicaltrials.gov/study/NCT00775411) | Safety and Efficacy of a New Therapy as Adjunctive Therapy to Anti-vascular Endothelial Growth Factor (Anti-VEGF) in Subjects With Wet Age-Related Mac… | Phase 2 | Completed | 44 | Manila | 2008-11 – 2010-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 11 trials found, 11 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-dexamethasone-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -118,6 +142,7 @@ Below is the review log for this page: statements checked against official Phili
 |------|------|------|------|
 | 2026-11-24 | Removed: "At least one valid single-ingredient authorization is on record, and the drug is marketed in the Philippines" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
+| 2026-12-25 | Registered trials in the Philippines: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

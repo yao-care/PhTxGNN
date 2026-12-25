@@ -50,6 +50,22 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 | Philippines Market Status | Listed in the Philippine National Formulary (PNF entries: 1) – FDA Philippines registration status is not included in this data |
 | Number of PNF Entries | 1 |
 
+<!-- review:begin ph-lt-20261225-olodaterol-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Olodaterol as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.63007 Boehringer Ingelheim Investigational Site · 1237.19.63001 Boehringer Ingelheim Investigational Site · 1237.19.63003 Boehringer Ingelheim Investigational Site and 4 more | 2015-01-13 – 2017-03-29 |
+| [NCT00796653](https://clinicaltrials.gov/study/NCT00796653) | Safety and Efficacy of BI 1744 CL in Patients With Chronic Obstructive Pulmonary Disease II | Phase 3 | Completed | 937 | 1222.14.5802 Boehringer Ingelheim Investigational Site · 1222.14.5803 Boehringer Ingelheim Investigational Site · 1222.14.5801 Boehringer Ingelheim Investigational Site | 2009-01 |
+| [NCT00793624](https://clinicaltrials.gov/study/NCT00793624) | Safety and Efficacy of BI 1744 CL in Patients With Chronic Obstructive Pulmonary Disease I | Phase 3 | Completed | 906 | 1222.13.3203 Boehringer Ingelheim Investigational Site · 1222.13.3201 Boehringer Ingelheim Investigational Site · 1222.13.3202 Boehringer Ingelheim Investigational Site | 2009-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-olodaterol-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -81,6 +97,7 @@ Below is the review log for this page: statements checked against official Phili
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Dosage form and approved indication text are not recorded for this registration" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
+| 2026-12-25 | Registered trials in the Philippines: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

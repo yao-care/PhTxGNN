@@ -92,6 +92,22 @@ For reference, selected publications from lower-ranked predictions are below.
 | [12698575](https://pubmed.ncbi.nlm.nih.gov/12698575/) | 2002 | Preclinical study | Antibiot Khimioter | Azithromycin was highly active in experimental brucellosis |
 | [32826651](https://pubmed.ncbi.nlm.nih.gov/32826651/) | 2021 | Case report | Cornea | Diagnosis of microsporidial keratoconjunctivitis; does not show azithromycin efficacy |
 
+<!-- review:begin ph-lt-20261225-azithromycin-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Azithromycin as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT05677282](https://clinicaltrials.gov/study/NCT05677282) | Single Dose Antibiotic Treatment of Acute Watery Diarrhea, Rifaximin Versus Azithromycin, With Loperamide Adjunct | Phase 4 | Active Not Recruiting | 128 | Fort Magsaysay & Camp Aguinaldo | 2022-10-28 – 2026-12 |
+| [NCT00254566](https://clinicaltrials.gov/study/NCT00254566) | A Trial To Evaluate Two Antibiotics For The Treatment Of Acute Exacerbation Of Chronic Bronchitis (AECB) | Phase 3 | Completed | 398 | Pfizer Investigational Site | 2006-02 – 2008-08 |
+| [NCT00140023](https://clinicaltrials.gov/study/NCT00140023) | Azithromycin Microspheres in Patients With Low Risk Community Acquired Pneumonia | Phase 3 | Completed | 47 | Pfizer Investigational Site | 2005-09 – 2006-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-azithromycin-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -152,6 +168,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The strongest alternative direction (sickle cell disease) has only withdrawn trials and indirect evidence" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "The record shows one valid single-ingredient registration" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+| 2026-12-25 | Registered trials in the Philippines: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

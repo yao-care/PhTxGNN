@@ -76,6 +76,22 @@ Currently no related clinical trials registered for the top predicted indication
 
 Currently no related literature available for the top predicted indication.
 
+<!-- review:begin ph-lt-20261225-olanzapine-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Olanzapine as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00391222](https://clinicaltrials.gov/study/NCT00391222) | A Study to Evaluate the Efficacy and Safety of Risperidone for the Prevention of Mood Episodes in the Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 585 | Iloilo City · Mandaluyong · Mandaue City | 2006-11 – 2009-04 |
+| [NCT00615433](https://clinicaltrials.gov/study/NCT00615433) | Lurasidone HCl A Phase 3 Study of Patients With Acute Schizophrenia | Phase 3 | Completed | 478 | Davao Medical School Foundation Hospital · Makati Medical Center · National Center for Mental Health and 1 more | 2008-01 – 2010-01 |
+| [NCT00770744](https://clinicaltrials.gov/study/NCT00770744) | Efficacy of Lu 31-130 in Patients With Schizophrenia | Phase 2 | Completed | 93 | PH002 · PH001 | 2008-09 – 2009-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 3 trials found, 3 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-olanzapine-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -139,6 +155,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The only Philippine registration is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "(reason for cancellation)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-25 | Registered trials in the Philippines: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

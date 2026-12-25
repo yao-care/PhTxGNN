@@ -93,6 +93,29 @@ Of the trials compiled, the following are the most relevant (up to 10 shown).
 
 Note: PMID 38669232, a meta-analysis on aripiprazole or bupropion augmentation, is marked as retracted and was excluded from the table.
 
+<!-- review:begin ph-lt-20261225-aripiprazole-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Aripiprazole as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00484471](https://clinicaltrials.gov/study/NCT00484471) | ABLE: Abilify in Bipolar Disorder for Long-term Effectiveness | Phase 4 | Completed | 127 | National Center for Mental Health · Philippine General Hospital · University of Sto. Tomas Hospital and 1 more | 2007-10 – 2012-11 |
+| [NCT02069977](https://clinicaltrials.gov/study/NCT02069977) | Study to Evaluate the Efficacy and Safety of Aripiprazole | Phase 4 | Unknown | 79 | Medical City · Philippine Children's Medical Center | 2014-02 – 2016-02 |
+| [NCT00731549](https://clinicaltrials.gov/study/NCT00731549) | Intramuscular Depot Formulation of Aripiprazole as Maintenance Treatment in Patients With Schizophrenia | Phase 3 | Completed | 1081 | Bataan · Mandaluyong · Quezon City and 1 more | 2008-12 – 2013-11 |
+| [NCT00705783](https://clinicaltrials.gov/study/NCT00705783) | Intramuscular Depot Formulation of Aripiprazole as Maintenance Treatment in Patients With Schizophrenia | Phase 3 | Completed | 843 | Otsuka Investigational Site | 2008-07 – 2011-02 |
+| [NCT01129882](https://clinicaltrials.gov/study/NCT01129882) | An Open-Label, Multicenter, Rollover, Long-term Study of Aripiprazole Intramuscular Depot in Participants With Schizophrenia | Phase 3 | Completed | 709 | Mandaluyong · Iloilo City · Mariveles | 2010-06-24 – 2018-12-06 |
+| [NCT01122927](https://clinicaltrials.gov/study/NCT01122927) | Safety and Tolerability of Aripiprazole in Adolescents With Schizophrenia or Children and Adolescents With Bipolar I Disorder, Manic or Mixed Episode… | Phase 3 | Terminated | 524 | Study Site | 2010-07 – 2014-09 |
+| [NCT01149655](https://clinicaltrials.gov/study/NCT01149655) | Efficacy & Safety Study of Oral Aripiprazole in Adolescents With Schizophrenia | Phase 3 | Completed | 252 | Study Site | 2011-07 – 2013-12 |
+| [NCT01111552](https://clinicaltrials.gov/study/NCT01111552) | Study to Evaluate the Efficacy, Safety and Tolerability of an Oral Aripiprazole/Escitalopram Combination Therapy in Participants With Major Depressive… | Phase 3 | Terminated | 237 | Quezon City | 2010-07-29 – 2011-09-27 |
+| [NCT00905307](https://clinicaltrials.gov/study/NCT00905307) | Study to Evaluate the Efficacy, Safety, and Tolerability of Oral OPC-34712 and Aripiprazole for Treatment of Acute Schizophrenia | Phase 2 | Completed | 459 | Study Site | 2009-07 – 2010-11 |
+| [NCT01490086](https://clinicaltrials.gov/study/NCT01490086) | RP5063 in Subjects With Schizophrenia or Schizoaffective Disorder | Phase 2 | Completed | 234 | Reviva site | 2011-12 – 2013-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 10 trials found, 10 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-aripiprazole-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -155,6 +178,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "However, the only Philippines registration is cancelled and there is no local label information, so local use cannot proceed without further" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "since the sole registration (PNF-xxxx) is cancelled, and determine whether a new or reinstated registration is needed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-20 | "Detailed mechanism data was not available in the drug-level records compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
+| 2026-12-25 | Registered trials in the Philippines: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

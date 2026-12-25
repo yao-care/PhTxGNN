@@ -69,6 +69,24 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin ph-lt-20261225-salbutamol-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Salbutamol as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT00273962](https://clinicaltrials.gov/study/NCT00273962) | A Comparison of Combivent UDV (Ipratropium 500mcg and Salbutamol 2.5mg) and Salbutamol UDV Alone (2.5mg) | Phase 4 | Completed | 500 | Jose Reyes Memorial Medical Center · Philippine General Hospital · Amang Rodriguez Hospital and 7 more | 2002-05 – 2003-11 |
+| [NCT01091337](https://clinicaltrials.gov/study/NCT01091337) | Comparative Study on the Efficacy and Safety of Procaterol Versus Salbutamol Given Via Metered Dose Inhaler With Spacer in the Management of Acute Ast… | Phase 4 | Completed | 96 | Philippine General Hospital | 2006-05 – 2009-09 |
+| [NCT01120691](https://clinicaltrials.gov/study/NCT01120691) | Effect of QVA149 Versus NVA237 and Tiotropium on Chronic Obstructive Pulmonary Disorder (COPD) Exacerbations | Phase 3 | Completed | 2224 | Novartis Investigative Site | 2010-04 – 2012-07 |
+| [NCT01613326](https://clinicaltrials.gov/study/NCT01613326) | Efficacy, Safety, and Tolerability of NVA237 Compared to Tiotropium in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 657 | Novartis Investigative Site | 2012-06 – 2013-01 |
+| [NCT06261957](https://clinicaltrials.gov/study/NCT06261957) | A Study to Assess and Compare Safety and Tolerability of 3 Months Treatment With Salbutamol Administered Via MDI Containing Propellant HFA-152a or HFA… | Phase 3 | Completed | 471 | GSK Investigational Site | 2024-05-31 – 2025-09-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 5 trials found, 5 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-salbutamol-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -135,6 +153,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "The only record is cancelled, and no dosage form or approved indication text is on file" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "The product is also not currently registered in the Philippines" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
+| 2026-12-25 | Registered trials in the Philippines: 5 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

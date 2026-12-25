@@ -72,6 +72,23 @@ Currently no related clinical trials registered.
 | [2714863](https://pubmed.ncbi.nlm.nih.gov/2714863/) | 1989 | Case report | Infection | AIDS patient with *M. kansasii* lung disease complicated by *Pneumocystis* pneumonia; recovered on a multidrug regimen including clofazimine, with trimethoprim-sulfamethoxazole added for the pneumonia |
 | [11363899](https://pubmed.ncbi.nlm.nih.gov/11363899/) | 1996 | Review | PI Perspective | General update on opportunistic infections; no abstract available |
 
+<!-- review:begin ph-lt-20261225-clofazimine-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Clofazimine as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01290744](https://clinicaltrials.gov/study/NCT01290744) | Effect of Additional Clofazimine on Erythema Nodosum Leprosum (ENL) Reactions in Leprosy | Phase 4 | Completed | 100 | Cebu Skin Clinic | 2010-08 – 2015-03 |
+| [NCT03474198](https://clinicaltrials.gov/study/NCT03474198) | Two-month Regimens Using Novel Combinations to Augment Treatment Effectiveness for Drug-sensitive Tuberculosis | Phase 2/3 | Completed | 675 | Perpetual Succour Hospital · De La Salle Health Sciences Institute · Lung Center Philippines and 3 more | 2018-03-21 – 2022-01-20 |
+| [NCT03828201](https://clinicaltrials.gov/study/NCT03828201) | Efficacy and Tolerability of Bedaquiline, Delamanid, Levofloxacin, Linezolid, and Clofazimine to Treat MDR-TB | Phase 2 | Active Not Recruiting | 271 | TB-HIV Innovations & Clinical Research Foundation Corp | 2022-06-07 – 2027-05 |
+| [NCT05007821](https://clinicaltrials.gov/study/NCT05007821) | Linezolid Dosing Strategies in Drug-Resistant TB | Phase 2 | Completed | 138 | De La Salle Health Science Institute Angelo King Medical Research Center (DLSHSI-AKMRC) (Site ID: 31981) | 2022-09-27 – 2026-01-13 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 4 trials found, 4 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-clofazimine-1 -->
+
 ## Philippines Market Information
 
 <!-- licenses:begin -->
@@ -108,11 +125,12 @@ The prediction score is very high, but there are no clinical trials, no study of
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for clofazimine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lamprene (clofazimine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e07448f-f888-4747-80ab-570c1b621250) |
+| 2026-12-25 | Registered trials in the Philippines: 4 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

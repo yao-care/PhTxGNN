@@ -79,6 +79,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin ph-lt-20261225-metformin-1 -->
+
+## Clinical Trials Registered in the Philippines
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov that name Metformin as a studied intervention and that have at least one trial site in the Philippines. It is not the same as the “Clinical Trial Evidence” section on this page: that section covers trials of the indications predicted by the model, with no country filter, while this table answers whether this drug has registered trials in the Philippines. Trial titles and site names are quoted from the registry entry and are not translated. A registered trial is not evidence that the drug works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial site in the Philippines | Period |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT01438814](https://clinicaltrials.gov/study/NCT01438814) | Linagliptin in Combination With Metformin in Treatment Naive Patients With Type 2 Diabetes Mellitus and Insufficient Glycaemic Control | Phase 4 | Completed | 689 | 1218.60.63001 Boehringer Ingelheim Investigational Site · 1218.60.63004 Boehringer Ingelheim Investigational Site · 1218.60.63003 Boehringer Ingelheim Investigational Site and 2 more | 2011-11 – 2013-03 |
+| [NCT00386100](https://clinicaltrials.gov/study/NCT00386100) | A Type 2 Diabetes Study of the Longer-Term Glycemic Effect of AVANDAMET vs. Metformin | Phase 4 | Completed | 688 | GSK Investigational Site | 2006-10 – 2009-09 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT00568984](https://clinicaltrials.gov/study/NCT00568984) | Efficacy and Safety of Repaglinide and Metformin Combined in Type 2 Diabetes | Phase 4 | Completed | 324 | Novo Nordisk Investigational Site | 2002-11-21 – 2003-11-10 |
+| [NCT01512979](https://clinicaltrials.gov/study/NCT01512979) | Linagliptin and Metformin Versus Linagliptin in Newly Diagnosed, Untreated Type 2 Diabetes | Phase 4 | Completed | 316 | 1218.83.63001 Boehringer Ingelheim Investigational Site · 1218.83.63007 Boehringer Ingelheim Investigational Site · 1218.83.63003 Boehringer Ingelheim Investigational Site and 4 more | 2012-01 – 2013-04 |
+| [NCT00679939](https://clinicaltrials.gov/study/NCT00679939) | Study In Postmenopausal Women With Type 2 Diabetes Looking At Approved Diabetes Drugs And How They Affect Bone Health | Phase 4 | Completed | 226 | GSK Investigational Site | 2008-04-21 – 2010-09-16 |
+| [NCT00856284](https://clinicaltrials.gov/study/NCT00856284) | Efficacy and Safety of Alogliptin Plus Metformin Compared to Glipizide Plus Metformin in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 2639 | Manila | 2009-03 – 2012-10 |
+| [NCT00968812](https://clinicaltrials.gov/study/NCT00968812) | CANagliflozin Treatment And Trial Analysis-Sulfonylurea (CANTATA-SU) SGLT2 Add-on to Metformin Versus Glimepiride | Phase 3 | Completed | 1452 | Cebu · Marikina City · Pasay and 1 more | 2009-09 – 2013-01 |
+| [NCT01719003](https://clinicaltrials.gov/study/NCT01719003) | Safety and Efficacy Study of Empagliflozin and Metformin for 24 Weeks in Treatment Naive Patients With Type 2 Diabetes | Phase 3 | Completed | 1413 | 1276.1.63009 Boehringer Ingelheim Investigational Site · 1276.1.63002 Boehringer Ingelheim Investigational Site · 1276.1.63004 Boehringer Ingelheim Investigational Site and 6 more | 2012-10 – 2014-12 |
+| [NCT00327015](https://clinicaltrials.gov/study/NCT00327015) | A Phase 3 Study of BMS-477118 in Combination With Metformin in Subjects With Type 2 Diabetes Who Are Not Controlled With Diet and Exercise | Phase 3 | Completed | 1306 | Local Institution | 2006-05 – 2008-12 |
+| [NCT00838903](https://clinicaltrials.gov/study/NCT00838903) | Efficacy and Safety of Albiglutide in Treatment of Type 2 Diabetes | Phase 3 | Completed | 1049 | GSK Investigational Site | 2009-02 – 2013-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Philippines AND AREA[StudyType]INTERVENTIONAL); 28 trials found, 12 shown, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end ph-lt-20261225-metformin-1 -->
+
 ## Philippines Market Information
 
 <!-- review:begin ph-lic-20261106-metformin-3 -->
@@ -150,6 +175,7 @@ Below is the review log for this page: statements checked against official Phili
 | 2026-11-24 | Removed: "Clarification of the current regulatory status in the Philippines, since the only registration is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-24 | Removed: "Only one registration is on record, and it is cancelled. Dosage form and approved indication text are not available" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Philippine National Formulary (DOH)](https://pnf.doh.gov.ph/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
+| 2026-12-25 | Registered trials in the Philippines: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
