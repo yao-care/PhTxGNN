@@ -1,7 +1,1379 @@
 {
-  "generated": "2026-12-25T07:06:12.250286+00:00",
-  "count": 1713,
+  "generated": "2026-12-25T19:07:11.768840+00:00",
+  "count": 1747,
   "news": [
+    {
+      "id": "4dd6ca826b50",
+      "title": "Patrizia Cornacchione Contributes to ESTRO Guidelines on Radiotherapy for Merkel Cell Carcinoma",
+      "published": "2026-12-25T18:40:42+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PYmpZRV96eFdOTDhfUVRMWTRQelNUaU9pOEQtM3ZVLW0xWm9KQWVuY0puczMtLU5VVnI5bjlqUmdjbGUxMnl2a3h5VElXU1FzOVdiMEo4Y1VCeVp2dDMtMHlQMkt2ZWRLcTJ5RjNMY1ZlbHpN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9de8c385da73",
+      "title": "Yüksel Ürün: 2026 EAU Guidelines – Adjuvant Immunotherapy in Renal Cell Carcinoma",
+      "published": "2026-12-25T17:38:25+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01VlBFRUlxSTk1WV9aNGtjdHExc242QWw5SVhBcUdnSldxeU1LRmdyRUZ5dEpxWk8zeFhQcFJtMTdsRkFRSUlpODRaZjZwdEdEM3A4ZUxlczEyLUZEaTc2a25uZzRfYU92Zld3WkItX1NQZGUzUzI4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7272ae9de287",
+      "title": "Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.",
+      "published": "2026-12-25T16:53:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "761915bea7a3",
+      "title": "Awake Videolaryngoscopy for Laryngeal Spindle Cell Carcinoma: A Case Report and Focused Literature Review",
+      "published": "2026-12-25T14:43:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEdXMGM3d3laUWlLZFdCN0xEVFExb3lPNjdvTzZvbU83eXFKUGNhMTllcFIzSDlYOWZVOUp3alpqUmpyUmFBRXcwQVhKTlN1aUFxZnZwTmxNVlcza1FNSDd3XzZWeWZ4RE9Fb2pyQlVNamkwYUVmWk80RXo4OVVBOExiYVRINmxfbTVFNDVkWG9oZ3NGOUFlcUlMRGlVN1FpMVBlWktTRFRjUmtGMjNfM3doTEZlVnUxMDlvQ3JPU0xOT0RrN0ZlSUdONzR1dHdDM1dkYzRjdHdCc2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b045e1a1210",
+      "title": "Liver Disease Stage at Diagnosis Tied to Later Complications",
+      "published": "2026-12-25T12:02:08+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlZpUXNxeHVsb3pOS0NmbjhibUZTZWFEb0wtdXZzUHRUTEVXaG1QWml1dkxwNmZXQTl6T2otSDMxeHBBMTBrcUpZcjQ2MldEYWlCQklDZG02YjdmUm80WnFlQ3JWYjNfSml0SDFZekRsbXVjUzdvVEhsRk1fSl91NU55SEZfMkl6NWJ0S2VQbEFJNkdZYTN0Mnp4RXNtclRVY0dEQU1tSjVWa2c0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "liver disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "844bca91680f",
+      "title": "Ninth annual Jingle for Janet continues to benefit Cholangiocarcinoma Foundation - Journal Times",
+      "published": "2026-12-25T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Journal Times",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVndieHBSZTlyS0Jzdk9JVE1OeUloM00zaExTOUtlYmtpWjZzdUh0S20teUlhME5ndFZ1aHAzZmVjOGFBZzBXMzdhOXEzZHBJZWE4R0gxNUNscUE5ajRVc1NkcGZCUUwyY29pQUZNMzdQNzBvZWgwMmNRQm5Wck9kd1FfSWdfdV83bVFLT1Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cholangiocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f68503ca2a29",
+      "title": "Liver Cancer Prevention Must Move Beyond Viruses, Researchers Warn - citybuzz -",
+      "published": "2026-12-25T10:13:15+00:00",
+      "sources": [
+        {
+          "name": "citybuzz -",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVVTV3hGM0xKQUExWThZU1F5YjZRYjZnLXlaeVlnX3JNcjhLRGlreUJpdC1HaEEtS1kwUzh6ZEdiOUU3bGFZZFoxZDd2RHVKZlhzY2xyazBXZ3d4cTRxVkZRMXZTWG9GTHFFLTlWSzVITTdTSDBPQmxObnJSYV9LMUU5Y25pcUNzMDB1eHc1NFByT2Zqd1BVdGlnbmFxRnNSTEZN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff647b69e57c",
+      "title": "GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment",
+      "published": "2026-12-25T08:53:03+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aadf8ac1591c",
+      "title": "Northern Vietnam experiences severe cold: Doctors at Bach Mai Hospital warn that stroke can easily be mistaken for a common cold.",
+      "published": "2026-12-25T03:31:04+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efc16099d54c",
+      "title": "Early recognition of acute rhinosinusitis is crucial to avoid confusing it with the common cold.",
+      "published": "2026-12-25T00:46:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82c47b10d115",
+      "title": "Surgery Linked to Better Local Control in Hypopharyngeal Cancer Cohort",
+      "published": "2026-12-24T23:20:03+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTdZR0VZQWUtSV90dnNJclFOVlVBTVU4NDl1cXdhZ0FFR3VRdWZESXlxUGlvUlQwRl9lemkwTy1jalk5TzJYLTRuRXZhdWRqWVVpVmg4T3R2d3ZrRGEwWlNPeDF0S2pYR1BaT2RnWTJxYmhxaUVoZWh5OHh2TWlUWTVHU0IzV2gyanVlT1dNQ2tDNmRJVEpCc0k0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3bd3a2a18ee",
+      "title": "Pavlos Msaouel: Seven 2026 Papers in Renal Medullary Carcinoma",
+      "published": "2026-12-24T22:37:18+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYy0wYkt6Z1dDdlo1d0ZBTUQ4NFgtdlljNjhYODFJbGthLUtqQXo4VG03ZHpFajEtZ1pjVGJRSG1ac2hHNGE2SUFFNFYwN3NTa0ZjcWVNdDVmajRuaWM5dlNqcTV3dXRUZFZfVzYzTnlIWE82MkpSYkYwdm0tendLbWZxRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8badd74f3d5c",
+      "title": "Riccardo Campi։ Discussing the 2026 Updated EAU Guidelines on Adjuvant ICI Combination Therapy for Renal Cell Carcinoma",
+      "published": "2026-12-24T22:10:21+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qbmY0T0ZVc2ZZejk3R281a081Wk80QkJOSXpjSTY5cjl2X2Y0Zk10ekxoUzNEY0QxN1hjcUh5amdiWjNQcWR0MTVyeUtEeGhRZEpDOWl6RHQwZFJScmhXU1BKUGhLTFYwdV9Ec3ZFanJCcFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cebdf74f06d4",
+      "title": "Pavlos Msaouel։ Discussing Advances in the Treatment and Management of Renal Medullary Carcinoma in 2026",
+      "published": "2026-12-24T21:46:14+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nMDVUcnJwUzBNOU1mY0hGVGMwM3g1MHBoZGpYenNtQnkzSDVqZ1RIU3FIdEFsUnFzazZjY1JNeE92Ym1HQzlPM0NIcTRVODhxZHZWMk5QOUtIdGJkMnVyUks5clpSTUFjblB3VDE2LUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75e6512c4052",
+      "title": "Ann Silk: Evolving Role of Immunotherapy in Cutaneous Squamous Cell Carcinoma",
+      "published": "2026-12-24T21:23:58+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkS0R4M1hCUDQxTHl4bXMwbExSWGpCRlR5Z2VHcjltVWZ4bGRXQ2hhV0FGaDJxazNZMUpDT2VRQXVGSmY3MGlWdG00NzJvRjdURkQ0ZTVXT2hfejZ1SnpqT19OcGx0a2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a9046385297",
+      "title": "An 11-year-old boy with a swollen abdomen was diagnosed with cancer; his parents were stunned when they learned about his habits.",
+      "published": "2026-12-24T21:17:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOFd6YVR5RGdWWW9fMGxxZ2lUTlVNejJMWVRGRS1JMDh3OVZFaUx6aHZKbjN2bkNiTzFDS0ZyS1V0bGMxMS1HYlk3RmtvRGEzeVkxNDNPUHduM2NJTlNzaEZidEhoN3ZBQXd6ZlVpQWJDamxPTDJRNU9SZTlVRFRrcXZzaE5CVjZOMDFzeWt1QTB0WHVUMUJXUjdIWkNYRjZvZmhsRnVQemJJbS1CQzNnY1NnMDZFSVAx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0826c0b33f71",
+      "title": "Liver cancer prevention must look beyond viral infections",
+      "published": "2026-12-24T18:38:16+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dfcef57846b",
+      "title": "The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - Knoxville News Sentinel",
+      "published": "2026-12-24T18:05:03+00:00",
+      "sources": [
+        {
+          "name": "Knoxville News Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5"
+        },
+        {
+          "name": "The Fayetteville Observer",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVRXdElZWXV2azVZaXFQRkNPdFZnSldCZFBsM0l1ZXZmTkdFbFlZT09VMVpPZEJKM1JnYThjdVdJX0VUbHp4SFdVbzJGbzJQTy1sNXdEcWY2Rnc0WHhkWEczWUtLUzJpeGxCSXlYV21hSjRMSmFZRGU4QmZtN1dLSGhQSEtlalFsYmkwSFdKVGxDRlBBQ0N2amF5T2NRd2Y2QUN3ODNBUGh6bEZwbW8wQTRBYVZiM0xDMTFzUktBeWxQeklXbGZXWjQwb1NVek1xdzdHTlA4OEpOeDN1SC1ubEx1VWh4MUlVdHJEOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e387958e2f1",
+      "title": "Diabetes Burnout Scores Rise Across CKM Stages in Adults With Type 2 Diabetes",
+      "published": "2026-12-24T11:30:06+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQW5QRTFGU1VVY1duU3JPZWZIU2tDMUQ1a2lFeTdiaHZZVjlWLWVlZU82OGR3N0ZrellOMS0zTlR1MmtndzBhZWV4WHQ3enlmaE9XYlotY3IzZC0zYzhBYUNqRGlkZ2JMRFk2RHEwUW9lUk9vOHB2UVhxeHZsMWFZV21ZM1JXMDFxOUVGcGFiejFzdERuZndJdUttR2RsRVF1QVBOdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "aa26047e9797",
+      "title": "Shared Cardiomyopathy Variants, Different Heart Findings in Father and Daughter",
+      "published": "2026-12-24T10:07:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0R4bElOdUZ1MXlmeFRYa1MyOG9IeDZ6NVkwM3FVdTU5ZXZoeXFNeFNWVVVZWmVtU2VzTWdPdkpNSE1ieW45YzctYThEQ0lnRFRYM1BndTRfX3ZzVl9FVS1lbXYwNWxWYml0REg2X1hvVHZmWThyNWFWQTR4MVpxcjZfTUppLVJ6Q2FRSmVxSnFxR1RHSV9ZdldsY1ctVlFxVFpwYkhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "667468d13fae",
+      "title": "Healthy plant-based diet cuts heart disease and diabetes risk even with ultra-processed foods",
+      "published": "2026-12-24T07:19:30+00:00",
+      "sources": [
+        {
+          "name": "infohub.kz",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOGt1RjNzMDhUbzFsYzNZUTJrcjJ5bVVUMi1YZHFYbEhsdDJnd0NJX3Y4Z19ISmVSWE1VZVRtTXVKUFhmWlNxT0dCQ2RkQnRSM3hrSHZHMVdYejB5UjRyNDJPZGk1cFRjMVpKWXpZa3JyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "abc58e2c365d",
+      "title": "Circulating Tumor DNA: Experts Explore Current Clinical Role in Surgical Oncology - General Surgery News",
+      "published": "2026-12-24T05:00:46+00:00",
+      "sources": [
+        {
+          "name": "General Surgery News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWk5EWF9ra09ySW9rSWI2Rk10dUMyckxmSHFINlBhRjVFbUhSOVIzUVRCaTNUWi03a1dXRU1IbTZWMUM2S0x3dmZGX3UzeGFTSkJrVnVIcHpfUFZpdUk4ZUZrVVM0TjU2aXBLTTA1OThUU0VLRlBpZXdadnhhemIwVjJSSXJ4MXF2OFJ1RTVodHd1SDN3QlFfQkVQY21XQWpKRFNLMlhSZHZRVTFZVUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59b9db6c3f71",
+      "title": "mTOR Blockade Boosts FGFR Inhibition in Preclinical Cholangiocarcinoma Models",
+      "published": "2026-12-24T03:39:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cholangiocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e1cd2beda0e",
+      "title": "HBV Biomarkers May Refine Hepatitis B Treatment-Stop Decisions",
+      "published": "2026-12-24T00:34:32+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHlSVzdVQ1Jxa1ZocnptWnd1WmdzZFlfRl9WMVl0dFRkdDc5R05kZi1XQU1OYWVBZVZHUlBRbWoycWpvNEVFZ2pTZWpwbGZZSXBaZm91a1QyZHh0VkNEazd3VFIyTmlsdVBPdG9hT253V3BpV2RuX19sZXNic0VJSGNfS1BwRlFSSXN3d0ZNdU8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6af6d54b7837",
+      "title": "What is primary sclerosing cholangitis, the liver disease Russell Hoult had?",
+      "published": "2026-12-24T00:10:00+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "liver disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sclerosing cholangitis",
+          "keyword": "sclerosing cholangitis",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "fomepizole",
+              "name": "Fomepizole",
+              "url": "/drugs/fomepizole/"
+            },
+            {
+              "slug": "mecobalamin",
+              "name": "Mecobalamin",
+              "url": "/drugs/mecobalamin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1c8419b09df",
+      "title": "COPD Muscle Shows Broad mRNA Response to Aerobic Training",
+      "published": "2026-12-23T16:50:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZWw5dWRRZWtUTHppUHNMUThETlhvMnJqOC1tSU5JbjcwcllZc24zMkQ3N2owdVpyYzVFQ01vd3JRTmxaQVJJdXlYaURWdnk1Qno0QVpXTGFiTzUxVDRoMkkwbUhrcnZ5S3N3dHliU0RsY2drR3ZhNjhxZ3pCbVhHcnUwTE1saHVvd2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4524f11f707b",
+      "title": "Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies",
+      "published": "2026-12-23T13:23:13+00:00",
+      "sources": [
+        {
+          "name": "Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOaUNqQ2dxU3h4S1g1UkEwbXd3b2tJaVJsWU15NEo4RWhmOXVlOVM1ZDhtQ3B4Ylk4TzhhV0ZyN0FpWUNxSjdmaXZINkxjYm5pUnNzM3NmNUNLY3V6aU5EaTN0bVZpVlZvMEhHaXlsQzBORUFMd2NSWjZQbkFUSmIybHBneUFacThJcXpDMTlIMkZnVFJUaXFETzhIVnZwcTBOQjhUbW4td1g4SlJhVS1hbUlSeDNhT0locUxtWDctZlhpMmc3R3NXMTM2UDhOR3RTYU50Y29Kbmd1SG5PUUE0Mk9nVjdQVTloY0g2ZGtSQ0JkYUthUm1hZkZtcnFZLW5yVXlYX3ZScjVwOXlYMnhUSEdHTjNVc2tvOXhlZmN2OVpCeDhzZTZ2V1UtZW1JamVyN3RFX0RMdHFjbDhWZ0J5MGJCU0RXVEdFTm90eEFlZnh1ZjgxNUxYRC1TMDdya1JHRzM2MmFmYXc4ajdZdmZ2R1dHMjktUnpBbWlXdWxnUE4zS0Z2S3dF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a8408b33665f",
+      "title": "Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah",
+      "published": "2026-12-23T10:39:54+00:00",
+      "sources": [
+        {
+          "name": "GhanaWeb",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candidiasis",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78c3823856fc",
+      "title": "Clinical Insights Into Diabetes and Obstructive Airway Diseases: Exploring the Overlap",
+      "published": "2026-12-23T10:21:36+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4a8f5c0e8fd7",
+      "title": "NYC Reports First Drop in Chronic Hepatitis B Cases in Five Years - Bushwick Daily",
+      "published": "2026-12-23T08:19:42+00:00",
+      "sources": [
+        {
+          "name": "Bushwick Daily",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1288d4215e4e",
+      "title": "Juan Valle: Registration Open for the 2027 Seattle Cholangiocarcinoma Symposium at Fred Hutch",
+      "published": "2026-12-22T19:16:26+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cholangiocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e249be60eb5",
+      "title": "China approves first targeted hepatitis B fibrosis drug - BioWorld News",
+      "published": "2026-12-22T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "BioWorld News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmtlaC12LTBtdGFyck9qcF8wVUZwc21aakc2RngzbEx2TEZKWTJWX0ZPZFJXbGVPalgxVXVwbzVhanJDSF91XzZZYXNfUWxQLUloNGxzOW9xaW5DRG16VEFELUJLVk5vOGdBMDJWbzA1QUNtalJCMWJzeFdyeXNjenpGejRpTk82emR3dVc5cGhtdVI4WDZrOVVXWm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "332afdc5fb6f",
+      "title": "Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета",
+      "published": "2026-12-22T16:39:00+00:00",
+      "sources": [
+        {
+          "name": "Судово-юридична газета",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9a27363e2755",
+      "title": "The ABC Score of Perihilar Cholangiocarcinoma: From Surgical Resectability to Personalized Treatment",
+      "published": "2026-12-22T13:00:16+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cholangiocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "612436f55559",
+      "title": "Liver Cancer Deaths Could Rise at Least 55% by 2040 Without Stronger Prevention and Early Detection Policies",
+      "published": "2026-12-22T09:02:36+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "548ef29dbbe5",
+      "title": "Aligos Therapeutics (NASDAQ:ALGS) Sets Sights on 2027 Hepatitis B Study Milestones",
+      "published": "2026-12-22T07:22:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOXZIU0lpWkhhVUZwZ2dWMnJoM2hVX2hBTmtpQ2Z5c2ppaG5hUGt2MXpIMVd3U0EtbDAyeDJ6MlFFeGxxTWNLQmhCdk1yVDdGTGJndURyeW03R0xSX19OTUoyenV6MVBib2IxWWhxSng4UDBnTkZ1bTMtQ1lEMThmb1I5LWpzRU1WUlhUb0NpcTE1TTZPa293UVMtaW9lcDhDeEhCUDdvVHZ4OTRwX3lpZWpQdXVPX09DNWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "41105a9134f0",
+      "title": "Hepatitis B: Silent infection Zimbabwe must not overlook",
+      "published": "2026-12-21T22:02:47+00:00",
+      "sources": [
+        {
+          "name": "Herald.co.zw",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaE85XzNrbkloZktyTXB0cVVkTUVUazFUZzdwVkcxSEpXR0hxQko0OFg4OFdkR0VzbF9CemVvZVB5c0JUWWc3aFlsb3ptajNGOWFBdUc3UW9lMFhLWlV0bC1YQUdGMDVPVmttc1pUQkhJcGt0TS04LXVDcXU1YmNnT3JzemVCeU9vTkU0cm5oWnE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "33af8bcd6ba1",
+      "title": "Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues",
+      "published": "2026-12-21T14:45:34+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "chronic rhinosinusitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "tetracycline",
+              "name": "Tetracycline",
+              "url": "/drugs/tetracycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b78502d1d77",
+      "title": "Clinical association of miR-4791 and FGL1 expression in hepatitis B infection and preliminary regulatory evidence in HepG2 cells",
+      "published": "2026-12-21T13:49:39+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlZvVlk3UmgzX0hkOEthamtXODNDRktnRlIyTUFYSm5ISWtBS3BWckExU1BwTGhjVV9lS2g0WHFSRTRWRkdfcHdPSjVUa2xsbzRMRE5QRXlYbGI3cFZj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver disease",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "44b331a0f126",
+      "title": "Doctors warn of the risk of antibiotic abuse when treating sinusitis",
+      "published": "2026-12-19T09:03:59+00:00",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5a33ee757859",
       "title": "Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune",
@@ -1965,67 +3337,6 @@
       ]
     },
     {
-      "id": "6af6d54b7837",
-      "title": "What is primary sclerosing cholangitis, the liver disease Russell Hoult had?",
-      "published": "2026-12-24T00:10:34+00:00",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver disease",
-          "keyword": "liver disease",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "sclerosing cholangitis",
-          "keyword": "sclerosing cholangitis",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "fomepizole",
-              "name": "Fomepizole",
-              "url": "/drugs/fomepizole/"
-            },
-            {
-              "slug": "mecobalamin",
-              "name": "Mecobalamin",
-              "url": "/drugs/mecobalamin/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d885af839ebd",
       "title": "Former Premier League goalkeeper Russell Hoult dies aged 54 after long battle with cancer - Daily Mail",
       "published": "2026-12-23T20:42:00+00:00",
@@ -3012,25 +4323,6 @@
               "url": "/drugs/isoxsuprine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "332afdc5fb6f",
-      "title": "Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета",
-      "published": "2026-12-22T16:39:00+00:00",
-      "sources": [
-        {
-          "name": "Судово-юридична газета",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver disease",
-          "keyword": "hepatitis",
-          "related_drugs": []
         }
       ]
     },
@@ -11196,25 +12488,6 @@
       ]
     },
     {
-      "id": "4a8f5c0e8fd7",
-      "title": "NYC Reports First Drop in Chronic Hepatitis B Cases in Five Years - Bushwick Daily",
-      "published": "2026-12-23T08:19:42+00:00",
-      "sources": [
-        {
-          "name": "Bushwick Daily",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver disease",
-          "keyword": "hepatitis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "b254c95b46bf",
       "title": "Development and internal validation of a hypertension risk score among Ethiopian women aged 15–49 years",
       "published": "2026-12-23T06:14:44+00:00",
@@ -11564,61 +12837,6 @@
           "name": "liver disease",
           "keyword": "hepatitis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "612436f55559",
-      "title": "Liver Cancer Deaths Could Rise at Least 55% by 2040 Without Stronger Prevention and Early Detection Policies",
-      "published": "2026-12-22T09:02:36+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzI4anR0Sl90THdoOXhVWXV5ekt1R2p3X2NWaFdNZmQyLTJndGl0VUhlOG02M3NIcFVqS0huRU9Eb0RVc3gyV1F5M2JmZFB3amxpWFV5ZUUtRDVwV1VKRlJuMmlSS1d5VkdSR080TFpUUzFLU09jNnFYMTJoSGVsZ1pocE1uMmJFenc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
         }
       ]
     },
@@ -13293,41 +14511,6 @@
       ]
     },
     {
-      "id": "33af8bcd6ba1",
-      "title": "Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues",
-      "published": "2026-12-21T14:45:34+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic rhinosinusitis",
-          "keyword": "chronic rhinosinusitis",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "colistin",
-              "name": "Colistin",
-              "url": "/drugs/colistin/"
-            },
-            {
-              "slug": "tetracycline",
-              "name": "Tetracycline",
-              "url": "/drugs/tetracycline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3dfdd4ba11a3",
       "title": "Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report",
       "published": "2026-12-21T14:06:35+00:00",
@@ -13629,31 +14812,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "44b331a0f126",
-      "title": "Doctors warn of the risk of antibiotic abuse when treating sinusitis",
-      "published": "2026-12-19T09:03:59+00:00",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusitis",
-          "related_drugs": [
-            {
-              "slug": "colistin",
-              "name": "Colistin",
-              "url": "/drugs/colistin/"
             }
           ]
         }

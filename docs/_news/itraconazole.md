@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Itraconazole. 1 predicted indications."
 permalink: /news/itraconazole/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Itraconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Itraconazole?">
-<strong>Itraconazole</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Itraconazole</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Itraconazole with the latest
 <p><a href="{{ '/drugs/itraconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “candidiasis” → original (approved) indication</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+---
 
 ### [Cal Thrush, Michigan State Spartans - Pro Football Network](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zSENnX1VGWXRsLTVaemFZTS1oVXZ1eWo1QWJQSWEzMFNudEFpTlRYTjRRd2ZUaHcxMWVYdVlzeDc1YkhCQVgyeWZYODh6THFGWFJSSEtEQVNCMHN2Nm11Wjd5MA?oc=5)
 

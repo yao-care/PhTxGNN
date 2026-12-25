@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 18 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 19 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Shared Cardiomyopathy Variants, Different Heart Findings in Father and Daughter](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0R4bElOdUZ1MXlmeFRYa1MyOG9IeDZ6NVkwM3FVdTU5ZXZoeXFNeFNWVVVZWmVtU2VzTWdPdkpNSE1ieW45YzctYThEQ0lnRFRYM1BndTRfX3ZzVl9FVS1lbXYwNWxWYml0REg2X1hvVHZmWThyNWFWQTR4MVpxcjZfTUppLVJ6Q2FRSmVxSnFxR1RHSV9ZdldsY1ctVlFxVFpwYkhB?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0R4bElOdUZ1MXlmeFRYa1MyOG9IeDZ6NVkwM3FVdTU5ZXZoeXFNeFNWVVVZWmVtU2VzTWdPdkpNSE1ieW45YzctYThEQ0lnRFRYM1BndTRfX3ZzVl9FVS1lbXYwNWxWYml0REg2X1hvVHZmWThyNWFWQTR4MVpxcjZfTUppLVJ6Q2FRSmVxSnFxR1RHSV9ZdldsY1ctVlFxVFpwYkhB?oc=5)
+
+---
 
 ### [Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
 

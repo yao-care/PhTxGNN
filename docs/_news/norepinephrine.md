@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norepinephrine. 3 predicted indications."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Norepinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Norepinephrine?">
-<strong>Norepinephrine</strong> currently has <strong>30 news articles</strong>, with 3 predicted indications.
+<strong>Norepinephrine</strong> currently has <strong>32 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Norepinephrine with the late
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+---
+
+### [COPD Muscle Shows Broad mRNA Response to Aerobic Training](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZWw5dWRRZWtUTHppUHNMUThETlhvMnJqOC1tSU5JbjcwcllZc24zMkQ3N2owdVpyYzVFQ01vd3JRTmxaQVJJdXlYaURWdnk1Qno0QVpXTGFiTzUxVDRoMkkwbUhrcnZ5S3N3dHliU0RsY2drR3ZhNjhxZ3pCbVhHcnUwTE1saHVvd2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZWw5dWRRZWtUTHppUHNMUThETlhvMnJqOC1tSU5JbjcwcllZc24zMkQ3N2owdVpyYzVFQ01vd3JRTmxaQVJJdXlYaURWdnk1Qno0QVpXTGFiTzUxVDRoMkkwbUhrcnZ5S3N3dHliU0RsY2drR3ZhNjhxZ3pCbVhHcnUwTE1saHVvd2c?oc=5)
+
+---
 
 ### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
 

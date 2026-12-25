@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Lactulose News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 
 ## Related News (50)
 
+### [Ninth annual Jingle for Janet continues to benefit Cholangiocarcinoma Foundation - Journal Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVndieHBSZTlyS0Jzdk9JVE1OeUloM00zaExTOUtlYmtpWjZzdUh0S20teUlhME5ndFZ1aHAzZmVjOGFBZzBXMzdhOXEzZHBJZWE4R0gxNUNscUE5ajRVc1NkcGZCUUwyY29pQUZNMzdQNzBvZWgwMmNRQm5Wck9kd1FfSWdfdV83bVFLT1Jn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Journal Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVndieHBSZTlyS0Jzdk9JVE1OeUloM00zaExTOUtlYmtpWjZzdUh0S20teUlhME5ndFZ1aHAzZmVjOGFBZzBXMzdhOXEzZHBJZWE4R0gxNUNscUE5ajRVc1NkcGZCUUwyY29pQUZNMzdQNzBvZWgwMmNRQm5Wck9kd1FfSWdfdV83bVFLT1Jn?oc=5)
+
+---
+
+### [mTOR Blockade Boosts FGFR Inhibition in Preclinical Cholangiocarcinoma Models](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
+
+---
+
+### [Juan Valle: Registration Open for the 2027 Seattle Cholangiocarcinoma Symposium at Fred Hutch](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+---
+
 ### [Where bile duct cancer starts offers clues to which mutations drive its growth - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3NRNzJqYnZBaXRfdldhNnc5bno5LUpzQlQ1T3BvVHBkNUFFaWFYSXZTM2NHYVA1MU9qeE9YS3BoWjcybHN4LUpXNzUtMnNULWZYNGhBcWV2LWdOVUxTa3FISkVlT2JRRE1qVWNlcmF0M1dsYXJTVnFMc2N4MGh3QW5R?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
@@ -49,6 +79,16 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3NRNzJqYnZBaXRfdldhNnc5bno5LUpzQlQ1T3BvVHBkNUFFaWFYSXZTM2NHYVA1MU9qeE9YS3BoWjcybHN4LUpXNzUtMnNULWZYNGhBcWV2LWdOVUxTa3FISkVlT2JRRE1qVWNlcmF0M1dsYXJTVnFMc2N4MGh3QW5R?oc=5)
+
+---
+
+### [The ABC Score of Perihilar Cholangiocarcinoma: From Surgical Resectability to Personalized Treatment](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFNReVV
 <span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
 
 Source: [cedarnews.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0QweWNPd0pPZjFzNS1mS0lvUzhqX3JualU4c1FqYmhadktBTVZleV9kS2hfQWprc0xPdXdKdThhb2FmUjUyLW9IV2JQekltbnBQWUV4cGRVOVZsY2R1R20wc2Vxc2VtcndpUjMyNVpqeFhXZkFmamk4Wmk2ejRmc0R1S0FmVWVySV9nV1Q5cldQQ2diMHQyMmoxY2dYVGM?oc=5) · [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
-
----
-
-### [New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZzlTUHRlMlljWF9sWS1YY3NQQlFuRE9HcTk3VGxVLVhpMG5sQjA1X2RDenEwUFpjd2hVOHVRajdFQ3lqX2sxZTVMNHltU2RwOWNnYk5mVWY3eXVlUXhaY0dVdmU0X29mSzBEZmUzeldOMUwyaTZINWQ1cC1ENHoxYUR0Ty1HWG9yZkZMVDRkR2FJdzRQVFlFUjB1V04xam85R3FnY0RlT2pDZnpHdFdtWHZzbnFnU1ZKbXBQQURyTWg0REl1YURtX0hPVUVGelF1ampvTXp4VUJrM2FucnY1ag?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cholangiocarcinoma</span>
-
-<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZzlTUHRlMlljWF9sWS1YY3NQQlFuRE9HcTk3VGxVLVhpMG5sQjA1X2RDenEwUFpjd2hVOHVRajdFQ3lqX2sxZTVMNHltU2RwOWNnYk5mVWY3eXVlUXhaY0dVdmU0X29mSzBEZmUzeldOMUwyaTZINWQ1cC1ENHoxYUR0Ty1HWG9yZkZMVDRkR2FJdzRQVFlFUjB1V04xam85R3FnY0RlT2pDZnpHdFdtWHZzbnFnU1ZKbXBQQURyTWg0REl1YURtX0hPVUVGelF1ampvTXp4VUJrM2FucnY1ag?oc=5)
-
----
-
-### [Model favors conventional biomarker testing over sequencing in advanced intrahepatic cholangiocarcinoma](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVB1YTNKT1BQRndtTDFjNzA0SFFBOEh3a21KVjlMZWd5NHhkYUZvdGYwTmx5U2FyYkg2SHZVTnNXdmRCczdmbWhtcDROYW1DaTdvczJYbGdCcHhvWGIwemk3WldmSldGODBTY3J0WEpjbk1YenNEMmRITXVWa3lXQ2ZySHBGZVZYcXdOaURVa0RnbHlESXpfcjNvWFFzWkhQcUZMU0pER2N5ekpuemw2a25qdHFhai1kaGxhWE9zNjFoUlBHRmpZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cholangiocarcinoma</span>
-
-<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVB1YTNKT1BQRndtTDFjNzA0SFFBOEh3a21KVjlMZWd5NHhkYUZvdGYwTmx5U2FyYkg2SHZVTnNXdmRCczdmbWhtcDROYW1DaTdvczJYbGdCcHhvWGIwemk3WldmSldGODBTY3J0WEpjbk1YenNEMmRITXVWa3lXQ2ZySHBGZVZYcXdOaURVa0RnbHlESXpfcjNvWFFzWkhQcUZMU0pER2N5ekpuemw2a25qdHFhai1kaGxhWE9zNjFoUlBHRmpZ?oc=5)
-
----
-
-### [Cholangiocarcinoma Clinical Trials Update 2026: Phase-Wise](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTBuajgxYU5zRThFaTNCYU1NSlBmT2ZmcG1XRjctME1nNXdQNFBKYl91NnRYTkNLZ0tCaXZNTjltLUhGMFRvN2dzcnR0VnN6MXF4VlZaSlBNTllaRncySXQ4Q1ZTUXZvOS1tRDJLa2puWUdLRnpBUlUzdEJsS3JpclEwZnFZV0JUSG5kZjUxdlZvVmtwdnVDeg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cholangiocarcinoma</span>
-
-<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTBuajgxYU5zRThFaTNCYU1NSlBmT2ZmcG1XRjctME1nNXdQNFBKYl91NnRYTkNLZ0tCaXZNTjltLUhGMFRvN2dzcnR0VnN6MXF4VlZaSlBNTllaRncySXQ4Q1ZTUXZvOS1tRDJLa2puWUdLRnpBUlUzdEJsS3JpclEwZnFZV0JUSG5kZjUxdlZvVmtwdnVDeg?oc=5)
-
----
-
-### [Solute carrier family 25A18 deficiency promotes cholangiocarcinoma progression and reduces gemcitabine sensitivity by impairing transforming growth factor beta receptor 1 ubiquitination and degradation - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pV19uTUVfbkF3TE1TWmE0ekJjZzE4UmlrMUZUT3VPS0VXYlhuR2FnTGwtXzJaNHBjQzhQZjFxRk9KZ1cwdEZ6d3dMbF8wa3kwSERnMFdzTUhjUzE5cXRDR3ZLSHl4Z2daMlE?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Gemcitabine</span> <span class="news-indication-tag">cholangiocarcinoma</span>
-
-<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pV19uTUVfbkF3TE1TWmE0ekJjZzE4UmlrMUZUT3VPS0VXYlhuR2FnTGwtXzJaNHBjQzhQZjFxRk9KZ1cwdEZ6d3dMbF8wa3kwSERnMFdzTUhjUzE5cXRDR3ZLSHl4Z2daMlE?oc=5)
 
 ---
 

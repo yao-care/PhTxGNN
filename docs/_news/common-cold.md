@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 5 articles, 2 related drugs."
+description: "Health news about common cold. 7 articles, 2 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>common cold</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Northern Vietnam experiences severe cold: Doctors at Bach Mai Hospital warn that stroke can easily be mistaken for a common cold.](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
+
+---
+
+### [Early recognition of acute rhinosinusitis is crucial to avoid confusing it with the common cold.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
+
+---
 
 ### [Doctors warn of worrying risks from symptoms resembling the common cold.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjBaSFVpVEFzQ0t4N29SU0VxWGdyVUxkdXk0al9fR1B5eDloRjFSVVFRNnQ1dy14aWJadWk0a09GY0t0SXhDVC1zYUJ0T0Rqal9EQU05MmQxYUg2eFNEZk1CTXBXcHBkQVNCWWJMN0diZDRZZ2NuSnVSRjRubWEyS0FfaDhlc2R4TGFENW1rQXVIZlRqanAzVU9xS0ZnLTgzYVhkQ1Bn?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 30 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 34 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (30)
+## Related News (34)
+
+### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
+
+---
+
+### [Diabetes Burnout Scores Rise Across CKM Stages in Adults With Type 2 Diabetes](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQW5QRTFGU1VVY1duU3JPZWZIU2tDMUQ1a2lFeTdiaHZZVjlWLWVlZU82OGR3N0ZrellOMS0zTlR1MmtndzBhZWV4WHQ3enlmaE9XYlotY3IzZC0zYzhBYUNqRGlkZ2JMRFk2RHEwUW9lUk9vOHB2UVhxeHZsMWFZV21ZM1JXMDFxOUVGcGFiejFzdERuZndJdUttR2RsRVF1QVBOdA?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQW5QRTFGU1VVY1duU3JPZWZIU2tDMUQ1a2lFeTdiaHZZVjlWLWVlZU82OGR3N0ZrellOMS0zTlR1MmtndzBhZWV4WHQ3enlmaE9XYlotY3IzZC0zYzhBYUNqRGlkZ2JMRFk2RHEwUW9lUk9vOHB2UVhxeHZsMWFZV21ZM1JXMDFxOUVGcGFiejFzdERuZndJdUttR2RsRVF1QVBOdA?oc=5)
+
+---
+
+### [Healthy plant-based diet cuts heart disease and diabetes risk even with ultra-processed foods](https://news.google.com/rss/articles/CBMickFVX3lxTE1aOGt1RjNzMDhUbzFsYzNZUTJrcjJ5bVVUMi1YZHFYbEhsdDJnd0NJX3Y4Z19ISmVSWE1VZVRtTXVKUFhmWlNxT0dCQ2RkQnRSM3hrSHZHMVdYejB5UjRyNDJPZGk1cFRjMVpKWXpZa3JyUQ?oc=5)
+
+2026-12-24
+
+Source: [infohub.kz](https://news.google.com/rss/articles/CBMickFVX3lxTE1aOGt1RjNzMDhUbzFsYzNZUTJrcjJ5bVVUMi1YZHFYbEhsdDJnd0NJX3Y4Z19ISmVSWE1VZVRtTXVKUFhmWlNxT0dCQ2RkQnRSM3hrSHZHMVdYejB5UjRyNDJPZGk1cFRjMVpKWXpZa3JyUQ?oc=5)
+
+---
+
+### [Clinical Insights Into Diabetes and Obstructive Airway Diseases: Exploring the Overlap](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
+
+---
 
 ### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
 
