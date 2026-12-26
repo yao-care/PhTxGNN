@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Vorarlberg: more red deer to die because of bovine tuberculosis - Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
+
+---
 
 ### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
 

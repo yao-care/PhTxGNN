@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Capreomycin News
@@ -180,6 +180,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYn
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
+
+---
+
+### [Vorarlberg: more red deer to die because of bovine tuberculosis - Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
 
 ---
 
@@ -538,16 +548,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQW
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvZWYyNGZaQTc3Wkx4UGZjTDdtb19WbTNXNFpBVTEySXdVY0F4azNrNTBpcGh2OVR0U0hZM2FSb2ZhNVYzamo3cEx5bmVVUHRYaWNiMWFwOE5TV3JacmdpYnlGZXo2cERJdGc?oc=5)
-
----
-
-### [Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQS01bFVwUVl5aE96MW9iY2dCV2JSa2V1ZkotN25CbGxfR1lWd0ZueUZQUXFGWGVVMkc1WEwwd1I1c1gxeHZyZHY2dVNoMDJwVjBOVVR1V0ZjeUFjVDJqbS1fQ0RvejVoRERPRFVHOVJtX1NMS2haTG4xN0lHd21yeW9kaVY?oc=5)
-
-2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQS01bFVwUVl5aE96MW9iY2dCV2JSa2V1ZkotN25CbGxfR1lWd0ZueUZQUXFGWGVVMkc1WEwwd1I1c1gxeHZyZHY2dVNoMDJwVjBOVVR1V0ZjeUFjVDJqbS1fQ0RvejVoRERPRFVHOVJtX1NMS2haTG4xN0lHd21yeW9kaVY?oc=5)
 
 ---
 

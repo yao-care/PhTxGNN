@@ -134,6 +134,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYn
 
 ---
 
+### [Vorarlberg: more red deer to die because of bovine tuberculosis - Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
+
+---
+
 ### [A tiny implant could change how doctors treat rheumatoid arthritis - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -539,16 +549,6 @@ Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFe
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
-
----
-
-### [Access to Tuberculosis Treatment Remains a Priority for People with HIV | Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
 
 ---
 

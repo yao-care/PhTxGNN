@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 34 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 35 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -69,6 +69,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcn
 2026-12-22
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
+
+### [Why do older adults and people with diabetes need to take special precautions against kidney stones in cold weather?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
+
+2026-12-22
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
 
 ---
 

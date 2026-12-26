@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 3 articles, 2 related drugs."
+description: "Health news about indigestion (dyspepsia). 4 articles, 2 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [K-Celeb Moon Chae Won, Indigestion After Rice Cakes and the Medical Risks of Finger Pricking](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
+
+2026-12-26
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
+
+---
 
 ### [Stay Well: I suffer from indigestion. How can I minimise it and what do I do if it flares up? - Irish Independent](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmZzV3pMZzZwbFFDcXpZejBDY19jTFZqenpiWTBHZFdvV09RT0VPT1FmS0pPR3lEYjk2X1BRb0ZSZmJTSjdEVndWekU2UHliRDFDdkc4SE1keUpBaTZpYk1qQm8xSVJkMW9YUjlkc0hISHJoSEdXNXJLdmpmMkVKSVBtZ01lVzZtbFpueEwwNHplVTctdVBxWEstM2xEemtLQUxUYm94MUJMVEthLUswSzYwN1ZKYlZjZGlXYkNHajBhS2ZVZ1hOZmhjN01DN2lCUUJ0RVozRVFGR25Nemc?oc=5)
 

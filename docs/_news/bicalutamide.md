@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 
 ## Related News (50)
 
+### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+---
+
+### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
+
+---
+
 ### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">leprosy</span>
@@ -529,26 +549,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJw
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Male Breast Cancer: Man in His 50s Diagnosed With Stage 2 Disease After Mistaking Lump for Piercing-Related Tissue](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
-
----
-
-### [Leprosy](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NYOTByTWNrYWkxdTRqMllscUk4RnE0cG4wN2w5d2tMUWJRY00zcVlDTlhpMld1c0xGVk5ZMk0zdy1mckpJS0lrSVBCbjVGWUtETkhnVWs0YnJkZC1mTmJyVUtqS05yelZHaGh5NjR6WUdNekJmX0QxeGhBV252U0dLV0hsMG5VYktWMk9KMGNsSTVSazNMR2szRko2T2dQSGI5MHh6ZVozdWdfN0xDR3Q2bEJWbExFZVFIb3Nn0gHDAUFVX3lxTE82LUtHMVhQTktWcFUyQVdEa0FYRUlGZUw4UW9vd05Cd1VHYldtc1VjZXNNLTlzU2EtOEcyOEFHQnNCOXZlT3Nzd3FjanFfZW5pelN0djJ2bmY3VjZCR3RyZ1I1MnQzOGVWRDhMcEI4SVhRZGlHdFJPMkdRSHJjV0x5dEZKVFNvaTFJb3Nrc0lHOXQtYlBkdHZmbTE3ZVNXZW93SnRVdUh0akIxY0JUc1dOTG8wdDNjd2VBTk5BS1RJazBsZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [CILISOS](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NYOTByTWNrYWkxdTRqMllscUk4RnE0cG4wN2w5d2tMUWJRY00zcVlDTlhpMld1c0xGVk5ZMk0zdy1mckpJS0lrSVBCbjVGWUtETkhnVWs0YnJkZC1mTmJyVUtqS05yelZHaGh5NjR6WUdNekJmX0QxeGhBV252U0dLV0hsMG5VYktWMk9KMGNsSTVSazNMR2szRko2T2dQSGI5MHh6ZVozdWdfN0xDR3Q2bEJWbExFZVFIb3Nn0gHDAUFVX3lxTE82LUtHMVhQTktWcFUyQVdEa0FYRUlGZUw4UW9vd05Cd1VHYldtc1VjZXNNLTlzU2EtOEcyOEFHQnNCOXZlT3Nzd3FjanFfZW5pelN0djJ2bmY3VjZCR3RyZ1I1MnQzOGVWRDhMcEI4SVhRZGlHdFJPMkdRSHJjV0x5dEZKVFNvaTFJb3Nrc0lHOXQtYlBkdHZmbTE3ZVNXZW93SnRVdUh0akIxY0JUc1dOTG8wdDNjd2VBTk5BS1RJazBsZw?oc=5)
 
 ---
 

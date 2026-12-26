@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>36 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
+
+---
+
+### [Dementia took some of his hobbies. Playing Santa Claus isn’t one of them - Fort Worth Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3Y3WjlzaXM4dFQ3cnFPZ041STU4dUN4ZFJGN0gzcDdxdVQ4dHVRVjl4UG5nZC1Ld0lLRnkwd2ltZ2RIclo2eTBmalYtSk81U2dIbnJBUXFLVndPZGlOeV9ZbVZQWUdEVEgxbHFFdFZqSjJVLUx6elJYaFBQSXVlT01ySkM2U1dKRFAzWXFJLTlUamZnbVVlaWZOQklSazBzXzZOY3N3VXBHSlc3Wmo4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Fort Worth Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3Y3WjlzaXM4dFQ3cnFPZ041STU4dUN4ZFJGN0gzcDdxdVQ4dHVRVjl4UG5nZC1Ld0lLRnkwd2ltZ2RIclo2eTBmalYtSk81U2dIbnJBUXFLVndPZGlOeV9ZbVZQWUdEVEgxbHFFdFZqSjJVLUx6elJYaFBQSXVlT01ySkM2U1dKRFAzWXFJLTlUamZnbVVlaWZOQklSazBzXzZOY3N3VXBHSlc3Wmo4?oc=5)
+
+---
+
+### [Med Op-Ed: Headache Concierge Care, Dementia Partners, Lewy Body Gaps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXZqUG95NHRHNHFCNlJ6aC1OUHQwUGlDeU0wN3FxaFhRTk1pVW45OTZYdG5QdDBpZVpOQk9Wbl9sUzNCMjUxVVJFbU1PSDY5Zl9WQWFNZ2t4bmJ0T0pnMlJ5S01lLXJCc184aUxzQ2VBSWQydnUxXzRwcEl0cG4xcUdPaldNN3N2Tks1bHlrV3dnWG5RLTRENTFOanZTQ3JBakNORjdiMmxJZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXZqUG95NHRHNHFCNlJ6aC1OUHQwUGlDeU0wN3FxaFhRTk1pVW45OTZYdG5QdDBpZVpOQk9Wbl9sUzNCMjUxVVJFbU1PSDY5Zl9WQWFNZ2t4bmJ0T0pnMlJ5S01lLXJCc184aUxzQ2VBSWQydnUxXzRwcEl0cG4xcUdPaldNN3N2Tks1bHlrV3dnWG5RLTRENTFOanZTQ3JBakNORjdiMmxJZw?oc=5)
+
+---
 
 ### [Luye Pharma rises on US FDA's nod on trial of movement disorder drug](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUNJZXJfd1JaSWxGQ1ZoOTdRVUd0bjFtUzZoVHVuQzZQTXRSU0RTR3NpUHZlS0ZEWTR5eXpnZWdQMF8xbjZnMVhRMlBGZG1zMHdSRE0ya3Nwallnd3FRNW1yeGJyTVpDbk5NWEFNMGtna0lrSE03Vm1IdUxCamJWWl93bzZoN3d4T040azVJZXRzVHFDUlphNTAycXlTVElLcENmbFlBTmdHNWJzY2ZaQUVVWHhIMTNsaTh1Wk1lMk44MU9zUHJuZjU0N0xsNnFSU2t0MQ?oc=5)
 

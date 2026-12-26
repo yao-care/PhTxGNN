@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 
 ## Related News (50)
 
+### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
+
+Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+---
+
+### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
+
+---
+
 ### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">leprosy</span>
@@ -261,6 +281,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYn
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [GreaterGood](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdrdkRCRHRsYktSWDA5Z0dxNlBQd3R0bnk5OEJJRExjcF9Bb1lfN2hmSEhLQ0VVVWlPbG04RnhieV9tU1ktd1daN2dWRGNXTE5INDk2aGs0Q2lkZ2pUaXh3Q1NfRm5zbFJvakkyYndVMmFLZy02SnNFTXJoVGdJek82dnl0Z0UzZXRINU1BRWNUSm40?oc=5)
+
+---
+
+### [Vorarlberg: more red deer to die because of bovine tuberculosis - Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
 
 ---
 
@@ -519,36 +549,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFi
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
 
 Source: [CILISOS](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NYOTByTWNrYWkxdTRqMllscUk4RnE0cG4wN2w5d2tMUWJRY00zcVlDTlhpMld1c0xGVk5ZMk0zdy1mckpJS0lrSVBCbjVGWUtETkhnVWs0YnJkZC1mTmJyVUtqS05yelZHaGh5NjR6WUdNekJmX0QxeGhBV252U0dLV0hsMG5VYktWMk9KMGNsSTVSazNMR2szRko2T2dQSGI5MHh6ZVozdWdfN0xDR3Q2bEJWbExFZVFIb3Nn0gHDAUFVX3lxTE82LUtHMVhQTktWcFUyQVdEa0FYRUlGZUw4UW9vd05Cd1VHYldtc1VjZXNNLTlzU2EtOEcyOEFHQnNCOXZlT3Nzd3FjanFfZW5pelN0djJ2bmY3VjZCR3RyZ1I1MnQzOGVWRDhMcEI4SVhRZGlHdFJPMkdRSHJjV0x5dEZKVFNvaTFJb3Nrc0lHOXQtYlBkdHZmbTE3ZVNXZW93SnRVdUh0akIxY0JUc1dOTG8wdDNjd2VBTk5BS1RJazBsZw?oc=5)
-
----
-
-### [6 Leprosy Facts That Explain Why India Still Records New Cases Each Year](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVF4eDZHR1VvdllhSTFiZmhOeU9qRUpEbWk4Qmw3QWwyWnVOaWRnSHJheUNaOERPLWZFVjBXZFZrWU5PenJ5QUk4ZVZSSl9VQi1RVVdGM0NxTC12ZnZjMVRXbW1sZlFTS1pyVXN1RmpvTndGMW1VWkVrcE9OcjNfUFlnMkNzTlhmZ1lqQmlubllJVUVaOE5ZMEVzal9yRnM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
-
-Source: [inkl](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVF4eDZHR1VvdllhSTFiZmhOeU9qRUpEbWk4Qmw3QWwyWnVOaWRnSHJheUNaOERPLWZFVjBXZFZrWU5PenJ5QUk4ZVZSSl9VQi1RVVdGM0NxTC12ZnZjMVRXbW1sZlFTS1pyVXN1RmpvTndGMW1VWkVrcE9OcjNfUFlnMkNzTlhmZ1lqQmlubllJVUVaOE5ZMEVzal9yRnM?oc=5)
-
----
-
-### [CATIE | Canadian study examines drivers of aging-related health issues in older people with HIV - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
-
----
-
-### [Chuadanga marked as ‘yellow zone’ with 267 leprosy patients registered - New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
-
-2026-12-15 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
-
-Source: [New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
 
 ---
 

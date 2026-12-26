@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>42 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>48 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,67 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (48)
+
+### [That Tiny Bottle In Michaela's Hand Could Change Bridgerton Season 5 Forever — Is It Quinine, And Is She Hiding Malaria From Francesca?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeUlDcmh1Z2hqTnF5NTVwbE5RbTlEU3phRjNHUnZmeVdLRlVNcGFNSVJ2R1cyOXR6aVdwX3pnV2NiczFtNFQtVy10Q1MzeC02NFNTWDBMSTRGZDRTX0FuN0c5c1dlNG5xbW0taEZsV0VGaHROeWl0eElhUlp1dEtKWGhncVkwRWJ3OEhyekJoUVYyVUJ3dWhyczRQeHpJbGUtS0tuMDFlUGR4MGVoN1pyUldDNHRQVFhpLVk3QW1mcGdRcjcxREd4a3pLSFp2ajd5OW5JR21KM3RWeVF5dTRIV0ZvdW1XamVFYkNPUw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeUlDcmh1Z2hqTnF5NTVwbE5RbTlEU3phRjNHUnZmeVdLRlVNcGFNSVJ2R1cyOXR6aVdwX3pnV2NiczFtNFQtVy10Q1MzeC02NFNTWDBMSTRGZDRTX0FuN0c5c1dlNG5xbW0taEZsV0VGaHROeWl0eElhUlp1dEtKWGhncVkwRWJ3OEhyekJoUVYyVUJ3dWhyczRQeHpJbGUtS0tuMDFlUGR4MGVoN1pyUldDNHRQVFhpLVk3QW1mcGdRcjcxREd4a3pLSFp2ajd5OW5JR21KM3RWeVF5dTRIV0ZvdW1XamVFYkNPUw?oc=5)
+
+---
+
+### [Malaria cases rise to 35 in city; NMC strengthens vector surveillance - The Hitavada](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFNfbWY0cXFoMkZuMWlmUmkxeWk5OWpPN3VmTFVHMjRzNnM2bG9RNVpJOUlBbC1BZjNWQzM2RUNxWG5XbzE4dThyVnJITEYyR2hkbXVUQUZISllsMEJ4VGtyOHVLVmpLX0VjOXFiZENmejEyT1c3aGM4ZnNGd3ZDaEJUcXJWekNXR0RCNFRnQXhsTl9pNDlhMzFWQ3pIaFI3QnkxNW5FZVBhc0x0NWlhNXNGVjF6am5KRWc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [The Hitavada](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFNfbWY0cXFoMkZuMWlmUmkxeWk5OWpPN3VmTFVHMjRzNnM2bG9RNVpJOUlBbC1BZjNWQzM2RUNxWG5XbzE4dThyVnJITEYyR2hkbXVUQUZISllsMEJ4VGtyOHVLVmpLX0VjOXFiZENmejEyT1c3aGM4ZnNGd3ZDaEJUcXJWekNXR0RCNFRnQXhsTl9pNDlhMzFWQ3pIaFI3QnkxNW5FZVBhc0x0NWlhNXNGVjF6am5KRWc?oc=5)
+
+---
+
+### [Ayo Maff – Malaria Ft. Zinoleesky (Lyrics)](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Tunesloaded](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5) · [TrendyHipHop](https://news.google.com/rss/articles/CBMidkFVX3lxTFBpY1BxaWhDcldaZ24tTndBRVR3UlQyUHRfMVByNHM2eXMtdTFCcDBkNlFDQ0xrZGRjUW1NbnIyaGFicUpfTG9hNkZZVmMxekFsSG15bVpQaTR6Yjl6MUx3Nm5pQThfZ296aDE1VHgzRktfUFBaMnc?oc=5)
+
+---
+
+### [Ayo Maff – Love Na Malaria Ft. Zinoleesky](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdjVlUl9mM29zbHI1bmNzOTVodVl6aGpWR25FQ25ZdHFWZXpLYVRBd29nZ1dCWkJoeVJKMWNvQ05POWJtSFVUWFlCUW5wUVY1aG5hTVA4QkFPUW4xX2pMRzhka1BzRDNHRjVHWURva3otV01Qb0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Voxtrendy](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdjVlUl9mM29zbHI1bmNzOTVodVl6aGpWR25FQ25ZdHFWZXpLYVRBd29nZ1dCWkJoeVJKMWNvQ05POWJtSFVUWFlCUW5wUVY1aG5hTVA4QkFPUW4xX2pMRzhka1BzRDNHRjVHWURva3otV01Qb0E?oc=5)
+
+---
+
+### [Zambian success in fight against malaria - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZVVlhTml0Z3NmSnVZM3lmdWFTTEFJaGlHTk9yaXZTQjJfRmdabEVmNmU2U1ZDck5MaGM0VnJUdnFNdUU0N0lCdUlsMWZDT2NPaHlIaGluRnJmSGhCSVRUckJKRkQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZVVlhTml0Z3NmSnVZM3lmdWFTTEFJaGlHTk9yaXZTQjJfRmdabEVmNmU2U1ZDck5MaGM0VnJUdnFNdUU0N0lCdUlsMWZDT2NPaHlIaGluRnJmSGhCSVRUckJKRkQ?oc=5)
+
+---
+
+### [A Perfect Storm for Malaria Comeback? | Newsweek US - news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0gtV2lPMEVzZjMwSmcxY2hMQ0pXQU1uQVRPQXFKTC00UE1faGk1dkhIak9kMlJfaUk2RzliSTFvMkRGTFpqVUJaNHE0aVpSUXNQU3FYMGwtVjhOdGQyR1JjNUtfaldkVmQtcnVPV29GTUpHOXpIdmotNUl1VXlBQXM4M3I3b1VJcHpkX2RR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0gtV2lPMEVzZjMwSmcxY2hMQ0pXQU1uQVRPQXFKTC00UE1faGk1dkhIak9kMlJfaUk2RzliSTFvMkRGTFpqVUJaNHE0aVpSUXNQU3FYMGwtVjhOdGQyR1JjNUtfaldkVmQtcnVPV29GTUpHOXpIdmotNUl1VXlBQXM4M3I3b1VJcHpkX2RR?oc=5)
+
+---
 
 ### [Communities push for continuity of essential HIV, TB and malaria services - KBC Digital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVJsS1N0MnJLU3Itd0VDZ2RGWVE1ZjRRUnA2Ri1UYWEtNkpxYUF2QkZWU25CdnV3VHBteDhXNGZsMlMyanB4VlhOemRGUFVJRjV5VExtOUF5eDVKVDdUemRRN3FyQkFIVndkcHNPVDBEeEtaWWNBX2JIbmxaOVhneV9FRkNYMFFpdVo4TDN6UGQ4M0NKUS1LNi13Yw?oc=5)
 
