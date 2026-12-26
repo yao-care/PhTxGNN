@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Clonidine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
 
 ### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
 
@@ -531,16 +541,6 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25p
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
-
----
-
-### [Girl, 13, with Tourette's 'put in isolation' at school over racist tic](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Metro.co.uk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5) · [Yahoo Life UK](https://news.google.com/rss/articles/CBMifkFVX3lxTFByOVRSaThkYkgwSTNKcGo0S3NrNkhYSmU2dmtpSWhzN0kwaktWaHBPRGtXUV9Vc0tOUG9rNm11MkpiZEVWaDZMU1E3WVJhQ0pyOVJiZi1JSGlIQVk4YlI2YnNRMEpZa3hmRzFORWtXUThpSkVYb055UVFJZGZ0Zw?oc=5)
 
 ---
 

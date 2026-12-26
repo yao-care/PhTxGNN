@@ -3,9 +3,9 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 32 articles, 2 related drugs."
+description: "Health news about COPD (obstructive lung disease). 36 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # COPD (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,45 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (36)
+
+### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+2026-12-26
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+---
 
 ### [GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
 
 2026-12-25
 
 Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+---
+
+### [Mepolizumab Added to Triple Therapy Improves Exacerbation Outcomes in Eosinophilic COPD: Study Suggests - Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2praVdrZU8xWFRBV0JKZmxNSkdpYWFONDFhUUpqUHFMZlE4Uk5JZDQwU2RmNnZhOGk1cjUyaVF2dG5ISThyRW5tYTYzd3JBa0RoZlFKZHZzc3Z4MWZHRUdoZlNrc0cwRXZkc3RfLVhXVmFQVi1PekhjUjBYaUFJeWdPVFo3VmRCd0pQN3huQVVCeDk3Q3dhdERZMzB4bFJlbXhMbGJZU2gwdlRLQWptMTl3NEdFWkFDMlVBZ19kTmk1cXltTlJXVW9qTWtTLVVDSjhtN0FIS3A4b3JORTU5SVJONjZwNWRwU0HSAe8BQVVfeXFMTzA2czR4bXhaVzBQVVRLUUEyWjdvLUdtN2FYRmd0Z0ZfWFdFRFBtcDRTaGd5emM1azV5TGJBZzVVbkJfYUt6TmxRY0hvYlZRSDRRSTNkRnNjRXZHRi1HM3FNNThEaVV5bmY2NUR5bGNyeHRkdWlUTGtPbEplNHpDWUFlZXNzVHhYOVZIYVRlY2EtVGIxWDAzc01iZ2RtNjB2ZDg5SVVtSnpWa1RfRXhlOXRQUWVUdFZtcXpyb3pNa1RRVk5WejN1aHMwaXN5aUtvRlNya3NvRUpmVUZTNkhNcjdQbGtBZjRHXzljZ2g1Wm8?oc=5)
+
+2026-12-25
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2praVdrZU8xWFRBV0JKZmxNSkdpYWFONDFhUUpqUHFMZlE4Uk5JZDQwU2RmNnZhOGk1cjUyaVF2dG5ISThyRW5tYTYzd3JBa0RoZlFKZHZzc3Z4MWZHRUdoZlNrc0cwRXZkc3RfLVhXVmFQVi1PekhjUjBYaUFJeWdPVFo3VmRCd0pQN3huQVVCeDk3Q3dhdERZMzB4bFJlbXhMbGJZU2gwdlRLQWptMTl3NEdFWkFDMlVBZ19kTmk1cXltTlJXVW9qTWtTLVVDSjhtN0FIS3A4b3JORTU5SVJONjZwNWRwU0HSAe8BQVVfeXFMTzA2czR4bXhaVzBQVVRLUUEyWjdvLUdtN2FYRmd0Z0ZfWFdFRFBtcDRTaGd5emM1azV5TGJBZzVVbkJfYUt6TmxRY0hvYlZRSDRRSTNkRnNjRXZHRi1HM3FNNThEaVV5bmY2NUR5bGNyeHRkdWlUTGtPbEplNHpDWUFlZXNzVHhYOVZIYVRlY2EtVGIxWDAzc01iZ2RtNjB2ZDg5SVVtSnpWa1RfRXhlOXRQUWVUdFZtcXpyb3pNa1RRVk5WejN1aHMwaXN5aUtvRlNya3NvRUpmVUZTNkhNcjdQbGtBZjRHXzljZ2g1Wm8?oc=5)
+
+---
+
+### [69-year-old woman with COPD unable to use nebulizer, Oklahoma City OK - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWpGQURTdlA4SWhVcFdjaDJDNUVmLUYyeWtuWG4xdG1ld3RlN09WX2kwREFjWGQ2RjV3Tk1tWGJiQmFOVkU1eGdFcUsyZXNGMkJ3VHFab3F1WHpvSDJYVDM2aVFnM2ZDQ0lILUNHMFBOVnU2SzFQWjRYVGxYVXJteXlDTXJSR3RVM21MLW5GYjVyVF9hdUN6R2VuUkFpUzhtLWswdk5kM0VaWllON2wteXkxaVEtNzhjRFQ5WTY2M3RRalBiaXNFRXRB?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWpGQURTdlA4SWhVcFdjaDJDNUVmLUYyeWtuWG4xdG1ld3RlN09WX2kwREFjWGQ2RjV3Tk1tWGJiQmFOVkU1eGdFcUsyZXNGMkJ3VHFab3F1WHpvSDJYVDM2aVFnM2ZDQ0lILUNHMFBOVnU2SzFQWjRYVGxYVXJteXlDTXJSR3RVM21MLW5GYjVyVF9hdUN6R2VuUkFpUzhtLWswdk5kM0VaWllON2wteXkxaVEtNzhjRFQ5WTY2M3RRalBiaXNFRXRB?oc=5)
+
+---
+
+### [Teen male with COPD struggles to breathe, low oxygen saturation, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORExReGlvX0tLTS1DbWsyaXN5Z2hGNFYweURDMkFwTHdUbjRNQ2s5TTQ5ZVZhVjJsMXIwcTFlY3lXWGEyYkJPeUVYWXB6ZVctR0d4bnE0MTZRWlY1Y21nMHJSTm44SHNZaTBrZWNiaVR4SlVsMUdwdjAtVUNDWS04RWVFanpVRHg3NG10cVVnLXViWmFBWGJMX3ZsTkI5Ym5heFFZNkdhTlo3akNDOUZ1RzdNVXhJTHNnOEdZd2xodmtKRl9qS2ZQc0ZjVzM4dU92Rm9scmZB?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORExReGlvX0tLTS1DbWsyaXN5Z2hGNFYweURDMkFwTHdUbjRNQ2s5TTQ5ZVZhVjJsMXIwcTFlY3lXWGEyYkJPeUVYWXB6ZVctR0d4bnE0MTZRWlY1Y21nMHJSTm44SHNZaTBrZWNiaVR4SlVsMUdwdjAtVUNDWS04RWVFanpVRHg3NG10cVVnLXViWmFBWGJMX3ZsTkI5Ym5heFFZNkdhTlo3akNDOUZ1RzdNVXhJTHNnOEdZd2xodmtKRl9qS2ZQc0ZjVzM4dU92Rm9scmZB?oc=5)
 
 ---
 

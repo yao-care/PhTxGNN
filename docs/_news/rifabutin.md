@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (44)
+
+### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+---
+
+### [Mukono Religious Leaders Urge Christians to Protect Themselves from HIV/AIDS during Chrismas festival - Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+---
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
 
 ---
 

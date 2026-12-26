@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
@@ -101,6 +101,16 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQ
 <span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
 
 Source: [Woman & Home](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3RXZmlsU3ZIR1hoSEhZNGVRWWdJSWZtQ3BYMm9GeEZBWlZyTU9yT3FlV0RzQ1hneDhtOXBSNldsdWVGUjVvaXZxU3BjYkwyd1JfczQ1c1pPTTFiQ3RBaXZ6X2ZLQm1ldFdVR1JaRE5ta2s?oc=5)
+
+---
+
+### [FDA Expands Pombiliti Plus Opfolda Approval, Sodium Dichloroacetate Becomes First FDA-Approved Primary PDCD Therapy, Ianalumab Becomes First Targeted Treatment for Severe Sjögren’s Disease](https://news.google.com/rss/articles/CBMioAJBVV95cUxNRjJIOWVZT2FkaEFwaE5hZENUMVpzSkF1N1FITFNocWQxUTNJN0ppSnBNdXVibWdQejB4REp0UFJGN0FhS1NHSXRTNVljVWhHZTlsVjNmdDVfdXZHRGliOHhVRW9TazJiS0xwMXpwT1VGeERoa0RhVTI5Tk15UGktaGVvemtibkh6bzVLc0wtOVQ5RTVNbGFYWF9SVEt1d0hfa200ajdiQ2xiajllcFlkeDI1MWpBOHpZaTJ5NXI4b3JhZnNXbmlDLURpVkJGRkRnVjdnNFVoSFREWjM1bEg1U090SzRUSTEzZTdqbXRwQkk4MG9PZWZzbFhYRERfMmtKR2lVeW8yX0hwbTlTX3BYODJwY0R4ZkJkbGNwVGdNTmQ?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Sodium</span>
+
+<span class="news-basis">Link: “sodium” → the news mentions this drug</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAJBVV95cUxNRjJIOWVZT2FkaEFwaE5hZENUMVpzSkF1N1FITFNocWQxUTNJN0ppSnBNdXVibWdQejB4REp0UFJGN0FhS1NHSXRTNVljVWhHZTlsVjNmdDVfdXZHRGliOHhVRW9TazJiS0xwMXpwT1VGeERoa0RhVTI5Tk15UGktaGVvemtibkh6bzVLc0wtOVQ5RTVNbGFYWF9SVEt1d0hfa200ajdiQ2xiajllcFlkeDI1MWpBOHpZaTJ5NXI4b3JhZnNXbmlDLURpVkJGRkRnVjdnNFVoSFREWjM1bEg1U090SzRUSTEzZTdqbXRwQkk4MG9PZWZzbFhYRERfMmtKR2lVeW8yX0hwbTlTX3BYODJwY0R4ZkJkbGNwVGdNTmQ?oc=5)
 
 ---
 

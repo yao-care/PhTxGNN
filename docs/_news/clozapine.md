@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Clozapine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
 
 ### [Successful Continuation of Lithium Throughout Pregnancy and the Postpartum Period in a Woman With Severe Bipolar Disorder and Recurrent Postpartum Relapse: A Case Report](https://news.google.com/rss/articles/CBMisAJBVV95cUxQRkxHbTdqY3lDUkwxdkV4c2F5NWp5REU3T25RSUVPUGdCRkRaYUgtekN3dzJ2UzVCdUNNNlZ5Zzl4ZjJxdXRvVUt3UVdzd1pVd2JwNkFOOTJmZXhHVFFJc25xclpkV01SQVUzeGpJdzd4TXFMX2JZUUJsejZqdVpEazlKcDFkUDRSVHotZHNQLTZYSXJJWlZ1a2M0bVZiWXRCeFBBQjAxc2FjcVBqejJUWEl2WkxMT0ljaUZXS1hWYVhxYmNnRm93Z1dFUUlqOG03QzQ2Ym5KbmMzaVJ2TGZxVUdCdG9fbHFMb1owQi1ZNGdRc3lvT3diY3RUdXNxMXpFQUtocmd3WFpiZUdzb2RJNmhFa2FYMVNEbDFTWnZETzhOZGtEeUlsMy1sNVZIaEE4?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Medical Economics](https://news.google.com/rss/articles/CBMijgJBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
-
----
-
-### [Woman having manic episode during welfare check, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
-
-2026-12-14 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
 
 ---
 

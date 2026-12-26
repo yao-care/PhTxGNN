@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>15 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,23 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <li class="indication-matched">relapsing-remitting multiple sclerosis<span class="indication-tag">📰 relapsing-remitting multiple sclerosis</span></li>
 <li>liver sarcoma</li>
 <li>upper aerodigestive tract neoplasm</li>
-<li>head and neck cancer</li>
+<li class="indication-matched">head and neck cancer<span class="indication-tag">📰 head and neck cancer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">head and neck cancer</span>
+
+<span class="news-basis">Link: “head and neck cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
 
 ### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
 
@@ -125,6 +135,16 @@ Source: [CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1Y0c3dMaEdXbnMxOWJnS1NhTEpNdjNTcHVNeGNuTFo3SjZhMUlNd0JJUHZVUlJsM1FiTzJOa0pMTDFtUVd6cjhSR2ttdVVNY2dyVjhDM2U0NTRwSEdlRHpxZ2NqUmxHazFmb1VJS3VxTU92TDcwUkhFUTVNM2FaOE9EbkpmazhjZnJDZGVRUTdiMUNXN2RHNlNUVGpnMlpxWEZscExXQUZUbXM0VUQ0SW1wczdxZTBuSllvRUM4UndmeTAwVTVNclVSUGNMR28?oc=5)
+
+---
+
+### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
 
 ---
 

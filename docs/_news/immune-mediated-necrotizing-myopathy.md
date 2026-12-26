@@ -3,9 +3,9 @@ layout: default
 title: "IMNM (immune-mediated necrotizing myopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about IMNM (immune-mediated necrotizing myopathy). 9 articles, 1 related drugs."
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 16 articles, 1 related drugs."
 permalink: /news/immune-mediated-necrotizing-myopathy/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-26
 ---
 
 # IMNM (immune-mediated necrotizing myopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
-<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “IMNM” and lists the 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (16)
+
+### [IMNM Jan 2027 24.000 call (IMNM270115C00024000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmtwcldmME9zZHEyRThOR3RkSHY1WEtoMy1oQlRENDZlYVpybmNudmVQc2h1V3J1eHdOZ2VxSTlCeWNpaEplcVVMRnV6VmI3QUMzOFNzVmFpVE5Xb2xwbUFkWkdjVm1uM2NEcGxR?oc=5)
+
+2026-12-25
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmtwcldmME9zZHEyRThOR3RkSHY1WEtoMy1oQlRENDZlYVpybmNudmVQc2h1V3J1eHdOZ2VxSTlCeWNpaEplcVVMRnV6VmI3QUMzOFNzVmFpVE5Xb2xwbUFkWkdjVm1uM2NEcGxR?oc=5)
+
+---
+
+### [Bronstein, Gewirtz & Grossman, LLC Is Investigating Immunome, Inc. (IMNM) And Encourages Investors to Connect](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcVpHbUYzM0thTG1RN04tcUZwZDhQQldmM0pnbEF4MFF1V0Rwa1hsY1VxM2s4ekZSZVlPcW9DeG9vaVlwTTg4S3hpbmFNRHJLUFhvMXQyYm16SFVhMzJKdkV6TVRESlhuYWhQYzNxcHN6dkF1LS1YaEVtZGZQVXJYWHlaYkltNkNKUXFYVjJNNEVRZjFBYmlHcU1MVEdVNi1QLU12SV9JN1pnRmlDQktuX1c1LUoyMEFJOEJBQmUwdmFhaFV1SWdVcmdBRHNuYm8?oc=5)
+
+2026-12-25
+
+Source: [Stockhouse](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcVpHbUYzM0thTG1RN04tcUZwZDhQQldmM0pnbEF4MFF1V0Rwa1hsY1VxM2s4ekZSZVlPcW9DeG9vaVlwTTg4S3hpbmFNRHJLUFhvMXQyYm16SFVhMzJKdkV6TVRESlhuYWhQYzNxcHN6dkF1LS1YaEVtZGZQVXJYWHlaYkltNkNKUXFYVjJNNEVRZjFBYmlHcU1MVEdVNi1QLU12SV9JN1pnRmlDQktuX1c1LUoyMEFJOEJBQmUwdmFhaFV1SWdVcmdBRHNuYm8?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZml0Z1E1NFZmNFg0WlVxWlBheEFSWVdhYjNCcFZ1MEg5dFJuSG1XQTB2VDZCaUhMR0E2V0tndXJUSXluOEt0SUVPTjJHNDZSdUlEYVhwdUhnM01lNlU5VFRnRVo2Vk9VVVg5d3hySEpEQVRXRmVhR0dBTmFfel8yZVotQ1lmYlFpaldNNDdxeENScDFHd3EwV05zNm1XeGMwTEFnVmxHNEhVUURsV0NRMHdwdmYzb3hGTEp4RzhxUDktU3dNUWVVUGV3ekUtdlp3Z241NkIzVUNndlRKLTJoSg?oc=5)
+
+2026-12-24
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZml0Z1E1NFZmNFg0WlVxWlBheEFSWVdhYjNCcFZ1MEg5dFJuSG1XQTB2VDZCaUhMR0E2V0tndXJUSXluOEt0SUVPTjJHNDZSdUlEYVhwdUhnM01lNlU5VFRnRVo2Vk9VVVg5d3hySEpEQVRXRmVhR0dBTmFfel8yZVotQ1lmYlFpaldNNDdxeENScDFHd3EwV05zNm1XeGMwTEFnVmxHNEhVUURsV0NRMHdwdmYzb3hGTEp4RzhxUDktU3dNUWVVUGV3ekUtdlp3Z241NkIzVUNndlRKLTJoSg?oc=5)
+
+---
+
+### [IMNM Jan 2028 37.000 put (IMNM280121P00037000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMidkFVX3lxTFBpc1ppMzVkWVdZUmc4d29sTXF1dW1Gblh1TTFhZU9odzd6bGRjeXdZTnN5NUFfcml2YkZRN1o5NU5ndVo4VFFwd0ExaHFSNG1DYVEtRWZ1NHdZSXZFS05NR0hDWlZGbENFWVpqaEhlSjIxREZ0TkE?oc=5)
+
+2026-12-23
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMidkFVX3lxTFBpc1ppMzVkWVdZUmc4d29sTXF1dW1Gblh1TTFhZU9odzd6bGRjeXdZTnN5NUFfcml2YkZRN1o5NU5ndVo4VFFwd0ExaHFSNG1DYVEtRWZ1NHdZSXZFS05NR0hDWlZGbENFWVpqaEhlSjIxREZ0TkE?oc=5)
+
+---
+
+### [Immunome, Inc. Market Cap – NASDAQ:IMNM](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mX2RqNFJfYzZYS3dhQjQtZ24zaXhmbjRyTW5ZSFpheVByT25KMnpFa0tGWjRqWlNqRkFPeFF2aHhLcm1TcDhkdERFbm9TWm16d1NwRW9fR1BJVXotcFoxQkZKVGpEVnJhUWhZLUFuTUpwcmFpeG5rb013?oc=5)
+
+2026-12-23
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiekFVX3lxTE5mX2RqNFJfYzZYS3dhQjQtZ24zaXhmbjRyTW5ZSFpheVByT25KMnpFa0tGWjRqWlNqRkFPeFF2aHhLcm1TcDhkdERFbm9TWm16d1NwRW9fR1BJVXotcFoxQkZKVGpEVnJhUWhZLUFuTUpwcmFpeG5rb013?oc=5)
+
+---
+
+### [IMNM Jan 2027 24.000 call (IMNM270115C00024000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiUzZCZUpJcDYzSnlhYmltS0Q5TXpCNnVVNGwzNklkOERfaDNWb3dPa1ZkX2pHS1JuT05kc1c5WFF6YllsWFNQZFVVR2FyWHJwNHN0c3F3cjF4dVRXa1pzcG5GdV9CTF81RlBHdGx3?oc=5)
+
+2026-12-23
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiUzZCZUpJcDYzSnlhYmltS0Q5TXpCNnVVNGwzNklkOERfaDNWb3dPa1ZkX2pHS1JuT05kc1c5WFF6YllsWFNQZFVVR2FyWHJwNHN0c3F3cjF4dVRXa1pzcG5GdV9CTF81RlBHdGx3?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,GEF-B,SPMC,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1lEMWttb0tGeTdYX2J5NHREeWp6NTZkYmhNOXU0eE1vWl9IUW1hU3N0TGlHUmx6bC1wSkFrdFpwQU5ucTBmU0oyOTlXNGx4dW9KajlZMGZER09CNF9YXzRSdFVnSUdXbE5mQUJmLU1vSTBTOHRaemd5Y1JYVGFfRmdkODh3OHFFc3ZJUDk4R0JjVGhkcllYV293RlRuUmNlbGhmeUJvLUNTaFhwMlE5YWtCODMtR0hXSjl6RnpDeUxfZ3ZKT2FXWDhseVNieVFPc013allaMy1MUzJSME96Uw?oc=5)
+
+2026-12-22
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1lEMWttb0tGeTdYX2J5NHREeWp6NTZkYmhNOXU0eE1vWl9IUW1hU3N0TGlHUmx6bC1wSkFrdFpwQU5ucTBmU0oyOTlXNGx4dW9KajlZMGZER09CNF9YXzRSdFVnSUdXbE5mQUJmLU1vSTBTOHRaemd5Y1JYVGFfRmdkODh3OHFFc3ZJUDk4R0JjVGhkcllYV293RlRuUmNlbGhmeUJvLUNTaFhwMlE5YWtCODMtR0hXSjl6RnpDeUxfZ3ZKT2FXWDhseVNieVFPc013allaMy1MUzJSME96Uw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUWpsekV0RlIyZ3RxRTZQUktHdXI4dm9zck9XdmtlV3k2dlhfTDlTN2cwZnVXUDJ4a2hPS3ZxWmptRl9DeElHRS1hQWw5UGFlQUJpQVJTZTdFc1FlNVktWDJvUkp0eEZoa05feG1PUkJiTnFad2VWd2lRN09LX3hwd21iVjVyZGcwWDBJVk5NTEZjUnRBMVVsMC00aEdsVUpqQ05fUHN6SnFjdHRLNmlxdU5wZDlkbXI5RzJWWmc1V1pHWHA0OVIyTkZMUlhyUjJ0bUZwSno0RU1UWGlJWWtpSQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUNpOWpyN2h2SFJyVXVNQ0g4QjF2OUY1WG55aTJJS2pkMWRBOUNCWllnOTRFQWwweFlZaktDQ2tJRUR5dkZPVU5kR2NyTk5qYmJobTF4SUJvRG5JVm9CeERLOHUyNDN6N1UwN21vVzlWME52QkhXa2xvbkQzY0xKcThjOWJMVXp1S1hibjE3dVplOXlIOEhoeGY3OG43R21Oekc1Q2JxT2dZcVRHRFFETnJWN3JUeU5CcjY5clhTbXFDTWh4Z2Y1enBEN2x2d05rMDYwdjBxWmxTbnVOdkdqSg?oc=5)
+
+---
 
 ### [Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
 

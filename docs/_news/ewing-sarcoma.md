@@ -3,9 +3,9 @@ layout: default
 title: "ewing sarcoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ewing sarcoma. 8 articles, 4 related drugs."
+description: "Health news about ewing sarcoma. 9 articles, 4 related drugs."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ewing sarcoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about ewing sarcoma?">
-<strong>ewing sarcoma</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>ewing sarcoma</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “ewing sarcoma” and l
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
 
@@ -103,6 +103,14 @@ Source: [CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMi
 2026-12-21
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1Y0c3dMaEdXbnMxOWJnS1NhTEpNdjNTcHVNeGNuTFo3SjZhMUlNd0JJUHZVUlJsM1FiTzJOa0pMTDFtUVd6cjhSR2ttdVVNY2dyVjhDM2U0NTRwSEdlRHpxZ2NqUmxHazFmb1VJS3VxTU92TDcwUkhFUTVNM2FaOE9EbkpmazhjZnJDZGVRUTdiMUNXN2RHNlNUVGpnMlpxWEZscExXQUZUbXM0VUQ0SW1wczdxZTBuSllvRUM4UndmeTAwVTVNclVSUGNMR28?oc=5)
+
+---
+
+### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
 
 ---
 

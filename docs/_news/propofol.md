@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propofol. 5 predicted indications."
 permalink: /news/propofol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Propofol News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Propofol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
 
 ### [Anti-CGRP Migraine Drugs Linked to Increased Miscarriage Risk With Early Pregnancy Exposure: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmwtczE1U2M5SVFyMENfcFlNd09MclpQdmE3elBEc1JiaWpqMjZDdWctQ0s1Nl9ydXNKT2tNNU1ySnlua2RBZUVRTVQwSzhDUExsTHFDczhwR01sSHEzRzhUXzlqWklBY25PWGpJcFdzNnBwMUFCVzhldy1mNkc0Q21hMjBRWHBLS3RVczMwQlNTNjFLS0UyMFZ4R1FJVktxbjd2ZGtsYjdHYVdVaVNrX1h4UzBlb1NBd2lGcG0xeUhzOGFMV19lcmc0RUZHeW1lYW1sbXU5MzZZWGZHWUVfVnotMDJPdVR6dFNCWW5saEHSAfYBQVVfeXFMTU1JX1VoWUU1T21pcXFjUzVIVllud2ljdDBYUk92RGNQOHVlakRYU000Qm96b3BDN2lPb0tqU29EWFE4Z1U1WEJZZ3Zrc084eDhHUVZ6Uy1Xc20wNjQ5MnlBeG05cGoyOGo4VW9OdWI2Zk9WcG5HZFhvb3NCanNrWWZRaUFlZ2ItanA2WTJsUTdOSmlnZE9NdFdqMkhEai1KbzctZ1J5M0lXdnRjYjFGYTctRjRWbXpjUmdpYUd5NHhEajRzLUpKcTRGOXA0Qms2dXZZaU9vWjBJanNPQlU3MlFBQ0dsSk9QRVAzdFlzZEYzX1lzYnlB?oc=5)
 
@@ -540,16 +550,6 @@ Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXZG
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzBIeEtEdlVIU243T0s4UDhnOWxobFUzWnJVZVJTd0V3STZENTJNc2tuSDRVQXg2c0xISlhDLXFDWUVsUU9oOUIwa081NVBqS0doZk5DczMzRFdNUVRPcnphVUpndks2d2lGekxDMmM3aWlzV2doTjYtNEVpUVo4ZUxNd0pnaTNUVnFud0ZqRmFXX0U3Z19VeHU3NUVaclNIZlg0ZGtqcUdIY2g0cTBRVGRIQXhUdmNyR28wb2pUTGlxTkdHbHZ3?oc=5)
-
----
-
-### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daclatasvir. 10 predicted indications."
 permalink: /news/daclatasvir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Daclatasvir News
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 <span class="news-basis">Link: “liver disease” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlZpUXNxeHVsb3pOS0NmbjhibUZTZWFEb0wtdXZzUHRUTEVXaG1QWml1dkxwNmZXQTl6T2otSDMxeHBBMTBrcUpZcjQ2MldEYWlCQklDZG02YjdmUm80WnFlQ3JWYjNfSml0SDFZekRsbXVjUzdvVEhsRk1fSl91NU55SEZfMkl6NWJ0S2VQbEFJNkdZYTN0Mnp4RXNtclRVY0dEQU1tSjVWa2c0?oc=5)
+
+---
+
+### [Mukono Religious Leaders Urge Christians to Protect Themselves from HIV/AIDS during Chrismas festival - Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+---
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
 
 ---
 
@@ -101,6 +121,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2xoZHlWOVBJX
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [www.info.gov.hk](https://news.google.com/rss/articles/CBMickFVX3lxTE5nb
 <span class="news-basis">Link: “liver disease” → original (approved) indication</span>
 
 Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXZMeFBXT2h3V2Z6SWU2T3UySGMydW1QVFBGVXZERmtQYWpxdXhOd18xZnNITnA1WWpFdUpBcjJKU0VXVzFxUFZQTTR5emdlenBGU2ZhN3AybFFQY1dUYVR2Mll1eXUxcWFCTzVwOXVzcW4zUUM3RENsUWpsYktURE01N2hsSGhwN19uRVBVNWR1SXPSAaIBQVVfeXFMT1hzUzhxMFhrRFlPQW5UYU9kNm5VQnp3VVRTa0ZFLUlxblFTN2VVOEU2MWtVb19sQ2htS0NlNW11cDM2U2F2WE82RE15SllNQ3ZfbS0wTk5PVGhuMVhTSTNKQmY5RFdFeTd5RFNzWTM0YWhaME4wTUZ4aTdOVURJQWpaNHBxSDVwYXdoWkxBcUpoSlJ3VFVIQVRFRlUzWnQ5Zlpn?oc=5)
-
----
-
-### [Hong Kong Reports Fifth Human Case Of Rat Hepatitis E Virus This Year; Here's What We Know - Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8tcWx4cUh3YzBCTE1kRms4emNBQ3ZCWXpSaGtFOWpRR3lud0FfT3JHaVBSMW5jYk1xS1RualhqWnAyN240NFcyWEdiUDR6enJINmpzWk9HMmRJUWtBYi14bDE2MENOeWJUSGtrX3liSmktaGJkTndWZ2xtME5jbVJfdmllV015dUVwM0dKVV85MXpvVDk2ajB0eVoxN2QxRmJUNjJRcnlEM3paQUdvaHVsYUZoTkdfYnRRRTlhX0M0MmZlbFhSeTNZamxlRWpZSS1XMWVHZ9IB3wFBVV95cUxPYThYYkFuUi1tYzNLQi1McDd1VHJwdGp1eGUxRnFvcm5FcmJyRUFTc25kSWJTWl9jdm5JNk9jZ25sS1BfZGpqdEd4eUlQU291d29CSVdXSWxLSUJ5c2w5WUZoektENlltSkUwaW9vb20wZHFRTkRnd1hOcUdjenA1bnVUcVAtQW9aYjdidVpkamJsX29yQnM5YVFtd2J1SGVIN0N3ZnF6QVpveVZhYXc1aEdqMGlmaGhSR19zbGQxNDhuT3ZfbDFuZlJNbWljVXNhQ3l4aFdWdDZLMDhyWFJN?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1NMNU8tcWx4cUh3YzBCTE1kRms4emNBQ3ZCWXpSaGtFOWpRR3lud0FfT3JHaVBSMW5jYk1xS1RualhqWnAyN240NFcyWEdiUDR6enJINmpzWk9HMmRJUWtBYi14bDE2MENOeWJUSGtrX3liSmktaGJkTndWZ2xtME5jbVJfdmllV015dUVwM0dKVV85MXpvVDk2ajB0eVoxN2QxRmJUNjJRcnlEM3paQUdvaHVsYUZoTkdfYnRRRTlhX0M0MmZlbFhSeTNZamxlRWpZSS1XMWVHZ9IB3wFBVV95cUxPYThYYkFuUi1tYzNLQi1McDd1VHJwdGp1eGUxRnFvcm5FcmJyRUFTc25kSWJTWl9jdm5JNk9jZ25sS1BfZGpqdEd4eUlQU291d29CSVdXSWxLSUJ5c2w5WUZoektENlltSkUwaW9vb20wZHFRTkRnd1hOcUdjenA1bnVUcVAtQW9aYjdidVpkamJsX29yQnM5YVFtd2J1SGVIN0N3ZnF6QVpveVZhYXc1aEdqMGlmaGhSR19zbGQxNDhuT3ZfbDFuZlJNbWljVXNhQ3l4aFdWdDZLMDhyWFJN?oc=5)
-
----
-
-### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
-
----
-
-### [CHP Investigates Case of Human Infection of Rat Hepatitis E Virus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2JvQkRXalN3N0RvakMzZHg2dkw2MTVNQ3JINW5vUy1EaEpJTndaUU1iZTdvYWNaWThTUVFMWWxsYkNVejJzc1ZzVk1WTy03em1LZE8xT284NUZmTExNc1F1bU9HcVM1eGVyWnZIR1lOMzZ2Rk9mWHBjSmRROWx6ZHNzc1RsU3o4Ul92TTM1SzJEelNES3Q4bEQ4SVdvSUxwZEV2YTl5cU9Oeks4M0ptQmFaUUFvRDdh?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [巴士的報](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2JvQkRXalN3N0RvakMzZHg2dkw2MTVNQ3JINW5vUy1EaEpJTndaUU1iZTdvYWNaWThTUVFMWWxsYkNVejJzc1ZzVk1WTy03em1LZE8xT284NUZmTExNc1F1bU9HcVM1eGVyWnZIR1lOMzZ2Rk9mWHBjSmRROWx6ZHNzc1RsU3o4Ul92TTM1SzJEelNES3Q4bEQ4SVdvSUxwZEV2YTl5cU9Oeks4M0ptQmFaUUFvRDdh?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
 
 ### [Shared Cardiomyopathy Variants, Different Heart Findings in Father and Daughter](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0R4bElOdUZ1MXlmeFRYa1MyOG9IeDZ6NVkwM3FVdTU5ZXZoeXFNeFNWVVVZWmVtU2VzTWdPdkpNSE1ieW45YzctYThEQ0lnRFRYM1BndTRfX3ZzVl9FVS1lbXYwNWxWYml0REg2X1hvVHZmWThyNWFWQTR4MVpxcjZfTUppLVJ6Q2FRSmVxSnFxR1RHSV9ZdldsY1ctVlFxVFpwYkhB?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd
 <span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
+
+---
+
+### [Nanopore Flongle amplicon sequencing for allelic phasing of GAA variants associated with Pompe disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5)
 
 ---
 
@@ -91,6 +101,16 @@ Source: [Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBV
 <span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcUtmU0F0eHItaWkzb1ZxdFJPR0FBdENHSWkwM3BpMTRHVU05YTVNajBnZElfU1lZaDRPYlJZVzBGVXFseFJHQ2dkNFhwNmxzNEUyVFVyRy1QdTgyMGF0QU44aXRJNUVNT2ZhSkMtVTRZY3hpS0YwZVA0Y1FSUG9SNm9PUkg3SGE5eXZMRXhQSTFKOUdsMWF2Z25ZVUY0QU5OUlF0dzRtVzNDTVBhbUFFV0tvdFJPb2JCWFVDX1h5VWN3VG54?oc=5)
+
+---
+
+### [FDA Expands Pombiliti + Opfolda to Adolescents With Late-Onset Pompe Disease - Neurology Advisor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGhSakRjc3pBNzkzS0FDRExBZFc3QTNtcFMzRF96aTFpLVJxM2dOZVNFd3pCRkR5ZkZuNzdyamlOOVNoYmNnd2Q0QlVDSlk3bExObjN0ZW9lWFd4Nl80S3M3cm5LdG0zd0VkMF9pVnlOTGlxMkZGSi0zc1dhTk5Kb1NRVllOdkhNQU05M1JYczBxWURUT2pmWWZGVS13UWJrbHd1OG4xVng?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGhSakRjc3pBNzkzS0FDRExBZFc3QTNtcFMzRF96aTFpLVJxM2dOZVNFd3pCRkR5ZkZuNzdyamlOOVNoYmNnd2Q0QlVDSlk3bExObjN0ZW9lWFd4Nl80S3M3cm5LdG0zd0VkMF9pVnlOTGlxMkZGSi0zc1dhTk5Kb1NRVllOdkhNQU05M1JYczBxWURUT2pmWWZGVS13UWJrbHd1OG4xVng?oc=5)
 
 ---
 

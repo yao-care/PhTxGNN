@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
 
 ### [The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5)
 
@@ -84,6 +84,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNn
 
 ---
 
+### [Partners in the Arts: After impressive Broadway careers, Mike and Tiffany Evariste are molding SCAD’s next stars - ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
+
+2026-12-23 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
+
+---
+
 ### [Cyanosis, respiratory failure, pneumothorax, cardiac arrest in a 2-month-old infant.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW96RnFmTW5aQWp6a3hMQkxLYlpweEF4VjdCVlA0bWg0YXlTZDRoSGszdU1vU05xaXR3RWRnME1DZmxxRm5oaWJYem1FalZWaVprWV84QnlOTTAtMHVINk1IZnhMRnNqQW1ITHp1REpfdGdsb0NNVDc0cGF3Q2JicEl2VjZVYXZCTXlIY3VKWEhMMGl2?oc=5)
 
 2026-12-23 <span class="news-indication-tag">respiratory failure</span>
@@ -91,6 +101,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNn
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW96RnFmTW5aQWp6a3hMQkxLYlpweEF4VjdCVlA0bWg0YXlTZDRoSGszdU1vU05xaXR3RWRnME1DZmxxRm5oaWJYem1FalZWaVprWV84QnlOTTAtMHVINk1IZnhMRnNqQW1ITHp1REpfdGdsb0NNVDc0cGF3Q2JicEl2VjZVYXZCTXlIY3VKWEhMMGl2?oc=5)
+
+---
+
+### [A woman from the coastal region shares tips on choosing fresh scad fish amidst price controversy.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifapentine. 10 predicted indications."
 permalink: /news/rifapentine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Rifapentine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
+
+Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+---
 
 ### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
 
@@ -91,6 +101,26 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3V
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
+### [Mukono Religious Leaders Urge Christians to Protect Themselves from HIV/AIDS during Chrismas festival - Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+---
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
 
 ---
 
@@ -174,6 +204,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzI2Um8
 
 ---
 
+### [Turning a Breast Cancer Diagnosis Into a Mission to Save Lives - Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
+
+---
+
 ### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
 
 2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -191,6 +231,16 @@ Source: [Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3O
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
 
 ---
 
@@ -499,56 +549,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
 
 Source: [New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
-
----
-
-### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
-
----
-
-### [BFAR aids fishermen, farmers in Quezon - The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUoxNnFJVlZCcmE3SUZ1ZWVmSDlUbC1nTnJqTV9zTDZ5OEllZFdqc1VoRTd5dTM4U0xBYVhwSGdSQl9VdWVUS2NRM01iTzJydEtueFFtcC1WLVJNVWx6Z1BnVG1BR3J2cHhDOXJjRVZJV3p3OGJEWWRNZm9LMFRwOGd2aGlSZjFNa0ZsRzg0SHJ2YkXSAZgBQVVfeXFMTlZLQ2Rmb2sySnlwQ2ZDNXM2NEVkaU1hdlJrZFBiTmZqWE5WZng5X0pRYmk3V0lPenZ1ME5zeUpKMy03V25jTTNWQmR6N1oyRXVRemtwSzRNb21oSW4zM2tOR3pjOVNQUzRCWmowdy1IUER6bG1KMHJCMFV4VU9ndXZQR251eGpvaUN6SE9RTmI4YXpmTnVaNFE?oc=5)
-
----
-
-### [DMW-Davao Region aids illegal recruitment, trafficking victims - Philippine News Agency](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmxLdDNsc3hWcDl0cG9iQlZrUFl4UFEyWF9Hb3M2LXZVcTJ5eXN3RVB2ZWtvRm1iWmpLRzFkVng1enRLQ2JhRVZJanFKd1NMS2ZiajU2SDJFc1pJWk9kYzJuNmw0X0ROc0kyb01WR1FnRjdSMkczM2cwaTVrTGVoVF9IYWUya2pKci1QaHRJQUoyZDlCQ1Qw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Philippine News Agency](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmxLdDNsc3hWcDl0cG9iQlZrUFl4UFEyWF9Hb3M2LXZVcTJ5eXN3RVB2ZWtvRm1iWmpLRzFkVng1enRLQ2JhRVZJanFKd1NMS2ZiajU2SDJFc1pJWk9kYzJuNmw0X0ROc0kyb01WR1FnRjdSMkczM2cwaTVrTGVoVF9IYWUya2pKci1QaHRJQUoyZDlCQ1Qw?oc=5)
-
----
-
-### [Knowledge, attitudes, and practices toward HIV/AIDS and associated factors among Debark University students: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53U1JuUEVHYmhZQ2hITXdhTHJydVlOZWMxRk1hb3BqU1BSMFhCemMwalFyLXdxYk1yUmk4VFRwM1V5SGZ5bDlkWkk4S09NZFdnczZTbGFHX056b0k5bG5F?oc=5)
-
-2026-12-14 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53U1JuUEVHYmhZQ2hITXdhTHJydVlOZWMxRk1hb3BqU1BSMFhCemMwalFyLXdxYk1yUmk4VFRwM1V5SGZ5bDlkWkk4S09NZFdnczZTbGFHX056b0k5bG5F?oc=5)
-
----
-
-### [World AIDS Day - ASEAN Main Portal](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [ASEAN Main Portal](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5)
 
 ---
 

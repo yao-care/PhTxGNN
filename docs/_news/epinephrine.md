@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Epinephrine News
@@ -37,6 +37,38 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 
 ## Related News (50)
 
+### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+---
+
+### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
+
+Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
+
+During pregnancy, doctors discovered the left side of his diaphragm had not formed properly, pushing his stomach into his chest and his heart to the right.
+
+At 26 weeks, his family also learned he had Pallister-Killian syndrome, a rare genetic condition affecting muscle tone and development.
+
+He had major surgery when he was just eight days old. And even after he went home with oxygen and feeding tubes, the setbacks kept coming.
+
+"We had him home for eight nights... He then ended up at Blackburn Hospital for three nights with bronchitis. We got him home for another five nights, and then on May 5 we took him back because his oxygen requirement just tripled."
+
+Another procedure on June 2 changed everything, with his mum saying it was like having](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">Pallister-Killian syndrome</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
+
 ### [GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
 
 2026-12-25 <span class="news-indication-tag">COPD</span>
@@ -44,6 +76,36 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+---
+
+### [Mepolizumab Added to Triple Therapy Improves Exacerbation Outcomes in Eosinophilic COPD: Study Suggests - Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2praVdrZU8xWFRBV0JKZmxNSkdpYWFONDFhUUpqUHFMZlE4Uk5JZDQwU2RmNnZhOGk1cjUyaVF2dG5ISThyRW5tYTYzd3JBa0RoZlFKZHZzc3Z4MWZHRUdoZlNrc0cwRXZkc3RfLVhXVmFQVi1PekhjUjBYaUFJeWdPVFo3VmRCd0pQN3huQVVCeDk3Q3dhdERZMzB4bFJlbXhMbGJZU2gwdlRLQWptMTl3NEdFWkFDMlVBZ19kTmk1cXltTlJXVW9qTWtTLVVDSjhtN0FIS3A4b3JORTU5SVJONjZwNWRwU0HSAe8BQVVfeXFMTzA2czR4bXhaVzBQVVRLUUEyWjdvLUdtN2FYRmd0Z0ZfWFdFRFBtcDRTaGd5emM1azV5TGJBZzVVbkJfYUt6TmxRY0hvYlZRSDRRSTNkRnNjRXZHRi1HM3FNNThEaVV5bmY2NUR5bGNyeHRkdWlUTGtPbEplNHpDWUFlZXNzVHhYOVZIYVRlY2EtVGIxWDAzc01iZ2RtNjB2ZDg5SVVtSnpWa1RfRXhlOXRQUWVUdFZtcXpyb3pNa1RRVk5WejN1aHMwaXN5aUtvRlNya3NvRUpmVUZTNkhNcjdQbGtBZjRHXzljZ2g1Wm8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2praVdrZU8xWFRBV0JKZmxNSkdpYWFONDFhUUpqUHFMZlE4Uk5JZDQwU2RmNnZhOGk1cjUyaVF2dG5ISThyRW5tYTYzd3JBa0RoZlFKZHZzc3Z4MWZHRUdoZlNrc0cwRXZkc3RfLVhXVmFQVi1PekhjUjBYaUFJeWdPVFo3VmRCd0pQN3huQVVCeDk3Q3dhdERZMzB4bFJlbXhMbGJZU2gwdlRLQWptMTl3NEdFWkFDMlVBZ19kTmk1cXltTlJXVW9qTWtTLVVDSjhtN0FIS3A4b3JORTU5SVJONjZwNWRwU0HSAe8BQVVfeXFMTzA2czR4bXhaVzBQVVRLUUEyWjdvLUdtN2FYRmd0Z0ZfWFdFRFBtcDRTaGd5emM1azV5TGJBZzVVbkJfYUt6TmxRY0hvYlZRSDRRSTNkRnNjRXZHRi1HM3FNNThEaVV5bmY2NUR5bGNyeHRkdWlUTGtPbEplNHpDWUFlZXNzVHhYOVZIYVRlY2EtVGIxWDAzc01iZ2RtNjB2ZDg5SVVtSnpWa1RfRXhlOXRQUWVUdFZtcXpyb3pNa1RRVk5WejN1aHMwaXN5aUtvRlNya3NvRUpmVUZTNkhNcjdQbGtBZjRHXzljZ2g1Wm8?oc=5)
+
+---
+
+### [69-year-old woman with COPD unable to use nebulizer, Oklahoma City OK - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWpGQURTdlA4SWhVcFdjaDJDNUVmLUYyeWtuWG4xdG1ld3RlN09WX2kwREFjWGQ2RjV3Tk1tWGJiQmFOVkU1eGdFcUsyZXNGMkJ3VHFab3F1WHpvSDJYVDM2aVFnM2ZDQ0lILUNHMFBOVnU2SzFQWjRYVGxYVXJteXlDTXJSR3RVM21MLW5GYjVyVF9hdUN6R2VuUkFpUzhtLWswdk5kM0VaWllON2wteXkxaVEtNzhjRFQ5WTY2M3RRalBiaXNFRXRB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWpGQURTdlA4SWhVcFdjaDJDNUVmLUYyeWtuWG4xdG1ld3RlN09WX2kwREFjWGQ2RjV3Tk1tWGJiQmFOVkU1eGdFcUsyZXNGMkJ3VHFab3F1WHpvSDJYVDM2aVFnM2ZDQ0lILUNHMFBOVnU2SzFQWjRYVGxYVXJteXlDTXJSR3RVM21MLW5GYjVyVF9hdUN6R2VuUkFpUzhtLWswdk5kM0VaWllON2wteXkxaVEtNzhjRFQ5WTY2M3RRalBiaXNFRXRB?oc=5)
+
+---
+
+### [Teen male with COPD struggles to breathe, low oxygen saturation, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORExReGlvX0tLTS1DbWsyaXN5Z2hGNFYweURDMkFwTHdUbjRNQ2s5TTQ5ZVZhVjJsMXIwcTFlY3lXWGEyYkJPeUVYWXB6ZVctR0d4bnE0MTZRWlY1Y21nMHJSTm44SHNZaTBrZWNiaVR4SlVsMUdwdjAtVUNDWS04RWVFanpVRHg3NG10cVVnLXViWmFBWGJMX3ZsTkI5Ym5heFFZNkdhTlo3akNDOUZ1RzdNVXhJTHNnOEdZd2xodmtKRl9qS2ZQc0ZjVzM4dU92Rm9scmZB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORExReGlvX0tLTS1DbWsyaXN5Z2hGNFYweURDMkFwTHdUbjRNQ2s5TTQ5ZVZhVjJsMXIwcTFlY3lXWGEyYkJPeUVYWXB6ZVctR0d4bnE0MTZRWlY1Y21nMHJSTm44SHNZaTBrZWNiaVR4SlVsMUdwdjAtVUNDWS04RWVFanpVRHg3NG10cVVnLXViWmFBWGJMX3ZsTkI5Ym5heFFZNkdhTlo3akNDOUZ1RzdNVXhJTHNnOEdZd2xodmtKRl9qS2ZQc0ZjVzM4dU92Rm9scmZB?oc=5)
 
 ---
 
@@ -492,56 +554,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRp
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWotQjF4cEFENFprRC1QN3ItNnVfRWM0OXA4UjVDeGU4TDdvZEloSWpwS18zaG9PTkpqLVhnY1VIWkttMzFSMWxrSkh3MDlvS05JaVJpY0ZxNDVuUTJvR2FYd3FvSmxsb0N5blV6T0hKQ2hQVU0tdmpoMUN5dTFtQmNHbmVmU1NhSDlXY1dCVndpMnpfak1KOW5mSnliTldqUlRZaGdiUnJRUWR5VzRUcXhENklDU003c0V3?oc=5)
-
----
-
-### [Promoting policies for managing chronic obstructive pulmonary disease (COPD) and expanding early treatment to reduce the burden of 2.6 trillion VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFBMbkF0VFJqclVKS3JRS1Z4dENXaDRLejFWcWp3RE5VNnlDbHRzYm1LdmJteFkwczZ4YmtNWFM5emJzT1pha1JySFZTRFMwVGZRWnA4RHRlcU41cWhpbjBxTEJPX2dSNXJ0LTB6V1ZCamZ2YkZrVG5RT1JacFBKTHphdWl1QnJpWmhtMXl6VTZiT2wxYnU2aGtNUFZSVmUzWEkyTVdvY0RiXzVfZ0tiMGdEd0Mzd2draEZ6TGhmVU8zRFZGUlRyZ294UGdCYWJGOWVUNERB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFBMbkF0VFJqclVKS3JRS1Z4dENXaDRLejFWcWp3RE5VNnlDbHRzYm1LdmJteFkwczZ4YmtNWFM5emJzT1pha1JySFZTRFMwVGZRWnA4RHRlcU41cWhpbjBxTEJPX2dSNXJ0LTB6V1ZCamZ2YkZrVG5RT1JacFBKTHphdWl1QnJpWmhtMXl6VTZiT2wxYnU2aGtNUFZSVmUzWEkyTVdvY0RiXzVfZ0tiMGdEd0Mzd2draEZ6TGhmVU8zRFZGUlRyZ294UGdCYWJGOWVUNERB?oc=5)
-
----
-
-### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
-2026-12-12 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
----
-
-### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
-
----
-
-### [For Mildly Obstructed COPD, Report Offers Treatment Algorithm - MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
-
-2026-12-11 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
-
----
-
-### [Santen’s DE-117B Glaucoma Study Reaches a Key Milestone in China](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
 
 ---
 

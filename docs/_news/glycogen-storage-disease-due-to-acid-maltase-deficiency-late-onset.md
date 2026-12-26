@@ -3,9 +3,9 @@ layout: default
 title: "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 7 articles, 1 related drugs."
+description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 9 articles, 1 related drugs."
 permalink: /news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)?">
-<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “Pompe disease” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Nanopore Flongle amplicon sequencing for allelic phasing of GAA variants associated with Pompe disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5)
+
+---
+
+### [FDA Expands Pombiliti + Opfolda to Adolescents With Late-Onset Pompe Disease - Neurology Advisor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGhSakRjc3pBNzkzS0FDRExBZFc3QTNtcFMzRF96aTFpLVJxM2dOZVNFd3pCRkR5ZkZuNzdyamlOOVNoYmNnd2Q0QlVDSlk3bExObjN0ZW9lWFd4Nl80S3M3cm5LdG0zd0VkMF9pVnlOTGlxMkZGSi0zc1dhTk5Kb1NRVllOdkhNQU05M1JYczBxWURUT2pmWWZGVS13UWJrbHd1OG4xVng?oc=5)
+
+2026-12-21
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGhSakRjc3pBNzkzS0FDRExBZFc3QTNtcFMzRF96aTFpLVJxM2dOZVNFd3pCRkR5ZkZuNzdyamlOOVNoYmNnd2Q0QlVDSlk3bExObjN0ZW9lWFd4Nl80S3M3cm5LdG0zd0VkMF9pVnlOTGlxMkZGSi0zc1dhTk5Kb1NRVllOdkhNQU05M1JYczBxWURUT2pmWWZGVS13UWJrbHd1OG4xVng?oc=5)
+
+---
 
 ### [Pompe Disease Treatment Market to Reach US$4.06 Billion by 2033](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnFqUjdLZzhvNFZ5UG1leV8xZFNJSllsdXhQYUZ6UEtWUXZIRExOZlB1US05cGRzME5XTGdRVGVtcEk5NnlFQW01LWFVMTdIai1jdV9UV2lRUVFKZnVoRTNWdVladHVJTG9MaFFzQXlTVlBwNENaTW9iWTd5bkNEWk84bEctQ3dNb0ZtU3hGa2RacmVsRVlUM1liX3ZGMkRK?oc=5)
 
