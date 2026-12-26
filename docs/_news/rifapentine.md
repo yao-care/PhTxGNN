@@ -44,6 +44,56 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 
 ## Related News (50)
 
+### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
+
+---
+
+### [Davina McCall Opens Up About Breast Cancer, Radiotherapy and Finding a Sense of Safety Againv](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW15eFpBV3MwM2hYN2NWLUwyaHZaQThEcWhFSWZkNFlqUTFSc3AxMjVUaEV1MC1qRFlxLWR1bGtnUGh4eG5FM3lOWXNaV1ZDYkN0SGlXUG5QTG9ucWVwWkhUZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW15eFpBV3MwM2hYN2NWLUwyaHZaQThEcWhFSWZkNFlqUTFSc3AxMjVUaEV1MC1qRFlxLWR1bGtnUGh4eG5FM3lOWXNaV1ZDYkN0SGlXUG5QTG9ucWVwWkhUZw?oc=5)
+
+---
+
+### [Breast Cancer Case Links Extreme Leukocytosis to Tumor Burden](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmF3XzRSV1YyM0ozZEtNUEVSNDhpaXE4ZHczRkdCdEVpeDFyTmREUXJ5SjJYcVBpTG5IWUhDQkNoUUpIQ1FTWi1HVzJLU1p4NW5SWHY4ZkhLNnhpcU5RMTlwaHdDYkpDanBKSEd6WFV6dmc1MjZBWXlzOHVNejRzVWNuN0F5ck9SQTE3dVV2QQ?oc=5)
+
+---
+
+### [Host immune signatures offer new avenues for early breast cancer detection](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGt6YTN1TmhGdGF3YTZZZHJRT3NRZ0t2WFZ1dElXYnNDdlVMUnJuNnBfUU9QN3U4bThPVEpVb2RkSWw1bmZJRDY3elVhaEdDZVBfSWR0cGhHc1NwMXhCRXZMZldzYXduQWoxUWxmdGdjN0tLUzBiVWpLR09iT0dDNzI2azlySnB2S3N5MzhRVlRWSE9sa3hJZ29DVjNraHdfSzRpdUdEalJ2ZEh3ZmQ5RVR5YmttcmJQYkNFemlOSQ?oc=5)
+
+---
+
+### [Breast Cancer Pill Palbociclib Slowed Spread of Triple-Negative Tumors in Mice, Pointing to a Possible Weak Spot - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZsc1czZHVSTnlhbml1a1lqVVcyeWdLSVpUUDRfNVJ0V2k3dEFxcEgyTmFwM0lRRXowQldpZm1haElMYm15cmd5NzJQN2Rqc0EyNWV5d2dNSFlmcmhWeS1UOE81bzRteTdoT3B0TFRwOXpSdG93a1RtbUEzUl9GcHdqZzN0aGhyRklxaWJjWmtnQQ?oc=5)
+
+---
+
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">leprosy</span>
@@ -51,6 +101,36 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
 
 Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+---
+
+### [Laura Esserman։ Exploring Breast Cancer Risk Reduction Through the Lens of Women's Health at SABCS](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
+
+---
+
+### [Can Breast Cancer Care Keep Pace With 3 Million New Cases a Year?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
+
+---
+
+### [Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5)
 
 ---
 
@@ -71,6 +151,26 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
 
 Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+---
+
+### [Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
+
+---
+
+### [Kefah Mokbel: ADC Sequencing in Metastatic Breast Cancer and the Challenge of Resistance](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
 
 ---
 
@@ -441,114 +541,6 @@ Source: [Legal 500](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNW1YVUt
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNXRHkxSFh2YUpzdFktRHQtUGQtOWY0OUZoQWlqeGRQTzEzY3RYaGFGLU5PbGdOZGp3d0RYOGJFbnd6aV9kNC1xNHk2Q0pSWmd2RVdTVUpoMXkzRWxYQmUtT0ktUzlVMXRheHl2RmtyMVVnNF9uMm8wLTBvVUFsZjN1ZGlOdi0ybGVaR3dpYmJHMk9IWUdKX3lhRHhIN2p1SFFfdkFQR3d4OGh5Ym16VzRVX3dZczJVWEE?oc=5)
-
----
-
-### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
-
----
-
-### [GHIT Fund Invests Approximately USD 11.7 Million in R&D for Pediatric Tuberculosis Treatment and Diagnostics for Malaria and Ebola Virus Disease - The Manila Times](https://news.google.com/rss/articles/CBMiugJBVV95cUxOdWxId1QwRTFHWjRnNWhqVEF3dVZ3NlJCbXV0SXBTWVBCZi1lNXkyY0dRM1pFazIxMjJxQ0xuOWNBSmp0LVI1RHJvNHdUWHcxM2Y5MGdmR190bkM0TzJYbEl5NlpBVU1nMnoweU5BN1h6bmdiSUI0NmV6eFYzbXhGRUVsZ0xwejJVcWJEWEFqWkowUkRpRU9CMk5VamR3YXlXV3hPZl83NVRsa1Z6TmRfaWJGdG1icXIzdGtHem5WUHlaOFVlTDdfdUVoY2VtSUVaYW1oYVNvVGxoam9UMWpoWE5SZzVwNm0ycWd0aW95YXBKLV9MZXNncXlnRU4tbG9mWWE4c2ZsbFVyLU5fWkxMRExLVzRndHJpeVdsRXlEWWdqbURXTDFFOTczcFg0NV9yRFIwNm5idzFBZ9IBvwJBVV95cUxPZ25VRnR1cU1lM1VwQk1yS1Q3Ynl0Sjl2YlVERURLcHVoT2hEck5mdHhsNmlXbFpDbHFMOEE1WDItUF9RQzlPMXlTSGRMVDYwVm5vSTdYRUdpY2VsOFc5cXA3bzBDVGV1eUpnbTRpSERMeDRlbm1fWlRBRWF1NG9JYkNJZWp4SVJTeHpOR01EU2VVNGpBSWNfeDdybk1Uc2VtUmdFY3VORE9xekZJaHloM0NFQW9BUWs0OVAwVHlCeFdBZktnWFBOZFU1V0FnaDBXbFpxcXlDaFBIZDBVdFZPOTFpSkVsWnFHOUVWSWdQbGNrY2VQTXRnQ1dXSURIaDRjZnhBTHhfdDlPdXhfamZmWkdFbFJ1YS1WTmoxc3lFczhKa29sa01DZ1JsUXdpaEh5OERJZUNDYXJnVWJzaW5r?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMiugJBVV95cUxOdWxId1QwRTFHWjRnNWhqVEF3dVZ3NlJCbXV0SXBTWVBCZi1lNXkyY0dRM1pFazIxMjJxQ0xuOWNBSmp0LVI1RHJvNHdUWHcxM2Y5MGdmR190bkM0TzJYbEl5NlpBVU1nMnoweU5BN1h6bmdiSUI0NmV6eFYzbXhGRUVsZ0xwejJVcWJEWEFqWkowUkRpRU9CMk5VamR3YXlXV3hPZl83NVRsa1Z6TmRfaWJGdG1icXIzdGtHem5WUHlaOFVlTDdfdUVoY2VtSUVaYW1oYVNvVGxoam9UMWpoWE5SZzVwNm0ycWd0aW95YXBKLV9MZXNncXlnRU4tbG9mWWE4c2ZsbFVyLU5fWkxMRExLVzRndHJpeVdsRXlEWWdqbURXTDFFOTczcFg0NV9yRFIwNm5idzFBZ9IBvwJBVV95cUxPZ25VRnR1cU1lM1VwQk1yS1Q3Ynl0Sjl2YlVERURLcHVoT2hEck5mdHhsNmlXbFpDbHFMOEE1WDItUF9RQzlPMXlTSGRMVDYwVm5vSTdYRUdpY2VsOFc5cXA3bzBDVGV1eUpnbTRpSERMeDRlbm1fWlRBRWF1NG9JYkNJZWp4SVJTeHpOR01EU2VVNGpBSWNfeDdybk1Uc2VtUmdFY3VORE9xekZJaHloM0NFQW9BUWs0OVAwVHlCeFdBZktnWFBOZFU1V0FnaDBXbFpxcXlDaFBIZDBVdFZPOTFpSkVsWnFHOUVWSWdQbGNrY2VQTXRnQ1dXSURIaDRjZnhBTHhfdDlPdXhfamZmWkdFbFJ1YS1WTmoxc3lFczhKa29sa01DZ1JsUXdpaEh5OERJZUNDYXJnVWJzaW5r?oc=5)
-
----
-
-### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
-
-Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
-
----
-
-### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
-
----
-
-### [𝐏𝐫𝐢𝐬𝐨𝐧𝐬 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐮𝐧𝐯𝐞𝐢𝐥𝐬 𝟏𝟎-𝐲𝐞𝐚𝐫, 𝐥𝐞𝐩𝐫𝐨𝐬𝐲 𝐚𝐧𝐝 𝐥𝐮𝐧𝐠 𝐡𝐞𝐚𝐥𝐭𝐡 𝐩𝐨𝐥𝐢𝐜𝐲
-
-Efforts to control tuberculosis (TB), leprosy and other lung diseases in correctional facilities have received a major boost following the launch of the Kenya Prisons Service Tuberculosis, Leprosy and Lung Health Policy (2026–2036).
-
-The 10-year policy seeks to strengthen disease prevention, early screening, timely diagnosis and treatment among inmates and prison staff.
-
-Commissioner General of Prisons Patrick M. Aranduh, who presided over the launch at the Prisons Staff Training College (PSTC) in Ruiru, Wednesday, described the policy as a significant milestone in safeguarding the health, dignity and well-being of persons in custody, prison personnel and the wider community.
-
-Aranduh noted that tuberculosis remained a major public health challenge in correctional facilities, with infection levels among inmates slightly higher than those recorded in the general population, highlighting the need for targeted interventions.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication; “leprosy” → predicted indication “leprosy” (L3)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2tRRlY4VjRVRFYxWDg3WU9sZzNRRFFBM2xjcGF3UjJ6ZVVwWm1WWnJyQkwwT2d4cnM0enczcEdHWlpBcGhqbVhDVTJTUzAxY1JwTGVKYjFCM2NTZUxiQlp2RVV0RUl3bTlaMTdrdnpzQy1sX084YnN4RExVTW9DdlJMWlY3M25odDBmaTVLaGI1S1VSazdTOHVqN0hITTdCcnZiRDVzQUhwZnFGdjRaS3hWU0QwbEUtYkxyNXo0ZVJod0dnRHZhN0UtOE1ITGd2bm1vcFpJT2tIU2FwSWc?oc=5)
-
----
-
-### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
-
----
-
-### [Herbal Extract Reduced Tumor Growth in a Diabetic Breast Cancer Mouse Model](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalNSVXJqa3BiY3NxcGJKVzlUUVRRTG16REtvTjI0bHVsSE9TelZsa01LQlJfRDRwVW5DYjJmcVFlUzBqeWFTMG9zVS1NX1BHNGpxb0RvTTR2V1I5M0liM0VHRzhZNmtrZjU0aDluZF9MV2FtdHd5dkhiOUdRbW5lczJ6Z0hLNGVWNFg4bnNhUHNSdnltcHZrRDk0QWMxeF9idWc?oc=5)
-
----
-
-### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
----
-
-### [Male Breast Cancer: Man in His 50s Diagnosed With Stage 2 Disease After Mistaking Lump for Piercing-Related Tissue](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFieUVZcHpXaDJfZFZjbEN3UTJva29ycHNGRUlrbzdTSmY4S25nU2dFNjN0bEg4LUNWYVNXTTNLUlAxR2tObFFvOVRES0pINWdVTnpYTHBVbnB0MmhLYjFCOExDUmJYaERodlZnX3U0ekxxREdHM3RKSGZtc2c0QzJqQVJHcm5HOUE?oc=5)
-
----
-
-### [Leprosy](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NYOTByTWNrYWkxdTRqMllscUk4RnE0cG4wN2w5d2tMUWJRY00zcVlDTlhpMld1c0xGVk5ZMk0zdy1mckpJS0lrSVBCbjVGWUtETkhnVWs0YnJkZC1mTmJyVUtqS05yelZHaGh5NjR6WUdNekJmX0QxeGhBV252U0dLV0hsMG5VYktWMk9KMGNsSTVSazNMR2szRko2T2dQSGI5MHh6ZVozdWdfN0xDR3Q2bEJWbExFZVFIb3Nn0gHDAUFVX3lxTE82LUtHMVhQTktWcFUyQVdEa0FYRUlGZUw4UW9vd05Cd1VHYldtc1VjZXNNLTlzU2EtOEcyOEFHQnNCOXZlT3Nzd3FjanFfZW5pelN0djJ2bmY3VjZCR3RyZ1I1MnQzOGVWRDhMcEI4SVhRZGlHdFJPMkdRSHJjV0x5dEZKVFNvaTFJb3Nrc0lHOXQtYlBkdHZmbTE3ZVNXZW93SnRVdUh0akIxY0JUc1dOTG8wdDNjd2VBTk5BS1RJazBsZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
-
-Source: [CILISOS](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2NYOTByTWNrYWkxdTRqMllscUk4RnE0cG4wN2w5d2tMUWJRY00zcVlDTlhpMld1c0xGVk5ZMk0zdy1mckpJS0lrSVBCbjVGWUtETkhnVWs0YnJkZC1mTmJyVUtqS05yelZHaGh5NjR6WUdNekJmX0QxeGhBV252U0dLV0hsMG5VYktWMk9KMGNsSTVSazNMR2szRko2T2dQSGI5MHh6ZVozdWdfN0xDR3Q2bEJWbExFZVFIb3Nn0gHDAUFVX3lxTE82LUtHMVhQTktWcFUyQVdEa0FYRUlGZUw4UW9vd05Cd1VHYldtc1VjZXNNLTlzU2EtOEcyOEFHQnNCOXZlT3Nzd3FjanFfZW5pelN0djJ2bmY3VjZCR3RyZ1I1MnQzOGVWRDhMcEI4SVhRZGlHdFJPMkdRSHJjV0x5dEZKVFNvaTFJb3Nrc0lHOXQtYlBkdHZmbTE3ZVNXZW93SnRVdUh0akIxY0JUc1dOTG8wdDNjd2VBTk5BS1RJazBsZw?oc=5)
 
 ---
 

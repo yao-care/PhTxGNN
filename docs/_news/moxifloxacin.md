@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (34)
+
+### [J&J blood cancer data spans three diseases](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVR1aklvd1FFNWhQdUdQWlVLS1JVTVp6Z3FuYlVJcWtqSG9wRGFqZW5sX0IwMUo3RXdpbFZ4VXdqM01NbDRtUXROQ3hrcUtPME1ja1BEb2JkcVRvWXdBZmE3Uk5BRFlVZ2pPMWh2bTY1RVRJa3ZpRTk0bDFyekw1TlJFTWhscGF1SHZZMkRBZUU4Umx3RUVfUzh3dW5WeTdmb0k0XzQ1am9xbmRLN1ptVlVjVFZqTXcxTjAxdjRIZno2T253cmVSZ3U1Tjc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [JournalArta](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVR1aklvd1FFNWhQdUdQWlVLS1JVTVp6Z3FuYlVJcWtqSG9wRGFqZW5sX0IwMUo3RXdpbFZ4VXdqM01NbDRtUXROQ3hrcUtPME1ja1BEb2JkcVRvWXdBZmE3Uk5BRFlVZ2pPMWh2bTY1RVRJa3ZpRTk0bDFyekw1TlJFTWhscGF1SHZZMkRBZUU4Umx3RUVfUzh3dW5WeTdmb0k0XzQ1am9xbmRLN1ptVlVjVFZqTXcxTjAxdjRIZno2T253cmVSZ3U1Tjc?oc=5)
+
+---
+
+### [What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data? - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy1pQUxiSk0xeDBManNyZmxLdjYtWHhkTndqQU1FS0RrUWlHdGZISlAzbFVjM2N1cENxRHJNQ0xBd3gyVzk4OTJNZFNVeEtNWnZQSlRlaXBQejdkbXQyZXQwQjVjWkNUem1zWVB1aEY4WW9YLThKTmxDZnVmS0dDTnBJQWhFTFJ3VlRMV3JBTFRJTTlpWmVTb1lfcGE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy1pQUxiSk0xeDBManNyZmxLdjYtWHhkTndqQU1FS0RrUWlHdGZISlAzbFVjM2N1cENxRHJNQ0xBd3gyVzk4OTJNZFNVeEtNWnZQSlRlaXBQejdkbXQyZXQwQjVjWkNUem1zWVB1aEY4WW9YLThKTmxDZnVmS0dDTnBJQWhFTFJ3VlRMV3JBTFRJTTlpWmVTb1lfcGE?oc=5)
+
+---
+
+### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
+
+---
+
+### [Kang Dong-hoon discloses blood cancer battle after Asian Games gold - Inven Global](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBDejFYZTVIeHBpNGVtRTJsOWs1Q2lNOVpSQ3lLREJMalRaQk9rLUFqMFVTbU5fSHRBVDVlYXZQcEpNZUdsQXg2WHltY3Fma2ZfLUQteE9rRm1hSEFJM3hCSlRCUkVvcmJKZDVESTZmajR1UnVCN0kyUFlURk8zd3ZncEg2SEJSWkNCZVM2ZjNWTDU3TDh1TEFQZVA2Q2NERklmaFFad2lRMHJLX3hZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Inven Global](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBDejFYZTVIeHBpNGVtRTJsOWs1Q2lNOVpSQ3lLREJMalRaQk9rLUFqMFVTbU5fSHRBVDVlYXZQcEpNZUdsQXg2WHltY3Fma2ZfLUQteE9rRm1hSEFJM3hCSlRCUkVvcmJKZDVESTZmajR1UnVCN0kyUFlURk8zd3ZncEg2SEJSWkNCZVM2ZjNWTDU3TDh1TEFQZVA2Q2NERklmaFFad2lRMHJLX3hZ?oc=5)
+
+---
 
 ### [A Current Affair: Parents who lost son to blood cancer fight to bring life-saving trials home](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
 

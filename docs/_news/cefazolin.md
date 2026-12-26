@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [61-year-old man with shortness of breath and pneumonia, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
+
+---
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (37)
+
+### [Elderly woman dies of brain haemorrhage; son alleges murder - The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxORTAxZVJwZGtlUGJrM1dWaDVwczFRRmhnVDFscS11OGl3cUhUZU1kQkg1VWJPMmFaQWg5VVdjV0JYRFJsSnFaakZqVWs4WjJFS3dGanlObTBrWURZbGdSeWVMaWh4SUZUcl8xbkZmNXZsZGhURU91Y3A1d005M0JjMHdrZDJ5U1FrT1JibnNaZE05MlUyOWVxVTdYSDRBR25vVXJjWlNhbkF1NDh3OVJRaG5fRlNsWEFOa2hHSGVWUGNZMW1Ed3dMcU1fQWzSAdIBQVVfeXFMTkszRkY3MmpZVHZVdDRSQ1JiUVI5OGt3MTItRWZ0aXBJeWlDSXA4djV4dWFUTDlTZUw2SGVpcVdkeGdwbmwzMnV6SXA2RkZlQlJrZnAtNXR1cllfVlp1WHNNbUxlRXpRSXd1a0hsOGtEVV9NUWxldmtZc1p6czk3UDRxdUowRUNBRGNOR01jZ3Q1a2ZRamZuZ05Xam1kcUFCdERGNDBsM29vdTJTWm5QQ1p4VTRvdVVVa0EzV3J0Y3hNWHQ5Z2JoNVRHcUxXamFGQXBB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxORTAxZVJwZGtlUGJrM1dWaDVwczFRRmhnVDFscS11OGl3cUhUZU1kQkg1VWJPMmFaQWg5VVdjV0JYRFJsSnFaakZqVWs4WjJFS3dGanlObTBrWURZbGdSeWVMaWh4SUZUcl8xbkZmNXZsZGhURU91Y3A1d005M0JjMHdrZDJ5U1FrT1JibnNaZE05MlUyOWVxVTdYSDRBR25vVXJjWlNhbkF1NDh3OVJRaG5fRlNsWEFOa2hHSGVWUGNZMW1Ed3dMcU1fQWzSAdIBQVVfeXFMTkszRkY3MmpZVHZVdDRSQ1JiUVI5OGt3MTItRWZ0aXBJeWlDSXA4djV4dWFUTDlTZUw2SGVpcVdkeGdwbmwzMnV6SXA2RkZlQlJrZnAtNXR1cllfVlp1WHNNbUxlRXpRSXd1a0hsOGtEVV9NUWxldmtZc1p6czk3UDRxdUowRUNBRGNOR01jZ3Q1a2ZRamZuZ05Xam1kcUFCdERGNDBsM29vdTJTWm5QQ1p4VTRvdVVVa0EzV3J0Y3hNWHQ5Z2JoNVRHcUxXamFGQXBB?oc=5)
+
+---
+
+### [Watch Video: Unprovoked Cow Attacks Young Woman in Chandkheda, Leaves Man With Brain Haemorrhage - Ahmedabad Mirror](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTVSUXc5Z3hkeGpZV2pZaE5FS0NPWlBsYVlyMTdPc0t4RmZkRkhsX0dINl9qODYxT3Y5S2tjZVFxaXRFSk5MYVFXZ2lEeXU0andaNWlUUGljaUlQZDc2OWlGTVZPTjFxenJJbW42aFY4VnRZNFlsaGVnVXA5VGFSaTg3MkxsZWVOaFY4UzZwLXo3V2VvQk1fTkZvVmpWVGp2eVBxYzFCNUNheGJLeTgtUmI4dVZFY1ktX1hRMzMzckp2UmduSzFJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Ahmedabad Mirror](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTVSUXc5Z3hkeGpZV2pZaE5FS0NPWlBsYVlyMTdPc0t4RmZkRkhsX0dINl9qODYxT3Y5S2tjZVFxaXRFSk5MYVFXZ2lEeXU0andaNWlUUGljaUlQZDc2OWlGTVZPTjFxenJJbW42aFY4VnRZNFlsaGVnVXA5VGFSaTg3MkxsZWVOaFY4UzZwLXo3V2VvQk1fTkZvVmpWVGp2eVBxYzFCNUNheGJLeTgtUmI4dVZFY1ktX1hRMzMzckp2UmduSzFJ?oc=5)
+
+---
+
+### [Patient with brain bleed transferred to Piedmont Atlanta, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3pDcWdIM0dIQk1kZDVGOGxPdUFad2VqcGdaOVgzUERhT2ptbzFRYTFBS2xqVURHb2Rub1lvNWkyQkVfekpYUEQtQ2FrYjRocGlzM1p4bmN5RkJNTkxpV0lvNGNUZm9yM1lMT1BDcEN0Znk2LXlhekh3Vmw0LUo3RFhkWkt0QmFua3ViUm5NQk5SZl94UFZUUENEZ3J6U0F1NE5nSjVkc2NWLUY2SU94SG9MMWt5bzZtQ3VzQ0tqaUVLdTVVUHRvai1R?oc=5)
+
+2026-12-26 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3pDcWdIM0dIQk1kZDVGOGxPdUFad2VqcGdaOVgzUERhT2ptbzFRYTFBS2xqVURHb2Rub1lvNWkyQkVfekpYUEQtQ2FrYjRocGlzM1p4bmN5RkJNTkxpV0lvNGNUZm9yM1lMT1BDcEN0Znk2LXlhekh3Vmw0LUo3RFhkWkt0QmFua3ViUm5NQk5SZl94UFZUUENEZ3J6U0F1NE5nSjVkc2NWLUY2SU94SG9MMWt5bzZtQ3VzQ0tqaUVLdTVVUHRvai1R?oc=5)
+
+---
+
+### [Bradenton man recovering from brain bleed after attack, sister says - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHg3SXYzT3MyV1hPTzBoT0FkUE9uaFMtTjJaa1otSmJwWUJKMVRZbTdpTmdxVWFQWFRFZDBIVnVlQ1gtbkVVUEY1UHBNQlJBdmgxSGw0SHQyalh2OTdrVG5mZm1GTE1PX0V6eWFYQlJrZ1E2NHJjclNOTUxDcXVSY0Z6ZlQ0bHFqbDRqbU1fZnJ5YnlDeGIzeXhQN2pzX1RPbXJ4M2FwLThTbkNIUXk4d1l0ZDMxWThaTGFJelY1NmtUdEk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHg3SXYzT3MyV1hPTzBoT0FkUE9uaFMtTjJaa1otSmJwWUJKMVRZbTdpTmdxVWFQWFRFZDBIVnVlQ1gtbkVVUEY1UHBNQlJBdmgxSGw0SHQyalh2OTdrVG5mZm1GTE1PX0V6eWFYQlJrZ1E2NHJjclNOTUxDcXVSY0Z6ZlQ0bHFqbDRqbU1fZnJ5YnlDeGIzeXhQN2pzX1RPbXJ4M2FwLThTbkNIUXk4d1l0ZDMxWThaTGFJelY1NmtUdEk?oc=5) · [ABC7 WWSB](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0ZGN0hMRkdzc0hUOHNJU3UyWjhfLWRyd2tZNjNaQm9Eb3B5MWhURmN6U3RmbWhBRXpPemhjM0ZyMVR0Q1I0RnZtXzF1WHUxbUJfVVl2TWVnUUQ2N0VXd1hRNS00SGJBaVZhSmtuUU9rMU1wZG5jR0F5VncxOEJFdjZoUVhEUmgtS2pMRkFLQXdXYUdHR1JObDJoM01DVkk4eDZwdWh2MVYwdw?oc=5) · [ABC7 WWSB](https://news.google.com/rss/articles/CBMiogFBVV95cUxNVG5kNGRZN1gwTmc4VHlpZTYxakZ0bjBFOUExSXMwdzZCUDZQNUFPaXQ3M2xMdWlRald2OUNqMUVhOUV5c3FJTEp3YU14WDVaMkwyR3R1THdjZlN4OU51a1BJUE05WXdOQ1RTVktYcG8teE1wakJYczdTcUMxRDQ5NU5xOTgtbFBLbk9fZExsckJ5TWMyY3R3alVBSHloOEFKTFHSAbYBQVVfeXFMTmVUYllkTU5QLXJPUTdPSnVMNFc2MC1nM2xpZE5LMkQxV3JBNG9OU0dScWdBMVg3TzhOUXVwd0ZueFNLcHV3SVRxb21UdzN4dWpfUHQ2a2s3QTFoeW5SUnRYMGV3ZDhZSEFNYVNNOHR0NUZoR1BjUXp2T0U5WFV4ZjZ0YkdMNkZDMFpmQzl0LXhFZS02d1Y2dnpIZS1iVWVELW1RVDM5MzRHSGJQdGl0eDZrR0ZQYnc?oc=5)
+
+---
 
 ### [Female having seizure at Medical Drive with brain bleed history, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
 
@@ -50,6 +90,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
+
+---
+
+### [Patient with brain bleed transported from ER to BI/Monitor, Cambridge MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3BXOWZLN2NHS0xJeTdIckwzanNYZkQ2cDhoc2ROWS05NGxjTkp1ME1sb1JJSVM3YlpKakQtV1dWSUlOcWNBNUpPeF9FTDRCak83bjlZUzdVbHVGdXFLaHppb1IxS3UwOVIwd3ppUUlSaWhhQVhRUnd5Q3dWV2RiSTVhYVJ4RUF5RGxOakFBMmdYQjBHaG96QXRmQl9QOUhqTXNmakxiM0wwdnZ5OHpUQWcySzFVNVh1STVWc2M5aU51eGRYdmtmVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3BXOWZLN2NHS0xJeTdIckwzanNYZkQ2cDhoc2ROWS05NGxjTkp1ME1sb1JJSVM3YlpKakQtV1dWSUlOcWNBNUpPeF9FTDRCak83bjlZUzdVbHVGdXFLaHppb1IxS3UwOVIwd3ppUUlSaWhhQVhRUnd5Q3dWV2RiSTVhYVJ4RUF5RGxOakFBMmdYQjBHaG96QXRmQl9QOUhqTXNmakxiM0wwdnZ5OHpUQWcySzFVNVh1STVWc2M5aU51eGRYdmtmVQ?oc=5)
 
 ---
 

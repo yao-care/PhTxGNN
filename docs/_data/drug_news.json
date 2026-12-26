@@ -15,7 +15,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/cardiomyopathy/",
@@ -25,7 +25,7 @@
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
@@ -47,12 +47,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Acetylcysteine News",
-      "count": 28
+      "count": 33
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -203,12 +203,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 30
+      "title": "brain haemorrhage (intracerebral hemorrhage) News",
+      "count": 35
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -657,12 +657,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Cefazolin News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/pneumonia/",
       "title": "pneumonia News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/bronchitis/",
@@ -917,7 +917,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1694,12 +1694,12 @@
     {
       "url": "/news/halothane/",
       "title": "Halothane News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2485,12 +2485,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin News",
-      "count": 30
+      "count": 34
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
-      "count": 29
+      "count": 33
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -3315,13 +3315,13 @@
       "count": 10
     },
     {
-      "url": "/news/dyspepsia/",
-      "title": "indigestion (dyspepsia) News",
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
       "count": 4
     },
     {
-      "url": "/news/sclerosing-cholangitis/",
-      "title": "sclerosing cholangitis News",
+      "url": "/news/dyspepsia/",
+      "title": "indigestion (dyspepsia) News",
       "count": 4
     }
   ],
@@ -3490,12 +3490,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 30
+      "title": "brain haemorrhage (intracerebral hemorrhage) News",
+      "count": 35
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -3575,12 +3575,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 34
+      "count": 39
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/asthma/",

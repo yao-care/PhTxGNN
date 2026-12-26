@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (33)
+
+### [Ask Mayo Clinic: How easily can I spot blood clots and what's the next step? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTVhlZWVXZ2lDNEFETDM1MEdhSlhoS29HLWQ2WlczWGxfcXlxOUMzRE5tb2s3X3BIajlzNnBiUEJiSFBaOFFSaGlmRy1nUDAtSk1NZ0NKeEk1Uzliam9kNnJORE9yNGRZZ3M2LVpucUtMM2p0RGJKY25obG9OTG9QVUJYM2txUnd4cUF6ZDJ3bk1yVXBMa3FUVkNYZmZQOHhYcGluR3o1N2NzMWxsMlNBYWF3MDFpV3Z4TGpDVEFXOW5xNkFrcUE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTVhlZWVXZ2lDNEFETDM1MEdhSlhoS29HLWQ2WlczWGxfcXlxOUMzRE5tb2s3X3BIajlzNnBiUEJiSFBaOFFSaGlmRy1nUDAtSk1NZ0NKeEk1Uzliam9kNnJORE9yNGRZZ3M2LVpucUtMM2p0RGJKY25obG9OTG9QVUJYM2txUnd4cUF6ZDJ3bk1yVXBMa3FUVkNYZmZQOHhYcGluR3o1N2NzMWxsMlNBYWF3MDFpV3Z4TGpDVEFXOW5xNkFrcUE?oc=5) · [MLive.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMU9ZZUFYS0hBeGM3eHVzOC0yc0dWRUE3SzVRdEQ0dGt4d3dMUEtDWU96REZ0UVBrMGUzNXgzRHh3T052dmZFZDNHaXZDVmwyNk1heE1PbDU4N3FWbjFlRmVDNXZLbUE5VlVxTDdTWHBURE11aGFsNEJEUzlIUHZsY3dMZTBYOHZkallxMjczTUpjSFdqSk9PbDBvc1ZxR3FKeklBOU1BcHdHZFE5VDlVZEhaODFCd9IBygFBVV95cUxQUGh1ZVJpNUFiNUl0ME9DLVREbkpQcmNCOEwyS3ZJRElPNnhyWEdMaF93S2cyMjlOSnVYUmxON1p2djBtZGc1OWNIbXh2SEQ2VkV4U3RhSXk2VmV1YkYzakJaaU9BMkVlRldCVlFZRnZhelB4ejk0TUhjNi1zWXRjT3ZLb2J4cXdxQlFLeWtSWHlJeEJSazlYUFNEVVljT05MZzlrN2FVM0F0TEZDUkZsd3pHNFpYdlhmaWJlTE5JUzFJczlOWUtBSFln?oc=5)
+
+---
+
+### [90-year-old female with leg blood clots at Acorn Cir, Texas City TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ0JLS2E5VE0za0VCU2tDUXNNdnJiSE9LSUFDaXdVb01WNWxTWWtOaHhFckRPRlQxcmlJZlRIVG9oZ2Y0MTE0YTQ1ZDM4SGpFanZ1c2JYY1gwNjZ0bElobk9ONUdudXR2ODVKeFFCM0YwenVzMHliaXpMOXRYQjl3aUl4aFZKQjlzb0xqRUtJbTZjYTBOeS1DZlllUUNRdVJkRDQ3ekIwSS1LUWpsWml6M0FmcWFNNzRCbE1PamYwLTBLZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ0JLS2E5VE0za0VCU2tDUXNNdnJiSE9LSUFDaXdVb01WNWxTWWtOaHhFckRPRlQxcmlJZlRIVG9oZ2Y0MTE0YTQ1ZDM4SGpFanZ1c2JYY1gwNjZ0bElobk9ONUdudXR2ODVKeFFCM0YwenVzMHliaXpMOXRYQjl3aUl4aFZKQjlzb0xqRUtJbTZjYTBOeS1DZlllUUNRdVJkRDQ3ekIwSS1LUWpsWml6M0FmcWFNNzRCbE1PamYwLTBLZw?oc=5)
+
+---
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxQWThyVG9adFlFcUFGbDJKdDNIZnRoU1I2SWI0aXNJMGgzcS13NktONm5OQW04a2RucDd6SHQwa3ZxRFN4RE80R1pDeXIyT2hzUFpXeVVlN1BwRjFKVTk1cWFrMnQ4eklpNmxDenpMdW81SU50dUNuOF9Ia01qWFJkQURGMjUteWg0Rm5OSnZlNWVMRlgtWWVFVUlFUHhqU0x5bUZoeWdfSjlrSUpQTkZDTGJDUHVieFVYTEFGbkFmWXhiYXFyWmlBQ0JxQUVkTzRTd0c0MUxpRVI4dlptVEZCcXBnNUliV3lGTFU2cVdzV1QtaE53V0thUjRNY2p3SzBFMVFZ0gGIAkFVX3lxTE93LV9YV250amVPR3RSSFNlbkZ4VlR5a0ZranVQLUc1bDRpTHRpLUVYZjk1Q3FxZlJjX0RRbEJOb2FWb28yX2tJNTkxVUhzRFJzUFNBR0hPUGhkSkUwOXRDTzNaNVROU2xvZE5UQ1phTHhJNmJvT0hZdTNuVG5FR2tKSm9oRWk1MzM4aFMtWGRUTlhjWXNHbng5TWlwTEVkX08zV3VxNVFQaUNGbFE5RU5GOXl5UGVFRThDTFlKYjk3OWZHXzZUMGQtRWZpcHgyVDhEQUV4dW1KeUpEMVBfOFVjMmpxTmNLMndQV2dLS25LaUE0MXBYRWFHZm1ETFRfbDRUczRfV3pWSA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxQWThyVG9adFlFcUFGbDJKdDNIZnRoU1I2SWI0aXNJMGgzcS13NktONm5OQW04a2RucDd6SHQwa3ZxRFN4RE80R1pDeXIyT2hzUFpXeVVlN1BwRjFKVTk1cWFrMnQ4eklpNmxDenpMdW81SU50dUNuOF9Ia01qWFJkQURGMjUteWg0Rm5OSnZlNWVMRlgtWWVFVUlFUHhqU0x5bUZoeWdfSjlrSUpQTkZDTGJDUHVieFVYTEFGbkFmWXhiYXFyWmlBQ0JxQUVkTzRTd0c0MUxpRVI4dlptVEZCcXBnNUliV3lGTFU2cVdzV1QtaE53V0thUjRNY2p3SzBFMVFZ0gGIAkFVX3lxTE93LV9YV250amVPR3RSSFNlbkZ4VlR5a0ZranVQLUc1bDRpTHRpLUVYZjk1Q3FxZlJjX0RRbEJOb2FWb28yX2tJNTkxVUhzRFJzUFNBR0hPUGhkSkUwOXRDTzNaNVROU2xvZE5UQ1phTHhJNmJvT0hZdTNuVG5FR2tKSm9oRWk1MzM4aFMtWGRUTlhjWXNHbng5TWlwTEVkX08zV3VxNVFQaUNGbFE5RU5GOXl5UGVFRThDTFlKYjk3OWZHXzZUMGQtRWZpcHgyVDhEQUV4dW1KeUpEMVBfOFVjMmpxTmNLMndQV2dLS25LaUE0MXBYRWFHZm1ETFRfbDRUczRfV3pWSA?oc=5)
+
+---
+
+### [Two-time Super Bowl champ with Chiefs almost QUIT football after blood clots - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2QyQXlPcnM1Z09iLWNDa0h6WjJNYU82YzFwWU5tQ3lBRl9WZTVkOUtNNldvZXptNGE4blZIU0F3WlUxMmVVTnVQN0tTLWdkaVVVbWxGZ3pna1c5bTlNQ1dEcGdpR09nX0ZfeXU2bHFHZ19rdmxXXzU0MzRKcXFrdDJHU0VvWTRMcktPc2dOV0N6dGg2aDU4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2QyQXlPcnM1Z09iLWNDa0h6WjJNYU82YzFwWU5tQ3lBRl9WZTVkOUtNNldvZXptNGE4blZIU0F3WlUxMmVVTnVQN0tTLWdkaVVVbWxGZ3pna1c5bTlNQ1dEcGdpR09nX0ZfeXU2bHFHZ19rdmxXXzU0MzRKcXFrdDJHU0VvWTRMcktPc2dOV0N6dGg2aDU4?oc=5)
+
+---
+
+### [Larry Poindexter died from blood clots and trauma complications after car collision, TMZ reports](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vYmVEZnlSYzBzOEVoY2NwRTdzUW9nWE52bzlPajgzWHpiek9LdDhqZVNuVzM5Z2RSZmU2SDBOclRLRFN4blVDMEtNQ0JGVnl6?oc=5)
+
+2026-12-25 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L1)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vYmVEZnlSYzBzOEVoY2NwRTdzUW9nWE52bzlPajgzWHpiek9LdDhqZVNuVzM5Z2RSZmU2SDBOclRLRFN4blVDMEtNQ0JGVnl6?oc=5)
+
+---
 
 ### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
 
