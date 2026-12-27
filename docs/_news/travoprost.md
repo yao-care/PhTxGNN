@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Travoprost News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+---
+
 ### [A study linked 10 blood proteins to future pulmonary hypertension—but the test is not ready for patients - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -54,13 +64,23 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJ
 
 ---
 
-### [The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5)
+### [Repurposed antiviral drug reverses pulmonary hypertension in animal models](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+---
+
+### [The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - The Fayetteville Observer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVRXdElZWXV2azVZaXFQRkNPdFZnSldCZFBsM0l1ZXZmTkdFbFlZT09VMVpPZEJKM1JnYThjdVdJX0VUbHp4SFdVbzJGbzJQTy1sNXdEcWY2Rnc0WHhkWEczWUtLUzJpeGxCSXlYV21hSjRMSmFZRGU4QmZtN1dLSGhQSEtlalFsYmkwSFdKVGxDRlBBQ0N2amF5T2NRd2Y2QUN3ODNBUGh6bEZwbW8wQTRBYVZiM0xDMTFzUktBeWxQeklXbGZXWjQwb1NVek1xdzdHTlA4OEpOeDN1SC1ubEx1VWh4MUlVdHJEOA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">vascular disease</span>
 
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
-Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5) · [The Fayetteville Observer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVRXdElZWXV2azVZaXFQRkNPdFZnSldCZFBsM0l1ZXZmTkdFbFlZT09VMVpPZEJKM1JnYThjdVdJX0VUbHp4SFdVbzJGbzJQTy1sNXdEcWY2Rnc0WHhkWEczWUtLUzJpeGxCSXlYV21hSjRMSmFZRGU4QmZtN1dLSGhQSEtlalFsYmkwSFdKVGxDRlBBQ0N2amF5T2NRd2Y2QUN3ODNBUGh6bEZwbW8wQTRBYVZiM0xDMTFzUktBeWxQeklXbGZXWjQwb1NVek1xdzdHTlA4OEpOeDN1SC1ubEx1VWh4MUlVdHJEOA?oc=5)
+Source: [The Fayetteville Observer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVRXdElZWXV2azVZaXFQRkNPdFZnSldCZFBsM0l1ZXZmTkdFbFlZT09VMVpPZEJKM1JnYThjdVdJX0VUbHp4SFdVbzJGbzJQTy1sNXdEcWY2Rnc0WHhkWEczWUtLUzJpeGxCSXlYV21hSjRMSmFZRGU4QmZtN1dLSGhQSEtlalFsYmkwSFdKVGxDRlBBQ0N2amF5T2NRd2Y2QUN3ODNBUGh6bEZwbW8wQTRBYVZiM0xDMTFzUktBeWxQeklXbGZXWjQwb1NVek1xdzdHTlA4OEpOeDN1SC1ubEx1VWh4MUlVdHJEOA?oc=5)
 
 ---
 
@@ -531,26 +551,6 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa0RJc0EtbF9aZEJ4TkRSR3hfdXRJQmpnNVhWZDlQbkRVRi1iRm94RWVVMW1KQkxKZ29iLTRDdkdkcUYxWS1YMWFjOEZfOTJWRGhlOW5sVU5ucFdnRVFCR1M2WDVVR3l1RGdoTzZJMkRvRGVhQTRDLU9FVEJaVkJWd2JzcUVtZDdlNjZGVndTOVhhcG0zU0NHdnJwdk5sZU03NFJXNHM2dlJ5MHNjdWJVdU1WNTA4MmpybGxKZllETmxQLTRjMjlLN01fZnlnckNlVVZUMW93?oc=5)
-
----
-
-### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
-
----
-
-### [Tomato Paste May Offer Blood Pressure Benefits, Especially for People With Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
 
 ---
 

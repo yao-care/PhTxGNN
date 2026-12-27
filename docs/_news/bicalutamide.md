@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Bicalutamide News
@@ -181,6 +181,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUp
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+---
+
+### [Repurposed antiviral drug reverses pulmonary hypertension in animal models](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGJ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Legal 500](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNW1YVUtDUG04cTVGWjVSUEM0Q1RrUmFvTTZwQndQbVZWVUEySkxnNTVlYUNXMDVHSmxtaG9PLV9rZFNqVDhOdmNVaVloVmVNamRNbVp4RlA1QnRITEg1UUg1M1IwYXlmNUd0ZVRhRGttcWZVZDRFcmJPUWZJaVdOQjJMcy05U29RcEJ4N2RmVFJnQV9DcmdKSkJZbkxzbVlBYzRHWFVrekMxSE9mb1RDSjNGcVdpRUt0QUZrZzFhR1ZIOTQxX2lEVU0zWVE4Sm93R3FuSDY0dlA0eURoVkdRLThqbWxSTkZtUVJDQnFWWVZEdw?oc=5)
-
----
-
-### [Switching the Payload, Not Just the Target, May Guide ADC Sequencing in Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNXRHkxSFh2YUpzdFktRHQtUGQtOWY0OUZoQWlqeGRQTzEzY3RYaGFGLU5PbGdOZGp3d0RYOGJFbnd6aV9kNC1xNHk2Q0pSWmd2RVdTVUpoMXkzRWxYQmUtT0ktUzlVMXRheHl2RmtyMVVnNF9uMm8wLTBvVUFsZjN1ZGlOdi0ybGVaR3dpYmJHMk9IWUdKX3lhRHhIN2p1SFFfdkFQR3d4OGh5Ym16VzRVX3dZczJVWEE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNXRHkxSFh2YUpzdFktRHQtUGQtOWY0OUZoQWlqeGRQTzEzY3RYaGFGLU5PbGdOZGp3d0RYOGJFbnd6aV9kNC1xNHk2Q0pSWmd2RVdTVUpoMXkzRWxYQmUtT0ktUzlVMXRheHl2RmtyMVVnNF9uMm8wLTBvVUFsZjN1ZGlOdi0ybGVaR3dpYmJHMk9IWUdKX3lhRHhIN2p1SFFfdkFQR3d4OGh5Ym16VzRVX3dZczJVWEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftazidime. 9 predicted indications."
 permalink: /news/ceftazidime/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Ceftazidime News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftazidime?">
-<strong>Ceftazidime</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Ceftazidime</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ceftazidime with the latest 
 <p><a href="{{ '/drugs/ceftazidime/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 
@@ -130,16 +130,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJR
 <span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NSFZ0TlBlOW5qaHRtajI1LTBBSnZYa3lFWHV1WHhQUzRqQTlQOTNBdXdULXBUVjByakQyc0NXQ0ZpRGZ5Z0hqRVdncHJJSEFDUGF6UlZJLTNMTG9SWWZwNjZGT1RUazBPb0xNeHdIQWhwRGVQVWFTc0dnb0hqQQ?oc=5)
-
----
-
-### [WHO Conditionally Recommends Single-Dose Oral Zoliflodacin for Gonorrhoea - Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
-
-2026-11-27 <span class="news-indication-tag">gonorrhoea</span>
-
-<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
 
 ---
 

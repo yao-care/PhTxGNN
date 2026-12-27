@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (33)
+
+### [From Natural Fear to Phobia… Dr. Ferial Abdallah Explains the Causes,...](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhKMXRwQjRlNUVMbWNadTlCaGY5Z2VZWDNDVXBwaEUyUVhuU1NrSV9tQ0FfWnRFclotMU9PVEdNTGppd2VBM1FadmJPTGFJbGVUNThsTm1zbWpublhIa1F1RnFqOEtweHhiRkxMWjNlZU5ZWTVvSEU0d1drVHlmRHpGeVZzNi02YXlMaFBuMTNGSnBXY0pZcVhjMDNwRmpaV1Ntek81eEEwcnVIa3BoX0EwSURIcGhsTEZXSUs?oc=5)
+
+2026-12-26 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [aljadeed](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhKMXRwQjRlNUVMbWNadTlCaGY5Z2VZWDNDVXBwaEUyUVhuU1NrSV9tQ0FfWnRFclotMU9PVEdNTGppd2VBM1FadmJPTGFJbGVUNThsTm1zbWpublhIa1F1RnFqOEtweHhiRkxMWjNlZU5ZWTVvSEU0d1drVHlmRHpGeVZzNi02YXlMaFBuMTNGSnBXY0pZcVhjMDNwRmpaV1Ntek81eEEwcnVIa3BoX0EwSURIcGhsTEZXSUs?oc=5)
+
+---
 
 ### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
 
@@ -49,6 +59,46 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
+
+---
+
+### [A Mathematics Clinic turns phobia into fascination - Ghana News Agency](https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5)
+
+---
+
+### [Hayeks Snake Phobia Therapy(720P_HD) - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5)
+
+---
+
+### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
+
+---
+
+### [How to Survive Overcoming Phobias - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjNpODU5VjFtVEhTZjU4enNPTDBMc1VfeXl6RGVrSjZ6M25SSy14N0N2cVF1NmZGWDZfdXhsVjNOeWhnUWcxZ0M1eU1abDF6SWNVRGFkNGw1V2huNUVJR3VNUGlhSHBfLUZ6MUMtR093NEc2QkFaNVg5ZHZ2d0Z0d0F3Tk55bmgwQ2I4VmFfUkkwREgycEhnMzhRbUVhNzg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjNpODU5VjFtVEhTZjU4enNPTDBMc1VfeXl6RGVrSjZ6M25SSy14N0N2cVF1NmZGWDZfdXhsVjNOeWhnUWcxZ0M1eU1abDF6SWNVRGFkNGw1V2huNUVJR3VNUGlhSHBfLUZ6MUMtR093NEc2QkFaNVg5ZHZ2d0Z0d0F3Tk55bmgwQ2I4VmFfUkkwREgycEhnMzhRbUVhNzg?oc=5)
 
 ---
 

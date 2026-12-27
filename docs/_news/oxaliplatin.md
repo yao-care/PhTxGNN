@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaliplatin. 4 predicted indications."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Oxaliplatin News
@@ -498,6 +498,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS3lUY21D
 
 ---
 
+### [Q&A: The challenge of developing oral cancer vaccines - Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
+
+---
+
 ### [Bayer’s $7.25 billion Roundup settlement faces appeals from US cancer patients](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzFJMGVCOWtVNkE2STEyUDdRTWp6NVpEcUdpUURzSW9uV3NaMnIzQ1JJdjJkV3hZc1pNT3l2MVg1Z0VKbGl0WTZHdncxaVNKdXpJZ1NtRHRkVl9GWGR5eGhPX0ZHRDdGZ0UyRjMtSEc3RXMxSmRwcTFSWEV6TEVBMkdfdmVfT1FXMVNMcFl4TTY5QmJINXh3UjRKbWlJaTVVamNTVHFDNHVtZUU?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -525,16 +535,6 @@ Source: [Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWll
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObldlUkFlRTcwMjJESVgteFpwLWhLcmZUTktyTW9lUV9teG9KaExIcHd1MzMySVRzMG5sUWNFOG0zSnBuR1dsRm9aeWJMd3p3aGVaU1lBMkVPU2pyWUJHYkpEMUFxNktKMnRkanBOMHNOR21hVE5nZlFWalpGUmU5UWNsQUkyZXBMdks1Mk1rU09DVm9WSEVqNkMyVmQxLUNuNWlTWkVDN2RFYUNiamxyRmNWeHlvWVNHMUg0RUJ3aW1Mdw?oc=5)
-
----
-
-### [Health Officials Confirm Childhood Cancer Cluster in California Suburb](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Gizmodo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
 
 ---
 

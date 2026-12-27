@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
@@ -421,16 +421,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2Jw
 <span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
 
 Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
-
----
-
-### [Immune-Mediated Necrotizing Myositis Following Intravesical Bacillus Calmette-Guérin (BCG) for Urothelial Bladder Cancer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNHN4bVp2UVFMS1V6VWZudUpUTl9Fd09lcXN5VU9DMjVKVkZBTzhjdkFNVUNQbzJWQ0xaRVBYQ0xjYmVFM1ZEYzZRbGJWNmd3anlFb05EZG9COGdUZzZ5U2tSVGxuYWVTTFRVZDBVY1I4RWRjZjFvMFotZWpBTjBJTmxjazExYVc5b0YwQU1XYlR3aTNKSnRvbFNyMHBqdHJmVTRPaTN2TGM3LXpMQVRhc3E5aHVWMlZjVXRJQnp5bFBBdEY3TWFnTVBJcVZ5dzh2VkcxRk1OeE4wU1M2aFJUaFNpd3l5U0Nia01jdg?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNHN4bVp2UVFMS1V6VWZudUpUTl9Fd09lcXN5VU9DMjVKVkZBTzhjdkFNVUNQbzJWQ0xaRVBYQ0xjYmVFM1ZEYzZRbGJWNmd3anlFb05EZG9COGdUZzZ5U2tSVGxuYWVTTFRVZDBVY1I4RWRjZjFvMFotZWpBTjBJTmxjazExYVc5b0YwQU1XYlR3aTNKSnRvbFNyMHBqdHJmVTRPaTN2TGM3LXpMQVRhc3E5aHVWMlZjVXRJQnp5bFBBdEY3TWFnTVBJcVZ5dzh2VkcxRk1OeE4wU1M2aFJUaFNpd3l5U0Nia01jdg?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 18 articles, 1 related drugs."
+description: "Health news about pneumonia. 20 articles, 1 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>pneumonia</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (18)
+## Related News (20)
 
 ### [61-year-old man with shortness of breath and pneumonia, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
 
 2026-12-26
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
+
+---
+
+### [Vaccine for People Foundation joins hands with health partners to drive Pneumonia prevention - Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
+
+2026-12-25
+
+Source: [Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 ---
 

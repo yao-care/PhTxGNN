@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
 
 ### [Ask Mayo Clinic: How easily can I spot blood clots and what's the next step? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTVhlZWVXZ2lDNEFETDM1MEdhSlhoS29HLWQ2WlczWGxfcXlxOUMzRE5tb2s3X3BIajlzNnBiUEJiSFBaOFFSaGlmRy1nUDAtSk1NZ0NKeEk1Uzliam9kNnJORE9yNGRZZ3M2LVpucUtMM2p0RGJKY25obG9OTG9QVUJYM2txUnd4cUF6ZDJ3bk1yVXBMa3FUVkNYZmZQOHhYcGluR3o1N2NzMWxsMlNBYWF3MDFpV3Z4TGpDVEFXOW5xNkFrcUE?oc=5)
 
@@ -90,6 +90,16 @@ Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vYmVEZnlSYzBz
 
 ---
 
+### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+---
+
 ### [CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots - Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">blood clots</span>
@@ -97,6 +107,16 @@ Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vYmVEZnlSYzBz
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+---
+
+### [Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>48 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>49 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
-<li>pneumocystosis</li>
+<li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
 <li class="indication-matched">malaria<span class="indication-tag">📰 malarya</span></li>
 <li>gastrin secretion abnormality</li>
 </ul></li>
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [That Tiny Bottle In Michaela's Hand Could Change Bridgerton Season 5 Forever — Is It Quinine, And Is She Hiding Malaria From Francesca?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeUlDcmh1Z2hqTnF5NTVwbE5RbTlEU3phRjNHUnZmeVdLRlVNcGFNSVJ2R1cyOXR6aVdwX3pnV2NiczFtNFQtVy10Q1MzeC02NFNTWDBMSTRGZDRTX0FuN0c5c1dlNG5xbW0taEZsV0VGaHROeWl0eElhUlp1dEtKWGhncVkwRWJ3OEhyekJoUVYyVUJ3dWhyczRQeHpJbGUtS0tuMDFlUGR4MGVoN1pyUldDNHRQVFhpLVk3QW1mcGdRcjcxREd4a3pLSFp2ajd5OW5JR21KM3RWeVF5dTRIV0ZvdW1XamVFYkNPUw?oc=5)
 
@@ -174,6 +174,16 @@ Source: [DD News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzlScWJYQ
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [The American Bazaar](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWRxVGE0RHpCTWtSaHphWExMdUJEQ2xtWHR2czBDRFhwQTZSWi11VU52emhkTXpibWllQ0JVZmt2QWxBQjV5NW12OHdBZHB4dC1vU0JWQmxVYWZJX2szaFZlXzdmNFd0UXlFTDdoTkRVeUlPeDRULTM4NkNLOWlXNjEyYklSSlBiTTFka0RnMjh0VXhiSWVzM243TnktdERXS2Vla0ZKWHpHNkVkRllyN1VFSC1QaF9qQ2JN?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 ---
 

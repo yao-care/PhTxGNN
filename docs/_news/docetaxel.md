@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Docetaxel. 7 predicted indications."
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Docetaxel News
@@ -521,6 +521,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS3lUY21D
 
 ---
 
+### [Q&A: The challenge of developing oral cancer vaccines - Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
+
+---
+
 ### [Bayer’s $7.25 billion Roundup settlement faces appeals from US cancer patients](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzFJMGVCOWtVNkE2STEyUDdRTWp6NVpEcUdpUURzSW9uV3NaMnIzQ1JJdjJkV3hZc1pNT3l2MVg1Z0VKbGl0WTZHdncxaVNKdXpJZ1NtRHRkVl9GWGR5eGhPX0ZHRDdGZ0UyRjMtSEc3RXMxSmRwcTFSWEV6TEVBMkdfdmVfT1FXMVNMcFl4TTY5QmJINXh3UjRKbWlJaTVVamNTVHFDNHVtZUU?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -528,16 +538,6 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS3lUY21D
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [WTVB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzFJMGVCOWtVNkE2STEyUDdRTWp6NVpEcUdpUURzSW9uV3NaMnIzQ1JJdjJkV3hZc1pNT3l2MVg1Z0VKbGl0WTZHdncxaVNKdXpJZ1NtRHRkVl9GWGR5eGhPX0ZHRDdGZ0UyRjMtSEc3RXMxSmRwcTFSWEV6TEVBMkdfdmVfT1FXMVNMcFl4TTY5QmJINXh3UjRKbWlJaTVVamNTVHFDNHVtZUU?oc=5)
-
----
-
-### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
 
 ---
 

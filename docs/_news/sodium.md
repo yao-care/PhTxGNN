@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [K-Celeb Moon Chae Won, Indigestion After Rice Cakes and the Medical Risks of Finger Pricking](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
 
@@ -221,16 +221,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJR
 <span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NSFZ0TlBlOW5qaHRtajI1LTBBSnZYa3lFWHV1WHhQUzRqQTlQOTNBdXdULXBUVjByakQyc0NXQ0ZpRGZ5Z0hqRVdncHJJSEFDUGF6UlZJLTNMTG9SWWZwNjZGT1RUazBPb0xNeHdIQWhwRGVQVWFTc0dnb0hqQQ?oc=5)
-
----
-
-### [WHO Conditionally Recommends Single-Dose Oral Zoliflodacin for Gonorrhoea - Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
-
-2026-11-27 <span class="news-indication-tag">gonorrhoea</span>
-
-<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHRfV1p4YnZWV284WHNzZHlDTmNZVTRvMVFMbVB0VUFwWGVEckJZS1RiLTJ3MlR3aWxHZFRoNHpFbW9XbFN4RjF6YTJPNTZkVmtPcEhhQjVFYUxoaVRCUFpmTnVWbGFhbTY2NFV2MG9FY2pqem5WNVJGdWw0bUVvT2JBMk00VHdjcEhqZDZWTFo1ZkpDSzZWRTU5VHNrRE5Jbjdha0hUSGFsNnRoT1RhS19VZVoyMU1na29sRGh2c9IBxAFBVV95cUxPajQwUlc0RTB5VnBQZHd4Y0d6SEh1Z2VvTmxxYjVhYWMyRUlYUjhGUms4cEE4Z2VlQU1QTjE3UC1ERmpwU0JtSXpnbnVlZ1RWNWJ2ZnAtSmhtUV9NRklKS1F3a2kzeEpnRUo1QkN4dlVmQ19Ia19VTjE4WDBVVktZUkoteEVWVUp1S21QWjJtejk0UmNWckpmT0tWYkpRVC1YYkJvbFh2c0c5UGlHSEs1R3lBckdaVzJsSDhwRmhhdVFWRk5y?oc=5)
 
 ---
 

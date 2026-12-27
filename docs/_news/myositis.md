@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 10 articles, 1 related drugs."
+description: "Health news about myositis. 9 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5)
 
@@ -101,14 +101,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkN
 2026-12-01
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
-
----
-
-### [Immune-Mediated Necrotizing Myositis Following Intravesical Bacillus Calmette-Guérin (BCG) for Urothelial Bladder Cancer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNHN4bVp2UVFMS1V6VWZudUpUTl9Fd09lcXN5VU9DMjVKVkZBTzhjdkFNVUNQbzJWQ0xaRVBYQ0xjYmVFM1ZEYzZRbGJWNmd3anlFb05EZG9COGdUZzZ5U2tSVGxuYWVTTFRVZDBVY1I4RWRjZjFvMFotZWpBTjBJTmxjazExYVc5b0YwQU1XYlR3aTNKSnRvbFNyMHBqdHJmVTRPaTN2TGM3LXpMQVRhc3E5aHVWMlZjVXRJQnp5bFBBdEY3TWFnTVBJcVZ5dzh2VkcxRk1OeE4wU1M2aFJUaFNpd3l5U0Nia01jdg?oc=5)
-
-2026-11-27
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNHN4bVp2UVFMS1V6VWZudUpUTl9Fd09lcXN5VU9DMjVKVkZBTzhjdkFNVUNQbzJWQ0xaRVBYQ0xjYmVFM1ZEYzZRbGJWNmd3anlFb05EZG9COGdUZzZ5U2tSVGxuYWVTTFRVZDBVY1I4RWRjZjFvMFotZWpBTjBJTmxjazExYVc5b0YwQU1XYlR3aTNKSnRvbFNyMHBqdHJmVTRPaTN2TGM3LXpMQVRhc3E5aHVWMlZjVXRJQnp5bFBBdEY3TWFnTVBJcVZ5dzh2VkcxRk1OeE4wU1M2aFJUaFNpd3l5U0Nia01jdg?oc=5)
 
 ---
 
