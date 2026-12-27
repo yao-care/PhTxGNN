@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>39 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -116,6 +116,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5)
+
+---
+
+### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
 
 ---
 

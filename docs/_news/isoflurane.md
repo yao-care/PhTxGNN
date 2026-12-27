@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoflurane. 7 predicted indications."
 permalink: /news/isoflurane/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Isoflurane News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Isoflurane with the latest h
 <li>trichotillomania</li>
 <li>dysthymic disorder</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/isoflurane/' | relative_url }}">View full drug report →</a></p>
@@ -48,6 +48,26 @@ This page combines the AI-predicted indications for Isoflurane with the latest h
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
+### [A woman with Tourette syndrome is pulled over and has a warm conversation with Officer Morgan They laugh discuss their experiences with tics and brighten each others day #audit #firstamendment - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+---
+
+### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 ---
 
@@ -532,26 +552,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtN
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWZYbVROVEFBcnZnMTVTOVA3aVBROWRlbHBPNExkdnA3MW1SNEVBSndwWDdKVEo4aTBxSnBORUQweF9nYWVGLWdXb0J6QWhmTW1YSWY5VWdvVkJYV1dDVkZFSVJQWkhSMkphMTJnTjVvUFFkb1c1VF80ZjctVEhyTlBPREs3dFkyRHNjMTM1VHQtVWdwdkVRejh3OVRPSkFkTDhSWmE4cTZWaEJfTFNCY2Rn?oc=5)
-
----
-
-### [Dr Abir Lal Nath Announces Free Botox Treatment for Migraine, Facial Spasm Patients at AGMC - Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
----
-
-### [Can your practice afford to keep Botox on hand for chronic migraine?](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
 
 ---
 

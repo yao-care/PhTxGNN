@@ -3,9 +3,9 @@ layout: default
 title: "sleeplessness (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 5 articles, 2 related drugs."
+description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 6 articles, 2 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # sleeplessness (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about sleeplessness (sleep disorder, initiating and maintaining sleep)?">
-<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “sleeplessness” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Daddy sleeplessness - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5)
+
+---
 
 ### [Fighter Jon Jones in pain to sleeplessness, UFC reappearance dream shaken](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5)
 

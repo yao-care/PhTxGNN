@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sevoflurane. 10 predicted indications."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Sevoflurane News
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Sevoflurane with the latest 
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
+### [A woman with Tourette syndrome is pulled over and has a warm conversation with Officer Morgan They laugh discuss their experiences with tics and brighten each others day #audit #firstamendment - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+---
+
+### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 ---
 
@@ -535,26 +555,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaS1PYklzSD
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Stock Edges Up With Phase 3 UBRELVY Menstrual Migraine Win and Bretisilocin Update in Focus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM3N0eGhlN1E3cnpDZ29rbnJvcVg5S2xoX1p4dWNGWXB4bzcyQ1hFc3lCeVA2Y2FpWHNJTnlLQUlhNWczTldqTzlPc290c1lNeUhLYkwtME05aG5vQmpFVGFpRGN6S0xVa2hGbWV3LTlNWVp4QzBGMWhhQmNZYkJhTi1yVUowUXMwZkhfdE5WYXJ5WU9sTzlmanM2V1BFb0NZZ1NRanRvVC0wUUZHUkZKN3hKSDBubnA5YUFLaG9UUTRQZkFXMV9JQXplOHhZZnVWQTM0dnNWbFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWkIzM3N0eGhlN1E3cnpDZ29rbnJvcVg5S2xoX1p4dWNGWXB4bzcyQ1hFc3lCeVA2Y2FpWHNJTnlLQUlhNWczTldqTzlPc290c1lNeUhLYkwtME05aG5vQmpFVGFpRGN6S0xVa2hGbWV3LTlNWVp4QzBGMWhhQmNZYkJhTi1yVUowUXMwZkhfdE5WYXJ5WU9sTzlmanM2V1BFb0NZZ1NRanRvVC0wUUZHUkZKN3hKSDBubnA5YUFLaG9UUTRQZkFXMV9JQXplOHhZZnVWQTM0dnNWbFE?oc=5)
-
----
-
-### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - The Joplin Globe](https://news.google.com/rss/articles/CBMiswJBVV95cUxOSUdORGY1SWRCY0FoQkxMUWVWRk53SlM1dUJjbzVBNE1fZ1R3RGZvRkVMTkpadTVvcC1wb2FGblFmVVduVnVzdTBvdXlNdHBETzNVaHRtMWZFM0RpVVBLdlUwWWloOEF6TEpVRVZ6YXBJVXlSdlRJNHVrRWJ3NDBCSXItbnRHaFJpM1JpeXczUFlMYXBMWk5QczJQUGFUa3YwdWNYY3E1aUVtVjhDckxnblRYQlVTRUIyNEFLcDFLNzZtamRNcEg3eVp5OWpYcjNQTnB2UmRhdkNUMVl0VDljNXU1R2w4WmJFMHlNbWluOFpIY1B5aDFTMFAwNTByenpWUkhfM0twX2p0LWdILU03VWFtUVRFNDNhanRJazRCenp4N3RqeVJFX3BWVzJwMjB6QzFB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The Joplin Globe](https://news.google.com/rss/articles/CBMiswJBVV95cUxOSUdORGY1SWRCY0FoQkxMUWVWRk53SlM1dUJjbzVBNE1fZ1R3RGZvRkVMTkpadTVvcC1wb2FGblFmVVduVnVzdTBvdXlNdHBETzNVaHRtMWZFM0RpVVBLdlUwWWloOEF6TEpVRVZ6YXBJVXlSdlRJNHVrRWJ3NDBCSXItbnRHaFJpM1JpeXczUFlMYXBMWk5QczJQUGFUa3YwdWNYY3E1aUVtVjhDckxnblRYQlVTRUIyNEFLcDFLNzZtamRNcEg3eVp5OWpYcjNQTnB2UmRhdkNUMVl0VDljNXU1R2w4WmJFMHlNbWluOFpIY1B5aDFTMFAwNTByenpWUkhfM0twX2p0LWdILU03VWFtUVRFNDNhanRJazRCenp4N3RqeVJFX3BWVzJwMjB6QzFB?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
 
 ---
 

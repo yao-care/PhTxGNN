@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Oxymetazoline?">
-<strong>Oxymetazoline</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
+<strong>Oxymetazoline</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Oxymetazoline with the lates
 <p><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+---
+
+### [40-year-old man with sore throat and cough in Spokane, Spokane WA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2h1TldXY1IydEc1bkxQZ1ZLZjNNamEwWmJVQ3ZTR0djemRjU05PNnh4bE0zb1dUZThQTEp6NXppNjkzbTRic2kzOFN2RXo3RUJwcWpSUlJpR1ZGTERwX1NWN2ItVGYwZGdDb3FBRnExZU9CU0Z3cXpCdGx0eHlFNHQ0VXprN2Npcmx2bm5hYmUtUFBWY1N0SWZtSnlaamN3NHdhWTMzTXJiYjdKak0yYTlyQzREMWwzU0dIOHVTWmZpUDhVV0E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2h1TldXY1IydEc1bkxQZ1ZLZjNNamEwWmJVQ3ZTR0djemRjU05PNnh4bE0zb1dUZThQTEp6NXppNjkzbTRic2kzOFN2RXo3RUJwcWpSUlJpR1ZGTERwX1NWN2ItVGYwZGdDb3FBRnExZU9CU0Z3cXpCdGx0eHlFNHQ0VXprN2Npcmx2bm5hYmUtUFBWY1N0SWZtSnlaamN3NHdhWTMzTXJiYjdKak0yYTlyQzREMWwzU0dIOHVTWmZpUDhVV0E?oc=5)
+
+---
+
+### [Woman with sore throat, fever, and weakness transported to ER, Kansas City MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFBOalFKZU1HU0lfdmlDUFpfczZoOWY2eG44a0tJQXZqOE1hVEVVN1pkeHJCRUFpRkhhRG91RFE4b3JMUGlGMVh1VXdjQ2s0UUFYZEl6cm40OXNBbWhhdDRzNmhpb0VObHB3QzVJZ00zNnRxUkFyNUtfWlBrbkhJZ0dpYTRjc1NhQ0ZhQnZJZGkyRzl0eEJrOVpLbjdyUWpOVk5QelhTdWlRUWhEQTZzellBeDNwVVJjZ0xIU2M2YVpfU3lFUF9zajNpMnl3VWRJVUZV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFBOalFKZU1HU0lfdmlDUFpfczZoOWY2eG44a0tJQXZqOE1hVEVVN1pkeHJCRUFpRkhhRG91RFE4b3JMUGlGMVh1VXdjQ2s0UUFYZEl6cm40OXNBbWhhdDRzNmhpb0VObHB3QzVJZ00zNnRxUkFyNUtfWlBrbkhJZ0dpYTRjc1NhQ0ZhQnZJZGkyRzl0eEJrOVpLbjdyUWpOVk5QelhTdWlRUWhEQTZzellBeDNwVVJjZ0xIU2M2YVpfU3lFUF9zajNpMnl3VWRJVUZV?oc=5)
+
+---
 
 ### [Northern Vietnam experiences severe cold: Doctors at Bach Mai Hospital warn that stroke can easily be mistaken for a common cold.](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etoposide. 10 predicted indications."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Etoposide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Etoposide?">
-<strong>Etoposide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Etoposide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Etoposide with the latest he
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+---
 
 ### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
 

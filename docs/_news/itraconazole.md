@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Itraconazole?">
-<strong>Itraconazole</strong> currently has <strong>17 news articles</strong>, with 1 predicted indications.
+<strong>Itraconazole</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Itraconazole with the latest
 <p><a href="{{ '/drugs/itraconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
+
+2026-12-26 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
+
+---
 
 ### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
@@ -52,6 +62,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaG
 <span class="news-basis">Link: “candidiasis” → original (approved) indication</span>
 
 Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+---
+
+### [The loneliest hermit thrush in North America](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnVaWkpGU3BDWDhjT1IzbmltY3YxNXlpRXdjV3FBRG1zamFGeUNtX0dFc0k3YzZBakl5aWhxYm4xNVZGZTAxSU5rNmlLYnJ4d2MyYVM1SFNDa19McjZoZGlqS21pUmlJNEZtQ0l5RjNLZm9XY0NVNUhRWWFNbFdaODdYVDM4dDFqa1U1a3ZiSnNIZ0JnMUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [Resilience](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnVaWkpGU3BDWDhjT1IzbmltY3YxNXlpRXdjV3FBRG1zamFGeUNtX0dFc0k3YzZBakl5aWhxYm4xNVZGZTAxSU5rNmlLYnJ4d2MyYVM1SFNDa19McjZoZGlqS21pUmlJNEZtQ0l5RjNLZm9XY0NVNUhRWWFNbFdaODdYVDM4dDFqa1U1a3ZiSnNIZ0JnMUE?oc=5)
 
 ---
 

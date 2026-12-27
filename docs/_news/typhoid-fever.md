@@ -3,9 +3,9 @@ layout: default
 title: "typhoid (typhoid fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about typhoid (typhoid fever). 11 articles, 2 related drugs."
+description: "Health news about typhoid (typhoid fever). 12 articles, 2 related drugs."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # typhoid (typhoid fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about typhoid (typhoid fever)?">
-<strong>typhoid (typhoid fever)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>typhoid (typhoid fever)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “typhoid” and lists t
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Health Ministry warns of cholera, typhoid and road accident risks this festive season - The Eastleigh Voice](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVlLWTRINEhkVmV0QTRLSFN5RnlaeWYwek5Cb08tMnliUzB2Rlk4cFF4amNaTjBFSV9iSXpVT1RjOTBUSUxEb1U5enRmajBKU1R2RzJLMGd0bEFUMmVvLWV6QWpTWFN6UkpiRGFCbjFmdzdFb1lydTBmOUFzeFA1eHdnT25tZ3RIUUNWR1RrRmVxRzZ6ZTVsQUFhc2xFWEtjYnR5X2VXZEVvQ1doQklXWm1ONkltcWV3eWtzUV9UUkZycG0xUXc?oc=5)
+
+2026-12-22
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVlLWTRINEhkVmV0QTRLSFN5RnlaeWYwek5Cb08tMnliUzB2Rlk4cFF4amNaTjBFSV9iSXpVT1RjOTBUSUxEb1U5enRmajBKU1R2RzJLMGd0bEFUMmVvLWV6QWpTWFN6UkpiRGFCbjFmdzdFb1lydTBmOUFzeFA1eHdnT25tZ3RIUUNWR1RrRmVxRzZ6ZTVsQUFhc2xFWEtjYnR5X2VXZEVvQ1doQklXWm1ONkltcWV3eWtzUV9UUkZycG0xUXc?oc=5)
+
+---
 
 ### [Typhoid vaccination campaign begins across Bangladesh - New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrejFneXpoNjYyRjgzMTVSMHpDdENLZ2RuSm9KZFlpWlZFNlpqeWdJenIteHMtY2djbGM3QUxmNmxFTFR4c2lMSVhaXzBXYU1nbU1NbVFOeDRseXRFNWdwRlhDWmpveU1aUEF5bnhUYmR5SWs1b1llcWc?oc=5)
 

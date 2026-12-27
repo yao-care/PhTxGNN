@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tinea corporis</span>
+
+<span class="news-basis">Link: “tinea corporis” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+---
 
 ### [Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTNlRC0tVlN2QWVQaHZtbDczY05QTmcyYVVPVmVKbjZlcjk2SHRJYTdNa0JmVW1HbUQ3QjVWME90XzJyb3VvaHdaZC1Nd3FreWRicEtPSkd2R195ZmdkcDRoaE05RFR0Wm55em1DNmo4UUdZeHo5UjJ5aXd0eEVVLWFpWDRwcjBmNl93VEw0Ym95dWdSMGcyQ3Qzekotd2NHaU1hbXo2bVRuWFBJeHlBM014emF5cGhjRjQ1aHpISjFkRG5ReUE?oc=5)
 

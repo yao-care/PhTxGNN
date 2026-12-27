@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Daddy sleeplessness - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “sleeplessness” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5)
+
+---
 
 ### [Vyvanse: Why Popular ADHD Medication Is Called The 'Divorce Drug' - Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "drug addiction (substance abuse/dependence) News"
+title: "drug abuse (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about drug addiction (substance abuse/dependence). 28 articles, 1 related drugs."
+description: "Health news about drug abuse (substance abuse/dependence). 36 articles, 1 related drugs."
 permalink: /news/substance-abusedependence/
 last_modified_at: 2026-12-27
 ---
 
-# drug addiction (substance abuse/dependence) News
+# drug abuse (substance abuse/dependence) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about drug addiction (substance abuse/dependence)?">
-<strong>drug addiction (substance abuse/dependence)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about drug abuse (substance abuse/dependence)?">
+<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “drug addiction” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “drug abuse” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,77 @@ This page brings together the latest health news about “drug addiction” and 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (36)
+
+### [Community campaigns lead in fight against drug abuse](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYVROOENqZkFVcmNrb1J0YkNCdWNjaUxIMmdmUG9Gd2Q1VUZwVGFpTlZoaXkwQm1BT0dGdGxYbm00WmE1dWtFVHpoaERHY0dhdVp2TmN6cV9yUjhZVWRaUXF1SzJReE9kUkZ0X3lpS3FOc3Q5a3NJd2o1Y1VEM0t4VkhJcVk4cG0zOXNxTg?oc=5)
+
+2026-12-27
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYVROOENqZkFVcmNrb1J0YkNCdWNjaUxIMmdmUG9Gd2Q1VUZwVGFpTlZoaXkwQm1BT0dGdGxYbm00WmE1dWtFVHpoaERHY0dhdVp2TmN6cV9yUjhZVWRaUXF1SzJReE9kUkZ0X3lpS3FOc3Q5a3NJd2o1Y1VEM0t4VkhJcVk4cG0zOXNxTg?oc=5)
+
+---
+
+### [Drug abuse, illegal firearms fuelling galamsey-related violence – National Peace Council](https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0NBRXhsQmg4WHRGY3hnTmg0V3BrTjRvVUpldFJwaHZmdUI0MVFKbS13MWU1QUUtaDdxNzgzX3lmZVRNTmUtWWtucW43Y0RMMVZENWFFS1FlZHNRRU03MGF5SFdSb3AxU29jZzhsSE84Tm5VZFV2YlZjc1V5N2l1aVNDSVFpeTZ0ZkZLb3NwLThlenJqbDdFdXdnelVIY3doYnZyY2VWMUVzcTdMSjZERUN1VGk?oc=5)
+
+2026-12-27
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0NBRXhsQmg4WHRGY3hnTmg0V3BrTjRvVUpldFJwaHZmdUI0MVFKbS13MWU1QUUtaDdxNzgzX3lmZVRNTmUtWWtucW43Y0RMMVZENWFFS1FlZHNRRU03MGF5SFdSb3AxU29jZzhsSE84Tm5VZFV2YlZjc1V5N2l1aVNDSVFpeTZ0ZkZLb3NwLThlenJqbDdFdXdnelVIY3doYnZyY2VWMUVzcTdMSjZERUN1VGk?oc=5)
+
+---
+
+### [Communities take leading role in fight against drug abuse](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcTZ5bWNhaC1xd3I5QXU4VGdYODRtekJhbmVYUlFWWmJHbUtJd0tMVl9DdkgwQlpDOTViSG5aSkFMcUhzVXlRYS1kTTc2cmwwT2ZxMzY0MS03QkNyYl9SaklwSVRqTEplYWIydkx5QzEtaldaQ0pIcW1IZnhjWGo2c3ozcE9CTVd4Nm5aSHVDSFdaRzQ?oc=5)
+
+2026-12-27
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcTZ5bWNhaC1xd3I5QXU4VGdYODRtekJhbmVYUlFWWmJHbUtJd0tMVl9DdkgwQlpDOTViSG5aSkFMcUhzVXlRYS1kTTc2cmwwT2ZxMzY0MS03QkNyYl9SaklwSVRqTEplYWIydkx5QzEtaldaQ0pIcW1IZnhjWGo2c3ozcE9CTVd4Nm5aSHVDSFdaRzQ?oc=5)
+
+---
+
+### [Communities urged to use social media to fight drug abuse](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMlIwcmhGR0lyRjJtcElTY1FaZXlzdzZHQng4a09ZQzQtcy1FR1pvN0hMeEVpeHg0bDN6bmc2cllUdllkZ3hFOTRRMlhBMi1TdlZSeU5xZW1sMDd2TlBmVzhONzN1b1dvMllvdDJuWXMxNTJ4b3hRYmgyVlV2dXR6a1RoTUQxVWszTDQ1ZEhCWXJKUzA?oc=5)
+
+2026-12-27
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMlIwcmhGR0lyRjJtcElTY1FaZXlzdzZHQng4a09ZQzQtcy1FR1pvN0hMeEVpeHg0bDN6bmc2cllUdllkZ3hFOTRRMlhBMi1TdlZSeU5xZW1sMDd2TlBmVzhONzN1b1dvMllvdDJuWXMxNTJ4b3hRYmgyVlV2dXR6a1RoTUQxVWszTDQ1ZEhCWXJKUzA?oc=5)
+
+---
 
 ### [Teens at Risk of Drug Addiction Report High Levels of Depression... 42% Tried Diet Pills](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZWlGUGtycE12OExzNmNkUnBpLVBsMHQ2UUN0dXdKYXlUcUtDNG9INEQ5VE9peDliNVB6VVlld2s1MjJ5dEZzTGh3ZkJnMXdiR0tYX1RFbmxCLUZVbDVvSVptRi01My1WV2h0aEln?oc=5)
 
 2026-12-27
 
 Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZWlGUGtycE12OExzNmNkUnBpLVBsMHQ2UUN0dXdKYXlUcUtDNG9INEQ5VE9peDliNVB6VVlld2s1MjJ5dEZzTGh3ZkJnMXdiR0tYX1RFbmxCLUZVbDVvSVptRi01My1WV2h0aEln?oc=5)
+
+---
+
+### [Drug abuse, illicit firearms fuelling clashes between galamseyers and security forces – Peace Council](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZTFyQUQ4T2NiQVF0cEV0T3R3SkdCRVNLRjgyZzRYMnk5dGZWUW83MVRQNEtXQzRPVWlTblZ5QjRBcTZ4WjRNV1h5RVlIRHA4dW5TYmVialk3dWtGOWNJR1ZjZnUtWTRkU0k1blhkTWVKZndOeWRJcFA4SDFLbm5xZWo0cmtYT1I5NTY2OTBJTVRSZmNONDVGZ0pJUzRyeExjSDNxb1lhM3R6MlFUUHhWX1JyUHljSDlCU2RZVjB3OWxfRWI3VzBiR0pEZnhjQjd6d3c?oc=5)
+
+2026-12-26
+
+Source: [CitiNewsroom.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZTFyQUQ4T2NiQVF0cEV0T3R3SkdCRVNLRjgyZzRYMnk5dGZWUW83MVRQNEtXQzRPVWlTblZ5QjRBcTZ4WjRNV1h5RVlIRHA4dW5TYmVialk3dWtGOWNJR1ZjZnUtWTRkU0k1blhkTWVKZndOeWRJcFA4SDFLbm5xZWo0cmtYT1I5NTY2OTBJTVRSZmNONDVGZ0pJUzRyeExjSDNxb1lhM3R6MlFUUHhWX1JyUHljSDlCU2RZVjB3OWxfRWI3VzBiR0pEZnhjQjd6d3c?oc=5)
+
+---
+
+### [Drug abuse awareness campaign reaches Majuru Growth Point - ZBC NEWS](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzlwX2R6MXRVY2JKYmIwMG9rQS1saEFral9EN2lUcVZVUHJ4RWpNa1JjQVFWd2ctZmRTbDBmbC1BdzBEZzhrT2dzZmE3X3pBbHJvb3ZQS1FjaG9zMXRpVWp3MnJiSElGLVFJVEc5LVZCZWFJMzFjcjE5eFhGU3d0OTFZT3VhVEFUSzFKNg?oc=5)
+
+2026-12-26
+
+Source: [ZBC NEWS](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzlwX2R6MXRVY2JKYmIwMG9rQS1saEFral9EN2lUcVZVUHJ4RWpNa1JjQVFWd2ctZmRTbDBmbC1BdzBEZzhrT2dzZmE3X3pBbHJvb3ZQS1FjaG9zMXRpVWp3MnJiSElGLVFJVEc5LVZCZWFJMzFjcjE5eFhGU3d0OTFZT3VhVEFUSzFKNg?oc=5)
+
+---
+
+### [KACCIMA urges Kano Assembly to pass anti-drug abuse bill, honours Muhuyi, Maiwada - Daily Nigerian](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10V3ZwMHpDa1dYT1RFdmtoTDc3WDdSS0gxOEFfanctclpBX2UtVFBoWHZWdEFPb3pFZ0wyQU93N1ZwU3o2NVRwQURBVVFULVRjODZNQk53Uk91QTlwaWpvcVVJcDQ?oc=5)
+
+2026-12-26
+
+Source: [Daily Nigerian](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10V3ZwMHpDa1dYT1RFdmtoTDc3WDdSS0gxOEFfanctclpBX2UtVFBoWHZWdEFPb3pFZ0wyQU93N1ZwU3o2NVRwQURBVVFULVRjODZNQk53Uk91QTlwaWpvcVVJcDQ?oc=5)
+
+---
+
+### [Telangana Police step up efforts to tackle drug abuse among consumers - Telangana Today](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUkxodDdUQVgzajV4NEcxSjhsUEVVV19QcjFHM2Jmelo1dWQ1Ti05M3hzOTdzVGxPZjVySDJic3kwUlgtYjY5WW9VOTJHRUlKVE1CN0ZKdmplS2M?oc=5)
+
+2026-12-26
+
+Source: [Telangana Today](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUkxodDdUQVgzajV4NEcxSjhsUEVVV19QcjFHM2Jmelo1dWQ1Ti05M3hzOTdzVGxPZjVySDJic3kwUlgtYjY5WW9VOTJHRUlKVE1CN0ZKdmplS2M?oc=5)
 
 ---
 

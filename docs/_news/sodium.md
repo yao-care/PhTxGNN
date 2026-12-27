@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 
@@ -231,16 +231,6 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJ
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWxPM1VyUUtaalRyTTZxYjFVUTRaRTlWR2hmSDFsV2xDYjdPaDFWd3VLR096eDBxVml0ZXE2V2NjT01TNENIMXllNEFUeXRfNVhya1NkZVg3c3QyMGRZemFyYXoyeTc0UFRhMEFGMVFPVF9QM1V3T3VjZXFDQ1BnQWd0VGRkV1JwLU1wcGxFWEg2dlIyZ3B3cURHSGhwbFJtTklncHIxQ2FTeEVaSFNuekJBX0J4Y3pjckZDdUtjeEZJSkEycDRYVEIxWk9id1dmazRZZkw5WXZqbm95VXBqeFdfYzBMOU84T1ZoY0p3Zjh5ZWFyQk5aOA?oc=5) · [CIDRAP](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnJMb2JsRTdqSVdJZERNRWZId0xZQllNdDQtSTlUR2R0ZzdLY09UY2JPblRsMXRCbzJSSlBqbU5xd1ltc1U2UkFYTU5JNDNicjBMblU4QjM5Xy05blZoUTJCMUNDUGVmX0VqUVA5YTlxLVF1N3NGdTZEQmpCWUNCVU1xMVVRUlBQZm9Ib3FJeE4zY250TG5HYlhzeTUxRnpIVU43SEZiMmJjZnozaS1vOUN6LTZvQUR6MWdnWVJ3?oc=5)
-
----
-
-### [Oxygen deprivation causes gonorrhea bacterial colonies to reshape themselves](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJRZXlCdkl3a1R1WXRGa3REX3lLWm1sMkV6OEpuSFpUME91ODlILWVxb0JYYUV1V19HNDVZV3duVTR4cHBaRXhsaElTOWNiSDdfb2tlSnl3ZUh0Zm5KbGZQc2piQUxoWVA3czlIU3NtMFZUZEY5bG16Ny02YkhkQzZpdjlOMlUyMFB2YnNSdVEtaHZhSEo5Q3dzQ2FUZ19NeFVGOUN6UTlxYS0yVklERmlWVkprZ2gzQkY0LThBSjJTdw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">gonorrhea</span>
-
-<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJRZXlCdkl3a1R1WXRGa3REX3lLWm1sMkV6OEpuSFpUME91ODlILWVxb0JYYUV1V19HNDVZV3duVTR4cHBaRXhsaElTOWNiSDdfb2tlSnl3ZUh0Zm5KbGZQc2piQUxoWVA3czlIU3NtMFZUZEY5bG16Ny02YkhkQzZpdjlOMlUyMFB2YnNSdVEtaHZhSEo5Q3dzQ2FUZ19NeFVGOUN6UTlxYS0yVklERmlWVkprZ2gzQkY0LThBSjJTdw?oc=5)
 
 ---
 

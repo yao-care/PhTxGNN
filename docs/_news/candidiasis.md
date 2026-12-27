@@ -3,9 +3,9 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 16 articles, 3 related drugs."
+description: "Health news about thrush (candidiasis). 18 articles, 3 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # thrush (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,29 @@ This page brings together the latest health news about “thrush” and lists th
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
+
+2026-12-26
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
+
+---
 
 ### [Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
 
 2026-12-23
 
 Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+---
+
+### [The loneliest hermit thrush in North America](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnVaWkpGU3BDWDhjT1IzbmltY3YxNXlpRXdjV3FBRG1zamFGeUNtX0dFc0k3YzZBakl5aWhxYm4xNVZGZTAxSU5rNmlLYnJ4d2MyYVM1SFNDa19McjZoZGlqS21pUmlJNEZtQ0l5RjNLZm9XY0NVNUhRWWFNbFdaODdYVDM4dDFqa1U1a3ZiSnNIZ0JnMUE?oc=5)
+
+2026-12-22
+
+Source: [Resilience](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnVaWkpGU3BDWDhjT1IzbmltY3YxNXlpRXdjV3FBRG1zamFGeUNtX0dFc0k3YzZBakl5aWhxYm4xNVZGZTAxSU5rNmlLYnJ4d2MyYVM1SFNDa19McjZoZGlqS21pUmlJNEZtQ0l5RjNLZm9XY0NVNUhRWWFNbFdaODdYVDM4dDFqa1U1a3ZiSnNIZ0JnMUE?oc=5)
 
 ---
 

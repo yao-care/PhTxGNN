@@ -47,7 +47,7 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Acetylcysteine News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -55,14 +55,14 @@
       "count": 20
     },
     {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 9
+    },
+    {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
       "count": 8
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 6
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -137,12 +137,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Amikacin News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/salmonellosis/",
@@ -380,12 +380,12 @@
     {
       "url": "/news/aztreonam/",
       "title": "Aztreonam News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -419,7 +419,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Baclofen News",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -429,7 +429,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "tobacco addiction (nicotine dependence) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/bedaquiline/": [
@@ -706,12 +706,12 @@
     {
       "url": "/news/ceftazidime/",
       "title": "Ceftazidime News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -754,12 +754,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Chlorambucil News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/chloramphenicol/": [
@@ -799,7 +799,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -868,7 +868,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -927,7 +927,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -1010,7 +1010,7 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine News",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/tuberculosis/",
@@ -1020,7 +1020,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1053,7 +1053,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1064,7 +1064,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/dacarbazine/": [
@@ -1185,7 +1185,7 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1195,7 +1195,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "sleeplessness (sleep disorder, initiating and maintaining sleep) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/dimercaprol/": [
@@ -1214,12 +1214,12 @@
     {
       "url": "/news/diphenhydramine/",
       "title": "Diphenhydramine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "sleeplessness (sleep disorder, initiating and maintaining sleep) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/dobutamine/": [
@@ -1252,7 +1252,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1265,7 +1265,7 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/alzheimer-disease/",
@@ -1280,7 +1280,7 @@
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorder (extrapyramidal and movement disease) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
@@ -1318,7 +1318,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1438,7 +1438,7 @@
     {
       "url": "/news/epirubicin/",
       "title": "Epirubicin News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1448,7 +1448,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ertapenem/": [
@@ -1494,7 +1494,7 @@
     {
       "url": "/news/etoposide/",
       "title": "Etoposide News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/ewing-sarcoma/",
@@ -1504,7 +1504,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/everolimus/": [
@@ -1515,7 +1515,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1528,24 +1528,24 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/fluconazole/": [
     {
       "url": "/news/fluconazole/",
       "title": "Fluconazole News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/oral-candidiasis/",
@@ -1714,7 +1714,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -1898,7 +1898,7 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 32
+      "count": 35
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1908,7 +1908,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 6
+      "count": 9
     }
   ],
   "/drugs/irinotecan/": [
@@ -1937,7 +1937,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2003,12 +2003,12 @@
     {
       "url": "/news/itraconazole/",
       "title": "Itraconazole News",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/pneumocystosis/",
@@ -2112,12 +2112,12 @@
     {
       "url": "/news/lidocaine/",
       "title": "Lidocaine News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/tinea-corporis/",
       "title": "ringworm (tinea corporis) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/nephrotic-syndrome/",
@@ -2241,7 +2241,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2250,21 +2250,21 @@
       "count": 9
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
       "count": 4
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 3
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     }
   ],
   "/drugs/meropenem/": [
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/lyme-disease/",
@@ -2274,7 +2274,7 @@
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/paratyphoid-fever/",
@@ -2313,7 +2313,7 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/diabetes-mellitus/",
@@ -2323,7 +2323,7 @@
     {
       "url": "/news/classic-stiff-person-syndrome/",
       "title": "stiff person syndrome (classic stiff person syndrome) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/methotrexate/": [
@@ -2422,12 +2422,12 @@
     {
       "url": "/news/mitoxantrone/",
       "title": "Mitoxantrone News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "small cell lung cancer (small cell lung carcinoma) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/head-and-neck-cancer/",
@@ -2478,7 +2478,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2722,7 +2722,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -2747,17 +2747,17 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "Oxymetazoline News",
-      "count": 13
+      "count": 16
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 9
     },
     {
       "url": "/news/common-cold/",
       "title": "common cold News",
       "count": 7
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 6
     }
   ],
   "/drugs/pancuronium/": [
@@ -2902,7 +2902,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/pyrazinamide/": [
@@ -3068,12 +3068,12 @@
     {
       "url": "/news/rifaximin/",
       "title": "Rifaximin News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/oral-candidiasis/",
@@ -3201,7 +3201,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3209,14 +3209,14 @@
       "count": 26
     },
     {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 9
+    },
+    {
       "url": "/news/common-cold/",
       "title": "common cold News",
       "count": 7
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 6
     }
   ],
   "/drugs/salmeterol/": [
@@ -3291,7 +3291,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/fibromyalgia/",
@@ -3337,16 +3337,16 @@
     {
       "url": "/news/sodium/",
       "title": "Sodium News",
-      "count": 20
-    },
-    {
-      "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 8
+      "count": 19
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
+      "count": 7
+    },
+    {
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
       "count": 7
     },
     {
@@ -3391,12 +3391,12 @@
     {
       "url": "/news/spectinomycin/",
       "title": "Spectinomycin News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/celiac-trunk-compression-syndrome/",
@@ -3605,7 +3605,7 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3620,7 +3620,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -3653,13 +3653,13 @@
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "drug addiction (substance abuse/dependence) News",
-      "count": 28
+      "title": "drug abuse (substance abuse/dependence) News",
+      "count": 36
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/trichotillomania/",
@@ -3795,12 +3795,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/salmonellosis/",

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+---
+
+### [40-year-old man with sore throat and cough in Spokane, Spokane WA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2h1TldXY1IydEc1bkxQZ1ZLZjNNamEwWmJVQ3ZTR0djemRjU05PNnh4bE0zb1dUZThQTEp6NXppNjkzbTRic2kzOFN2RXo3RUJwcWpSUlJpR1ZGTERwX1NWN2ItVGYwZGdDb3FBRnExZU9CU0Z3cXpCdGx0eHlFNHQ0VXprN2Npcmx2bm5hYmUtUFBWY1N0SWZtSnlaamN3NHdhWTMzTXJiYjdKak0yYTlyQzREMWwzU0dIOHVTWmZpUDhVV0E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2h1TldXY1IydEc1bkxQZ1ZLZjNNamEwWmJVQ3ZTR0djemRjU05PNnh4bE0zb1dUZThQTEp6NXppNjkzbTRic2kzOFN2RXo3RUJwcWpSUlJpR1ZGTERwX1NWN2ItVGYwZGdDb3FBRnExZU9CU0Z3cXpCdGx0eHlFNHQ0VXprN2Npcmx2bm5hYmUtUFBWY1N0SWZtSnlaamN3NHdhWTMzTXJiYjdKak0yYTlyQzREMWwzU0dIOHVTWmZpUDhVV0E?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -81,6 +101,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
+
+---
+
+### [Woman with sore throat, fever, and weakness transported to ER, Kansas City MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFBOalFKZU1HU0lfdmlDUFpfczZoOWY2eG44a0tJQXZqOE1hVEVVN1pkeHJCRUFpRkhhRG91RFE4b3JMUGlGMVh1VXdjQ2s0UUFYZEl6cm40OXNBbWhhdDRzNmhpb0VObHB3QzVJZ00zNnRxUkFyNUtfWlBrbkhJZ0dpYTRjc1NhQ0ZhQnZJZGkyRzl0eEJrOVpLbjdyUWpOVk5QelhTdWlRUWhEQTZzellBeDNwVVJjZ0xIU2M2YVpfU3lFUF9zajNpMnl3VWRJVUZV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFBOalFKZU1HU0lfdmlDUFpfczZoOWY2eG44a0tJQXZqOE1hVEVVN1pkeHJCRUFpRkhhRG91RFE4b3JMUGlGMVh1VXdjQ2s0UUFYZEl6cm40OXNBbWhhdDRzNmhpb0VObHB3QzVJZ00zNnRxUkFyNUtfWlBrbkhJZ0dpYTRjc1NhQ0ZhQnZJZGkyRzl0eEJrOVpLbjdyUWpOVk5QelhTdWlRUWhEQTZzellBeDNwVVJjZ0xIU2M2YVpfU3lFUF9zajNpMnl3VWRJVUZV?oc=5)
 
 ---
 

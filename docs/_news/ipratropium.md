@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (35)
+
+### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+---
+
+### [40-year-old man with sore throat and cough in Spokane, Spokane WA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2h1TldXY1IydEc1bkxQZ1ZLZjNNamEwWmJVQ3ZTR0djemRjU05PNnh4bE0zb1dUZThQTEp6NXppNjkzbTRic2kzOFN2RXo3RUJwcWpSUlJpR1ZGTERwX1NWN2ItVGYwZGdDb3FBRnExZU9CU0Z3cXpCdGx0eHlFNHQ0VXprN2Npcmx2bm5hYmUtUFBWY1N0SWZtSnlaamN3NHdhWTMzTXJiYjdKak0yYTlyQzREMWwzU0dIOHVTWmZpUDhVV0E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2h1TldXY1IydEc1bkxQZ1ZLZjNNamEwWmJVQ3ZTR0djemRjU05PNnh4bE0zb1dUZThQTEp6NXppNjkzbTRic2kzOFN2RXo3RUJwcWpSUlJpR1ZGTERwX1NWN2ItVGYwZGdDb3FBRnExZU9CU0Z3cXpCdGx0eHlFNHQ0VXprN2Npcmx2bm5hYmUtUFBWY1N0SWZtSnlaamN3NHdhWTMzTXJiYjdKak0yYTlyQzREMWwzU0dIOHVTWmZpUDhVV0E?oc=5)
+
+---
+
+### [Woman with sore throat, fever, and weakness transported to ER, Kansas City MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFBOalFKZU1HU0lfdmlDUFpfczZoOWY2eG44a0tJQXZqOE1hVEVVN1pkeHJCRUFpRkhhRG91RFE4b3JMUGlGMVh1VXdjQ2s0UUFYZEl6cm40OXNBbWhhdDRzNmhpb0VObHB3QzVJZ00zNnRxUkFyNUtfWlBrbkhJZ0dpYTRjc1NhQ0ZhQnZJZGkyRzl0eEJrOVpLbjdyUWpOVk5QelhTdWlRUWhEQTZzellBeDNwVVJjZ0xIU2M2YVpfU3lFUF9zajNpMnl3VWRJVUZV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFBOalFKZU1HU0lfdmlDUFpfczZoOWY2eG44a0tJQXZqOE1hVEVVN1pkeHJCRUFpRkhhRG91RFE4b3JMUGlGMVh1VXdjQ2s0UUFYZEl6cm40OXNBbWhhdDRzNmhpb0VObHB3QzVJZ00zNnRxUkFyNUtfWlBrbkhJZ0dpYTRjc1NhQ0ZhQnZJZGkyRzl0eEJrOVpLbjdyUWpOVk5QelhTdWlRUWhEQTZzellBeDNwVVJjZ0xIU2M2YVpfU3lFUF9zajNpMnl3VWRJVUZV?oc=5)
+
+---
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
