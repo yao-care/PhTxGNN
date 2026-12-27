@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Thiopental News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <li>Tourette syndrome</li>
 <li>migraine with brainstem aura</li>
 <li>obsolete bundle branch block</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 drug addiction</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 drug abuse</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 </ul></li>
 </ul>
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 
 ## Related News (50)
 
+### [Teens at Risk of Drug Addiction Report High Levels of Depression... 42% Tried Diet Pills](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZWlGUGtycE12OExzNmNkUnBpLVBsMHQ2UUN0dXdKYXlUcUtDNG9INEQ5VE9peDliNVB6VVlld2s1MjJ5dEZzTGh3ZkJnMXdiR0tYX1RFbmxCLUZVbDVvSVptRi01My1WV2h0aEln?oc=5)
+
+2026-12-27 <span class="news-indication-tag">drug addiction</span>
+
+<span class="news-basis">Link: “drug addiction” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZWlGUGtycE12OExzNmNkUnBpLVBsMHQ2UUN0dXdKYXlUcUtDNG9INEQ5VE9peDliNVB6VVlld2s1MjJ5dEZzTGh3ZkJnMXdiR0tYX1RFbmxCLUZVbDVvSVptRi01My1WV2h0aEln?oc=5)
+
+---
+
+### [Lasha Parulava: I am as happy as a small child that my Church has also recognized these problems: drug addiction, gambling addiction, the grim demographic reality, the threat of Georgians being replaced by Asians, and the process of Georgia being emptied](https://news.google.com/rss/articles/CBMixwNBVV95cUxOY3pZZDJkbmRzSW5HcHY4Rko0X1gwYklyRVJ2N1QxN2xXbUptdmJoYVY5OUxWNkU4S002UU9hWUNCT3JHcVZXdlNRdmZwMUdiYlpEMnRVN19jU0RrNmc3ZWtUcmZQbm9LeUJsdkJxVEhPVm9WY181SUdmSTZuMkRxMnY0WUJQYS1nTGxCRkt1NnQ0SWVNRGlPOUJvQ3dscWlNZWE2N045cE92Q2FMdXNPREpXcEtMT2RvWlNPWXE0dGtEdkFsTHFGbTRpc3JaVmhMRW1Hc090RGhYS0l5VVlpRlU0SGxJcjVSVEM1ZXRNN0tyRXpWS2FZcGlBRUZyMFRBRWpLNVVvYnZkZlJzQWxEMjV2VmtjOXItbFlvSTNRczFHQVRTTjNreHNJZk9rbEllZkI0eURzN1VvcjVkX2w1Z1NBWGpGZWpicm1aVHdxaFVkNWE1bm8yclAyMTJRT2dQcm16TTZhUVJQeDNuVWlha2FGUlVBUzBJNmhSOUZNeld4MlhKN050UTlWLWdHUHNGcXRmMGZLLWM3SGd1c2pmeHBnUU13SDlSYi1zazVtc2V6V3JvYUZYQ01uT3dKaU1KWHhyWHFBSQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">drug addiction</span>
+
+<span class="news-basis">Link: “drug addiction” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [ინტერპრესნიუსი](https://news.google.com/rss/articles/CBMixwNBVV95cUxOY3pZZDJkbmRzSW5HcHY4Rko0X1gwYklyRVJ2N1QxN2xXbUptdmJoYVY5OUxWNkU4S002UU9hWUNCT3JHcVZXdlNRdmZwMUdiYlpEMnRVN19jU0RrNmc3ZWtUcmZQbm9LeUJsdkJxVEhPVm9WY181SUdmSTZuMkRxMnY0WUJQYS1nTGxCRkt1NnQ0SWVNRGlPOUJvQ3dscWlNZWE2N045cE92Q2FMdXNPREpXcEtMT2RvWlNPWXE0dGtEdkFsTHFGbTRpc3JaVmhMRW1Hc090RGhYS0l5VVlpRlU0SGxJcjVSVEM1ZXRNN0tyRXpWS2FZcGlBRUZyMFRBRWpLNVVvYnZkZlJzQWxEMjV2VmtjOXItbFlvSTNRczFHQVRTTjNreHNJZk9rbEllZkI0eURzN1VvcjVkX2w1Z1NBWGpGZWpicm1aVHdxaFVkNWE1bm8yclAyMTJRT2dQcm16TTZhUVJQeDNuVWlha2FGUlVBUzBJNmhSOUZNeld4MlhKN050UTlWLWdHUHNGcXRmMGZLLWM3SGd1c2pmeHBnUU13SDlSYi1zazVtc2V6V3JvYUZYQ01uT3dKaU1KWHhyWHFBSQ?oc=5)
+
+---
+
+### [Holy Synod: The easy availability of narcotic substances, the increase in their consumption, and the spread of drug addiction are alarming - raising the awareness of the entire society is necessary](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMGRmaENqZUNHZVRWMTNrZS14OXd0RXVqSHk0cTVwV0Z4X1hkVVBtMnIzNUlsUk5vNEVXNTlma3I3MzhPcFo1RkNxRlhOWHNreF9EWFl3enlxMHktUWU5cHllVGRHbzJlOTZvdHlWSFhxS05vQ2tqeFJxM1dydjUyRTcwMkNHejI3ZnpjSHhHdEdNQkFORGtYWml1WTMzdUJMamZWMzVwQm9rY2pSRkgzekZBWWtxdklZckNsazV6VXl3aG5LVGN4VG1aWlg0eXNYYW9tdXhqLXdUTERkaVdhN2QyeWNWZWRXU01ma0ZIblN1UERfck1nbHliWVIxelh6X2VmVVMxY1BtMGJmNk9sSUpuVGRSUkEwcE5idVF2NjNEX201SkdPVXFRbHBrYWY4T0xtbFhyLW5MM2tFZzFoR0h6cG9iUGpGZkVaWE1qUkF6N0RyMWZySmloOFMyZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">drug addiction</span>
+
+<span class="news-basis">Link: “drug addiction” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [ინტერპრესნიუსი](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMGRmaENqZUNHZVRWMTNrZS14OXd0RXVqSHk0cTVwV0Z4X1hkVVBtMnIzNUlsUk5vNEVXNTlma3I3MzhPcFo1RkNxRlhOWHNreF9EWFl3enlxMHktUWU5cHllVGRHbzJlOTZvdHlWSFhxS05vQ2tqeFJxM1dydjUyRTcwMkNHejI3ZnpjSHhHdEdNQkFORGtYWml1WTMzdUJMamZWMzVwQm9rY2pSRkgzekZBWWtxdklZckNsazV6VXl3aG5LVGN4VG1aWlg0eXNYYW9tdXhqLXdUTERkaVdhN2QyeWNWZWRXU01ma0ZIblN1UERfck1nbHliWVIxelh6X2VmVVMxY1BtMGJmNk9sSUpuVGRSUkEwcE5idVF2NjNEX201SkdPVXFRbHBrYWY4T0xtbFhyLW5MM2tFZzFoR0h6cG9iUGpGZkVaWE1qUkF6N0RyMWZySmloOFMyZw?oc=5)
+
+---
+
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">Tourette's</span>
@@ -49,6 +79,16 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
+### [Mrs Brown's Boys cast now from cancer diagnosis, drug addiction and heartbreaking loss - Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">drug addiction</span>
+
+<span class="news-basis">Link: “drug addiction” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [https://thenewspointer.com.ng/](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
 
 Source: [UAMS News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjJhMGZ1SmF6RWRVdUJWbi16ZEMwQTVhQVZTZlNXSmhmcVU3eVJIQkRfY3JwTk5palYtRE5wazRDamhaOVg5THVBMnJyek5jTnRFcnBReUFvOUNVVDdtTW1OWTRQLVNWRzZXa1JaZzl0UVlZQ2xld3VxbUxobC1LRU5YQXJkcV9uejVPRUZHMkdwcl9VV05QMTJrZURrV0Z1VDRpcGg4MjdfcUhodnN3aXlGYzMwNlZqTmZwUjdxWk1ub2pfcGlVLW5xQjg3V3V2ZnhlLXBn?oc=5)
-
----
-
-### [Stakeholders raise alarm over rising drug abuse in the country, call for govt action - The Sun Nigeria](https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3gxNGRFZnZJdGRtNno2WnZKTEtTd0xKWm9HVEFWU2dJMGN3SlhSNUotMUM5OFdjM01DbzRIeWVyYzg1MkVYQ2k2S1JvXzUxUWtWMGI0d05OMm1TWmJJRWxhYkdVU2tHcnEtY2hqVlpoZElCUlFTVGVfY1p5OFltV2lseE10dW9aNm05Z2xqcDBVTk5XalByZ3RSbFZwM1dpYW5BVQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">drug abuse</span>
-
-<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
-
-Source: [The Sun Nigeria](https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3gxNGRFZnZJdGRtNno2WnZKTEtTd0xKWm9HVEFWU2dJMGN3SlhSNUotMUM5OFdjM01DbzRIeWVyYzg1MkVYQ2k2S1JvXzUxUWtWMGI0d05OMm1TWmJJRWxhYkdVU2tHcnEtY2hqVlpoZElCUlFTVGVfY1p5OFltV2lseE10dW9aNm05Z2xqcDBVTk5XalByZ3RSbFZwM1dpYW5BVQ?oc=5)
-
----
-
-### [Drug Addiction, Rape, Physical Abuse: Dhat Gyal recounts traumatic past](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUEE4TGItYkp3ZFlCeThzNkdLTWN2aUU2SDYzOUtxVjhXc29kTnRQSVE4YlduLUdnYWg0MEZEM3pKQjFsakFHamUtRVZfbmZpOEo5SjVaaFZMRmxDQXJZTXpEZHpTOUZhZTl6LWRIelAtUk40aHdPSWlmcjZrel9sb29HbS1HcXJIRTJNLUJrcW9ZMUFxTzFoU3pPWGpvdlBYMjcwZjZwUWlXOU55M3ZOV2lXMEl3S1pXYWZLSzA0Y2plZHJzc2R6VXpqaFZSUDVnRTFsN2Jn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">drug addiction</span>
-
-<span class="news-basis">Link: “drug addiction” → predicted indication “substance abuse/dependence” (L5)</span>
-
-Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUEE4TGItYkp3ZFlCeThzNkdLTWN2aUU2SDYzOUtxVjhXc29kTnRQSVE4YlduLUdnYWg0MEZEM3pKQjFsakFHamUtRVZfbmZpOEo5SjVaaFZMRmxDQXJZTXpEZHpTOUZhZTl6LWRIelAtUk40aHdPSWlmcjZrel9sb29HbS1HcXJIRTJNLUJrcW9ZMUFxTzFoU3pPWGpvdlBYMjcwZjZwUWlXOU55M3ZOV2lXMEl3S1pXYWZLSzA0Y2plZHJzc2R6VXpqaFZSUDVnRTFsN2Jn?oc=5) · [GhanaWeb](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEh1TTJGR0hsUlkwUjhPOE9DXzZBc01xbUs5eXE0UU9sS2dSVVFmVkI5bFpEVnBsOEZmemNqNW9qbjJzWm1USTI0RmdCWjdKcmt5OTMxWEZYZVpza29PTUREUTZoRk9uOHg2RG45OWgwc1hXQXM1c2hfaXJ1WUlKMFhYTFA1SEE4bjZKY1FoSXN5NEhVSHNoX2Zhb2g0Z0J0YmoyaHVrZVdLS3paRGlILU9fVWZZdDlKbnlCVUVLZU5vaTlGUGRxZA?oc=5)
-
----
-
-### [Girl, 13, with Tourette's 'put in isolation' at school over racist tic](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Metro.co.uk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5) · [Yahoo Life UK](https://news.google.com/rss/articles/CBMifkFVX3lxTFByOVRSaThkYkgwSTNKcGo0S3NrNkhYSmU2dmtpSWhzN0kwaktWaHBPRGtXUV9Vc0tOUG9rNm11MkpiZEVWaDZMU1E3WVJhQ0pyOVJiZi1JSGlIQVk4YlI2YnNRMEpZa3hmRzFORWtXUThpSkVYb055UVFJZGZ0Zw?oc=5)
-
----
-
-### [Alicia Wolf Uses Cooking to Raise Migraine Awareness](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [WebMD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWg1QVRsbERoQ01HT1hwMlBnZTBlNzZ2NEp2NnE2S2MwanRId0ItdjZNUVZZa2VpbExaQkNoOWZFZWtnMWJvZlFZTUdTWEdDSlU5WWIwOUlPZWlLNzZfSTdsay1tR2RIQXhDUUZHY05QWU1kX1NJMXByQmJaQXJKelltNWRnNGtv?oc=5)
 
 ---
 

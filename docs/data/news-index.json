@@ -1,7 +1,838 @@
 {
-  "generated": "2026-12-27T06:40:07.635473+00:00",
-  "count": 1906,
+  "generated": "2026-12-27T14:03:24.798748+00:00",
+  "count": 1931,
   "news": [
+    {
+      "id": "235243408eb8",
+      "title": "Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman",
+      "published": "2026-12-27T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "indigestion",
+          "related_drugs": [
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a309c9d47d4",
+      "title": "Snow on your shoulders? Winter flakes aren’t always dandruff",
+      "published": "2026-12-27T04:14:34+00:00",
+      "sources": [
+        {
+          "name": "ThePrint",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1STVFlRklNZV9mN0RSWUtrc0pZZFp3LV9QUGRJSmVtVFZWUmJoVDAzV2kyNTFwOUx3azVkQXY0aU9vNzl5UmdnbjB2RDBZOTVCRzdxOUx4dDRSc2NadkhlWjlQa0dTeHFJZVQtdGpFQVU4N1A1NnfSAXtBVV95cUxNSU9tOUxaSUxoSk9qdzVRV2VUSGE0NzlzMEpRY040VWpZWDg3NW1qXzkwUm9UYnFHMGtHeFZhR1oyYUY1UzNidzd6b3c2RlQ2N3FqRWNKMlZpaWtoanZ3UjZOVmRQT3BiZTFWaGRwZ2pLcVpsMmxFOG42TzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "dandruff",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eceec7726f15",
+      "title": "Teens at Risk of Drug Addiction Report High Levels of Depression... 42% Tried Diet Pills",
+      "published": "2026-12-27T00:50:23+00:00",
+      "sources": [
+        {
+          "name": "news.sbs.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZWlGUGtycE12OExzNmNkUnBpLVBsMHQ2UUN0dXdKYXlUcUtDNG9INEQ5VE9peDliNVB6VVlld2s1MjJ5dEZzTGh3ZkJnMXdiR0tYX1RFbmxCLUZVbDVvSVptRi01My1WV2h0aEln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug addiction",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dcbaf634919",
+      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
+      "published": "2026-12-26T14:14:49+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ceb95839ff2b",
+      "title": "Doctor explains symptom that could be common eye condition - Wales Online",
+      "published": "2026-12-26T12:51:00+00:00",
+      "sources": [
+        {
+          "name": "Wales Online",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8725f0ce0e6f",
+      "title": "Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia",
+      "published": "2026-12-26T10:09:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35aa3175bdb7",
+      "title": "Lasha Parulava: I am as happy as a small child that my Church has also recognized these problems: drug addiction, gambling addiction, the grim demographic reality, the threat of Georgians being replaced by Asians, and the process of Georgia being emptied",
+      "published": "2026-12-26T09:20:00+00:00",
+      "sources": [
+        {
+          "name": "ინტერპრესნიუსი",
+          "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOY3pZZDJkbmRzSW5HcHY4Rko0X1gwYklyRVJ2N1QxN2xXbUptdmJoYVY5OUxWNkU4S002UU9hWUNCT3JHcVZXdlNRdmZwMUdiYlpEMnRVN19jU0RrNmc3ZWtUcmZQbm9LeUJsdkJxVEhPVm9WY181SUdmSTZuMkRxMnY0WUJQYS1nTGxCRkt1NnQ0SWVNRGlPOUJvQ3dscWlNZWE2N045cE92Q2FMdXNPREpXcEtMT2RvWlNPWXE0dGtEdkFsTHFGbTRpc3JaVmhMRW1Hc090RGhYS0l5VVlpRlU0SGxJcjVSVEM1ZXRNN0tyRXpWS2FZcGlBRUZyMFRBRWpLNVVvYnZkZlJzQWxEMjV2VmtjOXItbFlvSTNRczFHQVRTTjNreHNJZk9rbEllZkI0eURzN1VvcjVkX2w1Z1NBWGpGZWpicm1aVHdxaFVkNWE1bm8yclAyMTJRT2dQcm16TTZhUVJQeDNuVWlha2FGUlVBUzBJNmhSOUZNeld4MlhKN050UTlWLWdHUHNGcXRmMGZLLWM3SGd1c2pmeHBnUU13SDlSYi1zazVtc2V6V3JvYUZYQ01uT3dKaU1KWHhyWHFBSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug addiction",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11acbd42cdaa",
+      "title": "Holy Synod: The easy availability of narcotic substances, the increase in their consumption, and the spread of drug addiction are alarming - raising the awareness of the entire society is necessary",
+      "published": "2026-12-26T08:24:00+00:00",
+      "sources": [
+        {
+          "name": "ინტერპრესნიუსი",
+          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMGRmaENqZUNHZVRWMTNrZS14OXd0RXVqSHk0cTVwV0Z4X1hkVVBtMnIzNUlsUk5vNEVXNTlma3I3MzhPcFo1RkNxRlhOWHNreF9EWFl3enlxMHktUWU5cHllVGRHbzJlOTZvdHlWSFhxS05vQ2tqeFJxM1dydjUyRTcwMkNHejI3ZnpjSHhHdEdNQkFORGtYWml1WTMzdUJMamZWMzVwQm9rY2pSRkgzekZBWWtxdklZckNsazV6VXl3aG5LVGN4VG1aWlg0eXNYYW9tdXhqLXdUTERkaVdhN2QyeWNWZWRXU01ma0ZIblN1UERfck1nbHliWVIxelh6X2VmVVMxY1BtMGJmNk9sSUpuVGRSUkEwcE5idVF2NjNEX201SkdPVXFRbHBrYWY4T0xtbFhyLW5MM2tFZzFoR0h6cG9iUGpGZkVaWE1qUkF6N0RyMWZySmloOFMyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug addiction",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "748790407144",
+      "title": "Reasons why you still have dandruff even though you shower regularly.",
+      "published": "2026-12-26T04:01:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "dandruff",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e934ada8ffa0",
+      "title": "Parents Thought Their Crying Baby Had an Ear Infection Until an X Ray Led to Charges Against a Tazewell County Illinois Daycare Worker - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T03:22:43+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "808507b98b3d",
+      "title": "Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T02:11:34+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "croup",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4403353ceafe",
+      "title": "Mrs Brown's Boys cast now from cancer diagnosis, drug addiction and heartbreaking loss - Daily Express",
+      "published": "2026-12-25T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Express",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug addiction",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7162cebd57a5",
+      "title": "Illinois Parents Suspected An Ear Infection In Crying Baby. X-Rays Led To Daycare Worker’s Arrest - Tampa Free Press",
+      "published": "2026-12-25T15:42:14+00:00",
+      "sources": [
+        {
+          "name": "Tampa Free Press",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTMzUEVuY0Q0OWxCMWNUMFhyNm40RjFoUWx6R20tT29xLWIxV3pkREtpM3VwWWxzTjF2VHdaUUxKa3Z2SjdrekRVMnBSTWVPdXI1LVNaM3FXY01TV2k1ckVuempEcGF4eDFUTmtnR05DUWlHQ09GTk1PTG9OQmtEWjk1WHkyT2ZLRTgxekY4WjdwZmJ4N0N5dFNFSVBZQUI3cjBxYzJxMjJjN1JjLUF6el83ZUFuX05IOFpULQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3491d8add08c",
+      "title": "Pneumonia Tops Direct Causes of Death in Neurodegeneration",
+      "published": "2026-12-24T16:20:03+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3b23ebd385d6",
+      "title": "Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues",
+      "published": "2026-12-24T15:30:54+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "13d3dabd96a1",
+      "title": "Is Your Postpartum Scalp Feeling Itchy? This $14 Lotion Offers Quick Relief and Helps Keep Dandruff Away - Real Simple",
+      "published": "2026-12-24T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Real Simple",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZSaVY5UWxtRUoxV3BWWmtEX2s3VF8zSWg0Tl93dUFkc19qY2pEYVoxbWFPekFIbld6a1ppdWtLSkZGV3h2UXpjQ21qamJfTHcwbVYtQkxraktSV2ZYVlBGTjROaC1HR09VS2xUNDhvMjRXa2NPVk91bWtMWUxnUWFRYmRtTDBkdUhqU0xvdWpna1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "dandruff",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "896d4c516fd7",
+      "title": "Herbal Formulas May Improve Short-Term Dyspepsia Response, Review Finds",
+      "published": "2026-12-24T07:58:56+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQby10dTJnVzdOSVF6b0ZYSGxfaUZ4TnRqWEVXbzNZXzNsVTFzeUoyaFAtSTdOUk00TTQtR0NIVUljZG8tUVR6QTkyLUdlaS1KeWs1VktmM2NYci04SlJHSENJSnpDeXpSQXJJMlFqNXBYLXBIZHc1WTdSQnNCdWJ1eTZkNFJaaGY2ZUo2Y0Y1Q21JeWNBTWR6Zlo1OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dyspepsia",
+          "related_drugs": [
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6f471ab203a",
+      "title": "Eosinophil-Rich Primary Cutaneous Anaplastic Large Cell Lymphoma With a CD8+ Phenotype Mimicking Pyoderma Gangrenosum: A Diagnostic Challenge Due to Obscured CD30+ Tumor Cells",
+      "published": "2026-12-24T07:22:04+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fbf89e4080c",
+      "title": "Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference",
+      "published": "2026-12-23T20:42:35+00:00",
+      "sources": [
+        {
+          "name": "Medscape Reference",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4cf951e84cc4",
+      "title": "Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study",
+      "published": "2026-12-23T10:24:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atopic eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "salmeterol",
+              "name": "Salmeterol",
+              "url": "/drugs/salmeterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5dd482ee9b8",
+      "title": "Man treated for ear infection after recent hospital visit, Apopka FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T06:11:20+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTZCODdjdlUzQnZQamFhU2pPWXRWbEtUSnlkTGJwRk1hVUw2WUM0MXN6WmRQaWVwbWJ3amNmQmlzVGtyTzd3V183LVlnUHQxaUkyS0JpWFVSSlVKSDhOOVRCTUdhMmxPcFVidGN2NW9fQjhmSi1jcGpzZFZBZ0pQNzFYSWNuNTJDU0lNTUhYdDRDdlZZbFhUTlZLX19rSXBlaFNsaF8wUFRiclhUQS1KaC1GaDhSdUtzUWRIRE1FOFdSXzRKUjBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c5f34bc76a9b",
+      "title": "Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma",
+      "published": "2026-12-22T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "AboutLawsuits.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary cutaneous t-cell lymphoma",
+          "keyword": "mycosis fungoides",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "mometasone",
+              "name": "Mometasone",
+              "url": "/drugs/mometasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce70046e7ebf",
+      "title": "SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review",
+      "published": "2026-12-22T07:48:03+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45251aa1f518",
+      "title": "Diabetic Kidney Disease Pipeline Analysis 2026: Phase III",
+      "published": "2026-12-21T20:09:29+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43abd6210062",
+      "title": "Infant with ear infection and fever taken to hospital, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T12:32:41+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1c5RElWLWNQbThkQWhWQ19hZDFER3NRNXlqZThXZGFKSTVRbVYyTUtxbFFlVFA3SHI0MTJyMGZxdTkybzE2blBIUkNXSS1fU2kxNS16d1JRSXo1UHJsLXVkc1E2Y3YxMU5CRlhoR0RDNDBSYlNEQzUxa0JzRzBBSEZmSWg5Y29neEhfMTlBcHpWNm1fZC1GT05HR3dmQWk5S2JVV19SWkJnLUMwb19OTDZOUUVZR0luS2VjOWZ5XzhYWG95anE2MWtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "abcbc0cbe1e4",
+      "title": "Losing muscle as you age could signal a 42% higher risk of dementia - Science Daily",
+      "published": "2026-12-21T12:23:55+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "72dc3bfd178e",
+      "title": "Diabetes complications and metabolic target achievement in a Turkish primary care centre: a cross-sectional study",
+      "published": "2026-12-21T11:58:48+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4cc526520f04",
+      "title": "Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid - BigGo Finance",
+      "published": "2026-12-21T11:35:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dyspepsia",
+          "related_drugs": [
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9284b38d41c1",
+      "title": "Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence",
+      "published": "2026-12-21T09:04:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atopic eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "salmeterol",
+              "name": "Salmeterol",
+              "url": "/drugs/salmeterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe43acd11154",
+      "title": "Metformin Downgraded In New US Guidelines For Type 2 Diabetes",
+      "published": "2026-12-21T02:04:11+00:00",
+      "sources": [
+        {
+          "name": "CodeBlue",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "metformin",
+          "name": "Metformin",
+          "slug": "metformin",
+          "url": "/drugs/metformin/"
+        },
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "b64652e71fa2",
       "title": "From Natural Fear to Phobia… Dr. Ferial Abdallah Explains the Causes,...",
@@ -4371,37 +5202,6 @@
               "slug": "oxaliplatin",
               "name": "Oxaliplatin",
               "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8725f0ce0e6f",
-      "title": "Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia",
-      "published": "2026-12-26T10:09:00+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "dementia",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "lewy body dementia",
-          "keyword": "lewy body dementia",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
             }
           ]
         }
@@ -16274,36 +17074,6 @@
       ]
     },
     {
-      "id": "c5f34bc76a9b",
-      "title": "Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma",
-      "published": "2026-12-22T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "AboutLawsuits.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary cutaneous t-cell lymphoma",
-          "keyword": "mycosis fungoides",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "mometasone",
-              "name": "Mometasone",
-              "url": "/drugs/mometasone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "000c2be29d69",
       "title": "Patient Characteristics and Malignancy Associations That Raise Suspicion for LEMS",
       "published": "2026-12-22T12:19:05+00:00",
@@ -18017,41 +18787,6 @@
               "slug": "prednisone",
               "name": "Prednisone",
               "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4cf951e84cc4",
-      "title": "Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study",
-      "published": "2026-12-23T10:24:30+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "atopic eczema",
-          "keyword": "atopic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "montelukast",
-              "name": "Montelukast",
-              "url": "/drugs/montelukast/"
-            },
-            {
-              "slug": "salmeterol",
-              "name": "Salmeterol",
-              "url": "/drugs/salmeterol/"
             }
           ]
         }
@@ -81520,71 +82255,6 @@
               "slug": "sodium",
               "name": "Sodium",
               "url": "/drugs/sodium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bba0e8421763",
-      "title": "Stopping multi-drug resistant gonorrhoea - World Health Organization (WHO)",
-      "published": "2026-11-27T13:01:36+00:00",
-      "sources": [
-        {
-          "name": "World Health Organization (WHO)",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NSFZ0TlBlOW5qaHRtajI1LTBBSnZYa3lFWHV1WHhQUzRqQTlQOTNBdXdULXBUVjByakQyc0NXQ0ZpRGZ5Z0hqRVdncHJJSEFDUGF6UlZJLTNMTG9SWWZwNjZGT1RUazBPb0xNeHdIQWhwRGVQVWFTc0dnb0hqQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gonococcal urethritis",
-          "keyword": "gonorrhoea",
-          "related_drugs": [
-            {
-              "slug": "aztreonam",
-              "name": "Aztreonam",
-              "url": "/drugs/aztreonam/"
-            },
-            {
-              "slug": "ceftazidime",
-              "name": "Ceftazidime",
-              "url": "/drugs/ceftazidime/"
-            },
-            {
-              "slug": "meropenem",
-              "name": "Meropenem",
-              "url": "/drugs/meropenem/"
-            },
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a396392a4012",
-      "title": "Pediatric Homozygous Familial Hypercholesterolemia Cases Highlight Severe Early Heart Disease Risks",
-      "published": "2026-11-27T10:21:48+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcHlFZ0FZbzlJcVJvd2Rib2MzWUs4a0RPNDBVSG5ZdjJadzBLZzM1LXN5ZW45Q0w0NWpXZTFZRkRNTWR1UmtPTFdld3UxQVJhRElLNm43Q3dUMjdXVzNRb1RPZkdZR1BlVXB0M0FiVm9JaEJCaG11ZUU5VndJSUszdnJsTXhGR3BxU0xqbV9rQ0h4STJ1MmljNUJLcVppenpRZzAzODNGS1hxRWVJU1hTSExTRUJlNEJjRVVMWXgwLXFmdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "homozygous familial hypercholesterolemia",
-          "keyword": "homozygous familial hypercholesterolemia",
-          "related_drugs": [
-            {
-              "slug": "nimodipine",
-              "name": "Nimodipine",
-              "url": "/drugs/nimodipine/"
             }
           ]
         }

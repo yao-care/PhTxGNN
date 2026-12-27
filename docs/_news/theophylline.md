@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Ask Mayo Clinic: How easily can I spot blood clots and what's the next step? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTVhlZWVXZ2lDNEFETDM1MEdhSlhoS29HLWQ2WlczWGxfcXlxOUMzRE5tb2s3X3BIajlzNnBiUEJiSFBaOFFSaGlmRy1nUDAtSk1NZ0NKeEk1Uzliam9kNnJORE9yNGRZZ3M2LVpucUtMM2p0RGJKY25obG9OTG9QVUJYM2txUnd4cUF6ZDJ3bk1yVXBMa3FUVkNYZmZQOHhYcGluR3o1N2NzMWxsMlNBYWF3MDFpV3Z4TGpDVEFXOW5xNkFrcUE?oc=5)
 
@@ -57,6 +57,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ0JLS2E5VE0za0VCU2tDUXNNdnJiSE9LSUFDaXdVb01WNWxTWWtOaHhFckRPRlQxcmlJZlRIVG9oZ2Y0MTE0YTQ1ZDM4SGpFanZ1c2JYY1gwNjZ0bElobk9ONUdudXR2ODVKeFFCM0YwenVzMHliaXpMOXRYQjl3aUl4aFZKQjlzb0xqRUtJbTZjYTBOeS1DZlllUUNRdVJkRDQ3ekIwSS1LUWpsWml6M0FmcWFNNzRCbE1PamYwLTBLZw?oc=5)
+
+---
+
+### [Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">croup</span>
+
+<span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
 
 ---
 

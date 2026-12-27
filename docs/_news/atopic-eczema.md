@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (atopic eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (atopic eczema). 20 articles, 4 related drugs."
+description: "Health news about atopic dermatitis (atopic eczema). 21 articles, 4 related drugs."
 permalink: /news/atopic-eczema/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # atopic dermatitis (atopic eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (atopic eczema)?">
-<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
+<strong>atopic dermatitis (atopic eczema)</strong> currently has <strong>21 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
 
@@ -119,6 +119,14 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjW
 2026-12-21
 
 Source: [PMLiVE](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG8ybmc3eGtlM0FYUnM5YjBzbjBlSUdrSXZXa3JkdEYwdEU0QnVOYUxMR0lFX1Y1djdrT1Q2Mk13S2ZfX0dKdTNZNlhPckVNNXpjUkpySFFZZktPb0poQ2lkaERCV1hmVWRJUUhrZTJtRW9Gbk5kZnUzZjVXblZMUkRVcFV4OGNQdWhsLVdKb0I0ZXd6U0FiSUdfQVZEbWVTMnhlVjQ3STc?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 ---
 

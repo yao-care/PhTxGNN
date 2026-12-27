@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (39)
+
+### [Snow on your shoulders? Winter flakes aren’t always dandruff](https://news.google.com/rss/articles/CBMidkFVX3lxTE1STVFlRklNZV9mN0RSWUtrc0pZZFp3LV9QUGRJSmVtVFZWUmJoVDAzV2kyNTFwOUx3azVkQXY0aU9vNzl5UmdnbjB2RDBZOTVCRzdxOUx4dDRSc2NadkhlWjlQa0dTeHFJZVQtdGpFQVU4N1A1NnfSAXtBVV95cUxNSU9tOUxaSUxoSk9qdzVRV2VUSGE0NzlzMEpRY040VWpZWDg3NW1qXzkwUm9UYnFHMGtHeFZhR1oyYUY1UzNidzd6b3c2RlQ2N3FqRWNKMlZpaWtoanZ3UjZOVmRQT3BiZTFWaGRwZ2pLcVpsMmxFOG42TzA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMidkFVX3lxTE1STVFlRklNZV9mN0RSWUtrc0pZZFp3LV9QUGRJSmVtVFZWUmJoVDAzV2kyNTFwOUx3azVkQXY0aU9vNzl5UmdnbjB2RDBZOTVCRzdxOUx4dDRSc2NadkhlWjlQa0dTeHFJZVQtdGpFQVU4N1A1NnfSAXtBVV95cUxNSU9tOUxaSUxoSk9qdzVRV2VUSGE0NzlzMEpRY040VWpZWDg3NW1qXzkwUm9UYnFHMGtHeFZhR1oyYUY1UzNidzd6b3c2RlQ2N3FqRWNKMlZpaWtoanZ3UjZOVmRQT3BiZTFWaGRwZ2pLcVpsMmxFOG42TzA?oc=5)
+
+---
+
+### [Reasons why you still have dandruff even though you shower regularly.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
+
+---
 
 ### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
 
@@ -43,6 +63,16 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
 
 Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
+
+---
+
+### [Is Your Postpartum Scalp Feeling Itchy? This $14 Lotion Offers Quick Relief and Helps Keep Dandruff Away - Real Simple](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZSaVY5UWxtRUoxV3BWWmtEX2s3VF8zSWg0Tl93dUFkc19qY2pEYVoxbWFPekFIbld6a1ppdWtLSkZGV3h2UXpjQ21qamJfTHcwbVYtQkxraktSV2ZYVlBGTjROaC1HR09VS2xUNDhvMjRXa2NPVk91bWtMWUxnUWFRYmRtTDBkdUhqU0xvdWpna1k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZSaVY5UWxtRUoxV3BWWmtEX2s3VF8zSWg0Tl93dUFkc19qY2pEYVoxbWFPekFIbld6a1ppdWtLSkZGV3h2UXpjQ21qamJfTHcwbVYtQkxraktSV2ZYVlBGTjROaC1HR09VS2xUNDhvMjRXa2NPVk91bWtMWUxnUWFRYmRtTDBkdUhqU0xvdWpna1k?oc=5)
 
 ---
 
@@ -133,6 +163,16 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjW
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
 
 Source: [PMLiVE](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG8ybmc3eGtlM0FYUnM5YjBzbjBlSUdrSXZXa3JkdEYwdEU0QnVOYUxMR0lFX1Y1djdrT1Q2Mk13S2ZfX0dKdTNZNlhPckVNNXpjUkpySFFZZktPb0poQ2lkaERCV1hmVWRJUUhrZTJtRW9Gbk5kZnUzZjVXblZMUkRVcFV4OGNQdWhsLVdKb0I0ZXd6U0FiSUdfQVZEbWVTMnhlVjQ3STc?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 ---
 

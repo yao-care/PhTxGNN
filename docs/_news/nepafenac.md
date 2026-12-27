@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Doctor explains symptom that could be common eye condition - Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "gonorrhoea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 9 articles, 6 related drugs."
+description: "Health news about gonorrhoea (gonococcal urethritis). 8 articles, 6 related drugs."
 permalink: /news/gonococcal-urethritis/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
+<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “gonorrhoea” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 
@@ -104,14 +104,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-11-27
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWJRZXlCdkl3a1R1WXRGa3REX3lLWm1sMkV6OEpuSFpUME91ODlILWVxb0JYYUV1V19HNDVZV3duVTR4cHBaRXhsaElTOWNiSDdfb2tlSnl3ZUh0Zm5KbGZQc2piQUxoWVA3czlIU3NtMFZUZEY5bG16Ny02YkhkQzZpdjlOMlUyMFB2YnNSdVEtaHZhSEo5Q3dzQ2FUZ19NeFVGOUN6UTlxYS0yVklERmlWVkprZ2gzQkY0LThBSjJTdw?oc=5)
-
----
-
-### [Stopping multi-drug resistant gonorrhoea - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NSFZ0TlBlOW5qaHRtajI1LTBBSnZYa3lFWHV1WHhQUzRqQTlQOTNBdXdULXBUVjByakQyc0NXQ0ZpRGZ5Z0hqRVdncHJJSEFDUGF6UlZJLTNMTG9SWWZwNjZGT1RUazBPb0xNeHdIQWhwRGVQVWFTc0dnb0hqQQ?oc=5)
-
-2026-11-27
-
-Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NSFZ0TlBlOW5qaHRtajI1LTBBSnZYa3lFWHV1WHhQUzRqQTlQOTNBdXdULXBUVjByakQyc0NXQ0ZpRGZ5Z0hqRVdncHJJSEFDUGF6UlZJLTNMTG9SWWZwNjZGT1RUazBPb0xNeHdIQWhwRGVQVWFTc0dnb0hqQQ?oc=5)
 
 ---
 

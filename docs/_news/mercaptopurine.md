@@ -332,6 +332,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzB
 
 ---
 
+### [Mrs Brown's Boys cast now from cancer diagnosis, drug addiction and heartbreaking loss - Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">drug addiction</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
+
+---
+
 ### [Yüksel Ürün: 2026 EAU Guidelines – Adjuvant Immunotherapy in Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMid0FVX3lxTE01VlBFRUlxSTk1WV9aNGtjdHExc242QWw5SVhBcUdnSldxeU1LRmdyRUZ5dEpxWk8zeFhQcFJtMTdsRkFRSUlpODRaZjZwdEdEM3A4ZUxlczEyLUZEaTc2a25uZzRfYU92Zld3WkItX1NQZGUzUzI4?oc=5)
 
 2026-12-25 <span class="news-indication-tag">carcinoma</span>
@@ -529,16 +539,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMn
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [WTVB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzFJMGVCOWtVNkE2STEyUDdRTWp6NVpEcUdpUURzSW9uV3NaMnIzQ1JJdjJkV3hZc1pNT3l2MVg1Z0VKbGl0WTZHdncxaVNKdXpJZ1NtRHRkVl9GWGR5eGhPX0ZHRDdGZ0UyRjMtSEc3RXMxSmRwcTFSWEV6TEVBMkdfdmVfT1FXMVNMcFl4TTY5QmJINXh3UjRKbWlJaTVVamNTVHFDNHVtZUU?oc=5)
-
----
-
-### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
 
 ---
 

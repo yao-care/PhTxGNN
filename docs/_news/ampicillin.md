@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Parents Thought Their Crying Baby Had an Ear Infection Until an X Ray Led to Charges Against a Tazewell County Illinois Daycare Worker - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5)
+
+---
+
+### [Illinois Parents Suspected An Ear Infection In Crying Baby. X-Rays Led To Daycare Worker’s Arrest - Tampa Free Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTMzUEVuY0Q0OWxCMWNUMFhyNm40RjFoUWx6R20tT29xLWIxV3pkREtpM3VwWWxzTjF2VHdaUUxKa3Z2SjdrekRVMnBSTWVPdXI1LVNaM3FXY01TV2k1ckVuempEcGF4eDFUTmtnR05DUWlHQ09GTk1PTG9OQmtEWjk1WHkyT2ZLRTgxekY4WjdwZmJ4N0N5dFNFSVBZQUI3cjBxYzJxMjJjN1JjLUF6el83ZUFuX05IOFpULQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [Tampa Free Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTMzUEVuY0Q0OWxCMWNUMFhyNm40RjFoUWx6R20tT29xLWIxV3pkREtpM3VwWWxzTjF2VHdaUUxKa3Z2SjdrekRVMnBSTWVPdXI1LVNaM3FXY01TV2k1ckVuempEcGF4eDFUTmtnR05DUWlHQ09GTk1PTG9OQmtEWjk1WHkyT2ZLRTgxekY4WjdwZmJ4N0N5dFNFSVBZQUI3cjBxYzJxMjJjN1JjLUF6el83ZUFuX05IOFpULQ?oc=5)
+
+---
 
 ### [Immune and remodeling signatures in plaque-induced gingivitis and periodontitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
 
@@ -53,6 +73,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOE
 
 ---
 
+### [Man treated for ear infection after recent hospital visit, Apopka FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTZCODdjdlUzQnZQamFhU2pPWXRWbEtUSnlkTGJwRk1hVUw2WUM0MXN6WmRQaWVwbWJ3amNmQmlzVGtyTzd3V183LVlnUHQxaUkyS0JpWFVSSlVKSDhOOVRCTUdhMmxPcFVidGN2NW9fQjhmSi1jcGpzZFZBZ0pQNzFYSWNuNTJDU0lNTUhYdDRDdlZZbFhUTlZLX19rSXBlaFNsaF8wUFRiclhUQS1KaC1GaDhSdUtzUWRIRE1FOFdSXzRKUjBB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTZCODdjdlUzQnZQamFhU2pPWXRWbEtUSnlkTGJwRk1hVUw2WUM0MXN6WmRQaWVwbWJ3amNmQmlzVGtyTzd3V183LVlnUHQxaUkyS0JpWFVSSlVKSDhOOVRCTUdhMmxPcFVidGN2NW9fQjhmSi1jcGpzZFZBZ0pQNzFYSWNuNTJDU0lNTUhYdDRDdlZZbFhUTlZLX19rSXBlaFNsaF8wUFRiclhUQS1KaC1GaDhSdUtzUWRIRE1FOFdSXzRKUjBB?oc=5)
+
+---
+
 ### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">chronic rhinosinusitis</span>
@@ -60,6 +90,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOE
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+---
+
+### [Infant with ear infection and fever taken to hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1c5RElWLWNQbThkQWhWQ19hZDFER3NRNXlqZThXZGFKSTVRbVYyTUtxbFFlVFA3SHI0MTJyMGZxdTkybzE2blBIUkNXSS1fU2kxNS16d1JRSXo1UHJsLXVkc1E2Y3YxMU5CRlhoR0RDNDBSYlNEQzUxa0JzRzBBSEZmSWg5Y29neEhfMTlBcHpWNm1fZC1GT05HR3dmQWk5S2JVV19SWkJnLUMwb19OTDZOUUVZR0luS2VjOWZ5XzhYWG95anE2MWtn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1c5RElWLWNQbThkQWhWQ19hZDFER3NRNXlqZThXZGFKSTVRbVYyTUtxbFFlVFA3SHI0MTJyMGZxdTkybzE2blBIUkNXSS1fU2kxNS16d1JRSXo1UHJsLXVkc1E2Y3YxMU5CRlhoR0RDNDBSYlNEQzUxa0JzRzBBSEZmSWg5Y29neEhfMTlBcHpWNm1fZC1GT05HR3dmQWk5S2JVV19SWkJnLUMwb19OTDZOUUVZR0luS2VjOWZ5XzhYWG95anE2MWtn?oc=5)
 
 ---
 

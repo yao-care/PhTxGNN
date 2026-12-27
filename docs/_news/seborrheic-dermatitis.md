@@ -3,9 +3,9 @@ layout: default
 title: "dandruff (seborrheic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dandruff (seborrheic dermatitis). 15 articles, 1 related drugs."
+description: "Health news about dandruff (seborrheic dermatitis). 18 articles, 1 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # dandruff (seborrheic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about dandruff (seborrheic dermatitis)?">
-<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “dandruff” and lists 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Snow on your shoulders? Winter flakes aren’t always dandruff](https://news.google.com/rss/articles/CBMidkFVX3lxTE1STVFlRklNZV9mN0RSWUtrc0pZZFp3LV9QUGRJSmVtVFZWUmJoVDAzV2kyNTFwOUx3azVkQXY0aU9vNzl5UmdnbjB2RDBZOTVCRzdxOUx4dDRSc2NadkhlWjlQa0dTeHFJZVQtdGpFQVU4N1A1NnfSAXtBVV95cUxNSU9tOUxaSUxoSk9qdzVRV2VUSGE0NzlzMEpRY040VWpZWDg3NW1qXzkwUm9UYnFHMGtHeFZhR1oyYUY1UzNidzd6b3c2RlQ2N3FqRWNKMlZpaWtoanZ3UjZOVmRQT3BiZTFWaGRwZ2pLcVpsMmxFOG42TzA?oc=5)
+
+2026-12-27
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMidkFVX3lxTE1STVFlRklNZV9mN0RSWUtrc0pZZFp3LV9QUGRJSmVtVFZWUmJoVDAzV2kyNTFwOUx3azVkQXY0aU9vNzl5UmdnbjB2RDBZOTVCRzdxOUx4dDRSc2NadkhlWjlQa0dTeHFJZVQtdGpFQVU4N1A1NnfSAXtBVV95cUxNSU9tOUxaSUxoSk9qdzVRV2VUSGE0NzlzMEpRY040VWpZWDg3NW1qXzkwUm9UYnFHMGtHeFZhR1oyYUY1UzNidzd6b3c2RlQ2N3FqRWNKMlZpaWtoanZ3UjZOVmRQT3BiZTFWaGRwZ2pLcVpsMmxFOG42TzA?oc=5)
+
+---
+
+### [Reasons why you still have dandruff even though you shower regularly.](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
+
+2026-12-26
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWW4xUGg4ME1ieUZnbGU2R1FlMzVYd09PeVNOQUpGckxXQjFUY1RqS1kxY0tDckNENHFScDdQSzl2dU1GaE1FQW05SUFWQnVMYktlYk1oaXMxblpibXRfY0FFQ1V1Tkl2QjVWaktEMFZNaDQ?oc=5)
+
+---
+
+### [Is Your Postpartum Scalp Feeling Itchy? This $14 Lotion Offers Quick Relief and Helps Keep Dandruff Away - Real Simple](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZSaVY5UWxtRUoxV3BWWmtEX2s3VF8zSWg0Tl93dUFkc19qY2pEYVoxbWFPekFIbld6a1ppdWtLSkZGV3h2UXpjQ21qamJfTHcwbVYtQkxraktSV2ZYVlBGTjROaC1HR09VS2xUNDhvMjRXa2NPVk91bWtMWUxnUWFRYmRtTDBkdUhqU0xvdWpna1k?oc=5)
+
+2026-12-24
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVZSaVY5UWxtRUoxV3BWWmtEX2s3VF8zSWg0Tl93dUFkc19qY2pEYVoxbWFPekFIbld6a1ppdWtLSkZGV3h2UXpjQ21qamJfTHcwbVYtQkxraktSV2ZYVlBGTjROaC1HR09VS2xUNDhvMjRXa2NPVk91bWtMWUxnUWFRYmRtTDBkdUhqU0xvdWpna1k?oc=5)
+
+---
 
 ### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
 

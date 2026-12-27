@@ -3,9 +3,9 @@ layout: default
 title: "HoFH (homozygous familial hypercholesterolemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about HoFH (homozygous familial hypercholesterolemia). 3 articles, 2 related drugs."
+description: "Health news about HoFH (homozygous familial hypercholesterolemia). 2 articles, 2 related drugs."
 permalink: /news/homozygous-familial-hypercholesterolemia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 ---
 
 # HoFH (homozygous familial hypercholesterolemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about HoFH (homozygous familial hypercholesterolemia)?">
-<strong>HoFH (homozygous familial hypercholesterolemia)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>HoFH (homozygous familial hypercholesterolemia)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “HoFH” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
 
@@ -45,14 +45,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNS
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
-
----
-
-### [Pediatric Homozygous Familial Hypercholesterolemia Cases Highlight Severe Early Heart Disease Risks](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcHlFZ0FZbzlJcVJvd2Rib2MzWUs4a0RPNDBVSG5ZdjJadzBLZzM1LXN5ZW45Q0w0NWpXZTFZRkRNTWR1UmtPTFdld3UxQVJhRElLNm43Q3dUMjdXVzNRb1RPZkdZR1BlVXB0M0FiVm9JaEJCaG11ZUU5VndJSUszdnJsTXhGR3BxU0xqbV9rQ0h4STJ1MmljNUJLcVppenpRZzAzODNGS1hxRWVJU1hTSExTRUJlNEJjRVVMWXgwLXFmdw?oc=5)
-
-2026-11-27
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcHlFZ0FZbzlJcVJvd2Rib2MzWUs4a0RPNDBVSG5ZdjJadzBLZzM1LXN5ZW45Q0w0NWpXZTFZRkRNTWR1UmtPTFdld3UxQVJhRElLNm43Q3dUMjdXVzNRb1RPZkdZR1BlVXB0M0FiVm9JaEJCaG11ZUU5VndJSUszdnJsTXhGR3BxU0xqbV9rQ0h4STJ1MmljNUJLcVppenpRZzAzODNGS1hxRWVJU1hTSExTRUJlNEJjRVVMWXgwLXFmdw?oc=5)
 
 ---
 

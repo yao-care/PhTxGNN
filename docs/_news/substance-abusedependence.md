@@ -3,9 +3,9 @@ layout: default
 title: "drug addiction (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about drug addiction (substance abuse/dependence). 24 articles, 1 related drugs."
+description: "Health news about drug addiction (substance abuse/dependence). 28 articles, 1 related drugs."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # drug addiction (substance abuse/dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about drug addiction (substance abuse/dependence)?">
-<strong>drug addiction (substance abuse/dependence)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>drug addiction (substance abuse/dependence)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “drug addiction” and 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (28)
+
+### [Teens at Risk of Drug Addiction Report High Levels of Depression... 42% Tried Diet Pills](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZWlGUGtycE12OExzNmNkUnBpLVBsMHQ2UUN0dXdKYXlUcUtDNG9INEQ5VE9peDliNVB6VVlld2s1MjJ5dEZzTGh3ZkJnMXdiR0tYX1RFbmxCLUZVbDVvSVptRi01My1WV2h0aEln?oc=5)
+
+2026-12-27
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zZWlGUGtycE12OExzNmNkUnBpLVBsMHQ2UUN0dXdKYXlUcUtDNG9INEQ5VE9peDliNVB6VVlld2s1MjJ5dEZzTGh3ZkJnMXdiR0tYX1RFbmxCLUZVbDVvSVptRi01My1WV2h0aEln?oc=5)
+
+---
+
+### [Lasha Parulava: I am as happy as a small child that my Church has also recognized these problems: drug addiction, gambling addiction, the grim demographic reality, the threat of Georgians being replaced by Asians, and the process of Georgia being emptied](https://news.google.com/rss/articles/CBMixwNBVV95cUxOY3pZZDJkbmRzSW5HcHY4Rko0X1gwYklyRVJ2N1QxN2xXbUptdmJoYVY5OUxWNkU4S002UU9hWUNCT3JHcVZXdlNRdmZwMUdiYlpEMnRVN19jU0RrNmc3ZWtUcmZQbm9LeUJsdkJxVEhPVm9WY181SUdmSTZuMkRxMnY0WUJQYS1nTGxCRkt1NnQ0SWVNRGlPOUJvQ3dscWlNZWE2N045cE92Q2FMdXNPREpXcEtMT2RvWlNPWXE0dGtEdkFsTHFGbTRpc3JaVmhMRW1Hc090RGhYS0l5VVlpRlU0SGxJcjVSVEM1ZXRNN0tyRXpWS2FZcGlBRUZyMFRBRWpLNVVvYnZkZlJzQWxEMjV2VmtjOXItbFlvSTNRczFHQVRTTjNreHNJZk9rbEllZkI0eURzN1VvcjVkX2w1Z1NBWGpGZWpicm1aVHdxaFVkNWE1bm8yclAyMTJRT2dQcm16TTZhUVJQeDNuVWlha2FGUlVBUzBJNmhSOUZNeld4MlhKN050UTlWLWdHUHNGcXRmMGZLLWM3SGd1c2pmeHBnUU13SDlSYi1zazVtc2V6V3JvYUZYQ01uT3dKaU1KWHhyWHFBSQ?oc=5)
+
+2026-12-26
+
+Source: [ინტერპრესნიუსი](https://news.google.com/rss/articles/CBMixwNBVV95cUxOY3pZZDJkbmRzSW5HcHY4Rko0X1gwYklyRVJ2N1QxN2xXbUptdmJoYVY5OUxWNkU4S002UU9hWUNCT3JHcVZXdlNRdmZwMUdiYlpEMnRVN19jU0RrNmc3ZWtUcmZQbm9LeUJsdkJxVEhPVm9WY181SUdmSTZuMkRxMnY0WUJQYS1nTGxCRkt1NnQ0SWVNRGlPOUJvQ3dscWlNZWE2N045cE92Q2FMdXNPREpXcEtMT2RvWlNPWXE0dGtEdkFsTHFGbTRpc3JaVmhMRW1Hc090RGhYS0l5VVlpRlU0SGxJcjVSVEM1ZXRNN0tyRXpWS2FZcGlBRUZyMFRBRWpLNVVvYnZkZlJzQWxEMjV2VmtjOXItbFlvSTNRczFHQVRTTjNreHNJZk9rbEllZkI0eURzN1VvcjVkX2w1Z1NBWGpGZWpicm1aVHdxaFVkNWE1bm8yclAyMTJRT2dQcm16TTZhUVJQeDNuVWlha2FGUlVBUzBJNmhSOUZNeld4MlhKN050UTlWLWdHUHNGcXRmMGZLLWM3SGd1c2pmeHBnUU13SDlSYi1zazVtc2V6V3JvYUZYQ01uT3dKaU1KWHhyWHFBSQ?oc=5)
+
+---
+
+### [Holy Synod: The easy availability of narcotic substances, the increase in their consumption, and the spread of drug addiction are alarming - raising the awareness of the entire society is necessary](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMGRmaENqZUNHZVRWMTNrZS14OXd0RXVqSHk0cTVwV0Z4X1hkVVBtMnIzNUlsUk5vNEVXNTlma3I3MzhPcFo1RkNxRlhOWHNreF9EWFl3enlxMHktUWU5cHllVGRHbzJlOTZvdHlWSFhxS05vQ2tqeFJxM1dydjUyRTcwMkNHejI3ZnpjSHhHdEdNQkFORGtYWml1WTMzdUJMamZWMzVwQm9rY2pSRkgzekZBWWtxdklZckNsazV6VXl3aG5LVGN4VG1aWlg0eXNYYW9tdXhqLXdUTERkaVdhN2QyeWNWZWRXU01ma0ZIblN1UERfck1nbHliWVIxelh6X2VmVVMxY1BtMGJmNk9sSUpuVGRSUkEwcE5idVF2NjNEX201SkdPVXFRbHBrYWY4T0xtbFhyLW5MM2tFZzFoR0h6cG9iUGpGZkVaWE1qUkF6N0RyMWZySmloOFMyZw?oc=5)
+
+2026-12-26
+
+Source: [ინტერპრესნიუსი](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMGRmaENqZUNHZVRWMTNrZS14OXd0RXVqSHk0cTVwV0Z4X1hkVVBtMnIzNUlsUk5vNEVXNTlma3I3MzhPcFo1RkNxRlhOWHNreF9EWFl3enlxMHktUWU5cHllVGRHbzJlOTZvdHlWSFhxS05vQ2tqeFJxM1dydjUyRTcwMkNHejI3ZnpjSHhHdEdNQkFORGtYWml1WTMzdUJMamZWMzVwQm9rY2pSRkgzekZBWWtxdklZckNsazV6VXl3aG5LVGN4VG1aWlg0eXNYYW9tdXhqLXdUTERkaVdhN2QyeWNWZWRXU01ma0ZIblN1UERfck1nbHliWVIxelh6X2VmVVMxY1BtMGJmNk9sSUpuVGRSUkEwcE5idVF2NjNEX201SkdPVXFRbHBrYWY4T0xtbFhyLW5MM2tFZzFoR0h6cG9iUGpGZkVaWE1qUkF6N0RyMWZySmloOFMyZw?oc=5)
+
+---
+
+### [Mrs Brown's Boys cast now from cancer diagnosis, drug addiction and heartbreaking loss - Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
+
+2026-12-25
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
+
+---
 
 ### [Church of Pentecost, NACOC commissions Drop-in Centre to support persons battling drug addiction](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWppcE5wN3JDSTQ1QnFjcHo2bk1zbF84X1phVURsODhSc0txcUpxbHpiTEFPUTFqYk16UjNuajBUcWNKZHdURE9GVFBUSEZPdWtwTjVlbnJOVUFaSEF5NlVrRzVFNzlxT0pOX2p2YzljRGxhLTVMRGtkd1ZKQVhXam8waHJDaTByMFlRaXU2VVdMa2hLT0dOZ3NXU1I0bk1JSE1taUpVREVpb1h1bVVHUXVPZE5Vd21DUHltVWV6dUh6QQ?oc=5)
 
