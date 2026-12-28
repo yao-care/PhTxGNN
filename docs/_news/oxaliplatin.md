@@ -38,6 +38,96 @@ This page combines the AI-predicted indications for Oxaliplatin with the latest 
 
 ## Related News (50)
 
+### [Jalid Sehouli: Exploring the Management of Side Effects During PARP Inhibitor Maintenance Therapy in Advanced Ovarian Cancer](https://news.google.com/rss/articles/CBMic0FVX3lxTE8waFR3UE1pRnpRajMwazdmRjhOUjFsRUN2T2RUZEpxZnU5NXJMVlRIaTY3c0xCaTVha1hVa1BFQ0haQ1N5OXRiWTRSRGFVaUFRb3NneFc2OEhSaThPZHFWUXRTWkRWdGx4Q2h6NDlhNlV0Vk0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE8waFR3UE1pRnpRajMwazdmRjhOUjFsRUN2T2RUZEpxZnU5NXJMVlRIaTY3c0xCaTVha1hVa1BFQ0haQ1N5OXRiWTRSRGFVaUFRb3NneFc2OEhSaThPZHFWUXRTWkRWdGx4Q2h6NDlhNlV0Vk0?oc=5)
+
+---
+
+### [Quebec covers Elahere treatment for chemotherapy-resistant ovarian cancer.. a new step for patients in Canada](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzFYX29IVTFxM3VnXzRfUFAyLUN5bWVSWVI5dWRubjd4NnZoTzR2cS1Hb0RCQzZwd1dZTXJ0aGFkdzFINElMYjhwTkdpcm9yTnVnMjBpaGdqMFZETDhCdEM1UzJidWZOU2tzT08tM0xXMmVIdGpvb3VHbWtib3pXNTFXbWxTV3NENVNlNFZsanhDYUliaTVOM2ZjRmdFSm8zdUF3RXcxOW1oc3JxUnlFenVmY3VjNnp3NjBmUlVIQXNJbmZaMmtjaHBvNmRCV3hCMFlTa2pGVWZyUEhI?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzFYX29IVTFxM3VnXzRfUFAyLUN5bWVSWVI5dWRubjd4NnZoTzR2cS1Hb0RCQzZwd1dZTXJ0aGFkdzFINElMYjhwTkdpcm9yTnVnMjBpaGdqMFZETDhCdEM1UzJidWZOU2tzT08tM0xXMmVIdGpvb3VHbWtib3pXNTFXbWxTV3NENVNlNFZsanhDYUliaTVOM2ZjRmdFSm8zdUF3RXcxOW1oc3JxUnlFenVmY3VjNnp3NjBmUlVIQXNJbmZaMmtjaHBvNmRCV3hCMFlTa2pGVWZyUEhI?oc=5)
+
+---
+
+### [Quebec becomes first province to cover promising ovarian cancer treatment under drug plan - CityNews Montreal](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGRTNUt6VVViR29jQU9aQ0l2OUgxN0dtbWJYU0tFLTRDRlB0NTVTdFM3WXN4MW9qZ1h0OGdtdzZjM0FEb1I2aW1sSlRmV2szTnVGMi1aYXVOTnVUMjk4WjNSc3VkWm1tc2VPaDJHcUo0OFZfcGlVbWU1dE1nVHNXdmNWdWV0cWxJSGx1Tw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [CityNews Montreal](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGRTNUt6VVViR29jQU9aQ0l2OUgxN0dtbWJYU0tFLTRDRlB0NTVTdFM3WXN4MW9qZ1h0OGdtdzZjM0FEb1I2aW1sSlRmV2szTnVGMi1aYXVOTnVUMjk4WjNSc3VkWm1tc2VPaDJHcUo0OFZfcGlVbWU1dE1nVHNXdmNWdWV0cWxJSGx1Tw?oc=5)
+
+---
+
+### [Quebec covering breakthrough ovarian cancer treatment - CityNews Montreal](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDF6R05QbTBFQVNGaDVmdzMwN3BkajdBWFdidFJVUklYeTdqQUpCc3pVVzdpNkZ4enBFWHdhSHBkLUFNNmhwUTZ4azh2V1VFYnZaUzRtcjBETUJVODFpejkzbEFwOFNMM0NIeUh5YVkyOS1XUjM5LUVUR0J4eG1JcU16Z2JyVk5DamVBVnJPT1FHUFhPbkdHVFdFSURKT2RuM3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [CityNews Montreal](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDF6R05QbTBFQVNGaDVmdzMwN3BkajdBWFdidFJVUklYeTdqQUpCc3pVVzdpNkZ4enBFWHdhSHBkLUFNNmhwUTZ4azh2V1VFYnZaUzRtcjBETUJVODFpejkzbEFwOFNMM0NIeUh5YVkyOS1XUjM5LUVUR0J4eG1JcU16Z2JyVk5DamVBVnJPT1FHUFhPbkdHVFdFSURKT2RuM3c?oc=5)
+
+---
+
+### [Women investigate class action against J&J over alleged link between talc, cancer - Waikato Times](https://news.google.com/rss/articles/CBMixwFBVV95cUxNczZmOW5rMUp0X3V3ZVNTTVpnaWJPWGpsb21GYmF4WVRWRG5NVm1sbDl0UUxQMmlUN3dLNzJPdFhtcEkya0h6bDEzeVREX25DdUJlVXdaZzlGekRTT0M5QkdBekpLT2V5QjdEazdxamJCTEdxTWV1c1ljYVFJVjZPU2gyTXZOZXNJalROQnJ4eGxPTDFhSWN2UVcwZXdkU1ZYM2tMOS1yaDZXbTdBMnVtZTVqWW5tNFpybzRmQ0NvUi1wNFB0TGpn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Waikato Times](https://news.google.com/rss/articles/CBMixwFBVV95cUxNczZmOW5rMUp0X3V3ZVNTTVpnaWJPWGpsb21GYmF4WVRWRG5NVm1sbDl0UUxQMmlUN3dLNzJPdFhtcEkya0h6bDEzeVREX25DdUJlVXdaZzlGekRTT0M5QkdBekpLT2V5QjdEazdxamJCTEdxTWV1c1ljYVFJVjZPU2gyTXZOZXNJalROQnJ4eGxPTDFhSWN2UVcwZXdkU1ZYM2tMOS1yaDZXbTdBMnVtZTVqWW5tNFpybzRmQ0NvUi1wNFB0TGpn?oc=5) · [The Press](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc254NjFYdDE1ay1XdlVDTmF4aHhJbW9hQ3M4M1ZzWTh1dEoySXdTelBpbDR3RlFFX3U4WkEtYVNRaWlnbDR4UVNETUlKcEotSnpueC1zaWVxQTdnTkNvU0ozMlU4VnV6aWhTZUFjLTZBVWlQWndQSDdpeUpRMmhzbnFLaERvMHFKZnVEQXcxR2dFWEh4alpiUy1RbHF2dF80el9BdXp2RVFyQUhEMnk5WF9OTVR4ZFBBWGN6QURqdjVRQQ?oc=5)
+
+---
+
+### [Breast cancer came back less often in women with obesity who started drugs like Ozempic](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
+
+---
+
+### [Delayed Tonsil Cancer Diagnosis After 4-Centimeter Neck Mass Raises Questions About Hospital Liability](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5)
+
+---
+
+### [PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+---
+
+### [Kips Pharma Seeks to Extend Ovarian Cancer Drug to Moderate-Expression Patients](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLUVaY1kwR0dOU0Y0Q1JfeXpIUHFuT0NtbFlyWEU3OVBxNjdMR0F3TVJRMTZwQ05tcjg0TmFCbDBFVXZKcktjZ1ZpSUtoeTZheUFuLXA4c0g?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLUVaY1kwR0dOU0Y0Q1JfeXpIUHFuT0NtbFlyWEU3OVBxNjdMR0F3TVJRMTZwQ05tcjg0TmFCbDBFVXZKcktjZ1ZpSUtoeTZheUFuLXA4c0g?oc=5)
+
+---
+
 ### [Diane Rehm says she plans medically assisted death after cancer diagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span>
@@ -445,96 +535,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRq
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
-
----
-
-### [Patrizia Cornacchione Contributes to ESTRO Guidelines on Radiotherapy for Merkel Cell Carcinoma](https://news.google.com/rss/articles/CBMidEFVX3lxTE5PYmpZRV96eFdOTDhfUVRMWTRQelNUaU9pOEQtM3ZVLW0xWm9KQWVuY0puczMtLU5VVnI5bjlqUmdjbGUxMnl2a3h5VElXU1FzOVdiMEo4Y1VCeVp2dDMtMHlQMkt2ZWRLcTJ5RjNMY1ZlbHpN?oc=5)
-
-2026-12-25 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5PYmpZRV96eFdOTDhfUVRMWTRQelNUaU9pOEQtM3ZVLW0xWm9KQWVuY0puczMtLU5VVnI5bjlqUmdjbGUxMnl2a3h5VElXU1FzOVdiMEo4Y1VCeVp2dDMtMHlQMkt2ZWRLcTJ5RjNMY1ZlbHpN?oc=5)
-
----
-
-### [Can Breast Cancer Care Keep Pace With 3 Million New Cases a Year?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
-
----
-
-### [Mrs Brown's Boys cast now from cancer diagnosis, drug addiction and heartbreaking loss - Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">drug addiction</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEFaUDJjemxBV3BXVHB1QlVCTnNaYXFqMWFNblNhXzRzZkVMR3BxSTZ5bTdkYkhKRlRWOUpLZS1RWFk0ZkQxLURWdTRLS0RDemkxck5aSWJSRWN4WFJyU241WkRmbzZOV01zcFVuTGZya0RjOTBMOHhfdXZuLTl2U1FoakZsVjdDb01UdkxzMUtieC1fMEYzVHlmRHFybnF1UXdnQjBB0gGrAUFVX3lxTFBHZFBiazZ2a2k5RUhlM2k2SExfTHdhb1Y0YjQ0OGlYNW1TLW5SSUhjMGdaNG4wVlpBWFpBRFpYVG90MDQyVHdzMVdjdlJjSk1xLUtnNFMwOUpOQUliNWRKbFhFVVhNQk1jWWRtOWc1dW4wUTJvVUtXbmJKZXZWZTJHVS1kRUoySGt4M01FR25zY093LVVkM19IMkQyMWI0bXhKS2R2NVlzaHZpUQ?oc=5)
-
----
-
-### [Yüksel Ürün: 2026 EAU Guidelines – Adjuvant Immunotherapy in Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMid0FVX3lxTE01VlBFRUlxSTk1WV9aNGtjdHExc242QWw5SVhBcUdnSldxeU1LRmdyRUZ5dEpxWk8zeFhQcFJtMTdsRkFRSUlpODRaZjZwdEdEM3A4ZUxlczEyLUZEaTc2a25uZzRfYU92Zld3WkItX1NQZGUzUzI4?oc=5)
-
-2026-12-25 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE01VlBFRUlxSTk1WV9aNGtjdHExc242QWw5SVhBcUdnSldxeU1LRmdyRUZ5dEpxWk8zeFhQcFJtMTdsRkFRSUlpODRaZjZwdEdEM3A4ZUxlczEyLUZEaTc2a25uZzRfYU92Zld3WkItX1NQZGUzUzI4?oc=5)
-
----
-
-### [Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5)
-
----
-
-### [Pope Leo's doctors say no further treatment is necessary after lung cancer surgery - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGVNdm5pMWlYVnJnb1M5dmM5c0cza2VsWVRubHNXVzJzMnVQQ0tMa3EwXzlZSktFbFVfWEx4cjRjVFQxZHRITThRZ1loeTNpM0otUzk1SnlYQzlRTjZUaXJ0dEVETjFtVVRrUlFjWk9SQkpFTmduT1hRMVVUOXQ3RXBVdl9KWUlaME5iUHh6Y2d5aS1zX2l0NmNjQ20zWDZLbFRTRElpY215d9IBrwFBVV95cUxQeWViT2NlTHFfYkliOVhzMk1RUEs2OU9famRKVGc0bzZMcUpOM1dqSWgtQTlRLXhRRWNTMkdqOEJjSmVzZGRrb002eUc5dGZfcFFmcmIzUzg2RDA4N0hDYm9NZzYtbFFHWnZMRTdHclFpV3k2dGZMNXVjMGdIVzRFVVZpVlBkNmsxdGhhcUNuNG9ZQjRMeFRnSUo1bEVtcGY1UXFrQlZIazRVejlOT0Vr?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGVNdm5pMWlYVnJnb1M5dmM5c0cza2VsWVRubHNXVzJzMnVQQ0tMa3EwXzlZSktFbFVfWEx4cjRjVFQxZHRITThRZ1loeTNpM0otUzk1SnlYQzlRTjZUaXJ0dEVETjFtVVRrUlFjWk9SQkpFTmduT1hRMVVUOXQ3RXBVdl9KWUlaME5iUHh6Y2d5aS1zX2l0NmNjQ20zWDZLbFRTRElpY215d9IBrwFBVV95cUxQeWViT2NlTHFfYkliOVhzMk1RUEs2OU9famRKVGc0bzZMcUpOM1dqSWgtQTlRLXhRRWNTMkdqOEJjSmVzZGRrb002eUc5dGZfcFFmcmIzUzg2RDA4N0hDYm9NZzYtbFFHWnZMRTdHclFpV3k2dGZMNXVjMGdIVzRFVVZpVlBkNmsxdGhhcUNuNG9ZQjRMeFRnSUo1bEVtcGY1UXFrQlZIazRVejlOT0Vr?oc=5)
-
----
-
-### [Awake Videolaryngoscopy for Laryngeal Spindle Cell Carcinoma: A Case Report and Focused Literature Review](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEdXMGM3d3laUWlLZFdCN0xEVFExb3lPNjdvTzZvbU83eXFKUGNhMTllcFIzSDlYOWZVOUp3alpqUmpyUmFBRXcwQVhKTlN1aUFxZnZwTmxNVlcza1FNSDd3XzZWeWZ4RE9Fb2pyQlVNamkwYUVmWk80RXo4OVVBOExiYVRINmxfbTVFNDVkWG9oZ3NGOUFlcUlMRGlVN1FpMVBlWktTRFRjUmtGMjNfM3doTEZlVnUxMDlvQ3JPU0xOT0RrN0ZlSUdONzR1dHdDM1dkYzRjdHdCc2M?oc=5)
-
-2026-12-25 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEdXMGM3d3laUWlLZFdCN0xEVFExb3lPNjdvTzZvbU83eXFKUGNhMTllcFIzSDlYOWZVOUp3alpqUmpyUmFBRXcwQVhKTlN1aUFxZnZwTmxNVlcza1FNSDd3XzZWeWZ4RE9Fb2pyQlVNamkwYUVmWk80RXo4OVVBOExiYVRINmxfbTVFNDVkWG9oZ3NGOUFlcUlMRGlVN1FpMVBlWktTRFRjUmtGMjNfM3doTEZlVnUxMDlvQ3JPU0xOT0RrN0ZlSUdONzR1dHdDM1dkYzRjdHdCc2M?oc=5)
-
----
-
-### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">head and neck cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
-
----
-
-### [Liver Cancer Prevention Must Move Beyond Viruses, Researchers Warn - citybuzz -](https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVVTV3hGM0xKQUExWThZU1F5YjZRYjZnLXlaeVlnX3JNcjhLRGlreUJpdC1HaEEtS1kwUzh6ZEdiOUU3bGFZZFoxZDd2RHVKZlhzY2xyazBXZ3d4cTRxVkZRMXZTWG9GTHFFLTlWSzVITTdTSDBPQmxObnJSYV9LMUU5Y25pcUNzMDB1eHc1NFByT2Zqd1BVdGlnbmFxRnNSTEZN?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [citybuzz -](https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVVTV3hGM0xKQUExWThZU1F5YjZRYjZnLXlaeVlnX3JNcjhLRGlreUJpdC1HaEEtS1kwUzh6ZEdiOUU3bGFZZFoxZDd2RHVKZlhzY2xyazBXZ3d4cTRxVkZRMXZTWG9GTHFFLTlWSzVITTdTSDBPQmxObnJSYV9LMUU5Y25pcUNzMDB1eHc1NFByT2Zqd1BVdGlnbmFxRnNSTEZN?oc=5)
 
 ---
 

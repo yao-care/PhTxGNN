@@ -3,9 +3,9 @@ layout: default
 title: "peritonitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about peritonitis. 5 articles, 2 related drugs."
+description: "Health news about peritonitis. 6 articles, 2 related drugs."
 permalink: /news/peritonitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-28
 ---
 
 # peritonitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about peritonitis?">
-<strong>peritonitis</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>peritonitis</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “peritonitis” and lis
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+2026-12-27
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+---
 
 ### [Trimethylamine-N-oxide is associated with peritonitis and adverse outcomes in peritoneal dialysis patients](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTB4by0welRIcWxVSDFaWl83Wkc4NDJHTk9ucTZOTE9NbFpEWXc5Qjgwemh1VUJxUjV0V3Jnbk5jcGNqdVJwejJ3RHFtN2ptcVhoTHM4SUZ5anY4bjdPXzNVWDVqWWxwVEVaVWRjQTI2ZTEyakRYZWVOa0w3TjdkVTZUYUJ1NzJUUVQyLXNwMEEyV0hJZ1l1TDJuMHVFVldBeGh1WDRwdVZlZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Clopidogrel News
@@ -40,6 +40,46 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [TriCelX Completes Dosing in Phase 1/2 Knee Osteoarthritis Trial of XytriX - Ortho Spine News](https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Ortho Spine News](https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5)
+
+---
+
+### [Blue Springs Clinic Uses Four-Stage Program for Non-Surgical Knee Osteoarthritis Care](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNU80c0JvdlNReEpaTmpOU1UzdGNFeUNVUXNMQ1ByZFpYOFdyS05leTBvenhXbmMyVWgxalVuVUgySVdyc2t5MlZ4LWhkZXhNdm1rMjNaaHVYX2JoRzJIbDBsTnhZRFJqNnY1UV9PUTlKZ2wyMVZVYjRLRjZVamNsYXJQM0xqTjB2UThqcHdtY1RYZThNVmh4NWFIUlo?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNU80c0JvdlNReEpaTmpOU1UzdGNFeUNVUXNMQ1ByZFpYOFdyS05leTBvenhXbmMyVWgxalVuVUgySVdyc2t5MlZ4LWhkZXhNdm1rMjNaaHVYX2JoRzJIbDBsTnhZRFJqNnY1UV9PUTlKZ2wyMVZVYjRLRjZVamNsYXJQM0xqTjB2UThqcHdtY1RYZThNVmh4NWFIUlo?oc=5)
+
+---
+
+### [Titanium Hip Joint Prostheses Market Forecast Higher by 2035 as Aging Demographics and Osteoarthritis Lift Demand](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRGeFY5NEtMUmRscWZnaUhadGkzNFFBMGU5RVN5MHJBTkIwYVh0U1RDTC1uRHFwQXI5RFlSdGltT1ZYa2ZIQU1mY290ZHo2aWk4bHNTdDhROGpNN05kM0xnZC1nOUY0OXc4VW15bWVWck1zdFBqN0xNMWxFM08xVDhaSWFCVzNETjR2Smx5eHQ2S0VqTUJXd1pUTkRvQXQwaUdnM1BjejZPRWxIVnFvWDd4QUtfSkRvU0hfVmhHakJMWG9WVUNYVG1vVVYzME54dDhYQ19Sdzg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRGeFY5NEtMUmRscWZnaUhadGkzNFFBMGU5RVN5MHJBTkIwYVh0U1RDTC1uRHFwQXI5RFlSdGltT1ZYa2ZIQU1mY290ZHo2aWk4bHNTdDhROGpNN05kM0xnZC1nOUY0OXc4VW15bWVWck1zdFBqN0xNMWxFM08xVDhaSWFCVzNETjR2Smx5eHQ2S0VqTUJXd1pUTkRvQXQwaUdnM1BjejZPRWxIVnFvWDd4QUtfSkRvU0hfVmhHakJMWG9WVUNYVG1vVVYzME54dDhYQ19Sdzg?oc=5)
+
+---
+
+### [Dance Links to Mixed Osteoarthritis Outcomes, but Causality Is Unclear](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTJsak9ZSDd6LVhTeVk1a1dNM0JQY2J6eDlIU0pOTkEwVXk3V0FCT2RfT2VEYThVZGU3S0FhcXpacmw1anM1RGlCdGJveExoQmIxVGRBUFdzcTB5a1R4aTZIT3pHd1lsbThOci1mcEFPWHE2RFYwVjNxTldHcFhJT1Y2UTNITWJwRUtzd01sUTFmcWZneVRiVHhR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTJsak9ZSDd6LVhTeVk1a1dNM0JQY2J6eDlIU0pOTkEwVXk3V0FCT2RfT2VEYThVZGU3S0FhcXpacmw1anM1RGlCdGJveExoQmIxVGRBUFdzcTB5a1R4aTZIT3pHd1lsbThOci1mcEFPWHE2RFYwVjNxTldHcFhJT1Y2UTNITWJwRUtzd01sUTFmcWZneVRiVHhR?oc=5)
+
+---
 
 ### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
 
@@ -498,46 +538,6 @@ Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMiugFBVV95cUxO
 <span class="news-basis">Link: “tendonitis” → predicted indication “tendinitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHV5bXVrTFU0VFJUUmw4VzN5dlNSREVmdXpOTDNxUG45TXJpODNCclhtY2NVcV9JcGNxWWo3dVlkUGZSaTBmbXh3LS00eGdnMDVDamJLaTV3czhsNER4cF9wYXIzSFBGY0tDam5hT085NGEzWkU2TVYycFpqZThPbXhvX2ZrcmN4bDI4UTk1eUhhRm96VjhBd1VFS3Y?oc=5)
-
----
-
-### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
-
----
-
-### [Can Toxic Air Aggravate Lupus And Rheumatoid Arthritis? Doctors Explain How Pollution Affects People With Auto - Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5)
-
-2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [South Korea's Penitrium Bio Returns Rheumatoid Arthritis Rights to CnPharm, Bets on Cancer Drug with 3 Billion Won Licensing Deal - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5)
 
 ---
 

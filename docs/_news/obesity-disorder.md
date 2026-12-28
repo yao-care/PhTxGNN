@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 26 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 33 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (26)
+## Related News (33)
+
+### [Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzAtcFlXcEtDaG00S2VyQV9PbVdoRE82T1F5Z2hQR3ZkckxKLS0yNjkwc0VubUljb1J5V0NtNlJkSkMtM0RhbGVGMVVTZWxtd0RIblRNeVcxZlVSUG1pRjFhdmJOMXFDU1o2SU9WTTM1RC15Q2ZYczYyYmd6XzM5bVhkZjRINWNRVF8wTjNKbThUcDJLOFJvelI4RklldWc?oc=5)
+
+2026-12-28
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzAtcFlXcEtDaG00S2VyQV9PbVdoRE82T1F5Z2hQR3ZkckxKLS0yNjkwc0VubUljb1J5V0NtNlJkSkMtM0RhbGVGMVVTZWxtd0RIblRNeVcxZlVSUG1pRjFhdmJOMXFDU1o2SU9WTTM1RC15Q2ZYczYyYmd6XzM5bVhkZjRINWNRVF8wTjNKbThUcDJLOFJvelI4RklldWc?oc=5)
+
+---
+
+### [The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNm9KWC1VZXJva3BJV1ZOdG1WMm5SelJqQnVJRW96M19HU1EyLTVhSWE2X2t4X3F0WDVXWHhzYTgtdUFOVVZXZ0JKWWgwODk4RWJQRy1SSXVLT2pIbDVDOTJ2V0Rta3RfdXJma1Y4Tm1WdzhvNGFhSkRfcU5mdTZjaXhRRTVTc0VtcFhNM213U05MZ1ctcDJ2bGsySUNHb1ppbmVxVEpqVzRMYnY5cFB6eTFtZEg5eElkNGN3TUVVNjZqaHJKejI0WWhGb1dod0t2eExYYW40U1pUaHY5ZGREa20tTlFqU0JYVFVraVdWR3Q?oc=5)
+
+2026-12-28
+
+Source: [WEEX](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNm9KWC1VZXJva3BJV1ZOdG1WMm5SelJqQnVJRW96M19HU1EyLTVhSWE2X2t4X3F0WDVXWHhzYTgtdUFOVVZXZ0JKWWgwODk4RWJQRy1SSXVLT2pIbDVDOTJ2V0Rta3RfdXJma1Y4Tm1WdzhvNGFhSkRfcU5mdTZjaXhRRTVTc0VtcFhNM213U05MZ1ctcDJ2bGsySUNHb1ppbmVxVEpqVzRMYnY5cFB6eTFtZEg5eElkNGN3TUVVNjZqaHJKejI0WWhGb1dod0t2eExYYW40U1pUaHY5ZGREa20tTlFqU0JYVFVraVdWR3Q?oc=5) · [The Motley Fool](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYkJUcWtFaXplbEhpanRvYVM3TW1iZFdWUTVhM2FpUml6N0NnSWMtT08tM3AyWWV5dUVLV3NKcFVMcWNPNVZkWGJ6M0ZwSXhMX3N1Q0szWXlKUmJqMlNMU0dJWkFmeTFrVkg1Y0dDYXJNVWFOelExRWpsYllHODVaTGg0RTZtWnM5eFhpWmVoQlhldG0ySTJFTXhuVF90VnlXcGtEYkp2QVZOS1c1NTVjQzJRRndmV09NMzVMam5zdS1ULXlOeFZBVUF3ekN0ZUFJOE03cWZxb0pOcm8y?oc=5)
+
+---
+
+### [Urban Zambia, Zimbabwe Study Links Obesity With Hypertension](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+---
+
+### [Obesity-Related Asthma: Excess Weight Linked to Attack Risk Beyond Biomarkers - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
+
+2026-12-28
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
+
+---
+
+### [Can obesity spread through friendships? People are more likely to become fat if their friend is also obese - The Economic Times](https://news.google.com/rss/articles/CBMimAJBVV95cUxNMFE0RER2VlNURWRUeV82UmRrWUFlV1hlcDNqaEtPWDFlMHBpMlhNME0wUHZhRFlKN2VmenB1ZzctWGdtOVp0dGJlTjBXRkJVUFR4V2pmNEp6NVgyd0NuYlpsY3E5ZzdxWlkwSlU1NW5LbDhGSG90M0FJemx5LVQ0My1pNFM5T1NneXllY1VKZ2lWZXp0MlRhekVBd0czQnZULXlST0o1TG0yalRGZWpsVENwNXo1T2hsTkRnSXdudGJKWGctM2hQMGJ0VWk4S0JSdldLQWRkSDFNSXI2LVRDSnE2Wk15X3RiR09DaVpmeDRGM1RXZG5pMDlsN3Q0cmVwNGk0WmVYU3M5SlNNRXJ3RENUSHBsZHRq0gGeAkFVX3lxTE5pSUNTSVA0Z1UwcjYybXhTQm5vb1NlbW93VWxWc2N5X1dORVk2d05LREdBeU9UaUxKbkFEa2IwMmkyWUFaRXdWYzZ0TnBSY2xaWmgzb21uMlRDRzR2djlIYUNwejlpVDFIZk5BaTdHWjl5eWxkbFFOek9QMW45UmJXdndwTWRsaW1ZanJyTXdJZ2dFUnVZdnlwNUpCZ21fOEhWblN2TmxHcW1aanYyLWNqMjVQMTFIR1hmN3FMWEpaTHhndnVHa3ZPbzZaeF9vcm5JR2YzSWlLNnpuTUpxdUJlYk0tejgwU1hjVDFEbU40NVo0bWVIRTZDVUJZYzV2QmdDcjNtS2ZrdWd3TzRMcERxS0lSUFpocjA0bDNLSHc?oc=5)
+
+2026-12-28
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMimAJBVV95cUxNMFE0RER2VlNURWRUeV82UmRrWUFlV1hlcDNqaEtPWDFlMHBpMlhNME0wUHZhRFlKN2VmenB1ZzctWGdtOVp0dGJlTjBXRkJVUFR4V2pmNEp6NVgyd0NuYlpsY3E5ZzdxWlkwSlU1NW5LbDhGSG90M0FJemx5LVQ0My1pNFM5T1NneXllY1VKZ2lWZXp0MlRhekVBd0czQnZULXlST0o1TG0yalRGZWpsVENwNXo1T2hsTkRnSXdudGJKWGctM2hQMGJ0VWk4S0JSdldLQWRkSDFNSXI2LVRDSnE2Wk15X3RiR09DaVpmeDRGM1RXZG5pMDlsN3Q0cmVwNGk0WmVYU3M5SlNNRXJ3RENUSHBsZHRq0gGeAkFVX3lxTE5pSUNTSVA0Z1UwcjYybXhTQm5vb1NlbW93VWxWc2N5X1dORVk2d05LREdBeU9UaUxKbkFEa2IwMmkyWUFaRXdWYzZ0TnBSY2xaWmgzb21uMlRDRzR2djlIYUNwejlpVDFIZk5BaTdHWjl5eWxkbFFOek9QMW45UmJXdndwTWRsaW1ZanJyTXdJZ2dFUnVZdnlwNUpCZ21fOEhWblN2TmxHcW1aanYyLWNqMjVQMTFIR1hmN3FMWEpaTHhndnVHa3ZPbzZaeF9vcm5JR2YzSWlLNnpuTUpxdUJlYk0tejgwU1hjVDFEbU40NVo0bWVIRTZDVUJZYzV2QmdDcjNtS2ZrdWd3TzRMcERxS0lSUFpocjA0bDNLSHc?oc=5)
+
+---
+
+### [Early Versus Late Time-Restricted Eating in Teens With Obesity: Does Timing Matter? - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JZkRPdGZ2MHUybDF2RzhCOW1EdXpRRnZIQkNFY002M2RGZWhXMWc2Qnc3ZWdWb0FSR0sxbGxIWXJTVlRkbXBmUDJ4bU5yMzRfczliY0NfVFdvLWJFRThiaExWdw?oc=5)
+
+2026-12-28
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JZkRPdGZ2MHUybDF2RzhCOW1EdXpRRnZIQkNFY002M2RGZWhXMWc2Qnc3ZWdWb0FSR0sxbGxIWXJTVlRkbXBmUDJ4bU5yMzRfczliY0NfVFdvLWJFRThiaExWdw?oc=5)
+
+---
+
+### [Breast cancer came back less often in women with obesity who started drugs like Ozempic](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
+
+2026-12-28
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
+
+---
 
 ### [Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Baclofen News
@@ -62,7 +62,7 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwS
 
 <span class="news-basis">Link: “tobacco addiction” → predicted indication “nicotine dependence” (L5)</span>
 
-Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5) · [Hamro Patro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbTl1QmctZk5DV080VmhBenhNMklXLVRSUzFCV3Bzb1ZWVUJ2Vi01YnVqcVNfYnFGaTM4dHlzYS1RNWFYU1RDU2JxMFUyQXBkcXh6Y1FzbkMxSFhkMjVmdXJzdk9qQUJaZGJXbXJFZ0VFNW1lSTZ3aUNXQ3hNSUxMS1NESEY3cWtVdTVIZUcwYzFIbTUzOFA2cnpzSG15UTFzVXpTU2Q0RTdDMHhzaE5TRmxZd2w5WW9DM0x4UHZSTEZIZw?oc=5)
+Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
 
 ---
 

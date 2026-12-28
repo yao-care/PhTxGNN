@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irinotecan. 1 predicted indications."
 permalink: /news/irinotecan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Irinotecan News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Irinotecan with the latest h
 </div>
 
 ## Related News (50)
+
+### [Breast cancer came back less often in women with obesity who started drugs like Ozempic](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
+
+---
 
 ### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
 
@@ -522,16 +532,6 @@ Source: [Local 3 News](https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGxh
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
-
----
-
-### [Biodesix Gains New York Approval for ESR1 Breast Cancer Test - Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHkwcTJfMGNVWXRhS1ZTSWRacDZfR0lpak1WbDA3UW4zWDZpdWYzOVdWMEtGUUp3SXF3RkRMVjZwbnNpUDQ3ZC02amlvOUczcVRUQ3JSQjE0TEI1ZnMwcVZzSjZFcF9WY1NhUzBlOFQ2WFEyZ0s2NWVWM3JvOXhmbzI0SU5rbUptOHdrMXBqeFRGY2xCUUE?oc=5)
 
 ---
 

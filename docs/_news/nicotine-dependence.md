@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about tobacco addiction (nicotine dependence). 9 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # tobacco addiction (nicotine dependence) News
@@ -36,7 +36,7 @@ This page brings together the latest health news about “tobacco addiction” a
 
 2026-12-23
 
-Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5) · [Hamro Patro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbTl1QmctZk5DV080VmhBenhNMklXLVRSUzFCV3Bzb1ZWVUJ2Vi01YnVqcVNfYnFGaTM4dHlzYS1RNWFYU1RDU2JxMFUyQXBkcXh6Y1FzbkMxSFhkMjVmdXJzdk9qQUJaZGJXbXJFZ0VFNW1lSTZ3aUNXQ3hNSUxMS1NESEY3cWtVdTVIZUcwYzFIbTUzOFA2cnpzSG15UTFzVXpTU2Q0RTdDMHhzaE5TRmxZd2w5WW9DM0x4UHZSTEZIZw?oc=5)
+Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
 
 ---
 

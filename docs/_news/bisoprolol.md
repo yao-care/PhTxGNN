@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bisoprolol. 4 predicted indications."
 permalink: /news/bisoprolol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Bisoprolol News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Bisoprolol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Urban Zambia, Zimbabwe Study Links Obesity With Hypertension](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+---
 
 ### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
 
@@ -535,16 +545,6 @@ Source: [The University of Alabama at Birmingham](https://news.google.com/rss/ar
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
-
----
-
-### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
 
 ---
 

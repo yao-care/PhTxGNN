@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Epinephrine News
@@ -36,6 +36,36 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Adia Med of Winter Park Receives Full Board IRB Approval for COPD Study, Completing Its 2026 Clinical Research Plan](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5)
+
+---
+
+### [Outpatient NIV follow-up in stable COPD offers comparable outcomes and substantial cost savings - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5)
+
+2026-12-28 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5)
+
+---
+
+### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">open-angle glaucoma</span> <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → original (approved) indication; “glaucoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+---
 
 ### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
 
@@ -149,6 +179,16 @@ Source: [Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZ
 
 ---
 
+### [2026 glaucoma highlights: Top expert videos and stories - Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+---
+
 ### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">glaucoma</span>
@@ -176,6 +216,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ
 <span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUwzNjZtbHZyRDNPc2M4bkNjODlacEJwODdCMmZkeWpqM1RkbFV2S1JEYlA2TElHdy16bzJyVVEwaTBPZnl5dmtYaUpoVDFTOXdGMDdqb01RWHB6N0liejJ0WTMxSkNPTjBiWXk2LVNvSnpDMFFWT21MdVVxMXlfLWJFTU5IdGNRUUIydDFPZFhBTG5zcVFoeExVNHpZend5TmVmQUQ1NjZEdW1YajVqRWhZNkFQR0N0N2l6SHdDZTFhYllyV1R0aENkbDROWWxvcDlnT194Uzk0dw?oc=5)
+
+---
+
+### [Bausch + Lomb ELIOS glaucoma treatment receives FDA approval](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXdsR0ZtalFyZWhtUk9EQlpxWlFVOEN1UEw0a0FQTlB6djFHOEV0RTIxam1ZR1FqWlVTUHAzRVIzRzc2UkQ2bG9XbHVuc0Y4ZFJqRlR4UnZnUEdCQUNXWHY4SExzNFEtM2I4cjNKLWNpOU51MTBhXzZzdldjVUxOQ0szckltR0JDaGhz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optics.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXdsR0ZtalFyZWhtUk9EQlpxWlFVOEN1UEw0a0FQTlB6djFHOEV0RTIxam1ZR1FqWlVTUHAzRVIzRzc2UkQ2bG9XbHVuc0Y4ZFJqRlR4UnZnUEdCQUNXWHY4SExzNFEtM2I4cjNKLWNpOU51MTBhXzZzdldjVUxOQ0szckltR0JDaGhz?oc=5)
 
 ---
 
@@ -239,6 +289,16 @@ Source: [Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS
 
 ---
 
+### [Real-World Data Show Heavier COPD Burden on Triple Therapy](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
+
+---
+
 ### [AI Chatbots Give Unreliable Glaucoma Advice, Including Unsupported Drinks for Lowering Eye Pressure](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZeEhPYlN1ZUcxV0xEVDNhRHJ0UkRWWFVmMExmUzNXVGFuMTJpbTBmM3RISUxPQVVkMlZrSUNuQlpfOEdodEMwMG9CTDJ3eHRoVURZZ3pUckRUZXNxMTVCeVRDMFk0RVVkMmZ5cU1mT0RiYUhHeHBmY3ZBOFBld1V3VkV1QktvVkE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">glaucoma</span>
@@ -246,6 +306,16 @@ Source: [Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZeEhPYlN1ZUcxV0xEVDNhRHJ0UkRWWFVmMExmUzNXVGFuMTJpbTBmM3RISUxPQVVkMlZrSUNuQlpfOEdodEMwMG9CTDJ3eHRoVURZZ3pUckRUZXNxMTVCeVRDMFk0RVVkMmZ5cU1mT0RiYUhHeHBmY3ZBOFBld1V3VkV1QktvVkE?oc=5)
+
+---
+
+### [Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
 
 ---
 
@@ -476,84 +546,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0Tn
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
-
----
-
-### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
-
----
-
-### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
-
----
-
-### [“A 6-Minute Walk Can Predict Mortality Risk”... ‘STEP Index’ Developed to Determine Prognosis in COPD Patients](https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3RjUGF0NUl1bGNOckxaVkZ4RjFDUUJ1bi1aOWtfcE5ZSHRMTnl1RHY0ejlZeHRFWVU0M0ZGQTRvUi00UW50MzUyZF9TVzhWNjVCTmN3WndISDJ2bHZnXzYybmdITThaMnZZTFFISG1IRGdfQmxwWWhSc1ZqX0hraQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3RjUGF0NUl1bGNOckxaVkZ4RjFDUUJ1bi1aOWtfcE5ZSHRMTnl1RHY0ejlZeHRFWVU0M0ZGQTRvUi00UW50MzUyZF9TVzhWNjVCTmN3WndISDJ2bHZnXzYybmdITThaMnZZTFFISG1IRGdfQmxwWWhSc1ZqX0hraQ?oc=5)
-
----
-
-### [Platelet-Related Biomarkers in COPD: Associations with Systemic Inflammation and Prognosis](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
-
----
-
-### [WATCH: Lung Center of the Philippines (LCP) Executive Director Dr. Jubert Benedicto urges the public to avoid firecrackers and smoke, check air quality, tend gardens and quit vaping and smoking as LCP launches its “Check BAGA” holiday campaign during a press briefing at the LCP Audio Visual Room in Quezon City on Monday (Dec. 14, 2026). 
-
-Benedicto said a rise in respiratory consultations among adults and children in the months leading up to Christmas prompted the campaign. 
-
-Patients aged 19 and above with diagnosed asthma, chronic obstructive pulmonary disease or both may call the new 24-hour respiratory hotline at (02) 8924-6101, local 1338, when symptoms worsen, while those seeking help to quit smoking or vaping may call the nationwide toll-free Quitline at 1558 on weekdays. | PNA video by Ma. Teresa Montemayor](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXlhcElTUDMxOExneWttdFo0VU9LbHZzTmhyNVA2UFE4T1hDSy16aDBiemxudnRYT2Voem1UWm81TEozLTg3S0R1UzFnbjNmbkxWYjYyS3ZsYU1CZTNHakVTcFhiYXBJaEtfWklrRlBPamFSbDZtcjdySkpWVGU0NlJPNVFZYkk3LS1yVkQ4LVRqSGlZcENOb0tkWGJTd3ZxNnFDSFNHbjFFLTg5Njk1eEJ2cUJuX2dMVTVuRWNkYk9kUk5ubExUdnVZc2FnS3hWY25r?oc=5)
-
-2026-12-14 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXlhcElTUDMxOExneWttdFo0VU9LbHZzTmhyNVA2UFE4T1hDSy16aDBiemxudnRYT2Voem1UWm81TEozLTg3S0R1UzFnbjNmbkxWYjYyS3ZsYU1CZTNHakVTcFhiYXBJaEtfWklrRlBPamFSbDZtcjdySkpWVGU0NlJPNVFZYkk3LS1yVkQ4LVRqSGlZcENOb0tkWGJTd3ZxNnFDSFNHbjFFLTg5Njk1eEJ2cUJuX2dMVTVuRWNkYk9kUk5ubExUdnVZc2FnS3hWY25r?oc=5)
-
----
-
-### [Philippine News Agency. . WATCH: Lung Center of the Philippines (LCP) Emergency Room-Outpatient Department Manager Dr. Randy Joseph Castillo reports that nearly 49 percent of emergency room consultations for asthma, chronic obstructive pulmonary disease and bronchiectasis in 2024 and 2025 occurred from September to December during a press briefing at the LCP Audio Visual Room in Quezon City on Monday (Dec. 14, 2026).
-
-Castillo noted that monthly consultations averaged 67 from February to September and 86 from October to December, a 28.4 percent increase in 2024. 
-
-The monthly average rose from 105 to about 154 over the same periods in 2025, an increase of about 46 percent, he said. (PNA Video by Ma. Teresa Montemayor)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRpbXlLVm9OaDN5SVhkcmJIRHRvcWpPV0xuQzg5R1pUaFZ1dHBESXFQZ1B4ZkFiajE3LV82TklMUHFfdzBqSHVFajlqV183R05WazlpNlNZalV6M2NsNm1EbzJxVmJNeGxENnVoTWhZbGdWWHVPckxJNzd6MllDb3VqRFlBTFVMVS1ZTEtlOEU4aGd4NUhwbkZtRm5VcmZXeUZyeFgyWkhibzdSazhoRmZjc2djZzVHUzNyR19HdmhOUFkyb0JiMklBX25ON3lrR1pn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFJQakRpbXlLVm9OaDN5SVhkcmJIRHRvcWpPV0xuQzg5R1pUaFZ1dHBESXFQZ1B4ZkFiajE3LV82TklMUHFfdzBqSHVFajlqV183R05WazlpNlNZalV6M2NsNm1EbzJxVmJNeGxENnVoTWhZbGdWWHVPckxJNzd6MllDb3VqRFlBTFVMVS1ZTEtlOEU4aGd4NUhwbkZtRm5VcmZXeUZyeFgyWkhibzdSazhoRmZjc2djZzVHUzNyR19HdmhOUFkyb0JiMklBX25ON3lrR1pn?oc=5)
-
----
-
-### [72-year-old man with COPD has difficulty breathing, Shelton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWotQjF4cEFENFprRC1QN3ItNnVfRWM0OXA4UjVDeGU4TDdvZEloSWpwS18zaG9PTkpqLVhnY1VIWkttMzFSMWxrSkh3MDlvS05JaVJpY0ZxNDVuUTJvR2FYd3FvSmxsb0N5blV6T0hKQ2hQVU0tdmpoMUN5dTFtQmNHbmVmU1NhSDlXY1dCVndpMnpfak1KOW5mSnliTldqUlRZaGdiUnJRUWR5VzRUcXhENklDU003c0V3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWotQjF4cEFENFprRC1QN3ItNnVfRWM0OXA4UjVDeGU4TDdvZEloSWpwS18zaG9PTkpqLVhnY1VIWkttMzFSMWxrSkh3MDlvS05JaVJpY0ZxNDVuUTJvR2FYd3FvSmxsb0N5blV6T0hKQ2hQVU0tdmpoMUN5dTFtQmNHbmVmU1NhSDlXY1dCVndpMnpfak1KOW5mSnliTldqUlRZaGdiUnJRUWR5VzRUcXhENklDU003c0V3?oc=5)
 
 ---
 

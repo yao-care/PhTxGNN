@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about high blood (hypertension). 50 articles, 5 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # high blood (hypertension) News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “high blood” and list
 </div>
 
 ## Related News (50)
+
+### [Urban Zambia, Zimbabwe Study Links Obesity With Hypertension](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+---
 
 ### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
 
@@ -435,14 +443,6 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3l
 2026-12-18
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
-
----
-
-### [Growth of the Pulmonary Arterial Hypertension Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMimwFBVV95cUxObGwyLUF1eVk3c0V1RllEVDlVY2xTU3hoWlAyYTJDeWkwRWVlTjhvbUpaN09xTDdfclJfa1FjVHBtWi1RQUg3c1VvNEJ6M2pkc1pxekk0aWMxX190emlGNGVTTXhIX0dnN1BiUjZ4UlltVVE4azJVNTZWMEdqUjJhaEY2UUROOUNXdno1c0hDUS1aZm9Ed2JiWTgwbw?oc=5)
-
-2026-12-18
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxObGwyLUF1eVk3c0V1RllEVDlVY2xTU3hoWlAyYTJDeWkwRWVlTjhvbUpaN09xTDdfclJfa1FjVHBtWi1RQUg3c1VvNEJ6M2pkc1pxekk0aWMxX190emlGNGVTTXhIX0dnN1BiUjZ4UlltVVE4azJVNTZWMEdqUjJhaEY2UUROOUNXdno1c0hDUS1aZm9Ed2JiWTgwbw?oc=5)
 
 ---
 

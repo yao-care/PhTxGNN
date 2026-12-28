@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>45 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>46 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Obesity-Related Asthma: Excess Weight Linked to Attack Risk Beyond Biomarkers - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
+
+---
 
 ### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
 

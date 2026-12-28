@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 17 articles, 3 related drugs."
+description: "Health news about ovarian cancer. 22 articles, 3 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>17 news articles</strong> and 3 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,55 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (22)
+
+### [Jalid Sehouli: Exploring the Management of Side Effects During PARP Inhibitor Maintenance Therapy in Advanced Ovarian Cancer](https://news.google.com/rss/articles/CBMic0FVX3lxTE8waFR3UE1pRnpRajMwazdmRjhOUjFsRUN2T2RUZEpxZnU5NXJMVlRIaTY3c0xCaTVha1hVa1BFQ0haQ1N5OXRiWTRSRGFVaUFRb3NneFc2OEhSaThPZHFWUXRTWkRWdGx4Q2h6NDlhNlV0Vk0?oc=5)
+
+2026-12-28
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE8waFR3UE1pRnpRajMwazdmRjhOUjFsRUN2T2RUZEpxZnU5NXJMVlRIaTY3c0xCaTVha1hVa1BFQ0haQ1N5OXRiWTRSRGFVaUFRb3NneFc2OEhSaThPZHFWUXRTWkRWdGx4Q2h6NDlhNlV0Vk0?oc=5)
+
+---
+
+### [Quebec covers Elahere treatment for chemotherapy-resistant ovarian cancer.. a new step for patients in Canada](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzFYX29IVTFxM3VnXzRfUFAyLUN5bWVSWVI5dWRubjd4NnZoTzR2cS1Hb0RCQzZwd1dZTXJ0aGFkdzFINElMYjhwTkdpcm9yTnVnMjBpaGdqMFZETDhCdEM1UzJidWZOU2tzT08tM0xXMmVIdGpvb3VHbWtib3pXNTFXbWxTV3NENVNlNFZsanhDYUliaTVOM2ZjRmdFSm8zdUF3RXcxOW1oc3JxUnlFenVmY3VjNnp3NjBmUlVIQXNJbmZaMmtjaHBvNmRCV3hCMFlTa2pGVWZyUEhI?oc=5)
+
+2026-12-28
+
+Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzFYX29IVTFxM3VnXzRfUFAyLUN5bWVSWVI5dWRubjd4NnZoTzR2cS1Hb0RCQzZwd1dZTXJ0aGFkdzFINElMYjhwTkdpcm9yTnVnMjBpaGdqMFZETDhCdEM1UzJidWZOU2tzT08tM0xXMmVIdGpvb3VHbWtib3pXNTFXbWxTV3NENVNlNFZsanhDYUliaTVOM2ZjRmdFSm8zdUF3RXcxOW1oc3JxUnlFenVmY3VjNnp3NjBmUlVIQXNJbmZaMmtjaHBvNmRCV3hCMFlTa2pGVWZyUEhI?oc=5)
+
+---
+
+### [Quebec becomes first province to cover promising ovarian cancer treatment under drug plan - CityNews Montreal](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGRTNUt6VVViR29jQU9aQ0l2OUgxN0dtbWJYU0tFLTRDRlB0NTVTdFM3WXN4MW9qZ1h0OGdtdzZjM0FEb1I2aW1sSlRmV2szTnVGMi1aYXVOTnVUMjk4WjNSc3VkWm1tc2VPaDJHcUo0OFZfcGlVbWU1dE1nVHNXdmNWdWV0cWxJSGx1Tw?oc=5)
+
+2026-12-28
+
+Source: [CityNews Montreal](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGRTNUt6VVViR29jQU9aQ0l2OUgxN0dtbWJYU0tFLTRDRlB0NTVTdFM3WXN4MW9qZ1h0OGdtdzZjM0FEb1I2aW1sSlRmV2szTnVGMi1aYXVOTnVUMjk4WjNSc3VkWm1tc2VPaDJHcUo0OFZfcGlVbWU1dE1nVHNXdmNWdWV0cWxJSGx1Tw?oc=5)
+
+---
+
+### [Quebec covering breakthrough ovarian cancer treatment - CityNews Montreal](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDF6R05QbTBFQVNGaDVmdzMwN3BkajdBWFdidFJVUklYeTdqQUpCc3pVVzdpNkZ4enBFWHdhSHBkLUFNNmhwUTZ4azh2V1VFYnZaUzRtcjBETUJVODFpejkzbEFwOFNMM0NIeUh5YVkyOS1XUjM5LUVUR0J4eG1JcU16Z2JyVk5DamVBVnJPT1FHUFhPbkdHVFdFSURKT2RuM3c?oc=5)
+
+2026-12-28
+
+Source: [CityNews Montreal](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDF6R05QbTBFQVNGaDVmdzMwN3BkajdBWFdidFJVUklYeTdqQUpCc3pVVzdpNkZ4enBFWHdhSHBkLUFNNmhwUTZ4azh2V1VFYnZaUzRtcjBETUJVODFpejkzbEFwOFNMM0NIeUh5YVkyOS1XUjM5LUVUR0J4eG1JcU16Z2JyVk5DamVBVnJPT1FHUFhPbkdHVFdFSURKT2RuM3c?oc=5)
+
+---
+
+### [PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+2026-12-28
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+---
+
+### [Kips Pharma Seeks to Extend Ovarian Cancer Drug to Moderate-Expression Patients](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLUVaY1kwR0dOU0Y0Q1JfeXpIUHFuT0NtbFlyWEU3OVBxNjdMR0F3TVJRMTZwQ05tcjg0TmFCbDBFVXZKcktjZ1ZpSUtoeTZheUFuLXA4c0g?oc=5)
+
+2026-12-28
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLUVaY1kwR0dOU0Y0Q1JfeXpIUHFuT0NtbFlyWEU3OVBxNjdMR0F3TVJRMTZwQ05tcjg0TmFCbDBFVXZKcktjZ1ZpSUtoeTZheUFuLXA4c0g?oc=5)
+
+---
 
 ### [Future Directions in Platinum-Resistant Ovarian Cancer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2NiVUUwWmZXTWNtV1k4anhyMU9keG9oaHNRVmRJeU5reTRQQkpwT29hOUQxSDJqT3dtUEJvczhfYTZheVRUUFg1ZFRzV0ZQek9kQXExN0Y4YWt6SUxzWU9BNldia1VnTnZ1dWtveDRfTFZ1QXRLd1BlVzlCbjdaV3VnTVFiQnU3dExJ?oc=5)
 
@@ -93,14 +141,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNa
 2026-12-15
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnVNTWRGNjkwOVdZbWw2cjMzLWVfeF83bzVubHRmTU0ybWhCQWlVUWUtWkdVVlVIZzZwcS15cWJSdEtXUVhIOFd0S0hCamJxLUxmYTFmVjNzb2Nxa2JqR0VURldjTGRaUnlLQXZvR3gzcVFnMDRib2p5cklSam5FcWxXVHlXWVZNQVIyaGV6VWlEZU1qOEszMVpkRjNnaXlOMU9pQktBOEk1MlMwd19OVFA4N1VNRzAtQTVsc2dtdEhEZw?oc=5)
-
----
-
-### [PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
-
-2026-12-15
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
 
 ---
 

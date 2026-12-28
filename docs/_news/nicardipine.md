@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicardipine. 4 predicted indications."
 permalink: /news/nicardipine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nicardipine News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Nicardipine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Urban Zambia, Zimbabwe Study Links Obesity With Hypertension](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
+
+---
 
 ### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
 
@@ -535,16 +545,6 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3l
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
-
----
-
-### [Growth of the Pulmonary Arterial Hypertension Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMimwFBVV95cUxObGwyLUF1eVk3c0V1RllEVDlVY2xTU3hoWlAyYTJDeWkwRWVlTjhvbUpaN09xTDdfclJfa1FjVHBtWi1RQUg3c1VvNEJ6M2pkc1pxekk0aWMxX190emlGNGVTTXhIX0dnN1BiUjZ4UlltVVE4azJVNTZWMEdqUjJhaEY2UUROOUNXdno1c0hDUS1aZm9Ed2JiWTgwbw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxObGwyLUF1eVk3c0V1RllEVDlVY2xTU3hoWlAyYTJDeWkwRWVlTjhvbUpaN09xTDdfclJfa1FjVHBtWi1RQUg3c1VvNEJ6M2pkc1pxekk0aWMxX190emlGNGVTTXhIX0dnN1BiUjZ4UlltVVE4azJVNTZWMEdqUjJhaEY2UUROOUNXdno1c0hDUS1aZm9Ed2JiWTgwbw?oc=5)
 
 ---
 

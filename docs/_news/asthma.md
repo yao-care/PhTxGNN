@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 14 articles, 1 related drugs."
+description: "Health news about asthma. 15 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Obesity-Related Asthma: Excess Weight Linked to Attack Risk Beyond Biomarkers - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
+
+2026-12-28
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
+
+---
 
 ### [Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
 

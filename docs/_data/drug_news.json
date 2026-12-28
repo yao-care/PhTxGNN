@@ -237,7 +237,7 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -247,7 +247,7 @@
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/gingivitis/",
@@ -361,12 +361,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Azathioprine News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 25
     }
   ],
   "/drugs/azithromycin/": [
@@ -623,7 +623,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -868,7 +868,7 @@
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 26
+      "count": 33
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -900,7 +900,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -983,17 +983,17 @@
     {
       "url": "/news/colistin/",
       "title": "Colistin News",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/sinusitis/",
       "title": "sinusitis News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1246,7 +1246,7 @@
     {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/docetaxel/": [
@@ -1421,12 +1421,12 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/bronchitis/",
@@ -1436,7 +1436,7 @@
     {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/epirubicin/": [
@@ -1472,7 +1472,7 @@
     {
       "url": "/news/ethambutol/",
       "title": "Ethambutol News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -1485,14 +1485,14 @@
       "count": 10
     },
     {
-      "url": "/news/infectious-otitis-media/",
-      "title": "ear infection (infectious otitis media) News",
+      "url": "/news/peritonitis/",
+      "title": "peritonitis News",
       "count": 6
     },
     {
-      "url": "/news/peritonitis/",
-      "title": "peritonitis News",
-      "count": 5
+      "url": "/news/infectious-otitis-media/",
+      "title": "ear infection (infectious otitis media) News",
+      "count": 6
     },
     {
       "url": "/news/laryngitis/",
@@ -1683,12 +1683,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Gemcitabine News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 17
+      "count": 22
     }
   ],
   "/drugs/glucagon/": [
@@ -1787,7 +1787,7 @@
     {
       "url": "/news/myelodysplastic-syndrome/",
       "title": "myelodysplastic syndrome News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/imatinib/": [
@@ -1840,12 +1840,12 @@
     {
       "url": "/news/iodixanol/",
       "title": "Iodixanol News",
-      "count": 36
+      "count": 40
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1879,7 +1879,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1901,7 +1901,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2218,12 +2218,12 @@
     {
       "url": "/news/megestrol/",
       "title": "Megestrol News",
-      "count": 17
+      "count": 22
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 17
+      "count": 22
     }
   ],
   "/drugs/melphalan/": [
@@ -2318,12 +2318,12 @@
     {
       "url": "/news/mesalazine/",
       "title": "Mesalazine News",
-      "count": 37
+      "count": 41
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2410,12 +2410,12 @@
     {
       "url": "/news/metronidazole/",
       "title": "Metronidazole News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/peritonitis/",
       "title": "peritonitis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/endocarditis/",
@@ -2685,12 +2685,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Norepinephrine News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 36
+      "count": 39
     }
   ],
   "/drugs/octreotide/": [
@@ -3163,12 +3163,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 38
+      "count": 42
     }
   ],
   "/drugs/rocuronium/": [
@@ -3289,7 +3289,7 @@
     {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sertraline/": [
@@ -3625,19 +3625,19 @@
     {
       "url": "/news/tetracycline/",
       "title": "Tetracycline News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/theophylline/": [
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3647,7 +3647,7 @@
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/pharyngitis/",
@@ -3664,12 +3664,12 @@
     {
       "url": "/news/thiamine/",
       "title": "Thiamine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/thiopental/": [
@@ -3771,7 +3771,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -3784,13 +3784,13 @@
       "count": 6
     },
     {
-      "url": "/news/blue-toe-syndrome/",
-      "title": "blue toe syndrome News",
-      "count": 1
-    },
-    {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
+      "count": 2
+    },
+    {
+      "url": "/news/blue-toe-syndrome/",
+      "title": "blue toe syndrome News",
       "count": 1
     },
     {
@@ -3874,7 +3874,7 @@
     {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/vecuronium/": [
