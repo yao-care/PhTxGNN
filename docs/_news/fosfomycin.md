@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosfomycin. 8 predicted indications."
 permalink: /news/fosfomycin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-28
 ---
 
 # Fosfomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Fosfomycin?">
-<strong>Fosfomycin</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Fosfomycin</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Fosfomycin with the latest h
 <li>xanthogranulomatous pyelonephritis</li>
 <li>epiglottitis</li>
 <li class="indication-matched">urogenital tuberculosis<span class="indication-tag">📰 genitourinary tuberculosis</span></li>
-<li>laryngitis</li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>hyperamylasemia</li>
 <li>polyclonal hyperviscosity syndrome</li>
 <li>pyelitis</li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fosfomycin with the latest h
 <p><a href="{{ '/drugs/fosfomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [70-year-old woman with laryngitis at North Cole St, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+---
 
 ### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 

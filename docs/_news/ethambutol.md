@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>35 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li>epiglottitis</li>
-<li>laryngitis</li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal infection</span></li>
 <li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li>infectious otitis media</li>
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [70-year-old woman with laryngitis at North Cole St, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+---
 
 ### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
 

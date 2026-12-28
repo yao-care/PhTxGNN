@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tobramycin. 10 predicted indications."
 permalink: /news/tobramycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Tobramycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Tobramycin?">
-<strong>Tobramycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Tobramycin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tobramycin with the latest h
 <p><a href="{{ '/drugs/tobramycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
@@ -131,16 +131,6 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Qmxu
 <span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
 
 Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
-
----
-
-### [Father-of-two dies of meningitis days after being diagnosed with 'swimmer's ear' - Yorkshire Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2lxNC00NFZ5T1ZLaE9zdUFBMDVsVFpHMzd3eDl4cUd5RE9VNHFtaGdkN2hHdzlzT09GSWc5dkgwVzZZX1VYd2R3ejNVdVp4OWZLR1VQZmx2dWdUX2g0VE5falZWMTBfNmJ3c3NmcWpTVUxSMUI2R19lWk9UR2p2ZzBRemtxLWxPVXlEUE5NX1RFbnhnTVY5azlHNDgyRHpMRldqN1NWcFNqbHhSaURiZlpxbmNmcWFlSTYzOXlxcWpvUQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2lxNC00NFZ5T1ZLaE9zdUFBMDVsVFpHMzd3eDl4cUd5RE9VNHFtaGdkN2hHdzlzT09GSWc5dkgwVzZZX1VYd2R3ejNVdVp4OWZLR1VQZmx2dWdUX2g0VE5falZWMTBfNmJ3c3NmcWpTVUxSMUI2R19lWk9UR2p2ZzBRemtxLWxPVXlEUE5NX1RFbnhnTVY5azlHNDgyRHpMRldqN1NWcFNqbHhSaURiZlpxbmNmcWFlSTYzOXlxcWpvUQ?oc=5)
 
 ---
 

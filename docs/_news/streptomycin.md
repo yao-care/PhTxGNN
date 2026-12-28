@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [Vorarlberg: more red deer to die because of bovine tuberculosis - Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
 
@@ -339,16 +339,6 @@ Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
-
----
-
-### [Father-of-two dies of meningitis days after being diagnosed with 'swimmer's ear' - Yorkshire Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2lxNC00NFZ5T1ZLaE9zdUFBMDVsVFpHMzd3eDl4cUd5RE9VNHFtaGdkN2hHdzlzT09GSWc5dkgwVzZZX1VYd2R3ejNVdVp4OWZLR1VQZmx2dWdUX2g0VE5falZWMTBfNmJ3c3NmcWpTVUxSMUI2R19lWk9UR2p2ZzBRemtxLWxPVXlEUE5NX1RFbnhnTVY5azlHNDgyRHpMRldqN1NWcFNqbHhSaURiZlpxbmNmcWFlSTYzOXlxcWpvUQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2lxNC00NFZ5T1ZLaE9zdUFBMDVsVFpHMzd3eDl4cUd5RE9VNHFtaGdkN2hHdzlzT09GSWc5dkgwVzZZX1VYd2R3ejNVdVp4OWZLR1VQZmx2dWdUX2g0VE5falZWMTBfNmJ3c3NmcWpTVUxSMUI2R19lWk9UR2p2ZzBRemtxLWxPVXlEUE5NX1RFbnhnTVY5azlHNDgyRHpMRldqN1NWcFNqbHhSaURiZlpxbmNmcWFlSTYzOXlxcWpvUQ?oc=5)
 
 ---
 

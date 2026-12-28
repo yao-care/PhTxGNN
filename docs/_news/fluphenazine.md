@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluphenazine. 10 predicted indications."
 permalink: /news/fluphenazine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Fluphenazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Fluphenazine?">
-<strong>Fluphenazine</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Fluphenazine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fluphenazine with the latest
 <p><a href="{{ '/drugs/fluphenazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
+
+---
 
 ### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
 

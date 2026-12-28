@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Clonidine News
@@ -61,6 +61,16 @@ Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95c
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+---
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
-
----
-
-### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
 
 ---
 

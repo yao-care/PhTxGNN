@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "malarya (malaria) News"
+title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malarya (malaria). 48 articles, 1 related drugs."
+description: "Health news about malaria. 50 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
-# malarya (malaria) News
+# malaria News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about malarya (malaria)?">
-<strong>malarya (malaria)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about malaria?">
+<strong>malaria</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “malarya” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “malaria” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “malarya” and lists t
 </ul>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Against Malaria Foundation Remote Job | Apply by Jan 17 - The Voice of Africa](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHRzTHpxbEVaNnkxY3FIMVdKeEotZlZacV9nSkVuU25JblZhTkdwLWs4dFhNZzNXV2ZpVUVsLXo0VFNfQmh2czA1amRIeTJxT1JZWnlyaXJ2WXhScGdfTEFqd3ozY3F4MVhON1JDT1ljaEVoREcxMlJCWFctd0wwLTJ3WWd5VFlaWlRzWFc0enNuWXZ4TVlpdE9nSWFCVzkwRWVVc082bFZVV3dqM0I1Sw?oc=5)
+
+2026-12-28
+
+Source: [The Voice of Africa](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHRzTHpxbEVaNnkxY3FIMVdKeEotZlZacV9nSkVuU25JblZhTkdwLWs4dFhNZzNXV2ZpVUVsLXo0VFNfQmh2czA1amRIeTJxT1JZWnlyaXJ2WXhScGdfTEFqd3ozY3F4MVhON1JDT1ljaEVoREcxMlJCWFctd0wwLTJ3WWd5VFlaWlRzWFc0enNuWXZ4TVlpdE9nSWFCVzkwRWVVc082bFZVV3dqM0I1Sw?oc=5)
+
+---
+
+### [Africa: Malaria : Clinical trials with Artemisia plants](https://news.google.com/rss/articles/CBMisgFBVV95cUxQa21HRDYtZVpXTlhwYS04Sm92VlVsYmRrOUwxUVFaYjRSbm5Ga2RpcHlNN0lWMmVaVkZyQ1BpMUJnUHN4V19iWEE1a25DNEpZbzhFWE5xMXlWVUc2TTIxbHluT2VfWGl0bk5TdW1JdHZfeUtmVHVwazRFNHZIR2ppNjgwb1FBejZpbUw3NDd0WG5WcHNyT3F6ZGdpdzVSTGd5aUd3MjYyRUR0c1MtQ2ROZnV30gGyAUFVX3lxTFBrbUdENi1lWldOWHBhLThKb3ZWVWxiZGs5TDFRUVpiNFJubkZrZGlweU03SVYyZVpWRnJDUGkxQmdQc3hXX2JYQTVrbkM0SllvOEVYTnExeVZVRzZNMjFseW5PZV9YaXRuTlN1bUl0dl95S2ZUdXBrNEU0dkhHamk2ODBvUUF6NmltTDc0N3RYblZwc3JPcXpkZ2l3NVJMZ3lpR3cyNjJFRHRzUy1DZE5mdXc?oc=5)
+
+2026-12-28
+
+Source: [Camer.be](https://news.google.com/rss/articles/CBMisgFBVV95cUxQa21HRDYtZVpXTlhwYS04Sm92VlVsYmRrOUwxUVFaYjRSbm5Ga2RpcHlNN0lWMmVaVkZyQ1BpMUJnUHN4V19iWEE1a25DNEpZbzhFWE5xMXlWVUc2TTIxbHluT2VfWGl0bk5TdW1JdHZfeUtmVHVwazRFNHZIR2ppNjgwb1FBejZpbUw3NDd0WG5WcHNyT3F6ZGdpdzVSTGd5aUd3MjYyRUR0c1MtQ2ROZnV30gGyAUFVX3lxTFBrbUdENi1lWldOWHBhLThKb3ZWVWxiZGs5TDFRUVpiNFJubkZrZGlweU03SVYyZVpWRnJDUGkxQmdQc3hXX2JYQTVrbkM0SllvOEVYTnExeVZVRzZNMjFseW5PZV9YaXRuTlN1bUl0dl95S2ZUdXBrNEU0dkhHamk2ODBvUUF6NmltTDc0N3RYblZwc3JPcXpkZ2l3NVJMZ3lpR3cyNjJFRHRzUy1DZE5mdXc?oc=5)
+
+---
+
+### [Malaria is gaining ground again as new vaccines expand](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFo3SVpkWlg5Qk80bkwxUU1RbUpRU1hBangzZ0pKUWVmdV96dHZodC15bEdUWk12ZWVGcGU5eWk4cGhRZm85OGxPZ3h2T2ZQRmNrZS1sRkM5R3RqWklsQnJSR3hlaGRoU1ByY2tfOUFsb0ZpSUFLbE5ZazM2VENONHVYR0pRMm1Sa3JOZXZ4SHQzQnJ0Ync?oc=5)
+
+2026-12-28
+
+Source: [www.razonysaber.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFo3SVpkWlg5Qk80bkwxUU1RbUpRU1hBangzZ0pKUWVmdV96dHZodC15bEdUWk12ZWVGcGU5eWk4cGhRZm85OGxPZ3h2T2ZQRmNrZS1sRkM5R3RqWklsQnJSR3hlaGRoU1ByY2tfOUFsb0ZpSUFLbE5ZazM2VENONHVYR0pRMm1Sa3JOZXZ4SHQzQnJ0Ync?oc=5)
+
+---
+
+### [Ayo Maff – Malaria Ft. Zinoleesky (Lyrics)](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5)
+
+2026-12-28
+
+Source: [Tunesloaded](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5)
+
+---
+
+### [SoBo tops dengue, malaria charts - Mumbai Mirror](https://news.google.com/rss/articles/CBMif0FVX3lxTE8wc3NaNFB3OTZJV29xbmkyY3FFbWtwcFd3YmxpMHBHU2haTW1tOTBWam11akZZMGlYVHlsamtaRTliZjRXcUVyUzV5QlhOTUF0Uk5xOEc3VUR4bDJCZEVDXzRMbk9rbER0RVdxbjBZWjVSc3NkSTd4VVJfMTI5cjg?oc=5)
+
+2026-12-27
+
+Source: [Mumbai Mirror](https://news.google.com/rss/articles/CBMif0FVX3lxTE8wc3NaNFB3OTZJV29xbmkyY3FFbWtwcFd3YmxpMHBHU2haTW1tOTBWam11akZZMGlYVHlsamtaRTliZjRXcUVyUzV5QlhOTUF0Uk5xOEc3VUR4bDJCZEVDXzRMbk9rbER0RVdxbjBZWjVSc3NkSTd4VVJfMTI5cjg?oc=5)
+
+---
+
+### [Bhutan Achieves Malaria-Free Status - Pratidin Time](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2ZXcTJicEtmRlRwTTdBc3hhdFFvbzJySWt2ZFJ0WmQtOWtPN2l1MEptT3JOUTFVNWJHdE12X0ItRXpHZDFKSVo0TnJhUVRfRWx3eXRFUmIteDhsZ1QzYkJRY0ZZWDFteTZCbE5OcXJMa0dxNlQzTDhSdG1oLTQ2cGhoVWI1Z3FWY3RpUWxpSTBVSmtNSTRxWTQxeGjSAZwBQVVfeXFMT2NmV3EyYnBLZkZUcE03QXN4YXRRb28ycklrdmRSdFpkLTlrTzdpdTBKbU9yTlExVTViR3RNdl9CLUV6R2QxSklaNE5yYVFUX0Vsd3l0RVJiLXg4bGdUM2JCUWNGWVgxbXk2QmxOTnFyTGtHcTZUM0w4UnRtaC00NnBoaFViNWdxVmN0aVFsaUkwVUprTUk0cVk0MXho?oc=5)
+
+2026-12-27
+
+Source: [Pratidin Time](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2ZXcTJicEtmRlRwTTdBc3hhdFFvbzJySWt2ZFJ0WmQtOWtPN2l1MEptT3JOUTFVNWJHdE12X0ItRXpHZDFKSVo0TnJhUVRfRWx3eXRFUmIteDhsZ1QzYkJRY0ZZWDFteTZCbE5OcXJMa0dxNlQzTDhSdG1oLTQ2cGhoVWI1Z3FWY3RpUWxpSTBVSmtNSTRxWTQxeGjSAZwBQVVfeXFMT2NmV3EyYnBLZkZUcE03QXN4YXRRb28ycklrdmRSdFpkLTlrTzdpdTBKbU9yTlExVTViR3RNdl9CLUV6R2QxSklaNE5yYVFUX0Vsd3l0RVJiLXg4bGdUM2JCUWNGWVgxbXk2QmxOTnFyTGtHcTZUM0w4UnRtaC00NnBoaFViNWdxVmN0aVFsaUkwVUprTUk0cVk0MXho?oc=5)
+
+---
+
+### [SADC launches R182m plan to stop resistant malaria](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMU51Y3RselpOZ3ViQ0liZV9FN3B0STZ2OTZORlhKb1ExN1Nma2JDdW1McUdyc3BQUWpIdVJXNHo0alZLRUpncVFDbzhpaDJ6MElqWXVtU0RLY2RYNlVPekNJczBpR3ZuQk8teUZrX0ZvdGhNRzVzeE55LWY1S2VQeVJONkp6QVFlM2RaZHBIQm9fSkQ1emxfOGFCT2wyWlU?oc=5)
+
+2026-12-27
+
+Source: [thenational.co.za](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMU51Y3RselpOZ3ViQ0liZV9FN3B0STZ2OTZORlhKb1ExN1Nma2JDdW1McUdyc3BQUWpIdVJXNHo0alZLRUpncVFDbzhpaDJ6MElqWXVtU0RLY2RYNlVPekNJczBpR3ZuQk8teUZrX0ZvdGhNRzVzeE55LWY1S2VQeVJONkp6QVFlM2RaZHBIQm9fSkQ1emxfOGFCT2wyWlU?oc=5)
+
+---
+
+### [Malaria outbreak strains ailing health sector - NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXBOZWI0b3hOaW9qb1BfNEdVaTdqLWVhSE9FWElzdUJSRVdnSnRVZDFYNHc4T2xvSl9fSWNHRnQzR3dyb183dHZNcXdUdjNQVjl4M3dOLXEzZ3I5amh2U0o1UllTVWJELVd1b3drLWhYT2Y2aDhhY1JWLTAzQjFCNG42UQ?oc=5)
+
+2026-12-27
+
+Source: [NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXBOZWI0b3hOaW9qb1BfNEdVaTdqLWVhSE9FWElzdUJSRVdnSnRVZDFYNHc4T2xvSl9fSWNHRnQzR3dyb183dHZNcXdUdjNQVjl4M3dOLXEzZ3I5amh2U0o1UllTVWJELVd1b3drLWhYT2Y2aDhhY1JWLTAzQjFCNG42UQ?oc=5)
+
+---
 
 ### [That Tiny Bottle In Michaela's Hand Could Change Bridgerton Season 5 Forever — Is It Quinine, And Is She Hiding Malaria From Francesca?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeUlDcmh1Z2hqTnF5NTVwbE5RbTlEU3phRjNHUnZmeVdLRlVNcGFNSVJ2R1cyOXR6aVdwX3pnV2NiczFtNFQtVy10Q1MzeC02NFNTWDBMSTRGZDRTX0FuN0c5c1dlNG5xbW0taEZsV0VGaHROeWl0eElhUlp1dEtKWGhncVkwRWJ3OEhyekJoUVYyVUJ3dWhyczRQeHpJbGUtS0tuMDFlUGR4MGVoN1pyUldDNHRQVFhpLVk3QW1mcGdRcjcxREd4a3pLSFp2ajd5OW5JR21KM3RWeVF5dTRIV0ZvdW1XamVFYkNPUw?oc=5)
 
@@ -45,14 +109,6 @@ Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi7AFBVV95cUxN
 2026-12-26
 
 Source: [The Hitavada](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFNfbWY0cXFoMkZuMWlmUmkxeWk5OWpPN3VmTFVHMjRzNnM2bG9RNVpJOUlBbC1BZjNWQzM2RUNxWG5XbzE4dThyVnJITEYyR2hkbXVUQUZISllsMEJ4VGtyOHVLVmpLX0VjOXFiZENmejEyT1c3aGM4ZnNGd3ZDaEJUcXJWekNXR0RCNFRnQXhsTl9pNDlhMzFWQ3pIaFI3QnkxNW5FZVBhc0x0NWlhNXNGVjF6am5KRWc?oc=5)
-
----
-
-### [Ayo Maff – Malaria Ft. Zinoleesky (Lyrics)](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5)
-
-2026-12-26
-
-Source: [Tunesloaded](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5) · [TrendyHipHop](https://news.google.com/rss/articles/CBMidkFVX3lxTFBpY1BxaWhDcldaZ24tTndBRVR3UlQyUHRfMVByNHM2eXMtdTFCcDBkNlFDQ0xrZGRjUW1NbnIyaGFicUpfTG9hNkZZVmMxekFsSG15bVpQaTR6Yjl6MUx3Nm5pQThfZ296aDE1VHgzRktfUFBaMnc?oc=5)
 
 ---
 
@@ -373,46 +429,6 @@ Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/C
 2026-12-04
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSX2dleV9qOFJ3VXNjcnBVWlgxWU1YTmplTFRraVlVaUZpamVWYjdJR1hESTVyQjEtdExsVlpMRjdFalp3Y3hXSFdyWHltSjlmYmY4?oc=5)
-
----
-
-### [Malaria Drug Shortage Hits Rural Areas In Edo State - AIT LIVE](https://news.google.com/rss/articles/CBMieEFVX3lxTFB3ZDRYSFI4RFZBX2lYcDlWTGdXcW0xQ3ZfR0gweVNQVzVQMHdNZTdjRm9UZVhEV0pyclR4RUcxR0JHbXUwQjZvUjRyUHBTLW41RGU5d2ZrcDhRYTdEZ0FGaUdWcl8xYy16OHZVUmpqOHZINGxMVWRxUw?oc=5)
-
-2026-12-04
-
-Source: [AIT LIVE](https://news.google.com/rss/articles/CBMieEFVX3lxTFB3ZDRYSFI4RFZBX2lYcDlWTGdXcW0xQ3ZfR0gweVNQVzVQMHdNZTdjRm9UZVhEV0pyclR4RUcxR0JHbXUwQjZvUjRyUHBTLW41RGU5d2ZrcDhRYTdEZ0FGaUdWcl8xYy16OHZVUmpqOHZINGxMVWRxUw?oc=5)
-
----
-
-### [Jab by jab, house by house, Nigeria slowly rolls out malaria vaccine](https://news.google.com/rss/articles/CBMiS0FVX3lxTFByeE0ySGxOQTdlTFZJWHA5U2RVNTlqZzdvSlNzR1A5Z3Y5Ylp2MTlfRVpKZmgzUkNUVUs1RFlmc0dWRkFHM1VfLUdFdw?oc=5)
-
-2026-12-04
-
-Source: [AFP.com](https://news.google.com/rss/articles/CBMiS0FVX3lxTFByeE0ySGxOQTdlTFZJWHA5U2RVNTlqZzdvSlNzR1A5Z3Y5Ylp2MTlfRVpKZmgzUkNUVUs1RFlmc0dWRkFHM1VfLUdFdw?oc=5)
-
----
-
-### [Foundation ‌‌⁠‌calls for urgent replenishment of malaria commodities in Edo - Premium Times Nigeria](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeVFYVDd6WHhRZ2RpYm1SODBGUlJ0b1NTSC1WU3dHcE1VZjlyS2ZLQTJYTm5oR0l6YXd3R3pleHN6MjloOThHTnl3bjgySFVaWXd6NU8xeUo2T1RKREVsNm9xSW9LWVRqTGlLVF9pYVFKTDBnUk94Y0FMSFBLWnRCMHZ0MWFjTzhzdm9ZTENMUUl4eERsRzZtRVFzLUM0OVZCWGxfZktXcVpiOENBNVNSTWdXTTREN0tWTHB5b1ltUEFXZVJFQXcyc3RPNFNHRXp4RkQtMVdlX3BYQ1hCdEpxQnFtZUVEM2NEY1ByZ0N4cjZLNWIwaHhvOQ?oc=5)
-
-2026-12-04
-
-Source: [Premium Times Nigeria](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeVFYVDd6WHhRZ2RpYm1SODBGUlJ0b1NTSC1WU3dHcE1VZjlyS2ZLQTJYTm5oR0l6YXd3R3pleHN6MjloOThHTnl3bjgySFVaWXd6NU8xeUo2T1RKREVsNm9xSW9LWVRqTGlLVF9pYVFKTDBnUk94Y0FMSFBLWnRCMHZ0MWFjTzhzdm9ZTENMUUl4eERsRzZtRVFzLUM0OVZCWGxfZktXcVpiOENBNVNSTWdXTTREN0tWTHB5b1ltUEFXZVJFQXcyc3RPNFNHRXp4RkQtMVdlX3BYQ1hCdEpxQnFtZUVEM2NEY1ByZ0N4cjZLNWIwaHhvOQ?oc=5)
-
----
-
-### [Malaria prevention drug can clear common sexually transmitted infections in 28 days - The London School of Hygiene & Tropical Medicine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0tjMFVnZ2dOeGVRTmg2ZmVtLWhWSFk0dV9nc2hYbVR2X2dwWWxiLVAtMkdDSGZHNTJta2lGNVV0VE9FelJCVjBIUXlCckRMdlA0Z2tUbk1jQWtEdk9jZUhEZU95S3ZQNVE1TFVvaXRIV2ZHSjliWjRiT1Jpb0owRlZZYkdxb011UEllY3JOa2JfalVRWkJ4V0UwQUcwVG5rRnlYOWNiNHJBNXQ1NmpJTXc2MW5ZdjlKYUNleg?oc=5)
-
-2026-12-02
-
-Source: [The London School of Hygiene & Tropical Medicine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0tjMFVnZ2dOeGVRTmg2ZmVtLWhWSFk0dV9nc2hYbVR2X2dwWWxiLVAtMkdDSGZHNTJta2lGNVV0VE9FelJCVjBIUXlCckRMdlA0Z2tUbk1jQWtEdk9jZUhEZU95S3ZQNVE1TFVvaXRIV2ZHSjliWjRiT1Jpb0owRlZZYkdxb011UEllY3JOa2JfalVRWkJ4V0UwQUcwVG5rRnlYOWNiNHJBNXQ1NmpJTXc2MW5ZdjlKYUNleg?oc=5)
-
----
-
-### [malarya - Egypt Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2RydkMwRG9nUEIwRmliVUtqWmp4T25HOF9ZVFVHUmotVzRUMUtVaXNIdDd2OHVhaHBCSW05dEVnWFBXdzNESTFMQTF4cHRjb3FoY3NiZ19YNTZtbXFzWlhad2xUNFB5RjBnanVqMUxaVkxEY1NKOFN3M3VBeHVvSzRGLWMwR0lWemh4YzdFYU1YNkhtZXBCZllfQllkdnM5Vjkw?oc=5)
-
-2026-12-02
-
-Source: [Egypt Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2RydkMwRG9nUEIwRmliVUtqWmp4T25HOF9ZVFVHUmotVzRUMUtVaXNIdDd2OHVhaHBCSW05dEVnWFBXdzNESTFMQTF4cHRjb3FoY3NiZ19YNTZtbXFzWlhad2xUNFB5RjBnanVqMUxaVkxEY1NKOFN3M3VBeHVvSzRGLWMwR0lWemh4YzdFYU1YNkhtZXBCZllfQllkdnM5Vjkw?oc=5)
 
 ---
 

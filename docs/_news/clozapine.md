@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Clozapine News
@@ -63,6 +63,16 @@ Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95c
 
 ---
 
+### [Person with manic depression requests transport to hospital, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
+
+2026-12-25 <span class="news-indication-tag">manic depression</span>
+
+<span class="news-basis">Link: “manic depression” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
+
+---
+
 ### [‘In Sickness and in Health’: What Kanye West’s Bipolar Crisis Asked of Wife Bianca Censori - EEW Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFc2RkhESWZRd3pRTkgxU0d5RkJ2VV9hUjlab0Mwc2ZDdG56N04zem5OMnA4V2g4akthR09raW00a1hwWU9hYjZyVXRCWktGX1Jvd2Z3UVo3SmlDWmk2NzlCR3pSd0VBYnNGdzdaMXc2YklDZHJVMzhHOXhBUVE3TW5icDFuVldRQ3RCYktMMzUtR3FEeVdpRjBUSS1mWHp3WndnYkNRanQ0TVBs?oc=5)
 
 2026-12-25 <span class="news-indication-tag">bipolar</span>
@@ -100,6 +110,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+---
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
+
+Source: [Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Canberra CityNews](https://news.google.com/rss/articles/CBMifEFVX3lxTE8
 <span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXdmM1pGMHJYMThlVHlZM3M0VklEU0o1VDJLalJyRzB5TTVkMzFPY01QbkFGLXF6OE01c01zSXVXMXhXbEo5REU4eFBiTFZYdEp3TGcyRlljTWhPMWtGdkJTaXlPV1dzRmh3cG9HVFl0ZWQyWWJHNjIwcGdFczFDNC1vV3RjM0Y0X2pFTzVHU2R6QQ?oc=5)
-
----
-
-### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L2)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
-
----
-
-### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Tourettes</span>
-
-<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
 
 ---
 

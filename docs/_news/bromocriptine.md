@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromocriptine. 10 predicted indications."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Bromocriptine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Bromocriptine?">
-<strong>Bromocriptine</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Bromocriptine</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bromocriptine with the lates
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [Man with schizophrenic depression having episode at home, Pompano Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpNSzM5YnZXVV9lQTVzLTkzVGVrMkRKN1ZQYWQ0RkRxZEx2X2ZBX1ZNVWFEb0E1SkFUTnJ3ZDdtd2FYeGw1aDk3U3cxMTZlam9BeUtiSHV0bnVTb2xQekNpQ3BpZE9lempmV0lmWDhlTXJEN1JEZEhxblNiUEJMaTlPRTFzaXhMdFlpWFZIQ0tmcFRiX2J1MHotNkFfbnRnQ29pWHdhYllCSnJEdUtUcTM5MWhQS1BYNUNvUG5PTnVMY3pYa2JIWG1RNA?oc=5)
 
@@ -491,16 +491,6 @@ Source: [NewsGhana](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHVqbVI3WnBTR0NSTnYtNEFMZU84VHl3UFR0NTQ0SkJIaVRmSFVWTkt6dGJJM1hTSDhVb3NDOTJhN0R1XzFYaXptZEtwQURsbzAyYkV3Z0p4b3ViZjMtRWlqMW90bXN0VDhESkxWQW5HZlBQSjAwVWw2ZHA4THhDUDN5VzRveWNOMmNTRVRYYTgxMWQtMzNvWmpFWEJta1oyYjdCWENkZmxSU05CdzdqYjBRS3JKaUlndThVVDBFcGtpRHZBdGpIcg?oc=5)
-
----
-
-### [Cat owners may have twice the odds of developing schizophrenia – scientists have named a possible cause - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWI1VlJrWE1McTd0bFRrcl9UcWU0b0dBaktFMU9YVk50akREV1dtcXRxZTRQRDNGSC10RGtsWExVUUlLc1NlLXNIMmlOeXI2bkQ5X2RSbTBVNXVDak9EY1d5TzYycl9YaWZnWkgyMzFlMmE1SndDd2tZcWtpWjB3NGkwTkhZQXl6ZkxrQXl2VDM4aDV5UlpiRGp3QU1XZXNVem5LcGpOa2Z4d0N4Njk1djBHWnRzaVRCN084T0oyalZ5d9IBwAFBVV95cUxPcWJacjYxTmh1UDEyM20zYmN5c2hiTncxZ1RMd21BT2NfMzZGbVg3cVR0NTZzTWh6MGdkVFhHajNMRjduNmpKbmpiTF9HWGhuUENQNWQ3aTNUMGcwM3hwaHdSUk5ZeUFPTVFSNmRqbWJlMEwyVTM0WmI3UXl2cE45TGFvdlcxb29sT0RvUjNyZHpQMzZLV3BGYmloaGlUUldPX2F1QUdsS2E4SzNFcUdTaFp2QjdRTEw5STMtcVpsTG8?oc=5)
-
-2026-11-28 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWI1VlJrWE1McTd0bFRrcl9UcWU0b0dBaktFMU9YVk50akREV1dtcXRxZTRQRDNGSC10RGtsWExVUUlLc1NlLXNIMmlOeXI2bkQ5X2RSbTBVNXVDak9EY1d5TzYycl9YaWZnWkgyMzFlMmE1SndDd2tZcWtpWjB3NGkwTkhZQXl6ZkxrQXl2VDM4aDV5UlpiRGp3QU1XZXNVem5LcGpOa2Z4d0N4Njk1djBHWnRzaVRCN084T0oyalZ5d9IBwAFBVV95cUxPcWJacjYxTmh1UDEyM20zYmN5c2hiTncxZ1RMd21BT2NfMzZGbVg3cVR0NTZzTWh6MGdkVFhHajNMRjduNmpKbmpiTF9HWGhuUENQNWQ3aTNUMGcwM3hwaHdSUk5ZeUFPTVFSNmRqbWJlMEwyVTM0WmI3UXl2cE45TGFvdlcxb29sT0RvUjNyZHpQMzZLV3BGYmloaGlUUldPX2F1QUdsS2E4SzNFcUdTaFp2QjdRTEw5STMtcVpsTG8?oc=5)
 
 ---
 

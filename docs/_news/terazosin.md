@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Terazosin. 10 predicted indications."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Terazosin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Terazosin with the latest he
 </div>
 
 ## Related News (50)
+
+### [‘I had a complete mental breakdown’: Georgina Njenga opens up about her worst manic episode - Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjN4OUN6WW85WTFLRlNFQVE2aWlyUzJSTEg5ZWI4Q2MxUUJPLURqc1NMNmJjSjNSNk82SVctV2RnSm1iTDd5VWNIbG1YWW41cHRIakRUbXZYSi1qTl9yOGx6bmN0d0JjVHNNNmFCSmdjVFBNYk9zeWRBa1V4bTNSWXdTZ2p6Z0Y1bDFwMlNFdVZDMHZTei1MUEJFa21pbHVGT1hwRHZoMTAzc2JpR2oxT2V0LWloWFU1NVBVVFJOTHFkRGZuTkVBMjZmOWJmejYybHl6cWlZTElkUQ?oc=5)
+
+---
 
 ### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFR
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
-
----
-
-### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
 
 ---
 

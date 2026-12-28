@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bipolar (bipolar disorder) News"
+title: "manic depression (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 30 articles, 2 related drugs."
+description: "Health news about manic depression (bipolar disorder). 31 articles, 2 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
-# bipolar (bipolar disorder) News
+# manic depression (bipolar disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about manic depression (bipolar disorder)?">
+<strong>manic depression (bipolar disorder)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bipolar” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “manic depression” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Mariah Carey's Sluggish Video Sparks Concern As Ex-Assistant Hints At Bipolar Disorder Complications](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeXNLY2pPNDVEOEIxakJLa1FVVWQ3REVBZUExX3hVTHRZNzNTckV1bTVKRm5hQ1YwNmtkR3lmVWpzZG9FNWZKclh3RlI3TnBGcDAxcktCVHByeF91QkU5VGFGcHZjdGp0ZzBEY2xQTDBhWnlET0tNUzZGLTdJZjRsRlhR0gGHAUFVX3lxTE4wdXplZnQ4ZWJPVl9GWHVHS0o3UE1aMGFXeEhPNEk1NVJZMThPYzl4NHZhZEdBQV85aWExZXlOUktJUGJZa2NhM0NVcHQyNnlfYVhiVG0taFo4VTVkck1qQ002ZEtwdEhzdGw4Zjc0YUpwSWhHdElrdV9KY1hwd2pmSXkyTlNWbw?oc=5)
 
 2026-12-26
 
 Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeXNLY2pPNDVEOEIxakJLa1FVVWQ3REVBZUExX3hVTHRZNzNTckV1bTVKRm5hQ1YwNmtkR3lmVWpzZG9FNWZKclh3RlI3TnBGcDAxcktCVHByeF91QkU5VGFGcHZjdGp0ZzBEY2xQTDBhWnlET0tNUzZGLTdJZjRsRlhR0gGHAUFVX3lxTE4wdXplZnQ4ZWJPVl9GWHVHS0o3UE1aMGFXeEhPNEk1NVJZMThPYzl4NHZhZEdBQV85aWExZXlOUktJUGJZa2NhM0NVcHQyNnlfYVhiVG0taFo4VTVkck1qQ002ZEtwdEhzdGw4Zjc0YUpwSWhHdElrdV9KY1hwd2pmSXkyTlNWbw?oc=5)
+
+---
+
+### [Person with manic depression requests transport to hospital, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0NxeWktT1BlWHVqM1ZRUk9Wdm5mTEhhMW5YU0Z6dHlyQTJhdk1vNFBYbVl1SnkxellEMzU2YVp2ay0tbVpmMnNXNUk0cENkSFU4MTFoRFdMd1RfZ3dhbmR1QjZaNG82Q3dXeVZwZ09HUzNBX3ZwY0kxamRuYUo5el9GUy13UlltYk94bkViaDFBWmVDYWhkSk5qY2ZSTkRHd3VYNGZ4QXkzX1VNSG40MzJWenA5SXNsMGF4MGRqWUZ0cFpT?oc=5)
 
 ---
 

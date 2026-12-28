@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bedaquiline. 4 predicted indications."
 permalink: /news/bedaquiline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Bedaquiline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Bedaquiline?">
-<strong>Bedaquiline</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
+<strong>Bedaquiline</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Bedaquiline with the latest 
 <p><a href="{{ '/drugs/bedaquiline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Models Map Uneven Adult Liver Fluke Infection Risk Across Laos](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXNiemptTE9xamRQUWVabGU2MXhvbnptb1M3OGhmN3ZDUURhU2dsM0wxVWx2M092N09vTDBVek1QQ09YQmItWGN5dHdsSmU2cjdXRVJaMFJTLTladzJ2VFFKRkFwc3MxXzRsSWlYTXpHaDhPbGo1amxQeDFma3dQblhYUXVuY2dDdW1Qcmk2bXM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">liver fluke</span>
+
+<span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXNiemptTE9xamRQUWVabGU2MXhvbnptb1M3OGhmN3ZDUURhU2dsM0wxVWx2M092N09vTDBVek1QQ09YQmItWGN5dHdsSmU2cjdXRVJaMFJTLTladzJ2VFFKRkFwc3MxXzRsSWlYTXpHaDhPbGo1amxQeDFma3dQblhYUXVuY2dDdW1Qcmk2bXM?oc=5)
+
+---
 
 ### [Liver fluke: why treatment timing matters - Department of Agriculture, Environment and Rural Affairs](https://news.google.com/rss/articles/CBMifkFVX3lxTE55bGlFM0kzcUZ3ajhRRnJFVVdUYU81SlpHREpwU1ZvVzYxcnVoUUNIak5MN1AxdjhESkJGeDJhNjBFakFMbmtKVFFXZnc3ZGYweG9oZ05TZXVlYzlOVnk2cjJyb0xxcmlaY0VValZqU3I4TDZkY3lIcmpTWGNZdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Mercaptopurine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 </div>
 
 ## Related News (50)
+
+### [Diane Rehm says she plans medically assisted death after cancer diagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnZqRnJTS2dlZHBvZEtVcno5TnZyX3I0N0ZMYUlBengyd1BoeFpRZVFSSndHWmpTdDVKMG03alhaUHBUb1F5MkcwWHZjWmh1?oc=5)
+
+---
 
 ### [Posterolateral Epidural Lumbar Disk Migration Mimicking an Extradural Spinal Tumor: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2ZTZ1AzVWJsdTlDa3E4Q3FHN09fVHV6UGRtakxWTV9kVE1NSjJpYVh2Wk9vT2FCbnF5SkY4UmJoTEVGZlVUN2txYXpMVWx6M3YzdTRBLUIzLXZSQnkwcURORGFhOUFXQV9JQmVibGxTSDNJMzFTeUVlSW9Jbm5RWjNUakZNOUxnU1U4UjYxU2FsNGJWTklJMGR4MC12RFNPQWxFRFhWLWk4d29LM093TS1xVjNEYlhFR1Jwbkx5M081UDVnVVhhSWhtNS1rZW5F?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEdXMGM3d3
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
-
----
-
-### [Liver Cancer Prevention Must Move Beyond Viruses, Researchers Warn - citybuzz -](https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVVTV3hGM0xKQUExWThZU1F5YjZRYjZnLXlaeVlnX3JNcjhLRGlreUJpdC1HaEEtS1kwUzh6ZEdiOUU3bGFZZFoxZDd2RHVKZlhzY2xyazBXZ3d4cTRxVkZRMXZTWG9GTHFFLTlWSzVITTdTSDBPQmxObnJSYV9LMUU5Y25pcUNzMDB1eHc1NFByT2Zqd1BVdGlnbmFxRnNSTEZN?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [citybuzz -](https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVVTV3hGM0xKQUExWThZU1F5YjZRYjZnLXlaeVlnX3JNcjhLRGlreUJpdC1HaEEtS1kwUzh6ZEdiOUU3bGFZZFoxZDd2RHVKZlhzY2xyazBXZ3d4cTRxVkZRMXZTWG9GTHFFLTlWSzVITTdTSDBPQmxObnJSYV9LMUU5Y25pcUNzMDB1eHc1NFByT2Zqd1BVdGlnbmFxRnNSTEZN?oc=5)
 
 ---
 

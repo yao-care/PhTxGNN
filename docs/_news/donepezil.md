@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>41 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (45)
+
+### [Robin Williams cause of death: The Lewy body dementia diagnosis his family says changed everything about his final months - The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
+
+---
+
+### [When memory fades in midlife: AIIMS flags rapid decline in early-onset dementia - The Times of India](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeG1McFlwckw4bVNsY2o1ZUJsQ1h1LWxJQ2NpRklZdlFmNVBwTDM5Vi1SbG1wWlFOZWdhNFN1MEdjVEYyeDVGMVBROV9MX0s1bTE2X1dnd2s0VFcxTml4WG5IWjNhYXlFaGt4Um1TT045aHFQNThmWEg3RnFhS2MxVDlqOE5NRTNCVmk5MENIczZDSWdNd1BkRXlDMXdNM0czU09OclVKNERKUTg1Q1ZHem9aYnhTT0h6c29wSlhsWktJZzZjdGlTSnRsekM5Z3p3SnQtclVueVNaNnNuNEp0cTNxQ25CZ9IB6wFBVV95cUxOSURMYkJIMXZXaGdCWktQMmdIUTBWOGZDdzZ1a2c4Y1BHWmhoUjZZUW0zNkFFQU0yOHU4c2E5RWo3UjJDMDhEandYeElMOGNOeHpyWjNscWhsQ3pOQjR5MlV6UTF5aFpXdkNUNkU5VDdEdG5taExrc3NnSU45dWcwOUZvSlI5Tk9hMWFOSndDUG1qSTNBVXFiTzMyUXJWM3FJTkhJUmdVUHdhZVRYVlN3QzZTd2xVM0UxbU1OTEVVSl85NEE3RENHWnd6dFpoVlpjczczQ2NmQ2pjeXZRci0yRXZTX3VKVldpbjVF?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeG1McFlwckw4bVNsY2o1ZUJsQ1h1LWxJQ2NpRklZdlFmNVBwTDM5Vi1SbG1wWlFOZWdhNFN1MEdjVEYyeDVGMVBROV9MX0s1bTE2X1dnd2s0VFcxTml4WG5IWjNhYXlFaGt4Um1TT045aHFQNThmWEg3RnFhS2MxVDlqOE5NRTNCVmk5MENIczZDSWdNd1BkRXlDMXdNM0czU09OclVKNERKUTg1Q1ZHem9aYnhTT0h6c29wSlhsWktJZzZjdGlTSnRsekM5Z3p3SnQtclVueVNaNnNuNEp0cTNxQ25CZ9IB6wFBVV95cUxOSURMYkJIMXZXaGdCWktQMmdIUTBWOGZDdzZ1a2c4Y1BHWmhoUjZZUW0zNkFFQU0yOHU4c2E5RWo3UjJDMDhEandYeElMOGNOeHpyWjNscWhsQ3pOQjR5MlV6UTF5aFpXdkNUNkU5VDdEdG5taExrc3NnSU45dWcwOUZvSlI5Tk9hMWFOSndDUG1qSTNBVXFiTzMyUXJWM3FJTkhJUmdVUHdhZVRYVlN3QzZTd2xVM0UxbU1OTEVVSl85NEE3RENHWnd6dFpoVlpjczczQ2NmQ2pjeXZRci0yRXZTX3VKVldpbjVF?oc=5)
+
+---
+
+### [Yale Neurologist: Women Over 50 Should Increase Protein Intake to Lower Dementia Risk](https://news.google.com/rss/articles/CBMif0FVX3lxTE1HamkzYXBiQTUwVFJsV1FyWDZRMVBDOVAydDVDcDFKVk5yR0M3XzlxaF9xbUlsMHlQTUZEZEM3RFJwbUJBR2JscmQxOTdEeFd0TFMxVWJUNDY0MkVCTjB1VTBjUUtDM3ZKWl9YWFk2M3NlVHdzNG5lTk02LXpPUkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE1HamkzYXBiQTUwVFJsV1FyWDZRMVBDOVAydDVDcDFKVk5yR0M3XzlxaF9xbUlsMHlQTUZEZEM3RFJwbUJBR2JscmQxOTdEeFd0TFMxVWJUNDY0MkVCTjB1VTBjUUtDM3ZKWl9YWFk2M3NlVHdzNG5lTk02LXpPUkk?oc=5)
+
+---
+
+### [Grand Prairie's Santa Keeps Role Despite Dementia Diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVpGTEhtMzlpWTlJNFk5N0lGZmY4NFFTbmN1R0pURlk0Q0szeXRjaEFZZzRIcXg1TU9iVm9kNE5OT2xDMGkzbkpBSTMwaXNDMXp3WmRDd1ZxeTBjVXN0UUdXT1ZkSzRCMWViRHRkRU12cUxLa2RFMW9WcEVwQXFOLWcyQnZLeWQ2cXRwQzZqQjJNRjlocUk5Yk9MMS1keVVtaVFtZG9jUHJCQ1BNLXVIRHl4MA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVpGTEhtMzlpWTlJNFk5N0lGZmY4NFFTbmN1R0pURlk0Q0szeXRjaEFZZzRIcXg1TU9iVm9kNE5OT2xDMGkzbkpBSTMwaXNDMXp3WmRDd1ZxeTBjVXN0UUdXT1ZkSzRCMWViRHRkRU12cUxLa2RFMW9WcEVwQXFOLWcyQnZLeWQ2cXRwQzZqQjJNRjlocUk5Yk9MMS1keVVtaVFtZG9jUHJCQ1BNLXVIRHl4MA?oc=5)
+
+---
 
 ### [Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
 
