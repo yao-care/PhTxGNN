@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-28T05:16:57.733984",
+  "last_check": "2026-12-28T22:08:50.665589",
   "seen_trials": {
     "Acetaminophen": [
       "NCT05039619",
@@ -2416,7 +2416,8 @@
       "NCT07962981"
     ],
     "Acyclovir": [
-      "NCT07978256"
+      "NCT07978256",
+      "NCT08011315"
     ],
     "Fluocinonide": [
       "NCT04207931"
