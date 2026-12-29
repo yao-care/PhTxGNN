@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colchicine. 2 predicted indications."
 permalink: /news/colchicine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Colchicine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Colchicine?">
-<strong>Colchicine</strong> currently has <strong>19 news articles</strong>, with 2 predicted indications.
+<strong>Colchicine</strong> currently has <strong>18 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Colchicine with the latest h
 <p><a href="{{ '/drugs/colchicine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [Winkler staying busy despite recent battle with gout - Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
 
@@ -213,16 +213,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cl
 <span class="news-basis">Link: “gout” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
----
-
-### [Can proteinmaxxing give you gout? Here’s what doctors say - British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
-
-2026-11-29 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → original (approved) indication</span>
-
-Source: [British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
 
 ---
 

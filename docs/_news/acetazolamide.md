@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Alexander County inmate, released early, likely died of congestive heart failure - Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → original (approved) indication</span>
+
+Source: [Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTFnV1dwS0w4R0ZkTGd2M3N4RkNtd1JFTFEtLW9Dc1VuTlJ6U3hseFRwQS1FV2I1WVR2YV96dERycE13YTBNcE81UXE2MmIyYlVReGhDcTh3eXNVa3VBS29VZTFIOHo5a25KbHZLS1BTbzhRMUpCbzdrUkR0YXhFUWJOYUJNZjVSN0tpcm5rbndfNDQ4dndpMldEQnFJM1V0?oc=5)
+
+---
+
+### [Man with congestive heart failure has shortness of breath, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2lxYUVhUWc2MXdEdTc4bkRZTkgwN3dKa24yTTRqWEo5eC1mNGtEUUpQRl9udFhkN3pzRXlDbC1RblQzaWhfX0dkMy05emQtRXNnazBaU3RqLXJRc3p0Vk5iOHdZT0haY3lKRGFUUmdmeVdzS3ZBVVhtY2ZhZ1lOc3dBTXJ3VXppNmlNZkVzdFFrbGloZHZ1OWNIT2hmSXBKcU9GVjZwZ2s3U0dEZy1TZnNkQTlVcndZcXQxRmxKR1pJNFB1bFpic3lTdVozZlk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2lxYUVhUWc2MXdEdTc4bkRZTkgwN3dKa24yTTRqWEo5eC1mNGtEUUpQRl9udFhkN3pzRXlDbC1RblQzaWhfX0dkMy05emQtRXNnazBaU3RqLXJRc3p0Vk5iOHdZT0haY3lKRGFUUmdmeVdzS3ZBVVhtY2ZhZ1lOc3dBTXJ3VXppNmlNZkVzdFFrbGloZHZ1OWNIT2hmSXBKcU9GVjZwZ2s3U0dEZy1TZnNkQTlVcndZcXQxRmxKR1pJNFB1bFpic3lTdVozZlk?oc=5)
+
+---
 
 ### [Woman with possible bowel obstruction and urinary retention, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVdvakc0Rjk4Zm9PXzNmZ3F2UG56VFVWeXBmLURCVUM2YnhVV0l3Wmxha1JxXzVTSVp1QmpVeG5ERHB6ZHBfYXpxZzA2R3NqRktzQmFSSnZySEk0YVBFQ20yV3ppLUp4UUlzbXZMclFKZlJUQUdvcHBGUmlKTVZURnB3M092WWJVaWxFVXJIeXIyODN2SVh0TmlmaE5ldWpiR1ZONHNZY21KQTloMXhOdGtiU29pQzBtZUN5UmQzcGozTHVocEpncjZpM1JzYkh6X3c?oc=5)
 
@@ -521,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVT
 <span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
----
-
-### [Dual-Chamber Pacing in Obstructive Hypertrophic Cardiomyopathy: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNm52UTdPclRUZ1I5VS1UaGRpVy14cmZORnJZdG9pVTBVT3NjTnVUaVdYMExTQW9UcERIbVJkWndUTUtNcEw1eHZKckM0SWhWcF9hR3RqVDlEZzhTbnM5VjBuNzg0X21KcVdBS0IzUWVrZUw4Mlpad0Q0XzNfWGRrclpHVjVhSlZrb1FoMktzcXVmbXNYZDJWNzIxdWk3a012S0FuOGxkN085azZLaF96NmVKT3dacE5TcDNtVGNtM0ZsckpvNHduNk0teGVkNjZZUDZmYlpR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
-
-<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNm52UTdPclRUZ1I5VS1UaGRpVy14cmZORnJZdG9pVTBVT3NjTnVUaVdYMExTQW9UcERIbVJkWndUTUtNcEw1eHZKckM0SWhWcF9hR3RqVDlEZzhTbnM5VjBuNzg0X21KcVdBS0IzUWVrZUw4Mlpad0Q0XzNfWGRrclpHVjVhSlZrb1FoMktzcXVmbXNYZDJWNzIxdWk3a012S0FuOGxkN085azZLaF96NmVKT3dacE5TcDNtVGNtM0ZsckpvNHduNk0teGVkNjZZUDZmYlpR?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "gout News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gout. 18 articles, 5 related drugs."
+description: "Health news about gout. 17 articles, 5 related drugs."
 permalink: /news/gout/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # gout News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about gout?">
-<strong>gout</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
+<strong>gout</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “gout” and lists the 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Winkler staying busy despite recent battle with gout - Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
 
@@ -176,14 +176,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cl
 2026-12-01
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
----
-
-### [Can proteinmaxxing give you gout? Here’s what doctors say - British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
-
-2026-11-29
-
-Source: [British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
 
 ---
 

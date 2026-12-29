@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [IMNM Jan 2027 24.000 call (IMNM270115C00024000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmtwcldmME9zZHEyRThOR3RkSHY1WEtoMy1oQlRENDZlYVpybmNudmVQc2h1V3J1eHdOZ2VxSTlCeWNpaEplcVVMRnV6VmI3QUMzOFNzVmFpVE5Xb2xwbUFkWkdjVm1uM2NEcGxR?oc=5)
 
@@ -401,16 +401,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3B0cl
 <span class="news-basis">Link: “gout” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiowJBVV95cUxPN0xBNFp6TXNBVDFtYk1HRWh1dVVVRkFJYVlCZHpPbnhpYlRnQ2tBazRZMGYxWEw4SDlURGNIS0p2SUZScXBQVGd6Z0RFYUc4TFhWRXlZSktNeTVJbHRiREhCRHozODJ4T2kwcnR3QzFBTGItR1hYdm10MFhBQjcxWGdnc3BPZGpoRVY1SE92Q3c1a1VSZzI3ZFY5RWJxQWVrQ2F4TTFhR2loV0NyQXRINDlEeTNqMlNZSnFJUlh4bmFpOTRiZDJMNHN5bVVrNThRZkJOb0hlbFB0ZExNRmp5aEVXSU9VUnhMdGNDanI2TWxpSHhxcTZKSU5RZWthOGRyVjF2NnllWUduSFBMWW4zVkFsVXZnaTRsZm5LOG9ObTl5SFk?oc=5)
-
----
-
-### [Can proteinmaxxing give you gout? Here’s what doctors say - British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
-
-2026-11-29 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → original (approved) indication</span>
-
-Source: [British GQ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1ZGejdnbkhIVVVhTVVyMjRETmcxT3VYVEdzZXZ6cGtocjlKQzdIUHNkWkFtQ2lramUzM0pLdEdwektkZUVEVzFXRldjelI0Y2YzNDBzWThBNmEwengwWXRURWRzRlIzeTR3LXZqcWhqbnVSd1Y5UFRNQUdTZTg?oc=5)
 
 ---
 

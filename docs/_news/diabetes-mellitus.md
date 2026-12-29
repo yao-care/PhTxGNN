@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 37 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 36 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -327,14 +327,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJ
 2026-12-03
 
 Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
-
----
-
-### [Rice for people with diabetes and suitable selection criteria](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNV9yOWVWdjdHdHlsVVY2cVRWcTRETGx1Ym5DMzBRR3BES2xVcjVsdDdISENXSWJXZDdWVWpYanVLaVM4SmZvdzgwSWg4QjdPRVZBX05ScHp4Rm5zV1FFMlU4WENuNkZaYjhIUjJ0b1hYQ1pia3VHc3FQbk9vSDF5S2k0UTlqOXBOc1d6VkxHakdaazlIb1lKTERmNA?oc=5)
-
-2026-11-29
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNV9yOWVWdjdHdHlsVVY2cVRWcTRETGx1Ym5DMzBRR3BES2xVcjVsdDdISENXSWJXZDdWVWpYanVLaVM4SmZvdzgwSWg4QjdPRVZBX05ScHp4Rm5zV1FFMlU4WENuNkZaYjhIUjJ0b1hYQ1pia3VHc3FQbk9vSDF5S2k0UTlqOXBOc1d6VkxHakdaazlIb1lKTERmNA?oc=5)
 
 ---
 

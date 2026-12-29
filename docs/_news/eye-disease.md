@@ -3,9 +3,9 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 29 articles, 1 related drugs."
+description: "Health news about eye condition (eye disease). 30 articles, 1 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # eye condition (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Doctor explains symptom that could be common eye condition - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+2026-12-26
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+---
 
 ### [Doctor explains symptom that could be common eye condition - Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5)
 

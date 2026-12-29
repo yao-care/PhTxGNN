@@ -15,7 +15,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/cardiomyopathy/",
@@ -40,7 +40,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "congestive heart failure News",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -115,12 +115,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -181,12 +181,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 34
+      "count": 33
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -633,7 +633,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -966,12 +966,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Colchicine News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/plasmodium-falciparum-malaria/",
@@ -983,12 +983,12 @@
     {
       "url": "/news/colistin/",
       "title": "Colistin News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/sinusitis/",
       "title": "sinusitis News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -1111,6 +1111,11 @@
       "count": 3
     },
     {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
+    },
+    {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatitis E (hepatitis e virus infection) News",
       "count": 1
@@ -1166,12 +1171,17 @@
     {
       "url": "/news/deferasirox/",
       "title": "Deferasirox News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "AIDS (hiv infectious disease) News",
       "count": 24
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
     }
   ],
   "/drugs/dextromethorphan/": [
@@ -1312,7 +1322,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "congestive heart failure News",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/doxorubicin/": [
@@ -1382,7 +1392,7 @@
     {
       "url": "/news/entecavir/",
       "title": "Entecavir News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1393,6 +1403,11 @@
       "url": "/news/hepatitis-a-virus-infection/",
       "title": "hepatitis A (hepatitis a virus infection) News",
       "count": 3
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -1419,14 +1434,14 @@
       "count": 50
     },
     {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "COPD (obstructive lung disease) News",
+      "count": 43
+    },
+    {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
       "count": 42
-    },
-    {
-      "url": "/news/obstructive-lung-disease/",
-      "title": "COPD (obstructive lung disease) News",
-      "count": 39
     },
     {
       "url": "/news/bronchitis/",
@@ -2080,8 +2095,8 @@
     },
     {
       "url": "/news/bile-duct-neoplasm/",
-      "title": "cholangiocarcinoma (bile duct neoplasm) News",
-      "count": 41
+      "title": "bile duct cancer (bile duct neoplasm) News",
+      "count": 43
     },
     {
       "url": "/news/nephrolithiasis/",
@@ -2091,6 +2106,18 @@
     {
       "url": "/news/bile-duct-disease/",
       "title": "bile duct disease News",
+      "count": 1
+    }
+  ],
+  "/drugs/lamivudine/": [
+    {
+      "url": "/news/lamivudine/",
+      "title": "Lamivudine News",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
       "count": 1
     }
   ],
@@ -2340,12 +2367,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 39
+      "count": 38
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",
@@ -2561,12 +2588,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/lagophthalmos/",
@@ -2619,12 +2646,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2685,12 +2712,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Norepinephrine News",
-      "count": 39
+      "count": 43
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
-      "count": 39
+      "count": 43
     }
   ],
   "/drugs/octreotide/": [
@@ -2998,6 +3025,11 @@
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "chronic hepatitis B (chronic hepatitis b virus infection) News",
       "count": 6
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
     }
   ],
   "/drugs/rifabutin/": [
@@ -3157,6 +3189,11 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "AIDS (hiv infectious disease) News",
       "count": 24
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "chronic hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
     }
   ],
   "/drugs/rivastigmine/": [

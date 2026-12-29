@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Doctor explains symptom that could be common eye condition - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+2026-12-26 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
+
+---
 
 ### [Doctor explains symptom that could be common eye condition - Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5)
 
