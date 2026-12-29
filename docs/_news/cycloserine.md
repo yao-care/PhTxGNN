@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Primary Nasopharyngeal Tuberculosis Masquerading as Recurrent Carcinoma: A Diagnostic and Therapeutic Challenge](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRU51Vmh0VVdTVGwyRGpSaXZXdF9YZmdYY3pEYUdVOU5zQjdlYlB4eWV1VWFGdG1qUkpRd2hodTNHUzgwd2h4QUJIZnJOU3V1bkVKSzdyNTRlTFQ4SG5xUzlhQVFyRVBidEd4Vk5OUm5XSFlTdVZTNHZ2RFhrbWRicjFyQl83Z0JxejY0SUhBb1cyejcxbmNxMzhxRE80bENWa0pyZUFjY1dVdHZVYndqcVRSS3VuUEFMQ0sxVE8xdnBfaFZEV2xnM3dubzlxSlAyVG5CaDJxbjhLYnRUR1BPdkEtYw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRU51Vmh0VVdTVGwyRGpSaXZXdF9YZmdYY3pEYUdVOU5zQjdlYlB4eWV1VWFGdG1qUkpRd2hodTNHUzgwd2h4QUJIZnJOU3V1bkVKSzdyNTRlTFQ4SG5xUzlhQVFyRVBidEd4Vk5OUm5XSFlTdVZTNHZ2RFhrbWRicjFyQl83Z0JxejY0SUhBb1cyejcxbmNxMzhxRE80bENWa0pyZUFjY1dVdHZVYndqcVRSS3VuUEFMQ0sxVE8xdnBfaFZEV2xnM3dubzlxSlAyVG5CaDJxbjhLYnRUR1BPdkEtYw?oc=5)
+
+---
+
+### [When Tuberculosis Is Not the Culprit: A Necrotic Lung Mass With Bronchial Cutoff Revealing Poorly Differentiated Carcinoma](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZGVLNkVvaDJrU0lmdFYzQ2w5c1c0YXdPS2hIYlpBNFJTM2JiR1Rka29JRTBUdl9DRjZRaV83RVNSMEg5OUlGa05nOEVKb1RTWVhMMFhXcE5wbmZqNW9DeWJHQzlUd1M4QXVONzVZNi1hc1dueG5fSVNUbFF3X2twemZocEFZWkNIbnFaVXNKMUNjRG5sSHByMGljcGNVNndJdmU0T1hOSkZ1RmdOMGxBSXRUZlpVMUtyT3VOZkVzZXltNTNqOGhPQ0ZKS2FGU0JLUVdXR2JXdTBnS2txUFJOMjM4RXd1enc5dGlwZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZGVLNkVvaDJrU0lmdFYzQ2w5c1c0YXdPS2hIYlpBNFJTM2JiR1Rka29JRTBUdl9DRjZRaV83RVNSMEg5OUlGa05nOEVKb1RTWVhMMFhXcE5wbmZqNW9DeWJHQzlUd1M4QXVONzVZNi1hc1dueG5fSVNUbFF3X2twemZocEFZWkNIbnFaVXNKMUNjRG5sSHByMGljcGNVNndJdmU0T1hOSkZ1RmdOMGxBSXRUZlpVMUtyT3VOZkVzZXltNTNqOGhPQ0ZKS2FGU0JLUVdXR2JXdTBnS2txUFJOMjM4RXd1enc5dGlwZw?oc=5)
+
+---
 
 ### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefazolin. 8 predicted indications."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Cefazolin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+---
+
+### [Man with asthma and bronchitis has trouble breathing, Union City GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+---
+
+### [85-year-old woman with weakness and bronchitis symptoms, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+---
+
+### [Man with bronchitis has breathing difficulty in nursing center, Minoa NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
+
+---
 
 ### [61-year-old man with shortness of breath and pneumonia, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
 
@@ -341,16 +381,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV0NIZVR6cT
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
-
----
-
-### [Invasive Pasteurella multocida Infection: A Case Report of Endocarditis and C1-C2 Atlantoaxial Osteomyelitis Presenting Following a Cat Bite](https://news.google.com/rss/articles/CBMiigJBVV95cUxQc3NiNjd1bnpiT2hrWmZOcTcwMmtBa0RHTHNKTl9rOHdIeHR5SDR5eHFXVmVUczIxSURMYmFsVDZ4SUhxTElhM1RMZFV1SUh0ZWl2di1OTDE5VWc1OHQxamE0TWdSWDFHRU9zS3BZVFpUd3QtU3NrWkt2dTdhamwzRkp0VlRIWXdPa09IeWIxenFBcW9HVEdSWVlfelM2V0RCZm9TcTVBMGJmNVNWS0xZN3RaTUl5a1Rob0NXMmhzRDVaYmpwRi1fVGpWaE51UmdXbUlyRTZPcVVEUWppeFdoSndsc2kza3YwY0NrTlZLdjVSZnRicXN4bUVxOTF5SUE3MXF4RS02blh4dw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “endocarditis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxQc3NiNjd1bnpiT2hrWmZOcTcwMmtBa0RHTHNKTl9rOHdIeHR5SDR5eHFXVmVUczIxSURMYmFsVDZ4SUhxTElhM1RMZFV1SUh0ZWl2di1OTDE5VWc1OHQxamE0TWdSWDFHRU9zS3BZVFpUd3QtU3NrWkt2dTdhamwzRkp0VlRIWXdPa09IeWIxenFBcW9HVEdSWVlfelM2V0RCZm9TcTVBMGJmNVNWS0xZN3RaTUl5a1Rob0NXMmhzRDVaYmpwRi1fVGpWaE51UmdXbUlyRTZPcVVEUWppeFdoSndsc2kza3YwY0NrTlZLdjVSZnRicXN4bUVxOTF5SUE3MXF4RS02blh4dw?oc=5)
 
 ---
 

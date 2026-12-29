@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Clozapine News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <li>Tourette syndrome</li>
 <li>trichotillomania</li>
 <li class="indication-matched">schizophreniform disorder<span class="indication-tag">📰 schizophreniform disorder</span></li>
-<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar</span></li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar disorder</span></li>
 <li>major affective disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+---
+
+### [Critical-care transport requested for teen with bipolar disorder, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa1hHVFhneXZWZWJoR3JLN2lsQVVmT3dBcVVUMmxRRjlKdV9KZGlMdmZ6NHZGb2hKc1hIMnFYdVRYWmRMV21fNm56Um82TlhoeDdjdlZNSDdudHpCNW9RQWVaZi1hMi1WQVlRaVNra3FuVG5idGVmSUdKTFk3RVprM1dhSVZGUEVWWDhNOFFVVV9TYm9lVy1Ta0xjVFlZRk1yQVdXcFpTSFBBT1ItMVFSU3RQRGFTRWRZNEFIaTJFeGJLaTlyZ2VQWGQ4YVQtR2RnQWdXOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa1hHVFhneXZWZWJoR3JLN2lsQVVmT3dBcVVUMmxRRjlKdV9KZGlMdmZ6NHZGb2hKc1hIMnFYdVRYWmRMV21fNm56Um82TlhoeDdjdlZNSDdudHpCNW9RQWVaZi1hMi1WQVlRaVNra3FuVG5idGVmSUdKTFk3RVprM1dhSVZGUEVWWDhNOFFVVV9TYm9lVy1Ta0xjVFlZRk1yQVdXcFpTSFBBT1ItMVFSU3RQRGFTRWRZNEFIaTJFeGJLaTlyZ2VQWGQ4YVQtR2RnQWdXOA?oc=5)
+
+---
+
+### [Adult with bipolar disorder behaving abnormally near Seattle, Seattle WA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1o2YkhTUEFRdHgxazZrMGp0MXV4ZGVQTjZGeEo3RlAtOXBrVWZLaEFKZm5BcVI4NWI5UlRxMVhaTGlLQWNQclByRHpSUENkTUNuS2ZvaDRYVFl5XzlBdEVNeDhyZ0JVRnMxakxRSmpPdXVlTzcwX1VldVU0cVpJWTd5UmFWZENUVEJIMC1HR19TaXl3eEVRaGV3RkdOUUNManI0WGtvZ0Myd3NIMXQ0ajM0U0ZsZHRYU1dkWUtWT05oby0wYmQ3UkRJMHlXQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1o2YkhTUEFRdHgxazZrMGp0MXV4ZGVQTjZGeEo3RlAtOXBrVWZLaEFKZm5BcVI4NWI5UlRxMVhaTGlLQWNQclByRHpSUENkTUNuS2ZvaDRYVFl5XzlBdEVNeDhyZ0JVRnMxakxRSmpPdXVlTzcwX1VldVU0cVpJWTd5UmFWZENUVEJIMC1HR19TaXl3eEVRaGV3RkdOUUNManI0WGtvZ0Myd3NIMXQ0ajM0U0ZsZHRYU1dkWUtWT05oby0wYmQ3UkRJMHlXQQ?oc=5)
+
+---
 
 ### [Mariah Carey's Sluggish Video Sparks Concern As Ex-Assistant Hints At Bipolar Disorder Complications](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeXNLY2pPNDVEOEIxakJLa1FVVWQ3REVBZUExX3hVTHRZNzNTckV1bTVKRm5hQ1YwNmtkR3lmVWpzZG9FNWZKclh3RlI3TnBGcDAxcktCVHByeF91QkU5VGFGcHZjdGp0ZzBEY2xQTDBhWnlET0tNUzZGLTdJZjRsRlhR0gGHAUFVX3lxTE4wdXplZnQ4ZWJPVl9GWHVHS0o3UE1aMGFXeEhPNEk1NVJZMThPYzl4NHZhZEdBQV85aWExZXlOUktJUGJZa2NhM0NVcHQyNnlfYVhiVG0taFo4VTVkck1qQ002ZEtwdEhzdGw4Zjc0YUpwSWhHdElrdV9KY1hwd2pmSXkyTlNWbw?oc=5)
 
@@ -510,36 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOe
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [JoBlo](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
-
----
-
-### [Korea tightens propofol dosing limits, ADHD drug prescribing rules - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Propofol</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5)
-
----
-
-### [ACT expands GP prescribing powers for ADHD - Canberra CityNews](https://news.google.com/rss/articles/CBMifEFVX3lxTE82NU1rd24yZ2JwbHUxN3lSVW1ibVpPdDRXZkUtVllNX0l1Um8zdlR4OGdLMS0tN293RlFtQm8xdWVPVzk1QkhVdmZfRUlfWnRscEl4TUVzUGYzOXpzbUpMLVhCRUgtTll4WDF5eEVCR0dDVmxIdm9IWlZGc2w?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Canberra CityNews](https://news.google.com/rss/articles/CBMifEFVX3lxTE82NU1rd24yZ2JwbHUxN3lSVW1ibVpPdDRXZkUtVllNX0l1Um8zdlR4OGdLMS0tN293RlFtQm8xdWVPVzk1QkhVdmZfRUlfWnRscEl4TUVzUGYzOXpzbUpMLVhCRUgtTll4WDF5eEVCR0dDVmxIdm9IWlZGc2w?oc=5)
-
----
-
-### [Bipolar Depression Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXdmM1pGMHJYMThlVHlZM3M0VklEU0o1VDJLalJyRzB5TTVkMzFPY01QbkFGLXF6OE01c01zSXVXMXhXbEo5REU4eFBiTFZYdEp3TGcyRlljTWhPMWtGdkJTaXlPV1dzRmh3cG9HVFl0ZWQyWWJHNjIwcGdFczFDNC1vV3RjM0Y0X2pFTzVHU2R6QQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXdmM1pGMHJYMThlVHlZM3M0VklEU0o1VDJLalJyRzB5TTVkMzFPY01QbkFGLXF6OE01c01zSXVXMXhXbEo5REU4eFBiTFZYdEp3TGcyRlljTWhPMWtGdkJTaXlPV1dzRmh3cG9HVFl0ZWQyWWJHNjIwcGdFczFDNC1vV3RjM0Y0X2pFTzVHU2R6QQ?oc=5)
 
 ---
 

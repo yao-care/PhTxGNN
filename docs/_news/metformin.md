@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>38 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
+### [Do SGLT2 Inhibitors Lower the Risk of Ventricular Arrhythmias? - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+---
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about schizophrenic (schizophrenia). 45 articles, 3 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # schizophrenic (schizophrenia) News
@@ -40,6 +40,14 @@ This page brings together the latest health news about “schizophrenic” and l
 </div>
 
 ## Related News (45)
+
+### [Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+---
 
 ### [Man with schizophrenic depression having episode at home, Pompano Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpNSzM5YnZXVV9lQTVzLTkzVGVrMkRKN1ZQYWQ0RkRxZEx2X2ZBX1ZNVWFEb0E1SkFUTnJ3ZDdtd2FYeGw1aDk3U3cxMTZlam9BeUtiSHV0bnVTb2xQekNpQ3BpZE9lempmV0lmWDhlTXJEN1JEZEhxblNiUEJMaTlPRTFzaXhMdFlpWFZIQ0tmcFRiX2J1MHotNkFfbnRnQ29pWHdhYllCSnJEdUtUcTM5MWhQS1BYNUNvUG5PTnVMY3pYa2JIWG1RNA?oc=5)
 
@@ -390,14 +398,6 @@ Source: [Patch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGp
 2026-12-01
 
 Source: [NewsGhana](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5)
-
----
-
-### [New Web Resource Aims for Earlier Use of LAIs in Schizophrenia - Pharmacy Practice News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHVqbVI3WnBTR0NSTnYtNEFMZU84VHl3UFR0NTQ0SkJIaVRmSFVWTkt6dGJJM1hTSDhVb3NDOTJhN0R1XzFYaXptZEtwQURsbzAyYkV3Z0p4b3ViZjMtRWlqMW90bXN0VDhESkxWQW5HZlBQSjAwVWw2ZHA4THhDUDN5VzRveWNOMmNTRVRYYTgxMWQtMzNvWmpFWEJta1oyYjdCWENkZmxSU05CdzdqYjBRS3JKaUlndThVVDBFcGtpRHZBdGpIcg?oc=5)
-
-2026-11-29
-
-Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHVqbVI3WnBTR0NSTnYtNEFMZU84VHl3UFR0NTQ0SkJIaVRmSFVWTkt6dGJJM1hTSDhVb3NDOTJhN0R1XzFYaXptZEtwQURsbzAyYkV3Z0p4b3ViZjMtRWlqMW90bXN0VDhESkxWQW5HZlBQSjAwVWw2ZHA4THhDUDN5VzRveWNOMmNTRVRYYTgxMWQtMzNvWmpFWEJta1oyYjdCWENkZmxSU05CdzdqYjBRS3JKaUlndThVVDBFcGtpRHZBdGpIcg?oc=5)
 
 ---
 

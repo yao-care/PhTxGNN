@@ -3,9 +3,9 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 23 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 24 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # dementia (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Robin Williams cause of death: The Lewy body dementia diagnosis his family says changed everything about his final months - The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
 
 2026-12-28
 
 Source: [The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
+
+---
+
+### [Elderly woman with dementia falls from wheelchair, Sandwich IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0FwSldwbXFGTjlLek8yekM0aEkta2c0ZXlnMGZPUFZuUUJjZmxNRjViTU5SQTQzbkp4NzQzNW1fNkdTb0prVnc2d3dfX25RdnFUa3hEZ1NjRTYzNl9od1NnOUJKWnFncnhTRHN4UnVkakUzUU5vUFN6SWRiLTJFeVRIaWdGeG9WcmhQU1dTa3JOZjk1QmhjWkMxZ25RdENvUWNZMDZkdURvaGFJY2s2T3ZyOTNEaUdJcEdDb2pfbw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0FwSldwbXFGTjlLek8yekM0aEkta2c0ZXlnMGZPUFZuUUJjZmxNRjViTU5SQTQzbkp4NzQzNW1fNkdTb0prVnc2d3dfX25RdnFUa3hEZ1NjRTYzNl9od1NnOUJKWnFncnhTRHN4UnVkakUzUU5vUFN6SWRiLTJFeVRIaWdGeG9WcmhQU1dTa3JOZjk1QmhjWkMxZ25RdENvUWNZMDZkdURvaGFJY2s2T3ZyOTNEaUdJcEdDb2pfbw?oc=5)
 
 ---
 

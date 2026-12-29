@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 
 ## Related News (50)
 
+### [Spontaneously Ruptured Hepatocellular Carcinoma in a Patient With Initially Unrecognized Cirrhosis: A Case Report on Diagnostic Difficulties and Liver Imaging Reporting and Data System (LI-RADS) Applicability](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOWFYd0VDLVFzRVNYNWg5Zzl0TTdCX1p3VE81ZTJ1b0J0UlRKSE5CSENRd1dLODBZd0JFNzFnX0ZJUWNTd0dsd1VMX3pKZUpUdnBIdkY3WjRJS0hDYTBLZEstSzlCa1UyUlNyUVJKMWxjaldMMTJTc2FScjdWcUpON0tKNkFNQ1lFZUctbDZaV2tSazFXVmI3Y2d0aF9JYUhSUUIySjM1OFNrRklqWWs3VVB3SkpTM2NBZlhmNGNycVpMMGxTbTdoNGFreWpVRm9oQTk4TW4xaTlIWUtleGt1dDU0RGYwcVNhZmtIczJfd2NJNE03OC1rdnFvR1JJWjJzMExPOElFNGVrMFhSS1hyWUNBM1EtVkc1TlY2NndUMlBMbnJRWElDUmRxcXRIbHZLaXhuTGgzVDYyQUc5OUxFdU9Sc1NJS19JUHNENzduU3FWek1QTEZvNmlqd2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">cirrhosis</span>
+
+<span class="news-basis">Link: “cirrhosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOWFYd0VDLVFzRVNYNWg5Zzl0TTdCX1p3VE81ZTJ1b0J0UlRKSE5CSENRd1dLODBZd0JFNzFnX0ZJUWNTd0dsd1VMX3pKZUpUdnBIdkY3WjRJS0hDYTBLZEstSzlCa1UyUlNyUVJKMWxjaldMMTJTc2FScjdWcUpON0tKNkFNQ1lFZUctbDZaV2tSazFXVmI3Y2d0aF9JYUhSUUIySjM1OFNrRklqWWs3VVB3SkpTM2NBZlhmNGNycVpMMGxTbTdoNGFreWpVRm9oQTk4TW4xaTlIWUtleGt1dDU0RGYwcVNhZmtIczJfd2NJNE03OC1rdnFvR1JJWjJzMExPOElFNGVrMFhSS1hyWUNBM1EtVkc1TlY2NndUMlBMbnJRWElDUmRxcXRIbHZLaXhuTGgzVDYyQUc5OUxFdU9Sc1NJS19JUHNENzduU3FWek1QTEZvNmlqd2c?oc=5)
+
+---
+
 ### [Abbott Launches Next-Gen Alinity Anti-HCV Assay For Early Hepatitis C Detection - The Quint](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHFGcm5UcXFhSFJJWFRzbUxIYzRRU1NMdE15Q3c2bFdYbzRFdWpWLTczV3kyYkxXUjRsbkJldmVGdVpLSDNraC0tWTQzZzlUUnBQNTdHVTFzUFE3TVY0NzlNeV9EZHAtU2FFcFBpWnNVZ3FSVnRBUFNZdWhiVjJCQXdQeGdxMERBZmp4M2hidDdwd0h4WFJuRTFBeWNHOGtMX0hmZNIBsgFBVV95cUxNX0hTcS1KdkV2MW96OXA1YUhaZ2J0UFAwSlcyZTJDVlY0anlTd2JuSFFIUU4tbVR6TEpMWVlMUnRaR0FvN0otS3dtVU54cWt3dHozeTN6VnhRVE1yU0hnVWxpUnZhMDZPWG1GX0VIc0Y0bFVGS3dwTk9TYURHN0NyRzc2SDdTT0Q2RXlFVE12VVdnNUlwMDRpek1lU3l0U29ST3dFYnhKNU1yMkJrTW9WNDNR?oc=5)
 
 2026-12-29 <span class="news-indication-tag">hepatitis</span>
@@ -531,16 +541,6 @@ Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMy1RMGJiaktKajhDcDFUV2JvQXM3TlA0c1hnUUtfZThvNG9yRndqMEVYR3lrNHVSV2FYdjVidkQxcGNVV1NXWHM3SFVteUd6VUtMMWl1aVBob3dudC0takVRMHJ0aGo0NE1hb1lrbVk5cXFCMGdlZkljX2JFNFpzOFBJZURmT29CWGtxNHd0Q3drOXhjcFNWb3ZnVUpaeUtJZXI2WkhjNHRTQmgyOWQxNzJId0ZFQW1RUkVKX0UyemFkVHJRX2c?oc=5)
-
----
-
-### [New data on hepatitis B and C has been released, and the results are mixed](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [QNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
 
 ---
 

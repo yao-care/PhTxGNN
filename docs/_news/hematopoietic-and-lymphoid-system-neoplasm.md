@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 33 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 37 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (33)
+## Related News (37)
+
+### [Scoping Review Maps Distress and Care Disruption for Blood Cancer Patients](https://news.google.com/rss/articles/CBMioAFBVV95cUxOckFidmdBTkN3LXFYTHRCM0tjQ04wcG9KeGdPdkkyeUdEbVlJVzJTUjhYN3NoLUdyM25VeUk3eVU5SUU4OWxZMlZiSTROYjZMaXFaekpQTDRMZXBnUVNIVnVIaTEtYUd6WE5ZeGhjRl94clpjMUI3cjBLMXJVcGxBMUMwMkNYR2lXRXNmWWFpMl9ocDM0eldtYkJSWTlLQ0VU?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOckFidmdBTkN3LXFYTHRCM0tjQ04wcG9KeGdPdkkyeUdEbVlJVzJTUjhYN3NoLUdyM25VeUk3eVU5SUU4OWxZMlZiSTROYjZMaXFaekpQTDRMZXBnUVNIVnVIaTEtYUd6WE5ZeGhjRl94clpjMUI3cjBLMXJVcGxBMUMwMkNYR2lXRXNmWWFpMl9ocDM0eldtYkJSWTlLQ0VU?oc=5)
+
+---
+
+### [Expanding CAR-T therapy to a rare, slow-growing blood cancer - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
+
+2026-12-29
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
+
+---
+
+### [BDR Pharmaceuticals launches generic Ibrutinib for blood cancer indications - ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
+
+2026-12-29
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
+
+---
+
+### [BDR Pharma expands oncology portfolio with launch of generic Ibrutinib for four blood cancer indications - BioSpectrum India](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM2ZDV1JVLWFhWXRnWWZGbXo2TU90OUNRMXE5bnN5Rll1MWdTekdNOFhtakNaRUZwM1VqQnh6RXo3cFdkRklibGR6X1lhV0NvQzVGTHpDby1pXzdWaHNkeWw5eWE1ZURmMkRmRVNJT3pINkZTYWNnaTNodl9NemVGZjI2aFFLXzhWLURlZkpqbFVNdWUyOGxkU2Q2ZXJ0OEtpa1M5RUlHazVvX3U0b1NPR2tQN2ttUzR5THhaMjhDRFNKdmVsX2lhS2IySzhkeHoxVXRfaG5CQmpBcFNUNXROM1d1YXFpVTdQMlJiRQ?oc=5)
+
+2026-12-29
+
+Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM2ZDV1JVLWFhWXRnWWZGbXo2TU90OUNRMXE5bnN5Rll1MWdTekdNOFhtakNaRUZwM1VqQnh6RXo3cFdkRklibGR6X1lhV0NvQzVGTHpDby1pXzdWaHNkeWw5eWE1ZURmMkRmRVNJT3pINkZTYWNnaTNodl9NemVGZjI2aFFLXzhWLURlZkpqbFVNdWUyOGxkU2Q2ZXJ0OEtpa1M5RUlHazVvX3U0b1NPR2tQN2ttUzR5THhaMjhDRFNKdmVsX2lhS2IySzhkeHoxVXRfaG5CQmpBcFNUNXROM1d1YXFpVTdQMlJiRQ?oc=5)
+
+---
+
+### [Bret Hanna-Shuford’s husband and friends will run the Disney World half marathon for blood cancer research](https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2l1SUtXMEM3bGRMWTEwcjk3ZGgtZzJxZUlfQXc4dXA2c09YNnlaV2lmaXNKazl0UTVyM3pfVGhySEtUM1JIVnNHM2N4R1U3c1pWY0p0VEZRMndZTEl6MF9sRHBRZnc0VE9rWHhNVnlOcU1tcExjQlBMRkpkdlprOEY0Y2hjNEVRa1VrWGxJUWN5X00?oc=5)
+
+2026-12-29
+
+Source: [news.frombroadway.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2l1SUtXMEM3bGRMWTEwcjk3ZGgtZzJxZUlfQXc4dXA2c09YNnlaV2lmaXNKazl0UTVyM3pfVGhySEtUM1JIVnNHM2N4R1U3c1pWY0p0VEZRMndZTEl6MF9sRHBRZnc0VE9rWHhNVnlOcU1tcExjQlBMRkpkdlprOEY0Y2hjNEVRa1VrWGxJUWN5X00?oc=5)
+
+---
 
 ### [J&J blood cancer data spans three diseases](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVR1aklvd1FFNWhQdUdQWlVLS1JVTVp6Z3FuYlVJcWtqSG9wRGFqZW5sX0IwMUo3RXdpbFZ4VXdqM01NbDRtUXROQ3hrcUtPME1ja1BEb2JkcVRvWXdBZmE3Uk5BRFlVZ2pPMWh2bTY1RVRJa3ZpRTk0bDFyekw1TlJFTWhscGF1SHZZMkRBZUU4Umx3RUVfUzh3dW5WeTdmb0k0XzQ1am9xbmRLN1ptVlVjVFZqTXcxTjAxdjRIZno2T253cmVSZ3U1Tjc?oc=5)
 
@@ -299,14 +339,6 @@ Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi1wFBVV95cUx
 2026-12-04
 
 Source: [더바이오](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
-
----
-
-### [Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - Darlington & Stockton Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4OW9ma3B2bXFBRUxXaU5KQXBPcXNzWkEtODMyWVRuY2VlVUMzVlRsQ3Qzc3A2cU1DRmRTM1hPZk1BWERfazhlYU9fSEdhMFY1SFhKOTd5Z3FCd3RZdHo3YWJpWnY1RXdkeFQzcnF2azlkQ21ZeHVMRV80dUJpcE9SbDZ3YlBjLWhMcXlyLU1nVjI2TWZIaTZLUmNfU241Wk1GbmtmeXZMQ0xyZGl5Si1ZQ0ZXa2s?oc=5)
-
-2026-11-29
-
-Source: [Darlington & Stockton Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4OW9ma3B2bXFBRUxXaU5KQXBPcXNzWkEtODMyWVRuY2VlVUMzVlRsQ3Qzc3A2cU1DRmRTM1hPZk1BWERfazhlYU9fSEdhMFY1SFhKOTd5Z3FCd3RZdHo3YWJpWnY1RXdkeFQzcnF2azlkQ21ZeHVMRV80dUJpcE9SbDZ3YlBjLWhMcXlyLU1nVjI2TWZIaTZLUmNfU241Wk1GbmtmeXZMQ0xyZGl5Si1ZQ0ZXa2s?oc=5)
 
 ---
 

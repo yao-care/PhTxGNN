@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [Primary Nasopharyngeal Tuberculosis Masquerading as Recurrent Carcinoma: A Diagnostic and Therapeutic Challenge](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRU51Vmh0VVdTVGwyRGpSaXZXdF9YZmdYY3pEYUdVOU5zQjdlYlB4eWV1VWFGdG1qUkpRd2hodTNHUzgwd2h4QUJIZnJOU3V1bkVKSzdyNTRlTFQ4SG5xUzlhQVFyRVBidEd4Vk5OUm5XSFlTdVZTNHZ2RFhrbWRicjFyQl83Z0JxejY0SUhBb1cyejcxbmNxMzhxRE80bENWa0pyZUFjY1dVdHZVYndqcVRSS3VuUEFMQ0sxVE8xdnBfaFZEV2xnM3dubzlxSlAyVG5CaDJxbjhLYnRUR1BPdkEtYw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRU51Vmh0VVdTVGwyRGpSaXZXdF9YZmdYY3pEYUdVOU5zQjdlYlB4eWV1VWFGdG1qUkpRd2hodTNHUzgwd2h4QUJIZnJOU3V1bkVKSzdyNTRlTFQ4SG5xUzlhQVFyRVBidEd4Vk5OUm5XSFlTdVZTNHZ2RFhrbWRicjFyQl83Z0JxejY0SUhBb1cyejcxbmNxMzhxRE80bENWa0pyZUFjY1dVdHZVYndqcVRSS3VuUEFMQ0sxVE8xdnBfaFZEV2xnM3dubzlxSlAyVG5CaDJxbjhLYnRUR1BPdkEtYw?oc=5)
+
+---
+
+### [When Tuberculosis Is Not the Culprit: A Necrotic Lung Mass With Bronchial Cutoff Revealing Poorly Differentiated Carcinoma](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZGVLNkVvaDJrU0lmdFYzQ2w5c1c0YXdPS2hIYlpBNFJTM2JiR1Rka29JRTBUdl9DRjZRaV83RVNSMEg5OUlGa05nOEVKb1RTWVhMMFhXcE5wbmZqNW9DeWJHQzlUd1M4QXVONzVZNi1hc1dueG5fSVNUbFF3X2twemZocEFZWkNIbnFaVXNKMUNjRG5sSHByMGljcGNVNndJdmU0T1hOSkZ1RmdOMGxBSXRUZlpVMUtyT3VOZkVzZXltNTNqOGhPQ0ZKS2FGU0JLUVdXR2JXdTBnS2txUFJOMjM4RXd1enc5dGlwZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZGVLNkVvaDJrU0lmdFYzQ2w5c1c0YXdPS2hIYlpBNFJTM2JiR1Rka29JRTBUdl9DRjZRaV83RVNSMEg5OUlGa05nOEVKb1RTWVhMMFhXcE5wbmZqNW9DeWJHQzlUd1M4QXVONzVZNi1hc1dueG5fSVNUbFF3X2twemZocEFZWkNIbnFaVXNKMUNjRG5sSHByMGljcGNVNndJdmU0T1hOSkZ1RmdOMGxBSXRUZlpVMUtyT3VOZkVzZXltNTNqOGhPQ0ZKS2FGU0JLUVdXR2JXdTBnS2txUFJOMjM4RXd1enc5dGlwZw?oc=5)
+
+---
 
 ### [Vorarlberg: more red deer to die because of bovine tuberculosis - Wild beim Wild](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOExtZ28zVTR2ZTN1aGRiYU15LVdmYzNwcTVIckJCemRfZU0xUVE3S2NQc3ZJQlQ2NGgzaFplV05rbzgzMG1qS0ZHOE5tUjJQUjVuWUhucWlENlR2ZXFDREpCeDAzd0sxc01hd0hrQm5sMFBkeFh3T0dmSmR6NDFFb1NDUXdXdw?oc=5)
 

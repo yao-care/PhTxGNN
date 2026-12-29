@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
-<li class="indication-matched">obstructive lung disease<span class="indication-tag">📰 COPD</span></li>
+<li class="indication-matched">obstructive lung disease<span class="indication-tag">📰 chronic obstructive pulmonary disease</span></li>
 <li>Rienhoff syndrome</li>
 <li>respiratory malformation</li>
 </ul></li>
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQzdlYzNvTzJPVXRSOXFpX2dKTTA1QWJ4c3VrZ1JYdHI4S0s2NFY3YmN4cF9hUGZpZnpYaFYySHNmQzE4VW1WQWxQZWJ2Y1hpbWJnWFZDZnhacGRlVlZIZE5FSTB3M18tRkN5VExPYjFRUjZCR1ZWZFhuWmxpdzQ?oc=5)
+
+---
+
+### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+---
+
+### [Man with asthma and bronchitis has trouble breathing, Union City GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
 
 ---
 
@@ -77,6 +97,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPb
 
 ---
 
+### [85-year-old woman with weakness and bronchitis symptoms, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+---
+
 ### [70-year-old woman with COPD struggles to breathe at home, Pittsburgh PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlZEdmdrY29VWlAzSDVTZE9aUDNJRnZ6SVJ4eUJwaFR1QWF6dlptS2I2WEZpdGdHUzhVNjJHUDRyeXRWd1ZyejBoU2g3dUUwdUhHTHNkVnJBQ1pOMk5sc2lESzFUVzFvQkFpX0g3WC1vV0drMkZ5UTJPTklETjVZVTRkb3JyZjNTcXJJU2xQTTBTakNUb2dSbi1jX0pLazJzemZHRXJBbDJISzloNjh0X2VseUdNaXQ4TWp6b0ZGTVgwZjg3Ym9j?oc=5)
 
 2026-12-28 <span class="news-indication-tag">COPD</span>
@@ -94,6 +124,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRENBc1VZaU5BZzVpc1JKZVhEOFo0VWRRYXA0V3BZWXlDM3BubVBUR1V6b1hmMzc3YXRYcXBfVGRRS2hTdUY4R3Zxc3B3czUzQl95Y3NyNXp5Z083S0JsQnVJWDd5ODF2V1V2bnAzSTNCang2eC0zRWxOM1VIcjJKd1l6dUpUMFRwZXdWMVRTOUJ2TVRzVkM0d3FYM3FJQXhWanI3VWlMNFUyM3dvb0NEYk5WYkhYY2xhM1E?oc=5)
+
+---
+
+### [Man with bronchitis has breathing difficulty in nursing center, Minoa NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
 
 ---
 
@@ -506,46 +546,6 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBw
 <span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
-
----
-
-### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
-
----
-
-### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
-
----
-
-### [The Year COPD Biologics Stopped Being Simple](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
-
----
-
-### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
 
 ---
 

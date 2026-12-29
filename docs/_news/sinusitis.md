@@ -3,7 +3,7 @@ layout: default
 title: "sinusitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinusitis. 10 articles, 1 related drugs."
+description: "Health news about sinusitis. 11 articles, 1 related drugs."
 permalink: /news/sinusitis/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>sinusitis</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Acute sinusitis causes bulging eyes; 14-year-old boy requires emergency surgery.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm1ZeGZJQmpSZ2s4V0ZFaUI0dkgtT09qSHhDbDZiUTA3WlJUWV9nbWp3U1ZCc0UwaHZQR256cFZ0NkhiZHBRYWJFM0dUMnVHYlFjWlNlZzRVcC16SnJfZ1B4YzVTZHlsLUE3a19GMHBFME5VWVlucDE1NENyUnd3MW11Vll1eXNNNHNXbXk5RUdJWjRZ?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm1ZeGZJQmpSZ2s4V0ZFaUI0dkgtT09qSHhDbDZiUTA3WlJUWV9nbWp3U1ZCc0UwaHZQR256cFZ0NkhiZHBRYWJFM0dUMnVHYlFjWlNlZzRVcC16SnJfZ1B4YzVTZHlsLUE3a19GMHBFME5VWVlucDE1NENyUnd3MW11Vll1eXNNNHNXbXk5RUdJWjRZ?oc=5)
+
+---
 
 ### [A 14-year-old boy developed orbital abscess and proptosis as a complication of acute sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
 

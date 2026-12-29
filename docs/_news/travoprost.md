@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Travoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood</span>
+
+<span class="news-basis">Link: “high blood” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
 
 ### [Urban Zambia, Zimbabwe Study Links Obesity With Hypertension](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmIzaWVacm01bi1iRHJkYVoyM0F4WTFIeGhWNUxGeE1yeUNPQVVOaEJValJFRUpxNWF0SDBHVTlZOE9ERm5GYXg3TE84SERCdEwyZVVlQnl0dVpsMmdpcVd4OWp6cUNpMldJVS02QlF2dklwUVlKR1RYSzNYTERSZHRHaktMRVVVQS0tVA?oc=5)
 
@@ -541,16 +551,6 @@ Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [San Antonio Report](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzB5OFBRVTh5UjZYVjd2ZjlzMWFkaFIzMjUyVXpVb2pRZkJ2SW93bGFxeVU3WnRaWjUxdXdUeFdMVDJlWmtySW1yZ1ZOYzhhRHV5eW11WVhBYUU3UDcxQ1lIS1hjSVBPQjlkWURWRWtnUUtGSFNRVWpqLWFKZ2dwSWdYd1Vra3dIUEJFdWJLakZQam9tN3Naa3p0THVOODY3R2U2Q1JGWQ?oc=5)
-
----
-
-### [Medication and Home Monitoring Followed Separate Patterns in Treated Gestational Hypertension](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSm5pa09kUTlWTHJlNS1iaUxWanJZcVRwb0dvTF8xN2JyU08tRFBCdjJPQWdoYVdhX3phTjZmVEFtb1Q4N2FhU2MzS2tfeUhBWGUyZW1TYkhuV2ZzeF9SaHI2X1hwN0Rwc21RWFZUQzVPVHFjd1VEUU82dHBGTFV0a3cwSmJaeDdpcndpTzNlVmFIQ1dCSVFkUENOeVl2QlJ5ZDJFd3dSX0pRN3VGckYwLVhJVHNJemNYRWc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSm5pa09kUTlWTHJlNS1iaUxWanJZcVRwb0dvTF8xN2JyU08tRFBCdjJPQWdoYVdhX3phTjZmVEFtb1Q4N2FhU2MzS2tfeUhBWGUyZW1TYkhuV2ZzeF9SaHI2X1hwN0Rwc21RWFZUQzVPVHFjd1VEUU82dHBGTFV0a3cwSmJaeDdpcndpTzNlVmFIQ1dCSVFkUENOeVl2QlJ5ZDJFd3dSX0pRN3VGckYwLVhJVHNJemNYRWc?oc=5)
 
 ---
 

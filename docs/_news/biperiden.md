@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biperiden. 10 predicted indications."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Biperiden News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Biperiden?">
-<strong>Biperiden</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Biperiden</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Biperiden with the latest he
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Robin Williams cause of death: The Lewy body dementia diagnosis his family says changed everything about his final months - The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
 
@@ -481,16 +481,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYT
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
-
----
-
-### [Suspected Pediatric Transverse Myelitis Case Managed Without Advanced Imaging in Gaza](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5)
-
-2026-11-29 <span class="news-indication-tag">myelitis</span>
-
-<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5)
 
 ---
 

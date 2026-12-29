@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>brain stem infarction</li>
+<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (46)
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
+### [Anderson man charged with neglect after infant suffers skull fracture, brain bleed](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [WRTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
+
+---
+
+### [Priest is fighting for his life after suffering a brain haemorrhage days after meeting the Pope - Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5)
+
+---
+
+### [84-year-old with suspected brain bleed in Rockdale County, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSjFTS1l0eHNfNmF5LWYxWjFlakxMQzBQOUFOOXlHazVkdzR5V1pIMVlCLThtcm1OY2Ixc2diRWphWTFlWkp4OG5xSlpDMUR5cVljRllJRFhMYmJnU3l0WGk1NG1qUktacFNMcFpoUGlHaEZlVnQ2R19PN3pGWEtCc3ZaZ0tsMnVmLXNBaUtPZFNwbDdRVUdBYWx6ZmlYcjF6RWRzNFNHWF9JV3lUVXI0c3ZYMm90TWpXQzM5OFo4dVJja1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSjFTS1l0eHNfNmF5LWYxWjFlakxMQzBQOUFOOXlHazVkdzR5V1pIMVlCLThtcm1OY2Ixc2diRWphWTFlWkp4OG5xSlpDMUR5cVljRllJRFhMYmJnU3l0WGk1NG1qUktacFNMcFpoUGlHaEZlVnQ2R19PN3pGWEtCc3ZaZ0tsMnVmLXNBaUtPZFNwbDdRVUdBYWx6ZmlYcjF6RWRzNFNHWF9JV3lUVXI0c3ZYMm90TWpXQzM5OFo4dVJja1E?oc=5)
+
+---
+
+### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+---
+
+### [Chandkheda Man Suffers Brain Haemorrhage in Cow Attack](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [DeshGujarat](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5)
+
+---
+
+### [Ahmedabad: Chandkheda man suffers brain haemorrhage after being attacked by stray cow - The Times of India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMVJJVGhRUjZLeEVGX3JMN3hOXy1XbFdQRHRQVFhNQXpSUFNybHNsY0dxMEd3LXo5WTlWbDN4WkI5UTJzVjZJYWJTYTNUdUd1M28wa2JJUGZqRGdicWRXaWNNcXBsX0didmluOGY5R3ZDeVd2aW9QQVhlMl84TUdvWEIzQ0tvTDhyWFlCenF6SE9ZdlZnN0F1eThXSkhzMjdTZlJWZ1lvZy00TXl2M2JaWnZSdEtTbGF2bEszTUZqc0RuUXk4alNhOTZVZVN6VnpDUXZyZzlVZnhTWFlpUG1BR0tsSlh4YXpVYUtEczA1dm54SGPSAfgBQVVfeXFMTzlNMndXdE9NUkRKOFNlcEVpM014SUZtMkYycHFJeW1CZTgwTU9DcElsQ1dUdVY1UFhzNkd1NHRmbjRrdVdGY1ZfekhEMDFHeEg2YUdGc3RLM05hZ0hWaFlibi1YV0FhX2FIdG5kRW5qWGZmUmZrSHN3aHh5Y0QxU0sxOVRKUGZ3YlUwTjVoWDFJbE51T2NTMEp6T1kydkpiQVNyU2VlOHFmdUtmTS1fSGM0VTdicWtXWVd1SW56ekFWVVVTMVpZc0NBU2lPS2R6M3IzU0ZwM1dtcGlhblozTDNIZHZsc0owVTlybFd1bWRQb1dLM0J6Qlc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMVJJVGhRUjZLeEVGX3JMN3hOXy1XbFdQRHRQVFhNQXpSUFNybHNsY0dxMEd3LXo5WTlWbDN4WkI5UTJzVjZJYWJTYTNUdUd1M28wa2JJUGZqRGdicWRXaWNNcXBsX0didmluOGY5R3ZDeVd2aW9QQVhlMl84TUdvWEIzQ0tvTDhyWFlCenF6SE9ZdlZnN0F1eThXSkhzMjdTZlJWZ1lvZy00TXl2M2JaWnZSdEtTbGF2bEszTUZqc0RuUXk4alNhOTZVZVN6VnpDUXZyZzlVZnhTWFlpUG1BR0tsSlh4YXpVYUtEczA1dm54SGPSAfgBQVVfeXFMTzlNMndXdE9NUkRKOFNlcEVpM014SUZtMkYycHFJeW1CZTgwTU9DcElsQ1dUdVY1UFhzNkd1NHRmbjRrdVdGY1ZfekhEMDFHeEg2YUdGc3RLM05hZ0hWaFlibi1YV0FhX2FIdG5kRW5qWGZmUmZrSHN3aHh5Y0QxU0sxOVRKUGZ3YlUwTjVoWDFJbE51T2NTMEp6T1kydkpiQVNyU2VlOHFmdUtmTS1fSGM0VTdicWtXWVd1SW56ekFWVVVTMVpZc0NBU2lPS2R6M3IzU0ZwM1dtcGlhblozTDNIZHZsc0owVTlybFd1bWRQb1dLM0J6Qlc?oc=5)
+
+---
+
+### [Elderly woman requests hospital transport after brain bleed fall, Sandwich IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9VWWdTd2RoMFVpbmVzS1hDQmNXRVdVb2lGU3BpalVBNVpSR1lnV2R0Uzd6dGxyQjE1X1VWbTRrSkhTS2VIeDM1QjJ0eEw0Wk9tRUpXM1I3T3RJT3JUZWVzaXpKa0x5eGt1WEUzZHZldE9IcmxQeEU5aUVKRFRBdjdYcjVoaFZZZjdjald2Slo0ZWxDMEw0aWp2ajY0Z2s3M2RaMVlOa1lpWkVWLVpLNzF2cEpOVmFEdmNjaENNb2NRSjRtUnRod1Y5RXBFcU02NlZR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9VWWdTd2RoMFVpbmVzS1hDQmNXRVdVb2lGU3BpalVBNVpSR1lnV2R0Uzd6dGxyQjE1X1VWbTRrSkhTS2VIeDM1QjJ0eEw0Wk9tRUpXM1I3T3RJT3JUZWVzaXpKa0x5eGt1WEUzZHZldE9IcmxQeEU5aUVKRFRBdjdYcjVoaFZZZjdjald2Slo0ZWxDMEw0aWp2ajY0Z2s3M2RaMVlOa1lpWkVWLVpLNzF2cEpOVmFEdmNjaENNb2NRSjRtUnRod1Y5RXBFcU02NlZR?oc=5)
+
+---
 
 ### [Elderly woman dies of brain haemorrhage; son alleges murder - The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cUxORTAxZVJwZGtlUGJrM1dWaDVwczFRRmhnVDFscS11OGl3cUhUZU1kQkg1VWJPMmFaQWg5VVdjV0JYRFJsSnFaakZqVWs4WjJFS3dGanlObTBrWURZbGdSeWVMaWh4SUZUcl8xbkZmNXZsZGhURU91Y3A1d005M0JjMHdrZDJ5U1FrT1JibnNaZE05MlUyOWVxVTdYSDRBR25vVXJjWlNhbkF1NDh3OVJRaG5fRlNsWEFOa2hHSGVWUGNZMW1Ed3dMcU1fQWzSAdIBQVVfeXFMTkszRkY3MmpZVHZVdDRSQ1JiUVI5OGt3MTItRWZ0aXBJeWlDSXA4djV4dWFUTDlTZUw2SGVpcVdkeGdwbmwzMnV6SXA2RkZlQlJrZnAtNXR1cllfVlp1WHNNbUxlRXpRSXd1a0hsOGtEVV9NUWxldmtZc1p6czk3UDRxdUowRUNBRGNOR01jZ3Q1a2ZRamZuZ05Xam1kcUFCdERGNDBsM29vdTJTWm5QQ1p4VTRvdVVVa0EzV3J0Y3hNWHQ5Z2JoNVRHcUxXamFGQXBB?oc=5)
 
@@ -60,6 +140,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizAFBVV95cU
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Ahmedabad Mirror](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTVSUXc5Z3hkeGpZV2pZaE5FS0NPWlBsYVlyMTdPc0t4RmZkRkhsX0dINl9qODYxT3Y5S2tjZVFxaXRFSk5MYVFXZ2lEeXU0andaNWlUUGljaUlQZDc2OWlGTVZPTjFxenJJbW42aFY4VnRZNFlsaGVnVXA5VGFSaTg3MkxsZWVOaFY4UzZwLXo3V2VvQk1fTkZvVmpWVGp2eVBxYzFCNUNheGJLeTgtUmI4dVZFY1ktX1hRMzMzckp2UmduSzFJ?oc=5)
+
+---
+
+### [Eliquis Brain Bleed Caused Husband’s Death, Lawsuit Says - Top Class Actions](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUsyM19TTUxuNFFEN2hjMWpfUkdwMjBkWFU4X29LdDJpV0pRTl9jU29SamxaSkFieDNQMlFxYzhMNHdYekZMNlVfaFJLNlNDTXc4Q3Y1WV9kM25FTjZoMXFvcTc0R0hoWkRMZlBCcVduSnMwV2l1Z3pTekU3MTRmLUpCa1FrT2YtSjFadE5yZ3RvZ093R1FpeFNZT0hBVnR6TE1xdGc1ZWp3dDc3LTFUTS1lOWdBcWc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUsyM19TTUxuNFFEN2hjMWpfUkdwMjBkWFU4X29LdDJpV0pRTl9jU29SamxaSkFieDNQMlFxYzhMNHdYekZMNlVfaFJLNlNDTXc4Q3Y1WV9kM25FTjZoMXFvcTc0R0hoWkRMZlBCcVduSnMwV2l1Z3pTekU3MTRmLUpCa1FrT2YtSjFadE5yZ3RvZ093R1FpeFNZT0hBVnR6TE1xdGc1ZWp3dDc3LTFUTS1lOWdBcWc?oc=5)
 
 ---
 

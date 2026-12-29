@@ -3,9 +3,9 @@ layout: default
 title: "tardive dyskinesia (lingual-facial-buccal dyskinesia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 11 articles, 1 related drugs."
+description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 10 articles, 1 related drugs."
 permalink: /news/lingual-facial-buccal-dyskinesia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # tardive dyskinesia (lingual-facial-buccal dyskinesia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about tardive dyskinesia (lingual-facial-buccal dyskinesia)?">
-<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “tardive dyskinesia” 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
 
@@ -109,14 +109,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 2026-11-30
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
-
----
-
-### [Asking What Has Changed Reveals the Hidden Social Burden of Tardive Dyskinesia - Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2xxWi02SlIwQUk1cWRkaTlYM2NQcXZBdW1OcTV1bGduUUVFazB5dnNtN3VCb0VtSG16SEhZWlJROVlCWUtoeFFsXzJ1SGFBd2ZqVXktVmJjOHpWMWhzYnQtTHJUaGZwYzhCX05DdVZYc2NST3hhOVNxWEJONVlGS3BGUXFIVEp6SlZwNmVLZmd2b1poYjRmMGJHWVVaekdWZWtXUmdxUFRFMVdVdzBRZ3Z0dDB2bVU?oc=5)
-
-2026-11-29
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2xxWi02SlIwQUk1cWRkaTlYM2NQcXZBdW1OcTV1bGduUUVFazB5dnNtN3VCb0VtSG16SEhZWlJROVlCWUtoeFFsXzJ1SGFBd2ZqVXktVmJjOHpWMWhzYnQtTHJUaGZwYzhCX05DdVZYc2NST3hhOVNxWEJONVlGS3BGUXFIVEp6SlZwNmVLZmd2b1poYjRmMGJHWVVaekdWZWtXUmdxUFRFMVdVdzBRZ3Z0dDB2bVU?oc=5)
 
 ---
 

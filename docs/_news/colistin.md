@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Acute sinusitis causes bulging eyes; 14-year-old boy requires emergency surgery.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm1ZeGZJQmpSZ2s4V0ZFaUI0dkgtT09qSHhDbDZiUTA3WlJUWV9nbWp3U1ZCc0UwaHZQR256cFZ0NkhiZHBRYWJFM0dUMnVHYlFjWlNlZzRVcC16SnJfZ1B4YzVTZHlsLUE3a19GMHBFME5VWVlucDE1NENyUnd3MW11Vll1eXNNNHNXbXk5RUdJWjRZ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm1ZeGZJQmpSZ2s4V0ZFaUI0dkgtT09qSHhDbDZiUTA3WlJUWV9nbWp3U1ZCc0UwaHZQR256cFZ0NkhiZHBRYWJFM0dUMnVHYlFjWlNlZzRVcC16SnJfZ1B4YzVTZHlsLUE3a19GMHBFME5VWVlucDE1NENyUnd3MW11Vll1eXNNNHNXbXk5RUdJWjRZ?oc=5)
+
+---
 
 ### [A 14-year-old boy developed orbital abscess and proptosis as a complication of acute sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
 

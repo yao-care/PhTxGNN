@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Robin Williams cause of death: The Lewy body dementia diagnosis his family says changed everything about his final months - The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
+
+---
+
+### [Elderly woman with dementia falls from wheelchair, Sandwich IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0FwSldwbXFGTjlLek8yekM0aEkta2c0ZXlnMGZPUFZuUUJjZmxNRjViTU5SQTQzbkp4NzQzNW1fNkdTb0prVnc2d3dfX25RdnFUa3hEZ1NjRTYzNl9od1NnOUJKWnFncnhTRHN4UnVkakUzUU5vUFN6SWRiLTJFeVRIaWdGeG9WcmhQU1dTa3JOZjk1QmhjWkMxZ25RdENvUWNZMDZkdURvaGFJY2s2T3ZyOTNEaUdJcEdDb2pfbw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0FwSldwbXFGTjlLek8yekM0aEkta2c0ZXlnMGZPUFZuUUJjZmxNRjViTU5SQTQzbkp4NzQzNW1fNkdTb0prVnc2d3dfX25RdnFUa3hEZ1NjRTYzNl9od1NnOUJKWnFncnhTRHN4UnVkakUzUU5vUFN6SWRiLTJFeVRIaWdGeG9WcmhQU1dTa3JOZjk1QmhjWkMxZ25RdENvUWNZMDZkdURvaGFJY2s2T3ZyOTNEaUdJcEdDb2pfbw?oc=5)
 
 ---
 
@@ -469,26 +479,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
-
----
-
-### [World Movement Disorders Day 2026: Parkinson’s, essential tremor and other conditions explained - The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
-
-2026-11-29 <span class="news-indication-tag">movement disorders</span>
-
-<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGJlUGxyemhLX0g1YndrRW5IRDFDRFVwMEFmampTT1pDQ0JUYW1CX01QV2FCcHowbi1Zb3lwLU9rTGlaTEl1Q0psQURRanRwTGUwWTFoNUY0d1VLM3NfUG9OYnZxVlpQT3pyTkE5Y3dOOFRDWExpSkNldzViYWJmR1dPaUZFbFcxWlFfSWZlNU5WZURCSVNicW5zQjBYMWM5LUJfR2RXa05UMzZrak1KTGdtVW9ONnR2WF9rd3kta0R2WDV1Wlp0RjVabnpKZXBmZUpDT3cxZGF0dEnSAeABQVVfeXFMT0FramRhX0JTdWNsbm16TlpueXI3Rkl2MXB4eC1ObFFIbWJEUFlmY0MzUkx5eDEyVmFSQlVYVHZXNzlsU01yaWhkSE84VnREclNUb0hCZDNyWHBreTFITklLS0V3N0l3YlJxeGFxV3M1Rm02ZWZtS2c5OFQ5T0NVNEFIZ1VMN21YTEdsVEljb2x2eXpvV0dsMjR6SjAzVUNrb1FGdVczMmJYb2tOWUh3MzNKLWlCV0dxQl9tVzB0eFoycUJGcTZyWmczb2xqQXFwcXZWbDBfal9KRDNBMmliM3o?oc=5)
-
----
-
-### [Asking What Has Changed Reveals the Hidden Social Burden of Tardive Dyskinesia - Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2xxWi02SlIwQUk1cWRkaTlYM2NQcXZBdW1OcTV1bGduUUVFazB5dnNtN3VCb0VtSG16SEhZWlJROVlCWUtoeFFsXzJ1SGFBd2ZqVXktVmJjOHpWMWhzYnQtTHJUaGZwYzhCX05DdVZYc2NST3hhOVNxWEJONVlGS3BGUXFIVEp6SlZwNmVLZmd2b1poYjRmMGJHWVVaekdWZWtXUmdxUFRFMVdVdzBRZ3Z0dDB2bVU?oc=5)
-
-2026-11-29 <span class="news-indication-tag">tardive dyskinesia</span>
-
-<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2xxWi02SlIwQUk1cWRkaTlYM2NQcXZBdW1OcTV1bGduUUVFazB5dnNtN3VCb0VtSG16SEhZWlJROVlCWUtoeFFsXzJ1SGFBd2ZqVXktVmJjOHpWMWhzYnQtTHJUaGZwYzhCX05DdVZYc2NST3hhOVNxWEJONVlGS3BGUXFIVEp6SlZwNmVLZmd2b1poYjRmMGJHWVVaekdWZWtXUmdxUFRFMVdVdzBRZ3Z0dDB2bVU?oc=5)
 
 ---
 
