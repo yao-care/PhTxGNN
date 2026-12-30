@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sinusitis News"
+title: "sinus infection (sinusitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinusitis. 11 articles, 1 related drugs."
+description: "Health news about sinus infection (sinusitis). 14 articles, 1 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# sinusitis News
+# sinus infection (sinusitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about sinus infection (sinusitis)?">
+<strong>sinus infection (sinusitis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sinusitis” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sinus infection” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Rare sinus infection threatens Bengaluru woman's eyesight; surgery restores vision - The Week](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnpxSXF5RVN1eWVVOVJjSWVYd3JreWxnOFpZRk9rLVFnT0wyeWlyUURMZkxhTjFBdXY1ZjBOdFdrNGxMcXNmVzZpZm8yREkycy1Wd3R0dGJfanpPUWhfei05QUp0aFFVZnhoeTl6YjhneFNfNnFsOUJELUhIdW13ZmpUYjZTazROcjVTSmg2ZmZ6Z0x1d0Z3NTVzOE1GbnVXNkp3R3FVd0N0a01xTEowTTdiN0VrR3RHN3pEbE1JQUt6aFFhUmJ4RWFvZ9IB0AFBVV95cUxOWGZqUl9QM2dGRWt4VmIyaXJnZGZuMXJuNXhtYl9fMTNzYTdmc1dGcTZ6eFQ3Y3dVZEkyWUFFeUk4OVFBeXdIeHJQdHRPRFgzMkxyWE85VS1jeVliYjlwX2w2eDhFV1E4LTVSak9KdWZSSTRVQ1NEMnNOXzdUQnJmTTdPRzNnOVRFY21PR2xjUFh0T2xVNEd0TkJTWWtQa000bzZMdlIyM3h2Z194dUhGOGhJZHQ5bGNiaWQ2cXpwd0dZQ2RVNk9pVnpCanNKVjgz?oc=5)
+
+2026-12-29
+
+Source: [The Week](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnpxSXF5RVN1eWVVOVJjSWVYd3JreWxnOFpZRk9rLVFnT0wyeWlyUURMZkxhTjFBdXY1ZjBOdFdrNGxMcXNmVzZpZm8yREkycy1Wd3R0dGJfanpPUWhfei05QUp0aFFVZnhoeTl6YjhneFNfNnFsOUJELUhIdW13ZmpUYjZTazROcjVTSmg2ZmZ6Z0x1d0Z3NTVzOE1GbnVXNkp3R3FVd0N0a01xTEowTTdiN0VrR3RHN3pEbE1JQUt6aFFhUmJ4RWFvZ9IB0AFBVV95cUxOWGZqUl9QM2dGRWt4VmIyaXJnZGZuMXJuNXhtYl9fMTNzYTdmc1dGcTZ6eFQ3Y3dVZEkyWUFFeUk4OVFBeXdIeHJQdHRPRFgzMkxyWE85VS1jeVliYjlwX2w2eDhFV1E4LTVSak9KdWZSSTRVQ1NEMnNOXzdUQnJmTTdPRzNnOVRFY21PR2xjUFh0T2xVNEd0TkJTWWtQa000bzZMdlIyM3h2Z194dUhGOGhJZHQ5bGNiaWQ2cXpwd0dZQ2RVNk9pVnpCanNKVjgz?oc=5)
+
+---
 
 ### [Acute sinusitis causes bulging eyes; 14-year-old boy requires emergency surgery.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm1ZeGZJQmpSZ2s4V0ZFaUI0dkgtT09qSHhDbDZiUTA3WlJUWV9nbWp3U1ZCc0UwaHZQR256cFZ0NkhiZHBRYWJFM0dUMnVHYlFjWlNlZzRVcC16SnJfZ1B4YzVTZHlsLUE3a19GMHBFME5VWVlucDE1NENyUnd3MW11Vll1eXNNNHNXbXk5RUdJWjRZ?oc=5)
 
@@ -45,6 +61,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm
 2026-12-29
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
+
+---
+
+### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+2026-12-28
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
 
 ---
 

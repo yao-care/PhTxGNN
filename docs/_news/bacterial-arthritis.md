@@ -3,9 +3,9 @@ layout: default
 title: "septic arthritis (bacterial arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about septic arthritis (bacterial arthritis). 1 articles, 4 related drugs."
+description: "Health news about septic arthritis (bacterial arthritis). 2 articles, 4 related drugs."
 permalink: /news/bacterial-arthritis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-30
 ---
 
 # septic arthritis (bacterial arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about septic arthritis (bacterial arthritis)?">
-<strong>septic arthritis (bacterial arthritis)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>septic arthritis (bacterial arthritis)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “septic arthritis” an
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

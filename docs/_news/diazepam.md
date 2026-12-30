@@ -134,6 +134,16 @@ Source: [GB News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzBkZUVoc
 
 ---
 
+### [Man reports blackouts and sleeplessness at gas station, Kansas City KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “sleeplessness” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
+
+---
+
 ### [Daddy sleeplessness - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5)
 
 2026-12-24 <span class="news-indication-tag">sleeplessness</span>
@@ -545,16 +555,6 @@ Then over Christmas 2020, her brother, who is a consultant in anaesthetics and n
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJSnhCZ2RjajJnTHkzb1ByQVV2cmxJQy0tbF9weUhHLXhQZXZCbl9kdTBwVFlsaFMxUTA0RTY3Y1BGRl9yYzhWQk42Z3hJc3VkTjRSNG1DY012OUdUSk5zYlprY1hFR3FIN0ZCc3R0YUlqQWJKQVdsajhhQ3VsZjZOWldWZXJpNndmQ3JLY18tUTAzZFF5QkVPRVJOTzVkMGVWamF6V2xjMkF1d1JwcW4wYUNCVWZ2LXhqaDVHMk9uRlAyeldfYWY2ZHVyc0Y5U0JpMk1ycUk3MXZKeg?oc=5)
-
----
-
-### [Beyond Stimulants for ADHD: Orexin Agonists - Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
 
 ---
 

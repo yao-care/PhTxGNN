@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dandruff</span>
+
+<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
+
+---
 
 ### [Snow on your shoulders? Winter flakes aren’t always dandruff](https://news.google.com/rss/articles/CBMidkFVX3lxTE1STVFlRklNZV9mN0RSWUtrc0pZZFp3LV9QUGRJSmVtVFZWUmJoVDAzV2kyNTFwOUx3azVkQXY0aU9vNzl5UmdnbjB2RDBZOTVCRzdxOUx4dDRSc2NadkhlWjlQa0dTeHFJZVQtdGpFQVU4N1A1NnfSAXtBVV95cUxNSU9tOUxaSUxoSk9qdzVRV2VUSGE0NzlzMEpRY040VWpZWDg3NW1qXzkwUm9UYnFHMGtHeFZhR1oyYUY1UzNidzd6b3c2RlQ2N3FqRWNKMlZpaWtoanZ3UjZOVmRQT3BiZTFWaGRwZ2pLcVpsMmxFOG42TzA?oc=5)
 

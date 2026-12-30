@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (23)
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">bronchitis</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
 
 ### [From heartbreak to purpose: Raising awareness about Chagas disease in canines](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [SouthTexasNews.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
+
+---
+
+### [Rare sinus infection threatens Bengaluru woman's eyesight; surgery restores vision - The Week](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnpxSXF5RVN1eWVVOVJjSWVYd3JreWxnOFpZRk9rLVFnT0wyeWlyUURMZkxhTjFBdXY1ZjBOdFdrNGxMcXNmVzZpZm8yREkycy1Wd3R0dGJfanpPUWhfei05QUp0aFFVZnhoeTl6YjhneFNfNnFsOUJELUhIdW13ZmpUYjZTazROcjVTSmg2ZmZ6Z0x1d0Z3NTVzOE1GbnVXNkp3R3FVd0N0a01xTEowTTdiN0VrR3RHN3pEbE1JQUt6aFFhUmJ4RWFvZ9IB0AFBVV95cUxOWGZqUl9QM2dGRWt4VmIyaXJnZGZuMXJuNXhtYl9fMTNzYTdmc1dGcTZ6eFQ3Y3dVZEkyWUFFeUk4OVFBeXdIeHJQdHRPRFgzMkxyWE85VS1jeVliYjlwX2w2eDhFV1E4LTVSak9KdWZSSTRVQ1NEMnNOXzdUQnJmTTdPRzNnOVRFY21PR2xjUFh0T2xVNEd0TkJTWWtQa000bzZMdlIyM3h2Z194dUhGOGhJZHQ5bGNiaWQ2cXpwd0dZQ2RVNk9pVnpCanNKVjgz?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinus infection</span>
+
+<span class="news-basis">Link: “sinus infection” → predicted indication “sinusitis” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnpxSXF5RVN1eWVVOVJjSWVYd3JreWxnOFpZRk9rLVFnT0wyeWlyUURMZkxhTjFBdXY1ZjBOdFdrNGxMcXNmVzZpZm8yREkycy1Wd3R0dGJfanpPUWhfei05QUp0aFFVZnhoeTl6YjhneFNfNnFsOUJELUhIdW13ZmpUYjZTazROcjVTSmg2ZmZ6Z0x1d0Z3NTVzOE1GbnVXNkp3R3FVd0N0a01xTEowTTdiN0VrR3RHN3pEbE1JQUt6aFFhUmJ4RWFvZ9IB0AFBVV95cUxOWGZqUl9QM2dGRWt4VmIyaXJnZGZuMXJuNXhtYl9fMTNzYTdmc1dGcTZ6eFQ3Y3dVZEkyWUFFeUk4OVFBeXdIeHJQdHRPRFgzMkxyWE85VS1jeVliYjlwX2w2eDhFV1E4LTVSak9KdWZSSTRVQ1NEMnNOXzdUQnJmTTdPRzNnOVRFY21PR2xjUFh0T2xVNEd0TkJTWWtQa000bzZMdlIyM3h2Z194dUhGOGhJZHQ5bGNiaWQ2cXpwd0dZQ2RVNk9pVnpCanNKVjgz?oc=5)
 
 ---
 
@@ -71,6 +91,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm
 <span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWtpcnRmckZVSF9sUEhmT0dndlBsQll3ZG9aOGI3aEE5MkpLV3E2ai02Q3R0VU1pbTE2YnB6WGY3eDdiUk8yWkpmX3YtalFlcWZJNU9BTEMybS1kUTJnTVRyMkhVU1FGN0twUjhtOTdrOGRBVE8xdllKQjdqbUs4YzZBZmJZSUZnS01qWFp6bVJpRzM5?oc=5)
+
+---
+
+### [Endoscopic skull base surgery for invasive fungal sinusitis: A clinical case report](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51ZEd0SldpdmQ2dFlBYUxWb0h5VUk5d0xBQ192RjR4Rlc5ZlExdmR1cm9CempHS1hGc0tDakQtcWp2MzFRZDFxSXk3ZGpsVXBBY3ZXYnhiTGpTdXJS?oc=5)
 
 ---
 

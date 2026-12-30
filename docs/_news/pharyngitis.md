@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 9 articles, 6 related drugs."
+description: "Health news about sore throat (pharyngitis). 10 articles, 6 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “sore throat” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Sore throat, may kaugnayan ba sa lagay ng puso?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
+
+2026-12-30
+
+Source: [ABS-CBN](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
+
+---
 
 ### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
 

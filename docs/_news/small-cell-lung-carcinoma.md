@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 4 articles, 6 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 6 articles, 6 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [SINCE-01 Reports 29.6-Month Median PFS With Sintilimab and Concurrent Chemoradiotherapy in Limited-Stage Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wNVM2THV6dzJmN0FVMG0xOVdDcW0yXzl4cWc4M2huZmRBOVNtN1RuVkFMdm45R0ZYOVpnZjNpaDVoNWxTS2V2OHYtQkxkUUR0NllWTjBmZw?oc=5)
+
+2026-12-30
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wNVM2THV6dzJmN0FVMG0xOVdDcW0yXzl4cWc4M2huZmRBOVNtN1RuVkFMdm45R0ZYOVpnZjNpaDVoNWxTS2V2OHYtQkxkUUR0NllWTjBmZw?oc=5)
+
+---
+
+### [Weighing New Maintenance Options in Small Cell Lung Cancer - Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
+
+2026-12-30
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
+
+---
 
 ### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
 

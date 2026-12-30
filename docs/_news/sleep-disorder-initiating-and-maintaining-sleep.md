@@ -3,9 +3,9 @@ layout: default
 title: "sleeplessness (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 6 articles, 2 related drugs."
+description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 7 articles, 2 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # sleeplessness (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about sleeplessness (sleep disorder, initiating and maintaining sleep)?">
-<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “sleeplessness” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Man reports blackouts and sleeplessness at gas station, Kansas City KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXc5OWtTZV9mdEZrZUJBNUxsZU1YLW5KcHRFNnRVRWswZGQwOUNqNTNpZE51dFBoUTFnZ2ZGZ0dMNXVydWZrX1FYRkoyTzRRTFc3Mll1LWJGNXBXc1NPRHBDc1ZISWotUU9RaWhUYzFYVVU4WGhTVkMxakFKMUJ4VWhwbGhQY2lmZXM3TFNpczlMVFFUVUdqanV5b2JHTHlXQzEyWDExSExJd2M1TW1RR0h3SjFzQTA2MUZPendXeXVBUXhpclBsSkNTbFQ?oc=5)
+
+---
 
 ### [Daddy sleeplessness - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5)
 

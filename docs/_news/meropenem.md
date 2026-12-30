@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Meropenem News
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+---
+
+### [Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">septic arthritis</span>
+
+<span class="news-basis">Link: “septic arthritis” → predicted indication “bacterial arthritis” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
 
 ---
 
@@ -228,16 +238,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUh
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
-
----
-
-### [Quick takes: 2nd avian flu case in Oregon, alternative gonorrhea treatment, dengue in Florida, Japanese encephalitis vaccine - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWxPM1VyUUtaalRyTTZxYjFVUTRaRTlWR2hmSDFsV2xDYjdPaDFWd3VLR096eDBxVml0ZXE2V2NjT01TNENIMXllNEFUeXRfNVhya1NkZVg3c3QyMGRZemFyYXoyeTc0UFRhMEFGMVFPVF9QM1V3T3VjZXFDQ1BnQWd0VGRkV1JwLU1wcGxFWEg2dlIyZ3B3cURHSGhwbFJtTklncHIxQ2FTeEVaSFNuekJBX0J4Y3pjckZDdUtjeEZJSkEycDRYVEIxWk9id1dmazRZZkw5WXZqbm95VXBqeFdfYzBMOU84T1ZoY0p3Zjh5ZWFyQk5aOA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">gonorrhea</span>
-
-<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWxPM1VyUUtaalRyTTZxYjFVUTRaRTlWR2hmSDFsV2xDYjdPaDFWd3VLR096eDBxVml0ZXE2V2NjT01TNENIMXllNEFUeXRfNVhya1NkZVg3c3QyMGRZemFyYXoyeTc0UFRhMEFGMVFPVF9QM1V3T3VjZXFDQ1BnQWd0VGRkV1JwLU1wcGxFWEg2dlIyZ3B3cURHSGhwbFJtTklncHIxQ2FTeEVaSFNuekJBX0J4Y3pjckZDdUtjeEZJSkEycDRYVEIxWk9id1dmazRZZkw5WXZqbm95VXBqeFdfYzBMOU84T1ZoY0p3Zjh5ZWFyQk5aOA?oc=5) · [CIDRAP](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnJMb2JsRTdqSVdJZERNRWZId0xZQllNdDQtSTlUR2R0ZzdLY09UY2JPblRsMXRCbzJSSlBqbU5xd1ltc1U2UkFYTU5JNDNicjBMblU4QjM5Xy05blZoUTJCMUNDUGVmX0VqUVA5YTlxLVF1N3NGdTZEQmpCWUNCVU1xMVVRUlBQZm9Ib3FJeE4zY250TG5HYlhzeTUxRnpIVU43SEZiMmJjZnozaS1vOUN6LTZvQUR6MWdnWVJ3?oc=5)
 
 ---
 

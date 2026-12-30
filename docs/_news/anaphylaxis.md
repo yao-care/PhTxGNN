@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaphylactic reaction (anaphylaxis) News"
+title: "severe allergic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic reaction (anaphylaxis). 26 articles, 3 related drugs."
+description: "Health news about severe allergic reaction (anaphylaxis). 30 articles, 3 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
-# anaphylactic reaction (anaphylaxis) News
+# severe allergic reaction (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaphylactic reaction (anaphylaxis)?">
-<strong>anaphylactic reaction (anaphylaxis)</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
+<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>30 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaphylactic reaction” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “severe allergic reaction” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,45 @@ This page brings together the latest health news about “anaphylactic reaction�
 </ul>
 </div>
 
-## Related News (26)
+## Related News (30)
+
+### [Person with severe allergic reaction at Brandywine St SE, Washington DC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
+
+---
+
+### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+---
+
+### [Man suffers severe allergic reaction after eating eggs, Delaware OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU0zOHR2djMyMEZYd1VUUENzM2ZKTmM5cmtXTXF5MnFyRmtYMDBOZ3JGVDRlSFRHM3NaWFpWT0xRallNTTRqQUVFeGdXalZjU19XRHVLdFRWWEFBSmNRZ2RsLXNhNHZyRHhGWVFWaHRycUZRWWZyNkNvakswY01FTVBxLUVJd0ptZ1ZKeXEzelVqUkpGX3BOZDZlazB4dHhpR0RIRUhGOHRUS1Q4eFZrM2hWaVNMVkxYZndRTlcyaHRnVEhlYVYwOQ?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU0zOHR2djMyMEZYd1VUUENzM2ZKTmM5cmtXTXF5MnFyRmtYMDBOZ3JGVDRlSFRHM3NaWFpWT0xRallNTTRqQUVFeGdXalZjU19XRHVLdFRWWEFBSmNRZ2RsLXNhNHZyRHhGWVFWaHRycUZRWWZyNkNvakswY01FTVBxLUVJd0ptZ1ZKeXEzelVqUkpGX3BOZDZlazB4dHhpR0RIRUhGOHRUS1Q4eFZrM2hWaVNMVkxYZndRTlcyaHRnVEhlYVYwOQ?oc=5)
+
+---
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
 2026-12-25
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [Sebastian suffers a severe allergic reaction. Marianne vows to finalize the divorce. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUk4xMm1rdWNlQW4wQTFuZzY3RW9xRjNRUkRuQ3AtRjlJQnJ6Z0RBZVpzdmNqNW1kOGk2VnprVnRZT0pWQWp0WF9vSmNKSVVHcUpIWjN1bVRORjhiZG5VeHoxcHF6R2dnWWN5RzYwSHJ3RmdiNzBnLWVvSlV3SGJQd08zVmFTLVVVVDRTbm5ZWDJ5d3IyXzQ1MGJRbWlGd0xmNkYtaXZ4UnNuZ183YUhYQVZfU2RDTTM4Q1BrN2tDSkNSQ3M2LWxaMDh0cW45YXM4dTJRbkFTcEtXWkVIcFBNdDF6TC1maV9EdXg5Ng?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUk4xMm1rdWNlQW4wQTFuZzY3RW9xRjNRUkRuQ3AtRjlJQnJ6Z0RBZVpzdmNqNW1kOGk2VnprVnRZT0pWQWp0WF9vSmNKSVVHcUpIWjN1bVRORjhiZG5VeHoxcHF6R2dnWWN5RzYwSHJ3RmdiNzBnLWVvSlV3SGJQd08zVmFTLVVVVDRTbm5ZWDJ5d3IyXzQ1MGJRbWlGd0xmNkYtaXZ4UnNuZ183YUhYQVZfU2RDTTM4Q1BrN2tDSkNSQ3M2LWxaMDh0cW45YXM4dTJRbkFTcEtXWkVIcFBNdDF6TC1maV9EdXg5Ng?oc=5)
 
 ---
 

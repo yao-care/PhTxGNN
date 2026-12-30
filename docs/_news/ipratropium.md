@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (40)
+
+### [Sore throat, may kaugnayan ba sa lagay ng puso?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
+
+2026-12-30 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [ABS-CBN](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
+
+---
+
+### [Person with severe allergic reaction at Brandywine St SE, Washington DC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
+
+---
+
+### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+---
 
 ### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
 
@@ -63,6 +93,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Man suffers severe allergic reaction after eating eggs, Delaware OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU0zOHR2djMyMEZYd1VUUENzM2ZKTmM5cmtXTXF5MnFyRmtYMDBOZ3JGVDRlSFRHM3NaWFpWT0xRallNTTRqQUVFeGdXalZjU19XRHVLdFRWWEFBSmNRZ2RsLXNhNHZyRHhGWVFWaHRycUZRWWZyNkNvakswY01FTVBxLUVJd0ptZ1ZKeXEzelVqUkpGX3BOZDZlazB4dHhpR0RIRUhGOHRUS1Q4eFZrM2hWaVNMVkxYZndRTlcyaHRnVEhlYVYwOQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU0zOHR2djMyMEZYd1VUUENzM2ZKTmM5cmtXTXF5MnFyRmtYMDBOZ3JGVDRlSFRHM3NaWFpWT0xRallNTTRqQUVFeGdXalZjU19XRHVLdFRWWEFBSmNRZ2RsLXNhNHZyRHhGWVFWaHRycUZRWWZyNkNvakswY01FTVBxLUVJd0ptZ1ZKeXEzelVqUkpGX3BOZDZlazB4dHhpR0RIRUhGOHRUS1Q4eFZrM2hWaVNMVkxYZndRTlcyaHRnVEhlYVYwOQ?oc=5)
+
+---
+
 ### [Woman with sore throat, fever, and weakness transported to ER, Kansas City MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFBOalFKZU1HU0lfdmlDUFpfczZoOWY2eG44a0tJQXZqOE1hVEVVN1pkeHJCRUFpRkhhRG91RFE4b3JMUGlGMVh1VXdjQ2s0UUFYZEl6cm40OXNBbWhhdDRzNmhpb0VObHB3QzVJZ00zNnRxUkFyNUtfWlBrbkhJZ0dpYTRjc1NhQ0ZhQnZJZGkyRzl0eEJrOVpLbjdyUWpOVk5QelhTdWlRUWhEQTZzellBeDNwVVJjZ0xIU2M2YVpfU3lFUF9zajNpMnl3VWRJVUZV?oc=5)
 
 2026-12-25 <span class="news-indication-tag">sore throat</span>
@@ -80,6 +120,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [Sebastian suffers a severe allergic reaction. Marianne vows to finalize the divorce. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUk4xMm1rdWNlQW4wQTFuZzY3RW9xRjNRUkRuQ3AtRjlJQnJ6Z0RBZVpzdmNqNW1kOGk2VnprVnRZT0pWQWp0WF9vSmNKSVVHcUpIWjN1bVRORjhiZG5VeHoxcHF6R2dnWWN5RzYwSHJ3RmdiNzBnLWVvSlV3SGJQd08zVmFTLVVVVDRTbm5ZWDJ5d3IyXzQ1MGJRbWlGd0xmNkYtaXZ4UnNuZ183YUhYQVZfU2RDTTM4Q1BrN2tDSkNSQ3M2LWxaMDh0cW45YXM4dTJRbkFTcEtXWkVIcFBNdDF6TC1maV9EdXg5Ng?oc=5)
+
+2026-12-24 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUk4xMm1rdWNlQW4wQTFuZzY3RW9xRjNRUkRuQ3AtRjlJQnJ6Z0RBZVpzdmNqNW1kOGk2VnprVnRZT0pWQWp0WF9vSmNKSVVHcUpIWjN1bVRORjhiZG5VeHoxcHF6R2dnWWN5RzYwSHJ3RmdiNzBnLWVvSlV3SGJQd08zVmFTLVVVVDRTbm5ZWDJ5d3IyXzQ1MGJRbWlGd0xmNkYtaXZ4UnNuZ183YUhYQVZfU2RDTTM4Q1BrN2tDSkNSQ3M2LWxaMDh0cW45YXM4dTJRbkFTcEtXWkVIcFBNdDF6TC1maV9EdXg5Ng?oc=5)
 
 ---
 

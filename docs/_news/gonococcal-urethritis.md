@@ -3,9 +3,9 @@ layout: default
 title: "gonorrhoea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 7 articles, 6 related drugs."
+description: "Health news about gonorrhoea (gonococcal urethritis). 6 articles, 6 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # gonorrhoea (gonococcal urethritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>7 news articles</strong> and 6 related drugs.
+<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “gonorrhoea” and list
 </ul>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 
@@ -88,14 +88,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUh
 2026-11-30
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
-
----
-
-### [Quick takes: 2nd avian flu case in Oregon, alternative gonorrhea treatment, dengue in Florida, Japanese encephalitis vaccine - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWxPM1VyUUtaalRyTTZxYjFVUTRaRTlWR2hmSDFsV2xDYjdPaDFWd3VLR096eDBxVml0ZXE2V2NjT01TNENIMXllNEFUeXRfNVhya1NkZVg3c3QyMGRZemFyYXoyeTc0UFRhMEFGMVFPVF9QM1V3T3VjZXFDQ1BnQWd0VGRkV1JwLU1wcGxFWEg2dlIyZ3B3cURHSGhwbFJtTklncHIxQ2FTeEVaSFNuekJBX0J4Y3pjckZDdUtjeEZJSkEycDRYVEIxWk9id1dmazRZZkw5WXZqbm95VXBqeFdfYzBMOU84T1ZoY0p3Zjh5ZWFyQk5aOA?oc=5)
-
-2026-11-30
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWxPM1VyUUtaalRyTTZxYjFVUTRaRTlWR2hmSDFsV2xDYjdPaDFWd3VLR096eDBxVml0ZXE2V2NjT01TNENIMXllNEFUeXRfNVhya1NkZVg3c3QyMGRZemFyYXoyeTc0UFRhMEFGMVFPVF9QM1V3T3VjZXFDQ1BnQWd0VGRkV1JwLU1wcGxFWEg2dlIyZ3B3cURHSGhwbFJtTklncHIxQ2FTeEVaSFNuekJBX0J4Y3pjckZDdUtjeEZJSkEycDRYVEIxWk9id1dmazRZZkw5WXZqbm95VXBqeFdfYzBMOU84T1ZoY0p3Zjh5ZWFyQk5aOA?oc=5) · [CIDRAP](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnJMb2JsRTdqSVdJZERNRWZId0xZQllNdDQtSTlUR2R0ZzdLY09UY2JPblRsMXRCbzJSSlBqbU5xd1ltc1U2UkFYTU5JNDNicjBMblU4QjM5Xy05blZoUTJCMUNDUGVmX0VqUVA5YTlxLVF1N3NGdTZEQmpCWUNCVU1xMVVRUlBQZm9Ib3FJeE4zY250TG5HYlhzeTUxRnpIVU43SEZiMmJjZnozaS1vOUN6LTZvQUR6MWdnWVJ3?oc=5)
 
 ---
 
