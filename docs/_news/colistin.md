@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colistin. 10 predicted indications."
 permalink: /news/colistin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Colistin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [From heartbreak to purpose: Raising awareness about Chagas disease in canines](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [SouthTexasNews.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
+
+---
 
 ### [Acute sinusitis causes bulging eyes; 14-year-old boy requires emergency surgery.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmI3Sm1ZeGZJQmpSZ2s4V0ZFaUI0dkgtT09qSHhDbDZiUTA3WlJUWV9nbWp3U1ZCc0UwaHZQR256cFZ0NkhiZHBRYWJFM0dUMnVHYlFjWlNlZzRVcC16SnJfZ1B4YzVTZHlsLUE3a19GMHBFME5VWVlucDE1NENyUnd3MW11Vll1eXNNNHNXbXk5RUdJWjRZ?oc=5)
 

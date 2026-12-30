@@ -3,9 +3,9 @@ layout: default
 title: "cluster headache (trigeminal autonomic cephalalgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cluster headache (trigeminal autonomic cephalalgia). 3 articles, 7 related drugs."
+description: "Health news about cluster headache (trigeminal autonomic cephalalgia). 2 articles, 7 related drugs."
 permalink: /news/trigeminal-autonomic-cephalalgia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-30
 ---
 
 # cluster headache (trigeminal autonomic cephalalgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about cluster headache (trigeminal autonomic cephalalgia)?">
-<strong>cluster headache (trigeminal autonomic cephalalgia)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
+<strong>cluster headache (trigeminal autonomic cephalalgia)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “cluster headache” an
 </ul>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
 
@@ -50,14 +50,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZz
 2026-12-01
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
----
-
-### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
-
-2026-11-30
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (16)
+
+### [College football has its warts, but the playoff gets one thing right - New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+---
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
+
+### [Leland Wart](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5)
+
+2026-12-25 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [FloWrestling](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5)
+
+---
 
 ### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
 
@@ -61,6 +91,16 @@ Source: [https://unpublished.ca/](https://news.google.com/rss/articles/CBMiuAFBV
 <span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [CP24](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQclVncXZkeV84Yjl3RTAyOG1BdVJhdFBqQ0d5N2k0bkxJYnp4a3hzWmJlRmt4cUt2NUxMb2pnZUFYSjh5UkRVNVFDdU0zNC1KN21XaTJZdC1la0NoRHN3RjUweE44RnlhdmF6QmRPdU1VM0JGd0FTb3pTOXBhdW5sVUhYXzliNDVwM2ZRalBVVXBtM1NyUHRlbWkyV1BBMTF5UkdwVHdqdW4?oc=5) · [CTV News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjVHMzBGTExYZ2lpX19JZ0tacEdMRzlJUFkxR2tjek10c2pyQ2VBU0VWQVl4OGpSYlFDUzMyeXhjV1ZhN29HclVfUmU3d0JuVmEwTllzTjVReVRBY3BPLUM2Nm56UTZ2YVhweml3dzRzWkRGTUdWa1J0MEhUUDc5X3F6ZHB2Tlp3Wmw5UEJ1a1hKSWtjOVUyeThxZl9LaHV1Wk9v?oc=5)
+
+---
+
+### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasol. 1 predicted indications."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Clobetasol News
@@ -82,6 +82,16 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMidEFVX3lxTE9KYUsyWGFj
 <span class="news-basis">Link: “carcinoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdGFyLW9VeTZOTWU0MmRjYmw5ejZzZGw0anY3Q2FYS3h2X2l0c0tCR0VjTzBtSGM5UUNNYjBNeUdCYmZZbG16ZjBRV0NzMkVNaHhnVjJoTW5rWE8wSDJvV1BsNkt5UHhlQlJBSk5oRGQ2SzFxNVItTUtzWlhDMVFoaExRUE9KYy1aaWVMczdlUDJnc2s4SWZ0S1d0OG1FZFJ3bDNnQnI2TDNfZU9GQkZUOHNvdW83X1FoeTFFYXpQZlE3T1MyeWtUempKRFlzQktwQmwxelNFdklwT2FFTEJNN1BUdV8?oc=5)
+
+---
+
+### [Correcting vitamin D deficiency could reduce cancer deaths by 13%, study finds - Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5)
 
 ---
 
@@ -225,6 +235,16 @@ Source: [GreaterGood](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ
 
 ---
 
+### [Correcting Vitamin D Deficiency Could Cut Cancer Deaths By 13%](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
+
+---
+
 ### [2026 in Review: Breast Cancer's Biggest Approvals, Trials, and Voices](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -265,6 +285,16 @@ Source: [The Detroit News](https://news.google.com/rss/articles/CBMi5wFBVV95cUxN
 
 ---
 
+### [Study Links Vitamin D Deficit to Higher Cancer Mortality Risk](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wUUVvNDRZRUR0VkdMY2pOakRLM0ZZcDNqMzZkTnJPV3hNSDFGUXFISnlSckt5Vno0SlJVclhkYnkyVzkzcENUVnJvOHpTeWl5cmNTMEJSVVEzR3VaWmtKWVFB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wUUVvNDRZRUR0VkdMY2pOakRLM0ZZcDNqMzZkTnJPV3hNSDFGUXFISnlSckt5Vno0SlJVclhkYnkyVzkzcENUVnJvOHpTeWl5cmNTMEJSVVEzR3VaWmtKWVFB?oc=5)
+
+---
+
 ### [BDR Pharmaceuticals launches generic Ibrutinib for blood cancer indications - ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -302,6 +332,26 @@ Source: [New Scientist](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEl
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3E1YnJQU2h0bVhRM3B6VzU4T20tOFRyQWQ1MkdxWThabUdxYTB1b3RNc2Y5Tk11U1FSc19vdldCR2hKaHd4ZEN0eVlCOE52c0c4ZWN4YUFleFdya3NfampUMGVFVEh2RDk1c2lWQTNPMjZVY1FwRm1VMUt3S29oYmtqY2lTYW9hVmQxOUlpQ3NEX0pBUjNYbUNqRE9WNHA1aW9UUzhoamhSMXFT?oc=5)
+
+---
+
+### [Herman Brenner’s Study Finds Correcting Vitamin D Deficiency Cuts Cancer Deaths by 13%](https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2VyVlpuc0xreW9ZSGNVdlJZQ0NWY1VlYmJoZzVFUzMtNzcyN1NIMDlnQkloM05VemJXaDlQc3lzQVlDZ2dHbTZPbFdTWk4tYzZFd1Q2dnpyRU9QcC1PWVh5ME1UQTVCdDhOMVA5SVVGUTc2X3g1ZUF4SmgwVmFKeU11cmFITmNDZHZLOGN6NzNsUGZMeU9ZaG1Ta3B0RjlFMUNqMVRwZGtQUDFqOV92UGNVeUNzNHpmdXfSAb8BQVVfeXFMTjhOaGV4c1otS3o1M08ydVR2eVBDLW12a0h5QW40WW1GNmVxdkhJNjZlYUpsNFMwZFo2U1ZpbzRmMkZLMkdfWWQxcExUNlg4RVc0b0Uwc1ZmNTN4U1RnR1FBS3Q2Y3FYZTVsNjdqdENTTjdCY1lkWkxVaC1jXzYyUWxLRk5Oa2JnWmtES0I4SlRKdWt4ajdwRzF1TGcxdURxR3BzcU0zQTBabkk5cFlScG1Ob216RjZOb2EwYlJ3d0k?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2VyVlpuc0xreW9ZSGNVdlJZQ0NWY1VlYmJoZzVFUzMtNzcyN1NIMDlnQkloM05VemJXaDlQc3lzQVlDZ2dHbTZPbFdTWk4tYzZFd1Q2dnpyRU9QcC1PWVh5ME1UQTVCdDhOMVA5SVVGUTc2X3g1ZUF4SmgwVmFKeU11cmFITmNDZHZLOGN6NzNsUGZMeU9ZaG1Ta3B0RjlFMUNqMVRwZGtQUDFqOV92UGNVeUNzNHpmdXfSAb8BQVVfeXFMTjhOaGV4c1otS3o1M08ydVR2eVBDLW12a0h5QW40WW1GNmVxdkhJNjZlYUpsNFMwZFo2U1ZpbzRmMkZLMkdfWWQxcExUNlg4RVc0b0Uwc1ZmNTN4U1RnR1FBS3Q2Y3FYZTVsNjdqdENTTjdCY1lkWkxVaC1jXzYyUWxLRk5Oa2JnWmtES0I4SlRKdWt4ajdwRzF1TGcxdURxR3BzcU0zQTBabkk5cFlScG1Ob216RjZOb2EwYlJ3d0k?oc=5)
+
+---
+
+### [From a small, painless bump, the man discovered he had penile cancer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
 
 ---
 
@@ -352,6 +402,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUD
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [news.frombroadway.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2l1SUtXMEM3bGRMWTEwcjk3ZGgtZzJxZUlfQXc4dXA2c09YNnlaV2lmaXNKazl0UTVyM3pfVGhySEtUM1JIVnNHM2N4R1U3c1pWY0p0VEZRMndZTEl6MF9sRHBRZnc0VE9rWHhNVnlOcU1tcExjQlBMRkpkdlprOEY0Y2hjNEVRa1VrWGxJUWN5X00?oc=5)
+
+---
+
+### [Vitamin D may lower cancer deaths only in people who are deficient, according to a new model - Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNVRPVndwckpBaUFORmpYUEowSVcxZVBVREc2TTIxUnU4MUQ1Ym9mUzJwYk5VZ3RkOE94UnhyeDBlUXlISEx0Q0NsS2s1UTRpV05pdzZ1UDhoNUlRWFVWSFM0OXVBUTlBdmZidS1zdkZmLVp5VTNkR0t5S0Z5cUh3WUJEeDAyS25pOHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNVRPVndwckpBaUFORmpYUEowSVcxZVBVREc2TTIxUnU4MUQ1Ym9mUzJwYk5VZ3RkOE94UnhyeDBlUXlISEx0Q0NsS2s1UTRpV05pdzZ1UDhoNUlRWFVWSFM0OXVBUTlBdmZidS1zdkZmLVp5VTNkR0t5S0Z5cUh3WUJEeDAyS25pOHc?oc=5)
 
 ---
 
@@ -415,6 +475,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE8waFR3UE1
 
 ---
 
+### [Correcting Vitamin D Deficiency May Reduce Cancer Deaths, Study Suggests](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2ozWWJ2SHVEUHJWSHk3aEtnT29oSzRpLVo2cnk5dVYwblBobG9FbXRIQ3I3QVZMQUlpTXpySVpqakRudUg5Rmx5a2g4WVJKX1lkS0NSOEpZVEg1YmpkRVFiZzhZMXZqVEZNZGdXZDY1TkNXLXB5VGJ3dm95TUdNZ1lCRnZFNjA0X2xOX1Z3MXZFc0cxZUI3SWxKZHNZeTA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2ozWWJ2SHVEUHJWSHk3aEtnT29oSzRpLVo2cnk5dVYwblBobG9FbXRIQ3I3QVZMQUlpTXpySVpqakRudUg5Rmx5a2g4WVJKX1lkS0NSOEpZVEg1YmpkRVFiZzhZMXZqVEZNZGdXZDY1TkNXLXB5VGJ3dm95TUdNZ1lCRnZFNjA0X2xOX1Z3MXZFc0cxZUI3SWxKZHNZeTA?oc=5)
+
+---
+
 ### [PLOD2 Linked to Poorer Liver Cancer Survival in New Study - Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjVNRllSMkx3LXVVYUIwQ25pSzA5Yi1YdmJSdS1ub0NaQlFpU2Yzd0dPYjlkZ2hUd2lacXlzYm9pLWQzaUVQb1Q4R3BPcDAxYi01R3A0M0tCaUxhX2wxT0RYelpCMjlJamx6dm1adzJxcjhWZmFRZjhTSDZHNEtuY3dsV0lFNUJIdGhQVG85aEtxMHB0M1VsQXdoOGpvZE45UUE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -445,6 +515,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZG
 
 ---
 
+### [Correcting This Common Vitamin Deficiency May Lower Cancer Deaths by 13%, According to New Study - Parade Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5)
+
+---
+
 ### [Quebec covers Elahere treatment for chemotherapy-resistant ovarian cancer.. a new step for patients in Canada](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzFYX29IVTFxM3VnXzRfUFAyLUN5bWVSWVI5dWRubjd4NnZoTzR2cS1Hb0RCQzZwd1dZTXJ0aGFkdzFINElMYjhwTkdpcm9yTnVnMjBpaGdqMFZETDhCdEM1UzJidWZOU2tzT08tM0xXMmVIdGpvb3VHbWtib3pXNTFXbWxTV3NENVNlNFZsanhDYUliaTVOM2ZjRmdFSm8zdUF3RXcxOW1oc3JxUnlFenVmY3VjNnp3NjBmUlVIQXNJbmZaMmtjaHBvNmRCV3hCMFlTa2pGVWZyUEhI?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
@@ -452,86 +532,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZG
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzFYX29IVTFxM3VnXzRfUFAyLUN5bWVSWVI5dWRubjd4NnZoTzR2cS1Hb0RCQzZwd1dZTXJ0aGFkdzFINElMYjhwTkdpcm9yTnVnMjBpaGdqMFZETDhCdEM1UzJidWZOU2tzT08tM0xXMmVIdGpvb3VHbWtib3pXNTFXbWxTV3NENVNlNFZsanhDYUliaTVOM2ZjRmdFSm8zdUF3RXcxOW1oc3JxUnlFenVmY3VjNnp3NjBmUlVIQXNJbmZaMmtjaHBvNmRCV3hCMFlTa2pGVWZyUEhI?oc=5)
-
----
-
-### [Quebec becomes first province to cover promising ovarian cancer treatment under drug plan - CityNews Montreal](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGRTNUt6VVViR29jQU9aQ0l2OUgxN0dtbWJYU0tFLTRDRlB0NTVTdFM3WXN4MW9qZ1h0OGdtdzZjM0FEb1I2aW1sSlRmV2szTnVGMi1aYXVOTnVUMjk4WjNSc3VkWm1tc2VPaDJHcUo0OFZfcGlVbWU1dE1nVHNXdmNWdWV0cWxJSGx1Tw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [CityNews Montreal](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGRTNUt6VVViR29jQU9aQ0l2OUgxN0dtbWJYU0tFLTRDRlB0NTVTdFM3WXN4MW9qZ1h0OGdtdzZjM0FEb1I2aW1sSlRmV2szTnVGMi1aYXVOTnVUMjk4WjNSc3VkWm1tc2VPaDJHcUo0OFZfcGlVbWU1dE1nVHNXdmNWdWV0cWxJSGx1Tw?oc=5)
-
----
-
-### [Quebec covering breakthrough ovarian cancer treatment - CityNews Montreal](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDF6R05QbTBFQVNGaDVmdzMwN3BkajdBWFdidFJVUklYeTdqQUpCc3pVVzdpNkZ4enBFWHdhSHBkLUFNNmhwUTZ4azh2V1VFYnZaUzRtcjBETUJVODFpejkzbEFwOFNMM0NIeUh5YVkyOS1XUjM5LUVUR0J4eG1JcU16Z2JyVk5DamVBVnJPT1FHUFhPbkdHVFdFSURKT2RuM3c?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [CityNews Montreal](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDF6R05QbTBFQVNGaDVmdzMwN3BkajdBWFdidFJVUklYeTdqQUpCc3pVVzdpNkZ4enBFWHdhSHBkLUFNNmhwUTZ4azh2V1VFYnZaUzRtcjBETUJVODFpejkzbEFwOFNMM0NIeUh5YVkyOS1XUjM5LUVUR0J4eG1JcU16Z2JyVk5DamVBVnJPT1FHUFhPbkdHVFdFSURKT2RuM3c?oc=5)
-
----
-
-### [Women investigate class action against J&J over alleged link between talc, cancer - Waikato Times](https://news.google.com/rss/articles/CBMixwFBVV95cUxNczZmOW5rMUp0X3V3ZVNTTVpnaWJPWGpsb21GYmF4WVRWRG5NVm1sbDl0UUxQMmlUN3dLNzJPdFhtcEkya0h6bDEzeVREX25DdUJlVXdaZzlGekRTT0M5QkdBekpLT2V5QjdEazdxamJCTEdxTWV1c1ljYVFJVjZPU2gyTXZOZXNJalROQnJ4eGxPTDFhSWN2UVcwZXdkU1ZYM2tMOS1yaDZXbTdBMnVtZTVqWW5tNFpybzRmQ0NvUi1wNFB0TGpn?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Waikato Times](https://news.google.com/rss/articles/CBMixwFBVV95cUxNczZmOW5rMUp0X3V3ZVNTTVpnaWJPWGpsb21GYmF4WVRWRG5NVm1sbDl0UUxQMmlUN3dLNzJPdFhtcEkya0h6bDEzeVREX25DdUJlVXdaZzlGekRTT0M5QkdBekpLT2V5QjdEazdxamJCTEdxTWV1c1ljYVFJVjZPU2gyTXZOZXNJalROQnJ4eGxPTDFhSWN2UVcwZXdkU1ZYM2tMOS1yaDZXbTdBMnVtZTVqWW5tNFpybzRmQ0NvUi1wNFB0TGpn?oc=5) · [The Press](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc254NjFYdDE1ay1XdlVDTmF4aHhJbW9hQ3M4M1ZzWTh1dEoySXdTelBpbDR3RlFFX3U4WkEtYVNRaWlnbDR4UVNETUlKcEotSnpueC1zaWVxQTdnTkNvU0ozMlU4VnV6aWhTZUFjLTZBVWlQWndQSDdpeUpRMmhzbnFLaERvMHFKZnVEQXcxR2dFWEh4alpiUy1RbHF2dF80el9BdXp2RVFyQUhEMnk5WF9OTVR4ZFBBWGN6QURqdjVRQQ?oc=5)
-
----
-
-### [Breast cancer came back less often in women with obesity who started drugs like Ozempic](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Earth.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkZXcjFZX1pkZVhvbTMzMldxd0Z2Ujh6RXhHUjlpbTA0RFlCZzFKNy1TeHg1OVdheXdSVUlOZGI3aDF4d1pxMDBjYTNwT1haU0ZlTzFuQVFMNlA2ZWZuWlNNTy1RTURXSG1BTThQX2x5anE3UGt3RjB4RnZtcThVNHU2YW1abXRuZzQxMDRGVTkyRHJObjFMZHVjZVBQZGhSeGVEYTJLOXNYQUxyazQ0bm9LNmV1cDhGczhSbA?oc=5)
-
----
-
-### [Delayed Tonsil Cancer Diagnosis After 4-Centimeter Neck Mass Raises Questions About Hospital Liability](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5)
-
----
-
-### [PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
-
----
-
-### [HBV-Related Liver Cancer Reflects Diverse Viral and Immune Pathways](https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdCODd0Y0N4VjJIUnVEeWxMVnhYT1E2OXloOEF4cVM2U285REdHQkNBWHpPdjZFLURYOWplcGMxd1NzRVVuSHY0T3VneDQxQWE5ejNZa0E0R1h4QlQ2OUlFLWhodVlON3pta1V4aTVKckpNa1hJRG5vV3pNbDlTMlE5U0U4QkFRTnJRYUZGQ2NoYzloNllr?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdCODd0Y0N4VjJIUnVEeWxMVnhYT1E2OXloOEF4cVM2U285REdHQkNBWHpPdjZFLURYOWplcGMxd1NzRVVuSHY0T3VneDQxQWE5ejNZa0E0R1h4QlQ2OUlFLWhodVlON3pta1V4aTVKckpNa1hJRG5vV3pNbDlTMlE5U0U4QkFRTnJRYUZGQ2NoYzloNllr?oc=5)
-
----
-
-### [Kips Pharma Seeks to Extend Ovarian Cancer Drug to Moderate-Expression Patients](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLUVaY1kwR0dOU0Y0Q1JfeXpIUHFuT0NtbFlyWEU3OVBxNjdMR0F3TVJRMTZwQ05tcjg0TmFCbDBFVXZKcktjZ1ZpSUtoeTZheUFuLXA4c0g?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLUVaY1kwR0dOU0Y0Q1JfeXpIUHFuT0NtbFlyWEU3OVBxNjdMR0F3TVJRMTZwQ05tcjg0TmFCbDBFVXZKcktjZ1ZpSUtoeTZheUFuLXA4c0g?oc=5)
 
 ---
 

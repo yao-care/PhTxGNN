@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Epinephrine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
-<li class="indication-matched">obstructive lung disease<span class="indication-tag">📰 chronic obstructive pulmonary disease</span></li>
+<li class="indication-matched">obstructive lung disease<span class="indication-tag">📰 COPD</span></li>
 <li>Rienhoff syndrome</li>
 <li>respiratory malformation</li>
 </ul></li>
@@ -36,6 +36,46 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Chronic obstructive pulmonary disease (COPD) causes an economic burden of 2.6 trillion VND annually.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
+
+---
+
+### [Power outage drives over 200 COPD patients to hospitals in Kupwara - Greater Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVdoY296MjAwZHBKcGtiZ1hxeTdjV1hSdEpQNVhVN2hqWkFScGlUeURtTFNreGUyRjNwblhnczJrT0Itc1hLcHlKM3F3cjAtazFmWm5tWU1fM3pwb3owUXlvRlVYNkQtZUVlU3pNTG1sZERVcXpQcmVfcGRURWtwRG1kWW44Ym12V0c3bFRINTRvR09OeXNmWGZtU3NsVkp5VGJjQXlTQm9kTUdiTFMtelhpNG_SAboBQVVfeXFMT1lLLTRJWlJQX1lGWUR5em0wUFpjWnJWSThrRDcxa09kd293ek10SmQ5STl4S21Eci1OcXNvdkRsRW4tVU9fQ3d0NTY2SVRnYkU4UHpWcjlGOXEzY21XNUQ5aTVrZTU3NVB1bFNRaUlVV3JrbDFJcUJMSzVQTEhDSzFaZmhjeF9OcWFkNklZLWpTWEI5eThCdGt2NkE1eFpqZ0MzalhwVkVqb2JrOWVHRDFuMmVYR0FWaFJn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Greater Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVdoY296MjAwZHBKcGtiZ1hxeTdjV1hSdEpQNVhVN2hqWkFScGlUeURtTFNreGUyRjNwblhnczJrT0Itc1hLcHlKM3F3cjAtazFmWm5tWU1fM3pwb3owUXlvRlVYNkQtZUVlU3pNTG1sZERVcXpQcmVfcGRURWtwRG1kWW44Ym12V0c3bFRINTRvR09OeXNmWGZtU3NsVkp5VGJjQXlTQm9kTUdiTFMtelhpNG_SAboBQVVfeXFMT1lLLTRJWlJQX1lGWUR5em0wUFpjWnJWSThrRDcxa09kd293ek10SmQ5STl4S21Eci1OcXNvdkRsRW4tVU9fQ3d0NTY2SVRnYkU4UHpWcjlGOXEzY21XNUQ5aTVrZTU3NVB1bFNRaUlVV3JrbDFJcUJMSzVQTEhDSzFaZmhjeF9OcWFkNklZLWpTWEI5eThCdGt2NkE1eFpqZ0MzalhwVkVqb2JrOWVHRDFuMmVYR0FWaFJn?oc=5)
+
+---
+
+### [70-year-old male treated for COPD exacerbation, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxONEd2U29nNlZXclduc2IwV0RzN3U1MjlvdXlna2tpMXYyWE0tQ1lwc0R1eWRteXp1alZkXzhBU2dVNmxRcXFjckxJUG9naHpiZk5VV1JRQ2xsSEhHMW1wQURiM1FNMGFtWjE0VTFsVXVIQUp1bVNqcXlLZEhIOTY0ZFhmeGEwQXVPekMxUFZmX0JDODBNTEZmejRWSVlLTU94WndNWlBKVFdXemlUejNTY0wxNjg0eGpjczY5N2w5VQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxONEd2U29nNlZXclduc2IwV0RzN3U1MjlvdXlna2tpMXYyWE0tQ1lwc0R1eWRteXp1alZkXzhBU2dVNmxRcXFjckxJUG9naHpiZk5VV1JRQ2xsSEhHMW1wQURiM1FNMGFtWjE0VTFsVXVIQUp1bVNqcXlLZEhIOTY0ZFhmeGEwQXVPekMxUFZmX0JDODBNTEZmejRWSVlLTU94WndNWlBKVFdXemlUejNTY0wxNjg0eGpjczY5N2w5VQ?oc=5)
+
+---
+
+### [What Will Adia Med Test in Its Newly Approved COPD Study?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkI4R1VzNmMwYkNFQTVuYzR4NTgzWmJKdVR0RFFBaGtEQlU5V01UbEtPOE1JUXRQNGtyLXVjQlN4SDdqNkpjNGZhTklGcGJKNEVtc1NWaGlfcHpNVnVuXzdHRFZXMjkwN2tybkJUVkZTY2NfOXYyUUNLMDQwZG1XX1BtTDJhR09Ec05CT09NYk9LMjZxVnV3cmhTQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkI4R1VzNmMwYkNFQTVuYzR4NTgzWmJKdVR0RFFBaGtEQlU5V01UbEtPOE1JUXRQNGtyLXVjQlN4SDdqNkpjNGZhTklGcGJKNEVtc1NWaGlfcHpNVnVuXzdHRFZXMjkwN2tybkJUVkZTY2NfOXYyUUNLMDQwZG1XX1BtTDJhR09Ec05CT09NYk9LMjZxVnV3cmhTQQ?oc=5)
+
+---
 
 ### [Do You Know the Four Ms of COPD?](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQzdlYzNvTzJPVXRSOXFpX2dKTTA1QWJ4c3VrZ1JYdHI4S0s2NFY3YmN4cF9hUGZpZnpYaFYySHNmQzE4VW1WQWxQZWJ2Y1hpbWJnWFZDZnhacGRlVlZIZE5FSTB3M18tRkN5VExPYjFRUjZCR1ZWZFhuWmxpdzQ?oc=5)
 
@@ -506,46 +546,6 @@ Source: [La Voz de Madrid](https://news.google.com/rss/articles/CBMivwFBVV95cUxQ
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Graphic Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFJhbDF2eVZPQ3FBSU1qQmlaSmdYNTZKS09tY3JIbWZ3MzM2WDBCb2hqdmkyRVctNGRHaU5YdDZLN1RzX2NPQkNSNkJKVlNVdFd0WEpjTEhTQ1VUVS1PYkVhNmw5NXlmcVU4TkU2ODNqUFRLYjhXbWtjR0haTl9oNWhJWHpTQWJOeHBJdG84bnh1YklHeUZZci1OdUFDa081ei04aExMVTlETllMVDdOSUVBZlRhMTJSWS1xMmtnN2JtWkREVHgxTXFFOFU?oc=5)
-
----
-
-### [Study Identifies COPD Associations in Occupational Pneumoconiosis Patients](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
-
-2026-12-18 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWx3aERGQXdTUThzd3FNTHJ1cXJ4c29UeGpoZTMtWThsWXI1aDd4NVVON0V0Mnc0RExpOHhOWU82czRvQkpkNU1UVUJTVzJ2WC1wUDMyemdIQzFzblRnSTlfUnFGc19rR081QUptajN3Nmdsb0paM1pmQnA5TlRGQ2xjUkxyREVOaUNMMHpvYjBKNHJkTzdVREw2U0ZKdVFP?oc=5)
-
----
-
-### [Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMirwJBVV95cUxNR21neGFDUk5rdHpXZG1OeUJBMlFOR3RiZHU1dTUyaHhNQTVISGZRY1lsaXZ0WGhFa1RKSDJUVjJiNUdjUFA4TFJYMTZDS0dXODg5eTE3aG9uZ2tLUzdvZlpfNkRzeGRrdUhac1k0VGZBYW0wWTJHOEVyZ3BfUzJGY0p3NHhyUWNJaTMzZzNZR0M1WURPc1h1Q3hNQ1k0Rk52QXo2WnRrdlZxZnlPUHFfeHpwaTRDenVqdVJHUkVJcW9HbXFMVkxoS2I1bmg5THJVSVl0RllKd1BCbUFFd2lrZ1F6Z282RDMyOWUzV0hoYUp2NFNBTUlobHgxdWZLSWdIeDRpU2pKZ3lrYzlrSXZCVWdYUHI0SjFVVmd4THB0OUJWYkVUVmdYdXY1cHktRXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMirwJBVV95cUxNR21neGFDUk5rdHpXZG1OeUJBMlFOR3RiZHU1dTUyaHhNQTVISGZRY1lsaXZ0WGhFa1RKSDJUVjJiNUdjUFA4TFJYMTZDS0dXODg5eTE3aG9uZ2tLUzdvZlpfNkRzeGRrdUhac1k0VGZBYW0wWTJHOEVyZ3BfUzJGY0p3NHhyUWNJaTMzZzNZR0M1WURPc1h1Q3hNQ1k0Rk52QXo2WnRrdlZxZnlPUHFfeHpwaTRDenVqdVJHUkVJcW9HbXFMVkxoS2I1bmg5THJVSVl0RllKd1BCbUFFd2lrZ1F6Z282RDMyOWUzV0hoYUp2NFNBTUlobHgxdWZLSWdIeDRpU2pKZ3lrYzlrSXZCVWdYUHI0SjFVVmd4THB0OUJWYkVUVmdYdXY1cHktRXc?oc=5)
-
----
-
-### [Moorfields Performs First Open-Clinic Glaucoma Treatment With Lumibird’s Astral Laser](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
-
----
-
-### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Families urged to recognise early signs of dementia as SLADA renews awareness drive - St. Lucia Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenZSdnJhRWNQUGJXazB5cHY5RFpVODJEZ0VpWEJNRFpjdE5KQ1djVW40Zk5seFZxX2stUUpnN2NnbmdhODBSVnB3UmpCSVhqT3FyaFlzNk52ZjlaTGRGR0NQOTZ2ZEZ6dHloNjZsWHBTel9FZGRXZk1CVmpwTU1NOFpCWHAwQk1GSml6VWl6OWZUazl1cFhLOHd5MzREMHk4bDBfYUtfQjJfZFhuSmowblFGSlFoNlNTMVBRQ1lzRmhkQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [St. Lucia Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenZSdnJhRWNQUGJXazB5cHY5RFpVODJEZ0VpWEJNRFpjdE5KQ1djVW40Zk5seFZxX2stUUpnN2NnbmdhODBSVnB3UmpCSVhqT3FyaFlzNk52ZjlaTGRGR0NQOTZ2ZEZ6dHloNjZsWHBTel9FZGRXZk1CVmpwTU1NOFpCWHAwQk1GSml6VWl6OWZUazl1cFhLOHd5MzREMHk4bDBfYUtfQjJfZFhuSmowblFGSlFoNlNTMVBRQ1lzRmhkQQ?oc=5)
+
+---
 
 ### [Robin Williams cause of death: The Lewy body dementia diagnosis his family says changed everything about his final months - The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Acetazolamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 </div>
 
 ## Related News (50)
+
+### [Cardiomyopathy Case Ends Before Doctors Can Confirm Its Cause](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
+
+---
 
 ### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXN
 <span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
-
----
-
-### [Acetazolamide Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eldXOEp6dTREM3kzTlJ3dDJReUdGTjdLeS1yandTRFlxOTlhc0ZDRzNjWjRTNVRiWkx3bEpxa3NIQkZpOXdfR2FiMFJ0YXZpNlEwWklXc3dfN0NoM3o0?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Acetazolamide</span>
-
-<span class="news-basis">Link: “acetazolamide” → the news mentions this drug</span>
-
-Source: [Fact.MR](https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eldXOEp6dTREM3kzTlJ3dDJReUdGTjdLeS1yandTRFlxOTlhc0ZDRzNjWjRTNVRiWkx3bEpxa3NIQkZpOXdfR2FiMFJ0YXZpNlEwWklXc3dfN0NoM3o0?oc=5)
 
 ---
 

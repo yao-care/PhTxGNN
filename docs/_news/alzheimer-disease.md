@@ -3,9 +3,9 @@ layout: default
 title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 24 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 25 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # dementia (alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>dementia (alzheimer disease)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Families urged to recognise early signs of dementia as SLADA renews awareness drive - St. Lucia Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenZSdnJhRWNQUGJXazB5cHY5RFpVODJEZ0VpWEJNRFpjdE5KQ1djVW40Zk5seFZxX2stUUpnN2NnbmdhODBSVnB3UmpCSVhqT3FyaFlzNk52ZjlaTGRGR0NQOTZ2ZEZ6dHloNjZsWHBTel9FZGRXZk1CVmpwTU1NOFpCWHAwQk1GSml6VWl6OWZUazl1cFhLOHd5MzREMHk4bDBfYUtfQjJfZFhuSmowblFGSlFoNlNTMVBRQ1lzRmhkQQ?oc=5)
+
+2026-12-29
+
+Source: [St. Lucia Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenZSdnJhRWNQUGJXazB5cHY5RFpVODJEZ0VpWEJNRFpjdE5KQ1djVW40Zk5seFZxX2stUUpnN2NnbmdhODBSVnB3UmpCSVhqT3FyaFlzNk52ZjlaTGRGR0NQOTZ2ZEZ6dHloNjZsWHBTel9FZGRXZk1CVmpwTU1NOFpCWHAwQk1GSml6VWl6OWZUazl1cFhLOHd5MzREMHk4bDBfYUtfQjJfZFhuSmowblFGSlFoNlNTMVBRQ1lzRmhkQQ?oc=5)
+
+---
 
 ### [Robin Williams cause of death: The Lewy body dementia diagnosis his family says changed everything about his final months - The Union Star](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1pUTWdRRzhCdG91bE5MU1dOMWhZb290NE1jdkNQdGNxUUpqdU5fT2E2MmMzLVVwaS1fczVMcF8taUlpbElFQUNseENXbUZYRG56c2JLdEM1cFBlNnh5QmxWcXZZOEdFOUpCYkN1aDlNQTFrTGFCQ04yRWZsTkdBS1hrOHFrMHBDZnpBV0VOQkNYS1JYcmtJa3l2czlzNHFEbGwtU21nMzhOOEN5VDlVTEI0alNyYUVfQXQ2cU1yMXFrQmRtVTJnQnkzUlJIOXlsMXVPZVMwOFVNdXdMMUY2VmgzZ1A?oc=5)
 

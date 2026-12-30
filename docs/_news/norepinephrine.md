@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norepinephrine. 3 predicted indications."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Norepinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Norepinephrine?">
-<strong>Norepinephrine</strong> currently has <strong>43 news articles</strong>, with 3 predicted indications.
+<strong>Norepinephrine</strong> currently has <strong>47 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ This page combines the AI-predicted indications for Norepinephrine with the late
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (47)
+
+### [Chronic obstructive pulmonary disease (COPD) causes an economic burden of 2.6 trillion VND annually.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
+
+---
+
+### [Power outage drives over 200 COPD patients to hospitals in Kupwara - Greater Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVdoY296MjAwZHBKcGtiZ1hxeTdjV1hSdEpQNVhVN2hqWkFScGlUeURtTFNreGUyRjNwblhnczJrT0Itc1hLcHlKM3F3cjAtazFmWm5tWU1fM3pwb3owUXlvRlVYNkQtZUVlU3pNTG1sZERVcXpQcmVfcGRURWtwRG1kWW44Ym12V0c3bFRINTRvR09OeXNmWGZtU3NsVkp5VGJjQXlTQm9kTUdiTFMtelhpNG_SAboBQVVfeXFMT1lLLTRJWlJQX1lGWUR5em0wUFpjWnJWSThrRDcxa09kd293ek10SmQ5STl4S21Eci1OcXNvdkRsRW4tVU9fQ3d0NTY2SVRnYkU4UHpWcjlGOXEzY21XNUQ5aTVrZTU3NVB1bFNRaUlVV3JrbDFJcUJMSzVQTEhDSzFaZmhjeF9OcWFkNklZLWpTWEI5eThCdGt2NkE1eFpqZ0MzalhwVkVqb2JrOWVHRDFuMmVYR0FWaFJn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [Greater Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVdoY296MjAwZHBKcGtiZ1hxeTdjV1hSdEpQNVhVN2hqWkFScGlUeURtTFNreGUyRjNwblhnczJrT0Itc1hLcHlKM3F3cjAtazFmWm5tWU1fM3pwb3owUXlvRlVYNkQtZUVlU3pNTG1sZERVcXpQcmVfcGRURWtwRG1kWW44Ym12V0c3bFRINTRvR09OeXNmWGZtU3NsVkp5VGJjQXlTQm9kTUdiTFMtelhpNG_SAboBQVVfeXFMT1lLLTRJWlJQX1lGWUR5em0wUFpjWnJWSThrRDcxa09kd293ek10SmQ5STl4S21Eci1OcXNvdkRsRW4tVU9fQ3d0NTY2SVRnYkU4UHpWcjlGOXEzY21XNUQ5aTVrZTU3NVB1bFNRaUlVV3JrbDFJcUJMSzVQTEhDSzFaZmhjeF9OcWFkNklZLWpTWEI5eThCdGt2NkE1eFpqZ0MzalhwVkVqb2JrOWVHRDFuMmVYR0FWaFJn?oc=5)
+
+---
+
+### [70-year-old male treated for COPD exacerbation, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxONEd2U29nNlZXclduc2IwV0RzN3U1MjlvdXlna2tpMXYyWE0tQ1lwc0R1eWRteXp1alZkXzhBU2dVNmxRcXFjckxJUG9naHpiZk5VV1JRQ2xsSEhHMW1wQURiM1FNMGFtWjE0VTFsVXVIQUp1bVNqcXlLZEhIOTY0ZFhmeGEwQXVPekMxUFZmX0JDODBNTEZmejRWSVlLTU94WndNWlBKVFdXemlUejNTY0wxNjg0eGpjczY5N2w5VQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxONEd2U29nNlZXclduc2IwV0RzN3U1MjlvdXlna2tpMXYyWE0tQ1lwc0R1eWRteXp1alZkXzhBU2dVNmxRcXFjckxJUG9naHpiZk5VV1JRQ2xsSEhHMW1wQURiM1FNMGFtWjE0VTFsVXVIQUp1bVNqcXlLZEhIOTY0ZFhmeGEwQXVPekMxUFZmX0JDODBNTEZmejRWSVlLTU94WndNWlBKVFdXemlUejNTY0wxNjg0eGpjczY5N2w5VQ?oc=5)
+
+---
+
+### [What Will Adia Med Test in Its Newly Approved COPD Study?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkI4R1VzNmMwYkNFQTVuYzR4NTgzWmJKdVR0RFFBaGtEQlU5V01UbEtPOE1JUXRQNGtyLXVjQlN4SDdqNkpjNGZhTklGcGJKNEVtc1NWaGlfcHpNVnVuXzdHRFZXMjkwN2tybkJUVkZTY2NfOXYyUUNLMDQwZG1XX1BtTDJhR09Ec05CT09NYk9LMjZxVnV3cmhTQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkI4R1VzNmMwYkNFQTVuYzR4NTgzWmJKdVR0RFFBaGtEQlU5V01UbEtPOE1JUXRQNGtyLXVjQlN4SDdqNkpjNGZhTklGcGJKNEVtc1NWaGlfcHpNVnVuXzdHRFZXMjkwN2tybkJUVkZTY2NfOXYyUUNLMDQwZG1XX1BtTDJhR09Ec05CT09NYk9LMjZxVnV3cmhTQQ?oc=5)
+
+---
 
 ### [Do You Know the Four Ms of COPD?](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQzdlYzNvTzJPVXRSOXFpX2dKTTA1QWJ4c3VrZ1JYdHI4S0s2NFY3YmN4cF9hUGZpZnpYaFYySHNmQzE4VW1WQWxQZWJ2Y1hpbWJnWFZDZnhacGRlVlZIZE5FSTB3M18tRkN5VExPYjFRUjZCR1ZWZFhuWmxpdzQ?oc=5)
 
