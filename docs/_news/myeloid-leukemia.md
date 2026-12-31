@@ -3,9 +3,9 @@ layout: default
 title: "myeloid leukaemia (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloid leukaemia (myeloid leukemia). 8 articles, 2 related drugs."
+description: "Health news about myeloid leukaemia (myeloid leukemia). 13 articles, 2 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # myeloid leukaemia (myeloid leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukaemia (myeloid leukemia)?">
-<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>myeloid leukaemia (myeloid leukemia)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “myeloid leukaemia” a
 </ul>
 </div>
 
-## Related News (8)
+## Related News (13)
+
+### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+2026-12-31
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+---
+
+### [CD123-targeted antibodies in acute myeloid leukemia | Jankowska | Hematology in Clinical Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
+
+2026-12-31
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
+
+---
+
+### [Enliven Therapeutics Says First Patient Dosed in Phase 3 Trial of Relcobatinib to Treat Myeloid Leukemia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTjBCcGYzRGxhak90OFQ2SDFxUUI0VXo2SGJOdzhuQjQzakZmZzJKVjdDVTdrMUtLbjlWTVlLY2tidGcyVmVLdGQ0ZU82UC13SXJrWlkzZE1NNDRPT1hQWDZ5Wmlkb3N0UmNwcHJxR0NKMEs1dDRjTjlIRmVRTndFTGp2cXpqMW5LLWtFa2hzU3RjYmdpWVhyTzRHOVdnTDhtRkkzLTdQbzN1bDhSMElpY0Jaa18xdUpvYVBESm1OT08yUndHa2V5XzVadVJ2YXpSWkhLWENFOHlnbjduTVlDTFZEcXh1T0VP?oc=5)
+
+2026-12-30
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTjBCcGYzRGxhak90OFQ2SDFxUUI0VXo2SGJOdzhuQjQzakZmZzJKVjdDVTdrMUtLbjlWTVlLY2tidGcyVmVLdGQ0ZU82UC13SXJrWlkzZE1NNDRPT1hQWDZ5Wmlkb3N0UmNwcHJxR0NKMEs1dDRjTjlIRmVRTndFTGp2cXpqMW5LLWtFa2hzU3RjYmdpWVhyTzRHOVdnTDhtRkkzLTdQbzN1bDhSMElpY0Jaa18xdUpvYVBESm1OT08yUndHa2V5XzVadVJ2YXpSWkhLWENFOHlnbjduTVlDTFZEcXh1T0VP?oc=5)
+
+---
+
+### [Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia - PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+2026-12-30
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+---
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
 
 ### [Genome-Wide Association Study Identifies 23 Genetic Variants Linked to Acute Myeloid Leukemia Susceptibility](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDZPb0VkM2FMcmxfdGVJc2ZhS2NsdUc0X3JxcnlTSmVyMy1wYW9pMlFTVGZYaXgxbTVteFlkSUlaSUdmTG1wZzFQb0tmaGFSTXNtaDRBMkhLR1JXdEkwbFhfQm9YUlM3TW1IUU5FQWpJenRDcEdmTUFDaXFZcDFLQ3J4STFjMi1hdWsyZUVkTUlfVDF2akdrUko0c0RBdGdpcElVNWpwSENSNjJ2d0RmV2djVlViM0Nzc2otRU5qOWpkTGNyczZ1dGdJdHZmVmV5MXc?oc=5)
 

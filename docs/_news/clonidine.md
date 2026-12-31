@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
 </ul></li>
 </ul>
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+---
+
+### [Tea, Coffee Or Juice: Only One Of These Five Everyday Drinks Showed A Link To Migraines - Times Now](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1BsNzZ5VWRVRS1wbGdlUVNQTk1BNnBncnNCN0xHQWFlZHl4dnpwbUo1RVd4N19Ebm1SUHdaaXhQOVo5dGZtYmcweUxzeWxvY3JiM2dEZkZpRVprRjMzWkltRjdKVVJwMDVpbmRNNXZCbDdtWTlqZkVKdG9nN3l4aThRVE5xMG5hVHFZMlhKLTNpOUJBRTBwSGlxUDlyMDZDYXpQYWFuRDBCenFpQmxzUVVOQ0ZPLW5ZanhvRTFlczNoVUpMWmJUcjdHN0pCSUdBVVNqSjJB0gHbAUFVX3lxTFBmeFZFZEJLdU1aUkpRVXd1LV9keHBvTjRlbDNMWW9acmRIdXlUaVcxMjVOZTB3a2hwRXU1X3ZkQjkxZWFOSTRJZXpmaXNFUzNvZnB0QmljMGMwZ3NqNXJHNWMwY3FKR2h2UUN2SGNqTnhQYjFMam1EOURucWtlOUdCc0FISXZ5V1dNNE14UkQxTEVWdkN2OE9oQWlnS3gwTEd2QU9HOE00T3pLWUJwdDMtMWJJZlhSa0wzYzQ5SEFtNUlCLVA4QURsVWZ3bW5SbTJUWmcwRThCNGpwNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1BsNzZ5VWRVRS1wbGdlUVNQTk1BNnBncnNCN0xHQWFlZHl4dnpwbUo1RVd4N19Ebm1SUHdaaXhQOVo5dGZtYmcweUxzeWxvY3JiM2dEZkZpRVprRjMzWkltRjdKVVJwMDVpbmRNNXZCbDdtWTlqZkVKdG9nN3l4aThRVE5xMG5hVHFZMlhKLTNpOUJBRTBwSGlxUDlyMDZDYXpQYWFuRDBCenFpQmxzUVVOQ0ZPLW5ZanhvRTFlczNoVUpMWmJUcjdHN0pCSUdBVVNqSjJB0gHbAUFVX3lxTFBmeFZFZEJLdU1aUkpRVXd1LV9keHBvTjRlbDNMWW9acmRIdXlUaVcxMjVOZTB3a2hwRXU1X3ZkQjkxZWFOSTRJZXpmaXNFUzNvZnB0QmljMGMwZ3NqNXJHNWMwY3FKR2h2UUN2SGNqTnhQYjFMam1EOURucWtlOUdCc0FISXZ5V1dNNE14UkQxTEVWdkN2OE9oQWlnS3gwTEd2QU9HOE00T3pLWUJwdDMtMWJJZlhSa0wzYzQ5SEFtNUlCLVA4QURsVWZ3bW5SbTJUWmcwRThCNGpwNA?oc=5)
+
+---
+
+### [Acupuncture Linked to an MRI Change in Migraine Study](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVHZ3YlNEVFpnVFBKSF9Da1FRaDZDTnd3ZFNkcDVGUWZSUnVlc0xGdlBUdklERV9icEhZQTRaTWM5R1ZSeDRpeGNBdTZld3o4bnNRakswaUoxSzl2WWdqYTAyODllejVCeXVUa19ndUN3MXJ0Z1ZsSm1hcnBreWlNbGpYQTc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVHZ3YlNEVFpnVFBKSF9Da1FRaDZDTnd3ZFNkcDVGUWZSUnVlc0xGdlBUdklERV9icEhZQTRaTWM5R1ZSeDRpeGNBdTZld3o4bnNRakswaUoxSzl2WWdqYTAyODllejVCeXVUa19ndUN3MXJ0Z1ZsSm1hcnBreWlNbGpYQTc?oc=5)
+
+---
+
+### [Coffee or Tea? Scientists Explore Which Everyday Drinks Are Linked to Migraine - Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDFJVUdmXzBOVXBxU05MSHdvTWREOC1NNE1hQ1hBZ1Y3U1hkRHp3TC05SkVoVHQ3MEFHeWRlWUpoSF9yZ1NVUzIyQktLVXhIR1hhMzdJSHpaYzNPbVdkcGl6WTUzR0swYXNFTVlNOG13XzQ4X3h6Y1BaYkVUU0dfcnd6WFVoMmdrcWROekJ3NGgxYTdKLTNLbzBtZW4wVlRlVnN4NnlBY0ZmQ2VUM0N3bEk0c2NLZnVmZTU4enZCVXc0cEthTUxHYzlhRkMyZmJmMWtodG9sMXZZUE5weEZ2NtIB5gFBVV95cUxQQm9pVXNqU2F6TGR2dEcyczlvN3ZxSUUydEozbDIyOGF1enVEaHRacUk1bDg1SUxrNnRIQzR3R0RDNTN2RFZfWlBXNGoxUzg1WDd4YldqSGZhX2paQnJNcWViYVBvZFVwQ245UVl0NVliYzhsZS1zTVpIdGdnQ0p1YmJYTk5JM3lvQk5zZjNYaVg4OHBBd2JLS2JrTy1XOEJOSzMtd1BwdHpFd1Z5b3hwX2l6bkJMRmRMd3VTZTVHcGJoTlc0OU5xOUl3SGZjYVpQZ24yTkdId3dXNHl4alhINnZpbElGZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDFJVUdmXzBOVXBxU05MSHdvTWREOC1NNE1hQ1hBZ1Y3U1hkRHp3TC05SkVoVHQ3MEFHeWRlWUpoSF9yZ1NVUzIyQktLVXhIR1hhMzdJSHpaYzNPbVdkcGl6WTUzR0swYXNFTVlNOG13XzQ4X3h6Y1BaYkVUU0dfcnd6WFVoMmdrcWROekJ3NGgxYTdKLTNLbzBtZW4wVlRlVnN4NnlBY0ZmQ2VUM0N3bEk0c2NLZnVmZTU4enZCVXc0cEthTUxHYzlhRkMyZmJmMWtodG9sMXZZUE5weEZ2NtIB5gFBVV95cUxQQm9pVXNqU2F6TGR2dEcyczlvN3ZxSUUydEozbDIyOGF1enVEaHRacUk1bDg1SUxrNnRIQzR3R0RDNTN2RFZfWlBXNGoxUzg1WDd4YldqSGZhX2paQnJNcWViYVBvZFVwQ245UVl0NVliYzhsZS1zTVpIdGdnQ0p1YmJYTk5JM3lvQk5zZjNYaVg4OHBBd2JLS2JrTy1XOEJOSzMtd1BwdHpFd1Z5b3hwX2l6bkJMRmRMd3VTZTVHcGJoTlc0OU5xOUl3SGZjYVpQZ24yTkdId3dXNHl4alhINnZpbElGZw?oc=5)
+
+---
+
+### [Migraine shares genetic risks with six mental disorders — News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNuN3RNbTJwaUFWcG1IUjdhVEVKUFFlbTBUSzRLSHA2UlItNUUxVHZGdHowTXNrLVBTTnJzYXY5TVZacklBRF9tWnFoY0FGX2ZlUWkzZjR3UTFhZlI1bjlSek5SVERwNnI2SW91ZHMwZVRDTjM2QlR5OVlXcmFTYy00ek1iUmNkWUlpTmllOGc4R0YtckU4aDV4aU1tUUludFJxZi13U0x0dTJsbE55X1p6blFsbGs?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNuN3RNbTJwaUFWcG1IUjdhVEVKUFFlbTBUSzRLSHA2UlItNUUxVHZGdHowTXNrLVBTTnJzYXY5TVZacklBRF9tWnFoY0FGX2ZlUWkzZjR3UTFhZlI1bjlSek5SVERwNnI2SW91ZHMwZVRDTjM2QlR5OVlXcmFTYy00ek1iUmNkWUlpTmllOGc4R0YtckU4aDV4aU1tUUludFJxZi13U0x0dTJsbE55X1p6blFsbGs?oc=5)
+
+---
+
+### [Migraine shares genetic risk with six mental health conditions, including depression and PTSD](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5bmdpWERTbmlQSHlGZmV2a2loR3AxY1A5RjNBLWdPYkRFZW1rMnFDLVpuRzFndUY1djU4MHg2LThuLTR6T1VKLWxGWkVUTndWYzFQNUhkczViSXVRNWZscnpMYlI5VUhYbk15YXVqSXFfRkpScUZVT1RvY1JFVVRFdlFQdlhZdFdUcTI0S0xIV0pub1Z3RG9XM2M0RFg5QVc1MlZ6UkRPdUNmUlBuZmpCUkxhakJWZDY1STJxS1p6VHFmX2Y1d0pNOUk4Vm5Sc0ZiLXRDaw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5bmdpWERTbmlQSHlGZmV2a2loR3AxY1A5RjNBLWdPYkRFZW1rMnFDLVpuRzFndUY1djU4MHg2LThuLTR6T1VKLWxGWkVUTndWYzFQNUhkczViSXVRNWZscnpMYlI5VUhYbk15YXVqSXFfRkpScUZVT1RvY1JFVVRFdlFQdlhZdFdUcTI0S0xIV0pub1Z3RG9XM2M0RFg5QVc1MlZ6UkRPdUNmUlBuZmpCUkxhakJWZDY1STJxS1p6VHFmX2Y1d0pNOUk4Vm5Sc0ZiLXRDaw?oc=5)
+
+---
 
 ### [Psychology says family weight teasing in teen girls is linked to emotional eating and higher obesity odds 15 years later](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnpFYVVoVUJvc0c2SXZPdHdzU1hRR3RaYk5yV2FidW9xQkFOdFowcUQ5X0NFU05ORGtydW1NSHNGVFdyc1RZbzl6TFhZTWZUdENpTzVvSEk5NzJWSGxudGQ4QVlEUlBsSDRYbHlIenI1SnpqX0RWdlNpTjhxd2luTTBXbnFyY0YydEVWM3JtT0lJTzdQdXFEaW95cGNSMk1CMHBJZ3M1dTNvYTFMSXJLeFJxb1VyYWpBVTNTMUw3cm43dF9XSnNNSVpTUEJHYkZDUFN1eUJzT3lGb09sUFE?oc=5)
 
@@ -91,6 +151,16 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2d
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Longevity.Technology](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+---
+
+### [Briar Boleyn is a bestselling author, thanks in part to migraines and a Kindle - The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
 
 ---
 
@@ -471,76 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNW
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5)
-
----
-
-### [FDA Approves New Class of Obesity Drug - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
-
----
-
-### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
-
----
-
-### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
-
----
-
-### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
-
----
-
-### [I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [JoBlo](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
-
----
-
-### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">migraines</span> <span class="news-indication-tag">ear infection</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
-
----
-
-### [Woman who fell off horse sues for £200k over migraines - The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGpiMlBmWkczSTlFZjdTNGEtTDM4U3lJNFJlaTVmbXBfMUFwWGNyaE1RUEpmWE05dkRnZDFQeDhfX0pKZ1NNZnU5M1dKdlp6M3MtLWpxUmgweGdwTm1fdjRVdEU2ZVk1OGZGemtTejdreEE2Y1gzdTJIc3B5X2lHSGptb0ZJSjRBaHUyd3dhRjdkMzJoRVZkLUJBQUYxMTA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGpiMlBmWkczSTlFZjdTNGEtTDM4U3lJNFJlaTVmbXBfMUFwWGNyaE1RUEpmWE05dkRnZDFQeDhfX0pKZ1NNZnU5M1dKdlp6M3MtLWpxUmgweGdwTm1fdjRVdEU2ZVk1OGZGemtTejdreEE2Y1gzdTJIc3B5X2lHSGptb0ZJSjRBaHUyd3dhRjdkMzJoRVZkLUJBQUYxMTA?oc=5)
 
 ---
 

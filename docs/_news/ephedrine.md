@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ephedrine. 2 predicted indications."
 permalink: /news/ephedrine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ephedrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ephedrine?">
-<strong>Ephedrine</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Ephedrine</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Ephedrine with the latest he
 <p><a href="{{ '/drugs/ephedrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
 
@@ -43,16 +43,6 @@ This page combines the AI-predicted indications for Ephedrine with the latest he
 <span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
----
-
-### [Study Links Cluster Headache With High Rates of Burnout | Neuro Therapy Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
 
 ---
 

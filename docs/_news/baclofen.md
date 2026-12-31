@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Baclofen News
@@ -123,6 +123,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi_wFBVV95cU
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [GB News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzBkZUVockpEaVJUOWdnUWttRDEyVWN3UUNfakNaczRyVnVZTzE0NkpvSVVoLWRxSjB4b0NqNUhJbVF4TFJlb1BPMnBSZnZBN2lOUml6Z2xIcU5UQl85eDJBdE1pOWdkNl9MNHlqa3ZteUszTEdaYWYtY05qSjBtMk14UWZ0MFNZSmQ3TThMRDhyOVoy?oc=5)
+
+---
+
+### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
+
+2026-12-28 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQW
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYTVk4Y2Vtc1AzOGdaa1hmRWE4aGJKU0d0TktjNTFPeFZxUVVSZ3BoNzBJZVV1MUxrWFY0MHctWEJTVEstel8xNjF6OG92Z25WanQ2TVpoZnl1eWZRdUhfTFZMaDRZbFNmMUQ3ek1GRDhBRHVRZ0VRTXl1QWlHaVlmNktPMkVGTmVaTFRabGIweEw0clE?oc=5)
-
----
-
-### [John Dicey Launches ‘That Quit Smoking Guy’ to Help People Break Free From Nicotine Addiction - The Des Moines Register](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkFIWW42cmZYUFg4bVJ1YUdnbFJhRm0ySFFjVkEyU1k4MGttRS1ueDB4WHFQMlBMaHctbGhiVENSRU9sUVROV0ZKaGNnZWNIUGpvM2tLbDFpbXZiYW5RcHB6SmU3WDhQWmwySlpZNHNuaVV0SEhRdVZKSzRCZnBuQWhiUkh2cW5DVllER1lmZkZxNmRNTnFXOVA3ak5UMl9OVzZvaGduSGR4QUg0ZE5CS2haZmROUV9YN1ZXSm1rSHk5aFpLclpZUHlXdFlhQUNBOHlvODVoclp5eFB5RGJvNmZ0WDlma0lj?oc=5)
-
-2026-12-05 <span class="news-indication-tag">nicotine addiction</span>
-
-<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
-
-Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkFIWW42cmZYUFg4bVJ1YUdnbFJhRm0ySFFjVkEyU1k4MGttRS1ueDB4WHFQMlBMaHctbGhiVENSRU9sUVROV0ZKaGNnZWNIUGpvM2tLbDFpbXZiYW5RcHB6SmU3WDhQWmwySlpZNHNuaVV0SEhRdVZKSzRCZnBuQWhiUkh2cW5DVllER1lmZkZxNmRNTnFXOVA3ak5UMl9OVzZvaGduSGR4QUg0ZE5CS2haZmROUV9YN1ZXSm1rSHk5aFpLclpZUHlXdFlhQUNBOHlvODVoclp5eFB5RGJvNmZ0WDlma0lj?oc=5) · [The Columbus Dispatch](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLVU2MUlPNUotZEJBWGNRTUtWdTFwaE4zNWlpeG5McEpuWWNkRFBzOHd5QzQ1TEx6ckEyWl8yTGl2YzVLXzYtTnlxWEtGc1p3dGlieU91bm5MZm9EQ1VkYm5wdWhmMlQ5RXFpSHRiTE9fSTJPVkEtZ25nQVlFWTdqdG5qLVR1Ymtza0hZV2gwNUFhUGRPYWk0aUhqUXBKeFRRQlk2bWR6TUxIdGlHczRuZWNiNGF0TVBxMU9KYXRDQXJwaWVzZXRtOHdadmtQRDJCdGZ1YkExZWdFeVNH?oc=5)
 
 ---
 

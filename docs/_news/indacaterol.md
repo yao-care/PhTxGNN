@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (38)
 
 ### [Person with severe allergic reaction at Brandywine St SE, Washington DC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
 
@@ -421,36 +421,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkNIcXdKdE
 <span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
----
-
-### [Study Links Cluster Headache With High Rates of Burnout | Neuro Therapy Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
----
-
-### [Efgartigimod Meets Primary Endpoint in Myositis Trial](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5)
-
----
-
-### [Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
-
-2026-12-01 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
 
 ---
 

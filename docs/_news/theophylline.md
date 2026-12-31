@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>49 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (49)
 
 ### [Sore throat, may kaugnayan ba sa lagay ng puso?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
 
@@ -535,16 +535,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOS
 <span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
 
 Source: [ABC27](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
-
----
-
-### [Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma - PR Newswire Canada](https://news.google.com/rss/articles/CBMirAJBVV95cUxORWRRd1hfOTlXVFR5TDV4cldReHVOTW5qOVNWcmQ5enpnN3VKOG5SdnBod0ZLMnNoMGdHYW00WEM2dDFnV1c5b3dsQlpBbnZSZFZuOGNjVzdBZkxnSUdSTFg4Z0FEVFlUNjhVWS1tZ29ZNXZVMXFhUkk5Z1EtTzhsYkpoLUYwN3B1TzBFY0JCMWtTanluOEhqdF81b2VOaGJuYWc5ZEJubUdncDNaNHMwNEtvYTgwakpEQjNWYm51Slk1LVlWa053TXFESVVpd2trbEpiTzlrZUk0R0JENGdOSlBwa3dHdUFoVm1qdmN3LXVuekI4aHZORjRhQ0p3SHlNdmM3UURZdzFlUEFzVHFjczVKZDFpQTVOYkdZNGVtWkRoRE5yLVBEWkdIU0Y?oc=5)
-
-2026-12-01 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMirAJBVV95cUxORWRRd1hfOTlXVFR5TDV4cldReHVOTW5qOVNWcmQ5enpnN3VKOG5SdnBod0ZLMnNoMGdHYW00WEM2dDFnV1c5b3dsQlpBbnZSZFZuOGNjVzdBZkxnSUdSTFg4Z0FEVFlUNjhVWS1tZ29ZNXZVMXFhUkk5Z1EtTzhsYkpoLUYwN3B1TzBFY0JCMWtTanluOEhqdF81b2VOaGJuYWc5ZEJubUdncDNaNHMwNEtvYTgwakpEQjNWYm51Slk1LVlWa053TXFESVVpd2trbEpiTzlrZUk0R0JENGdOSlBwa3dHdUFoVm1qdmN3LXVuekI4aHZORjRhQ0p3SHlNdmM3UURZdzFlUEFzVHFjczVKZDFpQTVOYkdZNGVtWkRoRE5yLVBEWkdIU0Y?oc=5)
 
 ---
 

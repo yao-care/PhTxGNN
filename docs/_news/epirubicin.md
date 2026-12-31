@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Epirubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Epirubicin?">
-<strong>Epirubicin</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
+<strong>Epirubicin</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (19)
+
+### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+---
+
+### [CD123-targeted antibodies in acute myeloid leukemia | Jankowska | Hematology in Clinical Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
+
+2026-12-31 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
+
+---
+
+### [Enliven Therapeutics Says First Patient Dosed in Phase 3 Trial of Relcobatinib to Treat Myeloid Leukemia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTjBCcGYzRGxhak90OFQ2SDFxUUI0VXo2SGJOdzhuQjQzakZmZzJKVjdDVTdrMUtLbjlWTVlLY2tidGcyVmVLdGQ0ZU82UC13SXJrWlkzZE1NNDRPT1hQWDZ5Wmlkb3N0UmNwcHJxR0NKMEs1dDRjTjlIRmVRTndFTGp2cXpqMW5LLWtFa2hzU3RjYmdpWVhyTzRHOVdnTDhtRkkzLTdQbzN1bDhSMElpY0Jaa18xdUpvYVBESm1OT08yUndHa2V5XzVadVJ2YXpSWkhLWENFOHlnbjduTVlDTFZEcXh1T0VP?oc=5)
+
+2026-12-30 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTjBCcGYzRGxhak90OFQ2SDFxUUI0VXo2SGJOdzhuQjQzakZmZzJKVjdDVTdrMUtLbjlWTVlLY2tidGcyVmVLdGQ0ZU82UC13SXJrWlkzZE1NNDRPT1hQWDZ5Wmlkb3N0UmNwcHJxR0NKMEs1dDRjTjlIRmVRTndFTGp2cXpqMW5LLWtFa2hzU3RjYmdpWVhyTzRHOVdnTDhtRkkzLTdQbzN1bDhSMElpY0Jaa18xdUpvYVBESm1OT08yUndHa2V5XzVadVJ2YXpSWkhLWENFOHlnbjduTVlDTFZEcXh1T0VP?oc=5)
+
+---
+
+### [Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia - PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMizwJBVV95cUxPamFieGR4Qkx0NUd4WVdsMGRuMzBRbkExV3lybktrSDY3MEk5Z3M5X09nczlCS1otcVZmX0g5NDl2cTQzSFo3UVBvc2xYNlNTc2tmbnlvZ2wydVJmNEpjRnBwUUR5STAzbjJFWmNwblBSVnRQZDNSSmp3S1JMb2FvTUZ1WjB4V2MybFpHeEdqcl9MaU1rdDNUV1RFcmdRRktzMnZIRWFyT0JSd2w2NUlrWl9seExYSlRzVTF5dnhLbGJxREFzX1FUWXpmZ25GcnJoMEpyWkRUZV9mNG1kejZvUnFQajBVc0c5MWxnNnBJamRXa2FQRGNHb0dGNzJLV2ZCcEJMaC1NMFdkSzhLaEE3ckE1N19oY21NTXVTYWo1T2hVMWNKX0hMQ1E5X3kxMVZEMWVGY3QxYXE0N0F2N19oNjdBanBPa0ROd1Q4dlYyTQ?oc=5)
+
+---
 
 ### [SINCE-01 Reports 29.6-Month Median PFS With Sintilimab and Concurrent Chemoradiotherapy in Limited-Stage Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wNVM2THV6dzJmN0FVMG0xOVdDcW0yXzl4cWc4M2huZmRBOVNtN1RuVkFMdm45R0ZYOVpnZjNpaDVoNWxTS2V2OHYtQkxkUUR0NllWTjBmZw?oc=5)
 
@@ -58,6 +98,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wNVM2THV
 <span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFZPdUNIZHJYQno4OWEyTEYyMHg4QlJqdnlhNHpmMFJfMkdzX01NdzdMZEN5WTRHZWJBVDJNRDdIeDFYUkwtR25LMHZHaEhtdThSMjdYaEZ4bFdFS19Mc0U5MmoweWhfd08xR3hRRTBwQ1VueE9kT25YWUQ5U0hxOGo5ZVVhUmM?oc=5)
+
+---
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
 ---
 

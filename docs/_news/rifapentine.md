@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifapentine. 10 predicted indications."
 permalink: /news/rifapentine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Rifapentine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 </div>
 
 ## Related News (50)
+
+### [‘Good Morning America’s Robin Roberts Is Grateful To Be ‘Happy and Healthy’ After Surviving Breast Cancer](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTi1IR2gzeUlBeVFFUkpJcFNWRGV0M2VueWl3X3BCNlpYRGRralk0RHV5WWtDbmxWTFpJNVM1Nl8zdlAyQnJPVmx0dmlVdUZncDZoQ3gxV2NPcnM2WDJRNGpyTG9EZ25DZFV6VlR2ZU5SaFRRMkpadDlWcmxjejNYb0ZzZkQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTi1IR2gzeUlBeVFFUkpJcFNWRGV0M2VueWl3X3BCNlpYRGRralk0RHV5WWtDbmxWTFpJNVM1Nl8zdlAyQnJPVmx0dmlVdUZncDZoQ3gxV2NPcnM2WDJRNGpyTG9EZ25DZFV6VlR2ZU5SaFRRMkpadDlWcmxjejNYb0ZzZkQ?oc=5)
+
+---
 
 ### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMibEFVX3lxTE8
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kXy1GdXJpaS1jNHJtTk4tRmhwNVRKMkNKZ1FlVnZzTDFsaVBUQW5BaHhtRDRQQ244VVJJZnNwdDJPMk5lYnM4ZlZwbW9meWRaeDJvNU94aE1NXzFuSHE5MWRBeXFKSHhLWXlUX1hkcw?oc=5)
-
----
-
-### [Eric Topol: PREVENT Underestimates Cardiovascular Risk in Breast Cancer Survivors](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3VEVm9NWVpTczdJRG02Y1pZYXgxVks2TjBTOElYdkhLdE1MQ0NFSEJ3aEx3b2xqRzNpZ2ktMi1maHY5anhReTBmaGY4VEpXMWhDR0xESzlSeDFtaFZmZVQ0UFVraFhpblh3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3VEVm9NWVpTczdJRG02Y1pZYXgxVks2TjBTOElYdkhLdE1MQ0NFSEJ3aEx3b2xqRzNpZ2ktMi1maHY5anhReTBmaGY4VEpXMWhDR0xESzlSeDFtaFZmZVQ0UFVraFhpblh3?oc=5)
 
 ---
 

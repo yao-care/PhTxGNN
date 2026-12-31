@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [We're not done - brothers to continue fight against dementia](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CNFRVanBlTldrd0tOeG9pZUd0ZGZKU1Q3UUxFMHp3RmN1TTdwYmg0VTdkQmxFZ0JPU05CLW9QUVVxZ2R2QjdaNzJGdXZpWWx0VzRTOFlRbC1oNmM?oc=5)
 
@@ -59,6 +59,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CNFRVanBlTldrd
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [St. Lucia Times](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenZSdnJhRWNQUGJXazB5cHY5RFpVODJEZ0VpWEJNRFpjdE5KQ1djVW40Zk5seFZxX2stUUpnN2NnbmdhODBSVnB3UmpCSVhqT3FyaFlzNk52ZjlaTGRGR0NQOTZ2ZEZ6dHloNjZsWHBTel9FZGRXZk1CVmpwTU1NOFpCWHAwQk1GSml6VWl6OWZUazl1cFhLOHd5MzREMHk4bDBfYUtfQjJfZFhuSmowblFGSlFoNlNTMVBRQ1lzRmhkQQ?oc=5)
+
+---
+
+### [NeurologyLive® Year in Review 2026: Top Interviews in Movement Disorders](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDQ3RFM1VEZaN1RRS2ZQYm4xTnZaUEMtOU5ZRFp0WklLRzJBYXROWUZQbmhZY3hSMlYyaFdFRTE0LWRXV2g3bE42eXhaMHdFRVdPZzlJX1VsYWg5YW5UM0RyMlk2U0xPX01TSTlqVEVMTkJOa1UyNU42dXhKNVBwU3ZWRUNVMkdsX01YajIyMkx1cDBRb042aWFySEYwRnlq?oc=5)
+
+2026-12-29 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDQ3RFM1VEZaN1RRS2ZQYm4xTnZaUEMtOU5ZRFp0WklLRzJBYXROWUZQbmhZY3hSMlYyaFdFRTE0LWRXV2g3bE42eXhaMHdFRVdPZzlJX1VsYWg5YW5UM0RyMlk2U0xPX01TSTlqVEVMTkJOa1UyNU42dXhKNVBwU3ZWRUNVMkdsX01YajIyMkx1cDBRb042aWFySEYwRnlq?oc=5)
 
 ---
 

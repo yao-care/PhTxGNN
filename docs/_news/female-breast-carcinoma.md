@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer (female breast carcinoma). 50 articles, 7 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -44,6 +44,14 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [‘Good Morning America’s Robin Roberts Is Grateful To Be ‘Happy and Healthy’ After Surviving Breast Cancer](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTi1IR2gzeUlBeVFFUkpJcFNWRGV0M2VueWl3X3BCNlpYRGRralk0RHV5WWtDbmxWTFpJNVM1Nl8zdlAyQnJPVmx0dmlVdUZncDZoQ3gxV2NPcnM2WDJRNGpyTG9EZ25DZFV6VlR2ZU5SaFRRMkpadDlWcmxjejNYb0ZzZkQ?oc=5)
+
+2026-12-30
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTi1IR2gzeUlBeVFFUkpJcFNWRGV0M2VueWl3X3BCNlpYRGRralk0RHV5WWtDbmxWTFpJNVM1Nl8zdlAyQnJPVmx0dmlVdUZncDZoQ3gxV2NPcnM2WDJRNGpyTG9EZ25DZFV6VlR2ZU5SaFRRMkpadDlWcmxjejNYb0ZzZkQ?oc=5)
+
+---
 
 ### [2026 brought KPAX's first Pink Breakfast to celebrate breast cancer warriors - KPAX News](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVNOQ3ZZM3FTekRzdGVBQ1JyOGRjTmxEdXVkQXFXTUhnX2VHTDRNTjBXaF92ZVlMUVNicTJSWjRvOUVRZVZxZHFDcm5GbVliZFdTX3hSRkxXVTN3cDVLd1o0bExzTDFGd2VRRVhqSV85MlB5WGcweUtVdGlYRHNKc3dLaGN0TUdmQ2hQTEV4blgyRUVGdEFwVFVhTi15VUQyZjdsdFhBdkFCWGRRa0NER1ZB?oc=5)
 
@@ -434,14 +442,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5
 2026-12-12
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRURUUlltaGw1N1RTZ0hvdFNSUXhQYUZSSlByREpaNlNpTkxmX3k5V09UeUl2a2pxS1p6WTFRTGNjdHdETVJ4SVhwU2tWWG5MRVpBNllkeWE5cTN1dXBsZ0hMUTVGU0J6dEFMenYxamEtdDF0SVdoZjMteURkbjIwRjNrTTJYU3RzeUJhZEVVeW9TUXRCZ0FYbzR0LTgyM0M1Vm05YXBYLUMta0tCLTNFbHB4bmJRV1NNOXlLMjVQQ1Y4SnFtLWtLdQ?oc=5)
-
----
-
-### [Experimental vaccine targets a key mechanism of breast cancer drug resistance](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5)
-
-2026-12-12
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5)
 
 ---
 

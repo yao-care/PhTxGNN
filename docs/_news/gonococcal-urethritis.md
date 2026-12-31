@@ -3,7 +3,7 @@ layout: default
 title: "gonorrhoea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 4 articles, 6 related drugs."
+description: "Health news about gonorrhoea (gonococcal urethritis). 3 articles, 6 related drugs."
 permalink: /news/gonococcal-urethritis/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
+<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “gonorrhoea” and list
 </ul>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 
@@ -64,14 +64,6 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUx
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
-
----
-
-### [EMA accepts Innoviva's zoliflodacin application for gonorrhea as WHO issues conditional recommendation](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
-
-2026-12-01
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
 
 ---
 

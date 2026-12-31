@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>46 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>47 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Doctors said my dizzy spells and exhaustion were anxiety - it was MS - Daily Mail](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUs1SDZsUTlPc3JmMFBoNHFVM19LZV9tRzl3RkR1N1ZZS3ltZzRhdDhfWTR1elg1M0Vmck5yOGdRVnUxYUJFVlBWQURzbU5UWU51b2EtbjZHWGp0V2U0MllXYUpackNTSG5tYmNpUWRSMWVIRDItLXVYc0MxR0xoQmR2a3lhOGpOb0NIYUNqMW4zV3FPTUxYLXVSSjRNOURwanVYblZLOWhEempY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUs1SDZsUTlPc3JmMFBoNHFVM19LZV9tRzl3RkR1N1ZZS3ltZzRhdDhfWTR1elg1M0Vmck5yOGdRVnUxYUJFVlBWQURzbU5UWU51b2EtbjZHWGp0V2U0MllXYUpackNTSG5tYmNpUWRSMWVIRDItLXVYc0MxR0xoQmR2a3lhOGpOb0NIYUNqMW4zV3FPTUxYLXVSSjRNOURwanVYblZLOWhEempY?oc=5)
+
+---
 
 ### [The 'Extended Reality' tech platform created on Tyneside that helps tackle mental health issues like anxiety - Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5)
 

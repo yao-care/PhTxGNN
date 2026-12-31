@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tacrolimus News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 </div>
 
 ## Related News (40)
+
+### [Psychotic Mania Associated With Tacrolimus Use Following Orthotopic Liver Transplantation Despite a Subtherapeutic Whole-Blood Trough Concentration: A Case Report and Narrative Literature Review](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOSGxoaGl6LUhuZUx4UHNkbUFLMWEtU3FtVXB1YVh2cmN2T09ZSXVpeWZ6Vkh4MnFKdDJ3SFV4azJLelhNQl9jUlhBOHdXaFkzZUlJVnE4a3M5UmsxdWZZUXY5NGlPSlQySWpvS0lhTnJCYlpvSzQyeGRISmJ3ZVdJVXRBM28ybzBiakFERzEwejExNk9JblhsOEUzYW4wVVdTVXlfaE5kU0ZEY1FpcmhGbnZqWTRIM0R5TFBtbDg5RzIxZk1UQVc0aE9oSFIwNGdmYVhWWmg2dGotTGUyVVdWS25MbVJ4TE8wOWZwUjN0UHpHNTc0VVBmdzZ0TkhTMG5zTjB0YUlJeGV6dkMwME54US1aa04xY0tfVXVtX3JZb2JuaEl1TzVWSlNBZ0hMaS0xZHpoTXBKb3R6ZlpiWUVRczVBXzNsYlZwSkR3YVMySmlXSmpuS3pEV1o3VHZtRkhFOUJMSWJUVXo2UUk?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Tacrolimus</span>
+
+<span class="news-basis">Link: “tacrolimus” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOSGxoaGl6LUhuZUx4UHNkbUFLMWEtU3FtVXB1YVh2cmN2T09ZSXVpeWZ6Vkh4MnFKdDJ3SFV4azJLelhNQl9jUlhBOHdXaFkzZUlJVnE4a3M5UmsxdWZZUXY5NGlPSlQySWpvS0lhTnJCYlpvSzQyeGRISmJ3ZVdJVXRBM28ybzBiakFERzEwejExNk9JblhsOEUzYW4wVVdTVXlfaE5kU0ZEY1FpcmhGbnZqWTRIM0R5TFBtbDg5RzIxZk1UQVc0aE9oSFIwNGdmYVhWWmg2dGotTGUyVVdWS25MbVJ4TE8wOWZwUjN0UHpHNTc0VVBmdzZ0TkhTMG5zTjB0YUlJeGV6dkMwME54US1aa04xY0tfVXVtX3JZb2JuaEl1TzVWSlNBZ0hMaS0xZHpoTXBKb3R6ZlpiWUVRczVBXzNsYlZwSkR3YVMySmlXSmpuS3pEV1o3VHZtRkhFOUJMSWJUVXo2UUk?oc=5)
+
+---
 
 ### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
 
@@ -423,16 +433,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObktlV
 <span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2)</span>
 
 Source: [Jackson Progress-Argus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
-
----
-
-### [Considerations for Systemic Therapy in Adolescent Atopic Dermatitis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">atopic dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
 
 ---
 

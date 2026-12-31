@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 23 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 22 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Cardiomyopathy Case Ends Before Doctors Can Confirm Its Cause](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
 
@@ -205,14 +205,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVT
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
----
-
-### [Dual-Chamber Pacing in Obstructive Hypertrophic Cardiomyopathy: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNm52UTdPclRUZ1I5VS1UaGRpVy14cmZORnJZdG9pVTBVT3NjTnVUaVdYMExTQW9UcERIbVJkWndUTUtNcEw1eHZKckM0SWhWcF9hR3RqVDlEZzhTbnM5VjBuNzg0X21KcVdBS0IzUWVrZUw4Mlpad0Q0XzNfWGRrclpHVjVhSlZrb1FoMktzcXVmbXNYZDJWNzIxdWk3a012S0FuOGxkN085azZLaF96NmVKT3dacE5TcDNtVGNtM0ZsckpvNHduNk0teGVkNjZZUDZmYlpR?oc=5)
-
-2026-12-01
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNm52UTdPclRUZ1I5VS1UaGRpVy14cmZORnJZdG9pVTBVT3NjTnVUaVdYMExTQW9UcERIbVJkWndUTUtNcEw1eHZKckM0SWhWcF9hR3RqVDlEZzhTbnM5VjBuNzg0X21KcVdBS0IzUWVrZUw4Mlpad0Q0XzNfWGRrclpHVjVhSlZrb1FoMktzcXVmbXNYZDJWNzIxdWk3a012S0FuOGxkN085azZLaF96NmVKT3dacE5TcDNtVGNtM0ZsckpvNHduNk0teGVkNjZZUDZmYlpR?oc=5)
 
 ---
 

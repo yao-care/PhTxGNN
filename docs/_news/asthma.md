@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 16 articles, 1 related drugs."
+description: "Health news about asthma. 15 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Obesity-Related Asthma: Excess Weight Linked to Attack Risk Beyond Biomarkers - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
 
@@ -157,14 +157,6 @@ Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZ1lONU
 2026-12-03
 
 Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
-
----
-
-### [Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma - PR Newswire Canada](https://news.google.com/rss/articles/CBMirAJBVV95cUxORWRRd1hfOTlXVFR5TDV4cldReHVOTW5qOVNWcmQ5enpnN3VKOG5SdnBod0ZLMnNoMGdHYW00WEM2dDFnV1c5b3dsQlpBbnZSZFZuOGNjVzdBZkxnSUdSTFg4Z0FEVFlUNjhVWS1tZ29ZNXZVMXFhUkk5Z1EtTzhsYkpoLUYwN3B1TzBFY0JCMWtTanluOEhqdF81b2VOaGJuYWc5ZEJubUdncDNaNHMwNEtvYTgwakpEQjNWYm51Slk1LVlWa053TXFESVVpd2trbEpiTzlrZUk0R0JENGdOSlBwa3dHdUFoVm1qdmN3LXVuekI4aHZORjRhQ0p3SHlNdmM3UURZdzFlUEFzVHFjczVKZDFpQTVOYkdZNGVtWkRoRE5yLVBEWkdIU0Y?oc=5)
-
-2026-12-01
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMirAJBVV95cUxORWRRd1hfOTlXVFR5TDV4cldReHVOTW5qOVNWcmQ5enpnN3VKOG5SdnBod0ZLMnNoMGdHYW00WEM2dDFnV1c5b3dsQlpBbnZSZFZuOGNjVzdBZkxnSUdSTFg4Z0FEVFlUNjhVWS1tZ29ZNXZVMXFhUkk5Z1EtTzhsYkpoLUYwN3B1TzBFY0JCMWtTanluOEhqdF81b2VOaGJuYWc5ZEJubUdncDNaNHMwNEtvYTgwakpEQjNWYm51Slk1LVlWa053TXFESVVpd2trbEpiTzlrZUk0R0JENGdOSlBwa3dHdUFoVm1qdmN3LXVuekI4aHZORjRhQ0p3SHlNdmM3UURZdzFlUEFzVHFjczVKZDFpQTVOYkdZNGVtWkRoRE5yLVBEWkdIU0Y?oc=5)
 
 ---
 
