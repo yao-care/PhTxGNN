@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [Sore throat, may kaugnayan ba sa lagay ng puso?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
 
@@ -286,16 +286,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNV
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
-
----
-
-### [Access to Tuberculosis Treatment Remains a Priority for People with HIV | Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norepinephrine. 3 predicted indications."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Norepinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Norepinephrine?">
-<strong>Norepinephrine</strong> currently has <strong>47 news articles</strong>, with 3 predicted indications.
+<strong>Norepinephrine</strong> currently has <strong>48 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Norepinephrine with the late
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [GOLD 2027 Pocket Guide Released: Key Clinical Updates in COPD Diagnosis, Biologics, Multimorbidity, and... - Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L4)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5)
+
+---
 
 ### [Chronic obstructive pulmonary disease (COPD) causes an economic burden of 2.6 trillion VND annually.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
 

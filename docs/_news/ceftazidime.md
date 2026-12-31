@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftazidime. 9 predicted indications."
 permalink: /news/ceftazidime/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ceftazidime News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftazidime?">
-<strong>Ceftazidime</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Ceftazidime</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ceftazidime with the latest 
 <p><a href="{{ '/drugs/ceftazidime/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (4)
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 
@@ -80,26 +80,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
-
----
-
-### [EMA Accepts Zoliflodacin Gonorrhea Drug Application](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUhLYzdjUVNqbDFRVlI2c25rbWlRVkROZ3BNRlo1Rm0zVVRJc1NDTUJ5ekpjVVdTb1cwcm4tckNTRlpMaHJicVJZaDdUaVdnb051TFFsZVM3TkRWSVRFenR2enRFUi1wU1BUd0tuNE5CTGtNT0xkeVp3V0YyTkE4dlpZbTBRQzUxdU5n?oc=5)
-
-2026-12-01 <span class="news-indication-tag">gonorrhea</span>
-
-<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUhLYzdjUVNqbDFRVlI2c25rbWlRVkROZ3BNRlo1Rm0zVVRJc1NDTUJ5ekpjVVdTb1cwcm4tckNTRlpMaHJicVJZaDdUaVdnb051TFFsZVM3TkRWSVRFenR2enRFUi1wU1BUd0tuNE5CTGtNT0xkeVp3V0YyTkE4dlpZbTBRQzUxdU5n?oc=5)
-
----
-
-### [EMA accepts zoliflodacin application for gonorrhea treatment](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
-
-2026-11-30 <span class="news-indication-tag">gonorrhea</span>
-
-<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
 
 ---
 

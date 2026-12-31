@@ -3,9 +3,9 @@ layout: default
 title: "phenylketonuria (disorder of phenylalanine metabolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phenylketonuria (disorder of phenylalanine metabolism). 3 articles, 1 related drugs."
+description: "Health news about phenylketonuria (disorder of phenylalanine metabolism). 4 articles, 1 related drugs."
 permalink: /news/disorder-of-phenylalanine-metabolism/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # phenylketonuria (disorder of phenylalanine metabolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about phenylketonuria (disorder of phenylalanine metabolism)?">
-<strong>phenylketonuria (disorder of phenylalanine metabolism)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>phenylketonuria (disorder of phenylalanine metabolism)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “phenylketonuria” and
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Overlapping Phenylketonuria and Caroli Syndrome: A Diagnostic Challenge in Liver-Related Neurological Disease](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5)
+
+---
 
 ### [Phenylketonuria (PKU), Cefalo: "Today it is possible to build a full and active life" - jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5)
 

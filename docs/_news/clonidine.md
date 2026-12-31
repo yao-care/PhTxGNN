@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Clonidine News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
 </ul></li>
 </ul>
@@ -43,6 +43,56 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Psychology says family weight teasing in teen girls is linked to emotional eating and higher obesity odds 15 years later](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnpFYVVoVUJvc0c2SXZPdHdzU1hRR3RaYk5yV2FidW9xQkFOdFowcUQ5X0NFU05ORGtydW1NSHNGVFdyc1RZbzl6TFhZTWZUdENpTzVvSEk5NzJWSGxudGQ4QVlEUlBsSDRYbHlIenI1SnpqX0RWdlNpTjhxd2luTTBXbnFyY0YydEVWM3JtT0lJTzdQdXFEaW95cGNSMk1CMHBJZ3M1dTNvYTFMSXJLeFJxb1VyYWpBVTNTMUw3cm43dF9XSnNNSVpTUEJHYkZDUFN1eUJzT3lGb09sUFE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnpFYVVoVUJvc0c2SXZPdHdzU1hRR3RaYk5yV2FidW9xQkFOdFowcUQ5X0NFU05ORGtydW1NSHNGVFdyc1RZbzl6TFhZTWZUdENpTzVvSEk5NzJWSGxudGQ4QVlEUlBsSDRYbHlIenI1SnpqX0RWdlNpTjhxd2luTTBXbnFyY0YydEVWM3JtT0lJTzdQdXFEaW95cGNSMk1CMHBJZ3M1dTNvYTFMSXJLeFJxb1VyYWpBVTNTMUw3cm43dF9XSnNNSVpTUEJHYkZDUFN1eUJzT3lGb09sUFE?oc=5)
+
+---
+
+### [Teen obesity crisis raises red flag](https://news.google.com/rss/articles/CBMidkFVX3lxTE84amsxam9oY1EzT0hqQkJEQmxMLVNfeG5SU1N3ZWhnYzJqbWFmZXZwVHhMd3NwSXhmaTk0TlUwR2NnWWVuMGl5TFk3dkUxUzQ3VnBjbG93bFh5bFBhUWtobWIwckg3MmxETlJBNkgwMGx6WHBuNmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMidkFVX3lxTE84amsxam9oY1EzT0hqQkJEQmxMLVNfeG5SU1N3ZWhnYzJqbWFmZXZwVHhMd3NwSXhmaTk0TlUwR2NnWWVuMGl5TFk3dkUxUzQ3VnBjbG93bFh5bFBhUWtobWIwckg3MmxETlJBNkgwMGx6WHBuNmc?oc=5)
+
+---
+
+### [Could a Rice Byproduct Fight Obesity-Related Cell Damage? - Dr. Axe](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmEtR0JsdHZKUUFvUHh3eXhxSmc3SFlHdDF4bzJyLXkzOTAycFhUVm0tbFJqVWgySGR3b1g1bE9sdldNLWNhTHhYNDhLTlJFTmJGLWgzTGRVYmVITlUzTXpOa2cwVjY4RjJBV3dEMWZaVzViQ01OWUljbE1GeWpya1plT0o4WVpsa2VHRDNIQVY4ekVZZlV1UHp4MUJrLUM0eGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmEtR0JsdHZKUUFvUHh3eXhxSmc3SFlHdDF4bzJyLXkzOTAycFhUVm0tbFJqVWgySGR3b1g1bE9sdldNLWNhTHhYNDhLTlJFTmJGLWgzTGRVYmVITlUzTXpOa2cwVjY4RjJBV3dEMWZaVzViQ01OWUljbE1GeWpya1plT0o4WVpsa2VHRDNIQVY4ekVZZlV1UHp4MUJrLUM0eGc?oc=5)
+
+---
+
+### [Amgen’s (AMGN) Obesity Drug MariTide Could Be a Game Changer. Hedge Funds Are Taking Notice - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2d6MFVDS0U2YVZfem1mVjVsenBuMk90WFBzUWdINEZCbzRibkZDV0dRSWlHZmZWUjRWOEsyZ2txdm1OV0QxTnVPamh3aUoyV0dRZEFhQW5nQ3dwcEoxbnJ1UW96VFhVM2w3b1VLRWRwUmpacmJjWDQ1dTY4T3pqV3J2bTJHUVdwSzFnamw1RDVQWmFhMzROOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2d6MFVDS0U2YVZfem1mVjVsenBuMk90WFBzUWdINEZCbzRibkZDV0dRSWlHZmZWUjRWOEsyZ2txdm1OV0QxTnVPamh3aUoyV0dRZEFhQW5nQ3dwcEoxbnJ1UW96VFhVM2w3b1VLRWRwUmpacmJjWDQ1dTY4T3pqV3J2bTJHUVdwSzFnamw1RDVQWmFhMzROOA?oc=5)
+
+---
+
+### [Why did Zealand hit pause on its obesity drug?](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Longevity.Technology](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+---
 
 ### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
 
@@ -491,56 +541,6 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGpiMlBmWkczSTlFZjdTNGEtTDM4U3lJNFJlaTVmbXBfMUFwWGNyaE1RUEpmWE05dkRnZDFQeDhfX0pKZ1NNZnU5M1dKdlp6M3MtLWpxUmgweGdwTm1fdjRVdEU2ZVk1OGZGemtTejdreEE2Y1gzdTJIc3B5X2lHSGptb0ZJSjRBaHUyd3dhRjdkMzJoRVZkLUJBQUYxMTA?oc=5)
-
----
-
-### [Migraine Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWdIOTRENXFlS2lSMjI3aEIxLTAyN21MQnotZlFiT1ZENkFTWUtLN3BYZkJlZVRHb2dwQlp1MXg3MTlsZ3l3ZFF4UnhfTUdoZGVMSWp5NmpWZThUc2RPa0tTd3hoWFZRNFJ5bUozQVM0bUYtZ2xiUXdobkJLeWFrM3hTUHA2MzJ2ald4VDNMdkZSQ0Ux?oc=5)
-
-2026-12-16 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWdIOTRENXFlS2lSMjI3aEIxLTAyN21MQnotZlFiT1ZENkFTWUtLN3BYZkJlZVRHb2dwQlp1MXg3MTlsZ3l3ZFF4UnhfTUdoZGVMSWp5NmpWZThUc2RPa0tTd3hoWFZRNFJ5bUozQVM0bUYtZ2xiUXdobkJLeWFrM3hTUHA2MzJ2ald4VDNMdkZSQ0Ux?oc=5)
-
----
-
-### [Charmless, sloppy and convoluted — Avengers: Doomsday is about as fun as a migraine - Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOUVLQ0RiNk9mOUdsTzJtY0QxSzJhcFpaNjRIRXRzdFk2YlI1cDhGNEJJbEVFdFBkblBOaUZ5Ykw2dlpGT0ZIUUdPSGFoWHI4QVBBRGVTbjNKbE93Q3ZxSmU0d0s1Uld1TG5tZTRRMTRKa3piUVdMaVNfYUVEQUlOeTk5X0ZkZjN6Y193RTBveGVLUmRYY1FUcGZDZ25lM0k3aXkzVHFCX3oyUXlNNVJKeDItUy1nWFdZSEc4c0hRbUQ4U2xkU0RnbEdEWWhhWFZHUHlqYW0xUnUteDEwSkhLZnBXMndtOE9yUkhkS0syOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOUVLQ0RiNk9mOUdsTzJtY0QxSzJhcFpaNjRIRXRzdFk2YlI1cDhGNEJJbEVFdFBkblBOaUZ5Ykw2dlpGT0ZIUUdPSGFoWHI4QVBBRGVTbjNKbE93Q3ZxSmU0d0s1Uld1TG5tZTRRMTRKa3piUVdMaVNfYUVEQUlOeTk5X0ZkZjN6Y193RTBveGVLUmRYY1FUcGZDZ25lM0k3aXkzVHFCX3oyUXlNNVJKeDItUy1nWFdZSEc4c0hRbUQ4U2xkU0RnbEdEWWhhWFZHUHlqYW0xUnUteDEwSkhLZnBXMndtOE9yUkhkS0syOA?oc=5)
-
----
-
-### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
-
----
-
-### [Slate Medicines Completes Merger With Fulcrum, Raises $245 Million To Advance Migraine Pipeline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
-
-2026-12-16 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
-
----
-
-### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Tourettes</span>
-
-<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
 
 ---
 

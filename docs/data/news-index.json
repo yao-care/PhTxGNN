@@ -1,7 +1,1624 @@
 {
-  "generated": "2026-12-30T19:58:38.279716+00:00",
-  "count": 2186,
+  "generated": "2026-12-31T07:30:41.248581+00:00",
+  "count": 2207,
   "news": [
+    {
+      "id": "2848395bd57c",
+      "title": "If children eat less sugar, their cancer risk later in life descreases",
+      "published": "2026-12-31T07:18:24+00:00",
+      "sources": [
+        {
+          "name": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSjhTLXpwV0dBT205NkthQ2xBVlZqTzNGYnQ3Y0tvUkUyVmFTMlFnVjNuWUNpYU90aVJHZTNNd0phd19BNUttVUh2VVNvMF9oRGNlakIzMEdHbW5oVlZqYmo3UWVIZEJiZHBJeEVRUGZaRGtYS1VKZ0dvanJZY0ItV203ZVQyakh0UHfSAYoBQVVfeXFMTkRIN3c5dFpKOGhUenlKdFdPXy1IcEwtWkNrR0p1ajdESFl6bGFQY3ZIQlFYNjJ2RXNhXzhBRVRMdHF0QmdEcUE5Rzc3Y2MzYWc0OWcxU05fYjQzeXpUa0hVekdFRl9HeGlpSnpjVE5wNFhKTVJER2czVmpiSU5ZQ0UtVlRoZlZsVS13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebad21cb5084",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "published": "2026-12-31T06:00:01+00:00",
+      "sources": [
+        {
+          "name": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGSDVlcnFGaWY5cGpCblBic1ktOWFra2Z3eERZaThjeUl0OVRCTkhhN29kMjJJaUt5eF85eDJCUFJyQUE0ei1sdnJLQ2J3eXd6eWZfNDBHUktpTHI0dUZPWXRKM1ZGVjJqS0Qwdk81UWtrdTA5Skh3SNIBfkFVX3lxTE0xamZPbUQxUHpLLS1rUks1UXpZajB6eTE0S2FfY1ZhQ3NqUzM1dXl4bkdaUHFDcUNvVVY2djhidUg3WmhBU3ozVGFjajNvamNaSGxISVR6cU1Rc0pPRUs3MDR4M1hRUGQ4RmRRVlo1NHAyOHdRZG9xckRlWjM3dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee6351f5aa0a",
+      "title": "WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice",
+      "published": "2026-12-31T05:12:04+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7d24ff15822",
+      "title": "Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages",
+      "published": "2026-12-31T04:30:10+00:00",
+      "sources": [
+        {
+          "name": "inkl",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4ec2f1fb8ab",
+      "title": "Johnson & Johnson agrees to $5.5 billion settlement over baby powder cancer claims",
+      "published": "2026-12-31T03:26:00+00:00",
+      "sources": [
+        {
+          "name": "WGRZ",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS0hZUmwweUZEX1B4NVE4VXFhQ0tBbHNuTnY1TkFlNlNsOFFpN1RJZFBVN2pPUjF0T01HeUlYZHBBeUNWV2hDM1R4RWxEY25zRk5QRXdSdHpwYjNmeDFBWXB3clhJdy1OSWxhUGNHTWRXR3lMWGVWWlZ0Q3ZBWTlIYWt0LTNmd1AwRU5HTUgxbkVhbFNyQjRWdTNHcG1lcmRaVjlBMHdUSWFFYklXYkp3VWlnM2NJUHYwZE1CSmw3MkdWaWI1YzBnMlExQ0ViS19XbWt2RTlxblU1UnhHX3JOTGs3dW13bmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca050699843b",
+      "title": "Johnson & Johnson Moves Ahead With $5.5 Billion Talc Cancer Settlement",
+      "published": "2026-12-31T02:37:30+00:00",
+      "sources": [
+        {
+          "name": "Medtruth",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVFdsM29QMlJma0s2Q29iWldxU3YtWXpuc1ZLc0RrZ3RZQmp1VkpvSHRSQk82Y1JzWmVwY19MVmp2T3ZBVTNPVzlvZGdvRXNDLWlZWXhJVDlSdWIzSm1zamVMaEF5bjlzMDNVYmRZbVhEeXZEYllRbnlXUlNnREdMbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7201a1ea84bf",
+      "title": "“Cancer in Our Family: Coincidence or Heredity?”; Check Whether Ovarian or Colorectal Cancer Is Hereditary [Health Check]",
+      "published": "2026-12-31T02:17:23+00:00",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1THVUS1pxUkVDMVdvaFREeFdOVjd2QVVzNnNOT3NYd3FBWVBiejQxdU9WbEFZVHVkendpNEh3dWh3Wnlrd3JBbndkamtoZ3dYMjhMRDdETmQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "014459b6dede",
+      "title": "$3 Billion Is Coming for Women Who Blamed Baby Powder for Their Cancer",
+      "published": "2026-12-31T01:02:02+00:00",
+      "sources": [
+        {
+          "name": "Artvoice",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtZElhMF9CYXBabFFoVkJJZjlCeW1OYXI5X25UanBmZmhqVldDSUdndmlJMDJVTTZFQ0RGY2hXMHlzaTNJaE91YWpndXpoN0R2OGdkQl93cmN2d05PNWZfWTFYLTNYNWZ6bEhDVEs0NUwwRlBmclBR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c07872067c9b",
+      "title": "Psychology says family weight teasing in teen girls is linked to emotional eating and higher obesity odds 15 years later",
+      "published": "2026-12-30T23:22:20+00:00",
+      "sources": [
+        {
+          "name": "PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnpFYVVoVUJvc0c2SXZPdHdzU1hRR3RaYk5yV2FidW9xQkFOdFowcUQ5X0NFU05ORGtydW1NSHNGVFdyc1RZbzl6TFhZTWZUdENpTzVvSEk5NzJWSGxudGQ4QVlEUlBsSDRYbHlIenI1SnpqX0RWdlNpTjhxd2luTTBXbnFyY0YydEVWM3JtT0lJTzdQdXFEaW95cGNSMk1CMHBJZ3M1dTNvYTFMSXJLeFJxb1VyYWpBVTNTMUw3cm43dF9XSnNNSVpTUEJHYkZDUFN1eUJzT3lGb09sUFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "307240aca0f7",
+      "title": "Johnson & Johnson to pay $5.5B to settle baby powder ovarian cancer lawsuits",
+      "published": "2026-12-30T22:40:15+00:00",
+      "sources": [
+        {
+          "name": "KVUE",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2NaMDNTVUtZZ2FrTkZ3WkpJbVBwZ2dYdWR4V3FncEExZmVYbG42elV4TWljSXpNOVZMa1hwdzN2eDZ2cmtZQnQ4ZlZZWGtTOU0xalN0YlR6eHdOZkFwbk1ObC1sd29YVWt5cUJRSzR2WmxXanhsRWE0cjU3TGNKa2k4b1VKVnktMzBtWkJBOU00c0RHbjJ0bnNldjY4elVRSm96ek5odlpJU29GUmJ6dGYydmhkYUxwZGZTWjRVOWZfZVQxaG9ZZGZyY3NhVjlTd0xpWFFIdEhBUF90TXB1NXVZV2cxZlB1RUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c855d555e49",
+      "title": "Johnson & Johnson to pay $5.5 billion in baby powder cancer settlement",
+      "published": "2026-12-30T22:31:59+00:00",
+      "sources": [
+        {
+          "name": "KXLH",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHpyMEJ4ejFEMEx1UkdmX1FOYko1azVlaUJXS2R1MVJ5MjNMYWh0ZzVtMmFOZThadHBLcVRLZjVpd0VMUGR5Mkk0VExFbW1RcmJ4YUJhVFE3OHZNTzhMNVlFdGl2QXZ3OHlXWm1Uenl1QlNEYXdQTkhvbU96UEJwYkJObVAwWHFLZDcxTW1uV3dHQThZVnRTbXUwTG85LTllNzlKbkFCRkUwMk51YU4w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a37023992cce",
+      "title": "Teen obesity crisis raises red flag",
+      "published": "2026-12-30T22:15:05+00:00",
+      "sources": [
+        {
+          "name": "Herald.co.zw",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84amsxam9oY1EzT0hqQkJEQmxMLVNfeG5SU1N3ZWhnYzJqbWFmZXZwVHhMd3NwSXhmaTk0TlUwR2NnWWVuMGl5TFk3dkUxUzQ3VnBjbG93bFh5bFBhUWtobWIwckg3MmxETlJBNkgwMGx6WHBuNmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6545512887a",
+      "title": "Johnson & Johnson to begin paying out $5.5B baby powder cancer settlement in early 2027 - here’s who qualifies - New York Post",
+      "published": "2026-12-30T21:06:00+00:00",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHNFaG4yeTlhVGFjbklFakotWkdNb1Z6OEltVWxnU2dpd1RvamMwVjdpaVVtQXIyekp0eU1nU2tFWWl0SnJyeU92N1FlLU8wVlR5WUs4aG5wWDYtbnVsUkVrVnFNN0FyNHBoQ1lIZnc3b0NIY2k3MEx1ZUtBVTl3R1hFM0NkcmZzMjNRQ3ZHcVBZR2VxZkZ6dndmSERlQ3NpQkFTQTQzU0hFeFFoMnpiMWJHeUhiQXhnN2xHZW5hMzh6d29WR2JxNGRKZTZpZGRkLWZrMFctLWVFZmpzeVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4bee0f584acc",
+      "title": "Could a Rice Byproduct Fight Obesity-Related Cell Damage? - Dr. Axe",
+      "published": "2026-12-30T21:05:47+00:00",
+      "sources": [
+        {
+          "name": "Dr. Axe",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmEtR0JsdHZKUUFvUHh3eXhxSmc3SFlHdDF4bzJyLXkzOTAycFhUVm0tbFJqVWgySGR3b1g1bE9sdldNLWNhTHhYNDhLTlJFTmJGLWgzTGRVYmVITlUzTXpOa2cwVjY4RjJBV3dEMWZaVzViQ01OWUljbE1GeWpya1plT0o4WVpsa2VHRDNIQVY4ekVZZlV1UHp4MUJrLUM0eGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6100d850685e",
+      "title": "Amgen’s (AMGN) Obesity Drug MariTide Could Be a Game Changer. Hedge Funds Are Taking Notice - Yahoo Finance",
+      "published": "2026-12-30T20:24:17+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2d6MFVDS0U2YVZfem1mVjVsenBuMk90WFBzUWdINEZCbzRibkZDV0dRSWlHZmZWUjRWOEsyZ2txdm1OV0QxTnVPamh3aUoyV0dRZEFhQW5nQ3dwcEoxbnJ1UW96VFhVM2w3b1VLRWRwUmpacmJjWDQ1dTY4T3pqV3J2bTJHUVdwSzFnamw1RDVQWmFhMzROOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e71ad6b0a06",
+      "title": "2026 in review: Innovations in glaucoma - Ophthalmology Times",
+      "published": "2026-12-30T20:09:15+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUtNTF9yQU5jRHQtUFh0d284ZGJKa3gyV09EdzhCdlJQU1JCQUd0aXBPMEw5UFJyVWZGTVJSQWt3aG13UVA2Q1NOdll0OFdjWWVYVC16SUlLWEd4d0xNYU1VWEw4QldGNzdkZ3ItYWVQZFplbzZCbkhZNWIzdFVMalltM1c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e6ee8ae2cbb",
+      "title": "Bausch + Lomb (BLCO) Wins FDA Clearance For ELIOS Glaucoma System - Yahoo Finance Singapore",
+      "published": "2026-12-30T20:07:07+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVXcySi0wWk1QaVhHd05IMEJLc1R4bl91NGxHa1NPSVhyTGEtRzZfZ2o1N2dkUmhsNnZGd1lRRkNMMXNLRTJ6RDF0S01KQjQzNlhvRXJZQk15MGV6QnRuemxfQkV6Y1VJTlpyclJwQ2NYMVN0c0pPV2M4OElwX1U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad15aa0633fa",
+      "title": "J&J to carry out $5.5 billion settlement of baby powder ovarian cancer claims",
+      "published": "2026-12-30T19:15:00+00:00",
+      "sources": [
+        {
+          "name": "더파마뉴스",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": [
+            {
+              "slug": "megestrol",
+              "name": "Megestrol",
+              "url": "/drugs/megestrol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c4ed9f3cda7",
+      "title": "The 'Extended Reality' tech platform created on Tyneside that helps tackle mental health issues like anxiety - Chronicle Live",
+      "published": "2026-12-30T18:56:00+00:00",
+      "sources": [
+        {
+          "name": "Chronicle Live",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b538c5c8f8f8",
+      "title": "Why did Zealand hit pause on its obesity drug?",
+      "published": "2026-12-30T18:27:30+00:00",
+      "sources": [
+        {
+          "name": "Longevity.Technology",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8efd3ccd8cea",
+      "title": "Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis",
+      "published": "2026-12-30T15:44:06+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e8a1b1bc0a9",
+      "title": "GOLD 2027 Pocket Guide Released: Key Clinical Updates in COPD Diagnosis, Biologics, Multimorbidity, and... - Medical Dialogues",
+      "published": "2026-12-30T15:00:44+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfc3ce629208",
+      "title": "Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis",
+      "published": "2026-12-30T09:59:06+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44698b435818",
+      "title": "Many Finns Have Shoulder Osteoarthritis, Often Without Pain - Mirage News",
+      "published": "2026-12-30T06:50:00+00:00",
+      "sources": [
+        {
+          "name": "Mirage News",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGZ6ZmNKUzlweE00QTJtRVAzc0pJRmdsRkVhX3hjZjVINl9URTFaRUYyaVpXT3kwLUwwN2Z6MFlWSGtKeG5WTm0xYWNLSXJ2TmgxMTQwM0lNc200cTdHZEsyeFpaR2ZRaVRBcG9mSmRjUWNnOGhsR3BwVEZ2OUxJNGZCRWhWd3kz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eb3fbec12d9",
+      "title": "Iranian Company Develops Stem Cell Therapy for Osteoarthritis - خبرگزاری آنا",
+      "published": "2026-12-30T04:52:02+00:00",
+      "sources": [
+        {
+          "name": "خبرگزاری آنا",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzQ5RFpKWGhoRTg1RThsUXFwWnMyVGg3XzZRaEVFNUVXd1pWS3dBWnVaMmQxQUoxWEhmeFdrdmRVZWZ2N21QX2VVTWRQa3FmcUwyQ3o0U21Tanc3OThDMXZhSDltZWwwMkFmdFhjd2ZmMWotQ0d5VmhFSW1INWluT1RSRU1iV2JIZjJOeEFvSjdsYTly?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16a3e324f23b",
+      "title": "'Working at a restaurant for one year means 100% compensation for osteoarthritis?' Business lobby opposes workers' comp rule change",
+      "published": "2026-12-30T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WZlJyNTYzZW5qQXZHeFJVYkZsRjQ5OEY0U1FrUE13eW1OTjFBX294RjlZUnM2T1I0LXVOVjZha2VBR096LVVidnVJa3pUSnBTT09Vblk0WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6d5361bb446",
+      "title": "Youth Anxiety Linked to a Small Difference in Brain-Age Estimates",
+      "published": "2026-12-30T00:34:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEZSbHVuZ2czYkNqYjkyYUZEUl9YbDUwUHhaemNCWlpqaUoyV0tVQXZVTnJsaWF4ZWFUWGVhRVhRbC1YbUJFNXpaNmhPTTFsRUE4YU5DTzFNTS1SV0oyOVU3WEFORWZjQ1FtWlNHWUFhb1ZmNEM1cVBlMDNtNXVfLTNSUlpOSGxhQXVaX2YxbXF4cGox?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4f6049a07d7a",
+      "title": "Overlapping Phenylketonuria and Caroli Syndrome: A Diagnostic Challenge in Liver-Related Neurological Disease",
+      "published": "2026-12-29T23:48:06+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disorder of phenylalanine metabolism",
+          "keyword": "phenylketonuria",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60d557c328f2",
+      "title": "National Eye Institute releases guide to help glaucoma patients navigate doctor visits - KTBS 3",
+      "published": "2026-12-29T22:50:00+00:00",
+      "sources": [
+        {
+          "name": "KTBS 3",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQbUNUZzFSaFhJVzVLT0RkdndxejV5RWZaa1Z6NE10TVVnY0tJNmNUOGMxMl92aW1RMzFjTW9lWEhhQl9ZSFhFUE1BU3hOamdQdWZQNE11d2NJbmNIZ1JzRlRtWG5aUWhVRTlSTDZEREpRV1RGaE1DUFlyYWltZ1VRaDdLbzh2OG1CN3JPNnR3cnRaVVh1c3MwYlFOeE1nQW1fNkhYZnE3UUpKQ3l5MjJrQ00tcmg3RHBlaHZhdjFEaks4dG1xSUJ0MzVybXVXN3Y4ZENuLVhiWm9CS1d0SE1UdGtLYUpTdVJKcE1MQ1A4Q0gzb2NwTi1wSGVkTnlPNjBhTy1ITnA4WmdSQmZEd1l3dXZnM0NuQkti?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9694dbeb6057",
+      "title": "Ophthalmologists emphasize early detection for glaucoma to prevent vision loss - KTBS 3",
+      "published": "2026-12-29T22:29:00+00:00",
+      "sources": [
+        {
+          "name": "KTBS 3",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXlsdmo3NVBpRnhyT0ZQT2tEc1NEOUdRN1YyOGkwNkZpcDByV1J3YUt1UWZmSVlGWXFVVlR3a1c5MmhsU2h1NS1IWW9CV2dzTWNXR3BRc29ZaEl0ZThrU2xOb0p1V3BsTC1Ta0RhTUhqeTdGM0h2Y3lwWnhGWVc4c19IQ244RW1Qajk3TTRUdURaVHRKUGZ1M05iMnBySkNUNDJqMXBqN0hGM1VpUFRrc3Y0NFcwVURVdkR1MWY4SURZbFYweS1jd3NDckZlNXdUNDVReVpNWWVZam9oNXpKMkVQNjhOVk9xeGZWLUZZM3R0MzdyUnZnQzFvMG1WanlJNUlSazVaS3BNWnpDaUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b93df2951d2e",
+      "title": "Can a Weight-Loss Drug Prevent Blindness? Danish Trial Tests Semaglutide Against Glaucoma - Trial Site News",
+      "published": "2026-12-29T09:16:47+00:00",
+      "sources": [
+        {
+          "name": "Trial Site News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVW13M2pOdXA1WWw5djFZQWRGNEp5STV3ZlBlOC1NeEN2cEtUQjRYM1ozNndwOEtKZFBhUllOeVVmNVN1dG5aeUdPaDctQkdhdzloa1VrLThwVzd6WnZfa3djelRrUlBQazZKX1NQSFUza2ZTeXFKd3Bud2xXSHBCMHNmZmlQV0daNzNFbE8za1NPckZ4LTFrZ01PWi1MeVFSRnJoMWhzTF9CSC1hcHRYcWJjRGRXU0lrd0FlN1BGMXlVVm5TUm5Xcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccec5b163100",
+      "title": "Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?",
+      "published": "2026-12-29T00:01:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18c60dd2a210",
+      "title": "Outpatient NIV follow-up in stable COPD offers comparable outcomes and substantial cost savings - Hospital Healthcare Europe",
+      "published": "2026-12-28T11:29:09+00:00",
+      "sources": [
+        {
+          "name": "Hospital Healthcare Europe",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "COPD",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b1a76d142b1",
+      "title": "Maeva D'Ascanio 'overwhelmed' by support after cancer diagnosis - Daily Mail",
+      "published": "2026-12-28T09:13:09+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeUFGX3dXRWhYQjFSOUlNdkxHYUc4M0RqMEFRdlBfVnh2RHdvOW5Hd012blQ0U1BTTm9Uc2xsd0tTcjF5SW8tdzlMNEhOSzBxdXpSOTNJQXViZ1BIaVRZUUttcFdEdlk2REZpMjdtc1FidjNCMUgtX3BmNWsyUDRDQ2U5TkhRQURqcFlEdXN1Y0dGNW9ROG9xTEJaLUFKRVJJSm9Vd0phQWdaM3Z5S2p4cTdJblJPWEFhNWV1QzBESEhjaTA1N19TalRZaS1XcWI5djZ6ZXRsTlFLUWw3anZVck1QRXh0VVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31e34bf233df",
+      "title": "A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T15:30:37+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "overactive thyroid",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b38af9a401b",
+      "title": "Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge",
+      "published": "2026-12-27T10:03:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb565c953f72",
+      "title": "Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT",
+      "published": "2026-12-26T04:58:30+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "thrush",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dfcef57846b",
+      "title": "The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - Knoxville News Sentinel",
+      "published": "2026-12-24T18:21:03+00:00",
+      "sources": [
+        {
+          "name": "Knoxville News Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51cb1f565955",
+      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
+      "published": "2026-12-24T12:25:30+00:00",
+      "sources": [
+        {
+          "name": "RegMedNet",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e18da0714069",
+      "title": "Pancreatic cancer - Diagnosis, Prognosis, Treatment",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYi1qeHRwbWhBSGwzV2p2SkRZXzhNZDFQeE55V09tQUhLMS10WlB0SExVamstTTdwbXdXRThDMFBxUXdRV2tfM0JLeEtWV1lwNEZSMVBocXUxc1E3MGJ4VG96c3hiREhJVHM1UWFkcUxMTEdDNnZUNldfeHBNQUdadkFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90f0f89081a4",
+      "title": "10 Foods To Eat for a Sore Throat and What To Avoid",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Health.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "183d1ceadaa4",
       "title": "SINCE-01 Reports 29.6-Month Median PFS With Sintilimab and Concurrent Chemoradiotherapy in Limited-Stage Small Cell Lung Cancer",
@@ -84,61 +1701,6 @@
               "slug": "mitoxantrone",
               "name": "Mitoxantrone",
               "url": "/drugs/mitoxantrone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8efd3ccd8cea",
-      "title": "Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis",
-      "published": "2026-12-30T15:44:06+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoarthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
             }
           ]
         }
@@ -4980,31 +6542,6 @@
       ]
     },
     {
-      "id": "4dfcef57846b",
-      "title": "The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - Knoxville News Sentinel",
-      "published": "2026-12-24T18:21:03+00:00",
-      "sources": [
-        {
-          "name": "Knoxville News Sentinel",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXBOTWNXVHVLQmVKQV9NcHpCRnhJZnh5eVRPRDdDYmR0RjdxSFdCLU9DWU9aSEpMdUVQeUNTZWlJSXNseWs2SGhEa2NHQlRKZ1NVVmxDc2dGMnlYdTR4RlRodV9hT2NGWFltRkRoQl9OdmlRSjVrcFhjenBPdUNKeU14R2FSWGNqaGs4S2ZiX2VYd2JzMUgwcVhYMG1PTHNDeUNIUGdvWWtZQUxDYW9fa0YzVTFwVEZ6Y0lRa051QmgzTE5kcnp5WEN0SlM3TTgyMDZNUHlVRDJuQW5xMlVvMEdYd0JCQkN1?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "vascular disease",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9b084c30752a",
       "title": "How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials",
       "published": "2026-12-24T08:00:00+00:00",
@@ -8603,31 +10140,6 @@
       ]
     },
     {
-      "id": "eb565c953f72",
-      "title": "Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT",
-      "published": "2026-12-26T04:58:30+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "candidiasis",
-          "keyword": "thrush",
-          "related_drugs": [
-            {
-              "slug": "rifaximin",
-              "name": "Rifaximin",
-              "url": "/drugs/rifaximin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "de76e5faf3c8",
       "title": "Eliquis Brain Bleed Caused Husband’s Death, Lawsuit Says - Top Class Actions",
       "published": "2026-12-26T04:21:45+00:00",
@@ -9076,36 +10588,6 @@
         {
           "name": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "COPD",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "18c60dd2a210",
-      "title": "Outpatient NIV follow-up in stable COPD offers comparable outcomes and substantial cost savings - Hospital Healthcare Europe",
-      "published": "2026-12-28T11:29:09+00:00",
-      "sources": [
-        {
-          "name": "Hospital Healthcare Europe",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5"
         }
       ],
       "keywords": [
@@ -10585,31 +12067,6 @@
       ]
     },
     {
-      "id": "8b38af9a401b",
-      "title": "Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge",
-      "published": "2026-12-27T10:03:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peritonitis",
-          "keyword": "peritonitis",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "67405b64116f",
       "title": "Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease",
       "published": "2026-12-27T05:28:56+00:00",
@@ -10681,61 +12138,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e18da0714069",
-      "title": "Pancreatic cancer - Diagnosis, Prognosis, Treatment",
-      "published": "2026-12-24T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYi1qeHRwbWhBSGwzV2p2SkRZXzhNZDFQeE55V09tQUhLMS10WlB0SExVamstTTdwbXdXRThDMFBxUXdRV2tfM0JLeEtWV1lwNEZSMVBocXUxc1E3MGJ4VG96c3hiREhJVHM1UWFkcUxMTEdDNnZUNldfeHBNQUdadkFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
             }
           ]
         }
@@ -16148,81 +17550,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "51cb1f565955",
-      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
-      "published": "2026-12-24T12:25:30+00:00",
-      "sources": [
-        {
-          "name": "RegMedNet",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "phelan-mcdermid syndrome",
-          "related_drugs": [
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "90f0f89081a4",
-      "title": "10 Foods To Eat for a Sore Throat and What To Avoid",
-      "published": "2026-12-24T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Health.com",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pharyngitis",
-          "keyword": "sore throat",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cycloserine",
-              "name": "Cycloserine",
-              "url": "/drugs/cycloserine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
             }
           ]
         }
@@ -84040,91 +85367,6 @@
       ]
     },
     {
-      "id": "4521d1a455ef",
-      "title": "Bipolar Disorder Market to Reach US$ 6.39 Billion by 2033 at 2.7% CAGR | Persistence Market Research",
-      "published": "2026-12-01T05:09:34+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar disorder",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "halothane",
-              "name": "Halothane",
-              "url": "/drugs/halothane/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "16d9c6fcbfbd",
-      "title": "Ascentage Pharma Granted Orphan Drug Designations from U.S. FDA and European Commission for Lisaftoclax in Myelodysplastic Syndrome - Yahoo Finance",
-      "published": "2026-11-30T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVJEMXBzc1NidXBvczM2ZVE0M05MeER4X3EtTzBGUy00Z3hfU0NSTEdTVl82bWhCTWI5RjhYR2dqVk1DekdMV2FqbENMV1VteWxFdzBIcmJ2b0w1ay11dEhCWEk0dnRTRGpnUEpkOG5rdzdTU2NoVmYtZnpLMVZCUGRaekZlTzBDZUNqaks3bU1XRkhsSHhERjJKZG1DUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myelodysplastic syndrome",
-          "keyword": "myelodysplastic syndrome",
-          "related_drugs": [
-            {
-              "slug": "ifosfamide",
-              "name": "Ifosfamide",
-              "url": "/drugs/ifosfamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a8f3d83c715c",
-      "title": "DC calls for joint action to stop monkey fever from advancing - The Hans India",
-      "published": "2026-11-30T21:44:13+00:00",
-      "sources": [
-        {
-          "name": "The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJMdVJ5Ymx1M3JkRjAxMExjZEZOTDE0OHBTZklSckw3SXI3SFBHX2NyT0MtME1uT1VxSnVHLXRZTndmSGRvQzhXSElwQ2IwdVZzUnB4R0dMVHVzamJadkREaXlGVUhqQzM0SlZrd3NQVVNhV3BVdWRsV01WaVlpZ1BSMURtV2hhRzJDaVUwYVozU19Gbm5WQVo2Qk9WcFYwT18zZTBkdUdtVHk0dE1HN0Q1T0xWQnpHNTUxMtIBwgFBVV95cUxOYXFKQ1lXRlZsN3pNTURRdWh0SF9mYVloWWpraFZaSmtvSElsT01Ja0lJeXVuWW1QQWE2WXQxZUE1c2piUGpvV1JBOWk4eXJMbXNHZTRZR1E3UlNRUHE1TjVQaWJxX2l5cWVka1pBSFgyblNLSDRiZV9qM1ctRFR5aWdsWEpRb0UxWmZVRW9JdGdCT3BNdVZDcHZvMmdBaV9ZZkU2YW9tU09qVFRmTWNtSEJwQXQ2YXVnUjJxVzU0cGlIdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "kyasanur forest disease",
-          "keyword": "monkey fever",
-          "related_drugs": [
-            {
-              "slug": "daclatasvir",
-              "name": "Daclatasvir",
-              "url": "/drugs/daclatasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3cb515bc5390",
       "title": "Ranked: Countries with the Highest Obesity Rates - Visual Capitalist",
       "published": "2026-12-06T19:09:01+00:00",
@@ -86126,70 +87368,6 @@
               "url": "/drugs/sofosbuvir/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6c3e8c8c44b6",
-      "title": "What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy",
-      "published": "2026-12-01T00:15:00+00:00",
-      "sources": [
-        {
-          "name": "Attack of the Fanboy",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "otitis externa",
-          "keyword": "swimmer's ear",
-          "related_drugs": [
-            {
-              "slug": "bacitracin",
-              "name": "Bacitracin",
-              "url": "/drugs/bacitracin/"
-            },
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
-            },
-            {
-              "slug": "streptomycin",
-              "name": "Streptomycin",
-              "url": "/drugs/streptomycin/"
-            },
-            {
-              "slug": "sulfacetamide",
-              "name": "Sulfacetamide",
-              "url": "/drugs/sulfacetamide/"
-            },
-            {
-              "slug": "tobramycin",
-              "name": "Tobramycin",
-              "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ed1d7d981271",
-      "title": "Access to Tuberculosis Treatment Remains a Priority for People with HIV | Newswise",
-      "published": "2026-11-30T23:20:00+00:00",
-      "sources": [
-        {
-          "name": "Newswise",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0VjbVJyVDNxODVCeGlGR3gyVDFqcXMyU0g2cVhVWGkxS1M1MG9JWUlsU0wyT0FXR2dKS3BFcEp3TndkMmNZc21oUnVWbnZYcmxUdDlLdFRmdEs2ZnNjenNwb0t2RDhyRHFmeUV1MFZBd0Npb21yc2hzMGFtUkhPY2NuQWhDYUU0a3psM3FWX21tNFdaVWlwTzlHWE9OeFN2b2pPVS1lTlPSAagBQVVfeXFMT1NFY21SclQzcTg1QnhpRkd4MlQxanFzMlNINnFYVVhpMUtTNTBvSVlJbFNMMk9BV0dnSktwRXBKd053ZDJjWXNtaFJ1Vm52WHJsVHQ5S3RUZnRLNmZzY3pzcG9LdkQ4ckRxZnlFdTBWQXdDaW9tcnNoczBhbVJIT2NjbkFoQ2FFNGt6bDNxVl9tbTRXWlVpcE85R1hPTnhTdm9qT1UtZU5T?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tuberculosis",
-          "keyword": "tuberculosis",
-          "related_drugs": []
         }
       ]
     },
@@ -88246,43 +89424,6 @@
           "name": "asthma",
           "keyword": "asthma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "17fe27c6f2df",
-      "title": "Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis",
-      "published": "2026-12-01T01:13:24+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "candidiasis, invasive",
-          "keyword": "invasive candidiasis",
-          "related_drugs": [
-            {
-              "slug": "ivermectin",
-              "name": "Ivermectin",
-              "url": "/drugs/ivermectin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "candidiasis",
-          "keyword": "candidiasis",
-          "related_drugs": [
-            {
-              "slug": "rifaximin",
-              "name": "Rifaximin",
-              "url": "/drugs/rifaximin/"
-            }
-          ]
         }
       ]
     },
@@ -90777,36 +91918,6 @@
       ]
     },
     {
-      "id": "c0b28ee86d67",
-      "title": "Washington County meningococcal disease cases rise",
-      "published": "2026-11-30T23:01:00+00:00",
-      "sources": [
-        {
-          "name": "WABI",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningococcal disease",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3516258166a9",
       "title": "How is Celine Dion's health now? Back on stage, she calls her stiff person syndrome a progressive condition",
       "published": "2026-12-04T14:36:24+00:00",
@@ -91980,31 +93091,6 @@
               "slug": "oxaliplatin",
               "name": "Oxaliplatin",
               "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "74048f00cc81",
-      "title": "What Should Clinicians Ask Patients About the Functional Impact of Tardive Dyskinesia? - Psychiatric Times",
-      "published": "2026-11-30T20:51:31+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlJ4d1hQUXFCaWY2ZHF5VFdVZDlXRDFlYUtBNVY2R05ZNERhYkxHVEg0eEM0RVpSYXRjN2o4VGdvYXJFR3NtUGExQkdSV1ZOdFJLSlVBekxyRGJMLTlPQ1hpaUludGttSlZVQUs4QmRIQjJSOHJhdy1uQlRwakc3dFFhcXZPaWRMMzFvZ0gyckdZNHJnakZyeHdDaUttYXVPUVpKR2RHdmFodHRDMnVOMkFFTDQzUXZCZFhORUNhNUc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lingual-facial-buccal dyskinesia",
-          "keyword": "tardive dyskinesia",
-          "related_drugs": [
-            {
-              "slug": "donepezil",
-              "name": "Donepezil",
-              "url": "/drugs/donepezil/"
             }
           ]
         }
@@ -93307,130 +94393,6 @@
           "name": "liver disease",
           "keyword": "hepatitis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e79cd8a00ab8",
-      "title": "Nobel-winning scientist launches hepatitis C vaccine research at HKBU - Hong Kong Baptist University",
-      "published": "2026-12-01T04:05:51+00:00",
-      "sources": [
-        {
-          "name": "Hong Kong Baptist University – HKBU",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa2F6bkVDOUw4Y1V4aThrbXpjekdZenE4UGQ2bDh3dUhLdGxfX3lDNlRFbnJqTzliOWFnWXN2UjRtN1hOZHo3QnU1WFZPb2pMbnpvaTZVbUxnY1cxTnZTbWFjcmQya1lFdm5NUXNaQmV2M0JyX3hPRGFJSVNCal9VX0RDMWpockdfY1pJUHQzQnpxb0RaMjJNeTdpdXVZejBjMzZVaTVCRTRsRFd4cUxPMmw3dXpFc1d6Qm1zMTc5YzNpN0dxeDE5R2hMRC1SdXpBZ2NDVjNZa01GNWtN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver disease",
-          "keyword": "hepatitis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "49a14ed2a7a0",
-      "title": "EMA Accepts Zoliflodacin Gonorrhea Drug Application",
-      "published": "2026-12-01T01:35:16+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUhLYzdjUVNqbDFRVlI2c25rbWlRVkROZ3BNRlo1Rm0zVVRJc1NDTUJ5ekpjVVdTb1cwcm4tckNTRlpMaHJicVJZaDdUaVdnb051TFFsZVM3TkRWSVRFenR2enRFUi1wU1BUd0tuNE5CTGtNT0xkeVp3V0YyTkE4dlpZbTBRQzUxdU5n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gonococcal urethritis",
-          "keyword": "gonorrhea",
-          "related_drugs": [
-            {
-              "slug": "aztreonam",
-              "name": "Aztreonam",
-              "url": "/drugs/aztreonam/"
-            },
-            {
-              "slug": "ceftazidime",
-              "name": "Ceftazidime",
-              "url": "/drugs/ceftazidime/"
-            },
-            {
-              "slug": "meropenem",
-              "name": "Meropenem",
-              "url": "/drugs/meropenem/"
-            },
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "179773e97368",
-      "title": "Angioedema symptoms may help predict need for airway intervention - Angioedema News",
-      "published": "2026-11-30T22:22:12+00:00",
-      "sources": [
-        {
-          "name": "Angioedema News",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV083RHBHR0RoN0JSaXBVX3BBM3U4QUZkMjhCUko1cFA4SzhBS193bXpOWW9IUmpCeC1JbjFzbXA4aG9SOUx3Xzh6QU5iLVRkajE4RU9FamhvYk95aGlqNnVWaWJpLXRfaUpSRENTWllSWnVHa3ZPTGZaaHpaaktJdkE3RElsNWZtOUJ4c29mMTYyT1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "721551613cc9",
-      "title": "EMA accepts zoliflodacin application for gonorrhea treatment",
-      "published": "2026-11-30T21:25:51+00:00",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gonococcal urethritis",
-          "keyword": "gonorrhea",
-          "related_drugs": [
-            {
-              "slug": "aztreonam",
-              "name": "Aztreonam",
-              "url": "/drugs/aztreonam/"
-            },
-            {
-              "slug": "ceftazidime",
-              "name": "Ceftazidime",
-              "url": "/drugs/ceftazidime/"
-            },
-            {
-              "slug": "meropenem",
-              "name": "Meropenem",
-              "url": "/drugs/meropenem/"
-            },
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
-            }
-          ]
         }
       ]
     }

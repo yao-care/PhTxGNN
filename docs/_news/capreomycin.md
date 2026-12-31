@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Capreomycin News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal infection</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 </ul></li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 </div>
 
 ## Related News (50)
+
+### [WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+---
+
+### [Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+---
 
 ### [Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
 
@@ -70,6 +90,36 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOW
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+---
+
+### [Many Finns Have Shoulder Osteoarthritis, Often Without Pain - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGZ6ZmNKUzlweE00QTJtRVAzc0pJRmdsRkVhX3hjZjVINl9URTFaRUYyaVpXT3kwLUwwN2Z6MFlWSGtKeG5WTm0xYWNLSXJ2TmgxMTQwM0lNc200cTdHZEsyeFpaR2ZRaVRBcG9mSmRjUWNnOGhsR3BwVEZ2OUxJNGZCRWhWd3kz?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGZ6ZmNKUzlweE00QTJtRVAzc0pJRmdsRkVhX3hjZjVINl9URTFaRUYyaVpXT3kwLUwwN2Z6MFlWSGtKeG5WTm0xYWNLSXJ2TmgxMTQwM0lNc200cTdHZEsyeFpaR2ZRaVRBcG9mSmRjUWNnOGhsR3BwVEZ2OUxJNGZCRWhWd3kz?oc=5)
+
+---
+
+### [Iranian Company Develops Stem Cell Therapy for Osteoarthritis - خبرگزاری آنا](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzQ5RFpKWGhoRTg1RThsUXFwWnMyVGg3XzZRaEVFNUVXd1pWS3dBWnVaMmQxQUoxWEhmeFdrdmRVZWZ2N21QX2VVTWRQa3FmcUwyQ3o0U21Tanc3OThDMXZhSDltZWwwMkFmdFhjd2ZmMWotQ0d5VmhFSW1INWluT1RSRU1iV2JIZjJOeEFvSjdsYTly?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzQ5RFpKWGhoRTg1RThsUXFwWnMyVGg3XzZRaEVFNUVXd1pWS3dBWnVaMmQxQUoxWEhmeFdrdmRVZWZ2N21QX2VVTWRQa3FmcUwyQ3o0U21Tanc3OThDMXZhSDltZWwwMkFmdFhjd2ZmMWotQ0d5VmhFSW1INWluT1RSRU1iV2JIZjJOeEFvSjdsYTly?oc=5)
+
+---
+
+### ['Working at a restaurant for one year means 100% compensation for osteoarthritis?' Business lobby opposes workers' comp rule change](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WZlJyNTYzZW5qQXZHeFJVYkZsRjQ5OEY0U1FrUE13eW1OTjFBX294RjlZUnM2T1I0LXVOVjZha2VBR096LVVidnVJa3pUSnBTT09Vblk0WQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WZlJyNTYzZW5qQXZHeFJVYkZsRjQ5OEY0U1FrUE13eW1OTjFBX294RjlZUnM2T1I0LXVOVjZha2VBR096LVVidnVJa3pUSnBTT09Vblk0WQ?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0Q
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
-
----
-
-### [Combining traditional and modern medicine in the treatment of gout and stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
-
----
-
-### [AI Model Classifies Early Knee Osteoarthritis in Two-Center X-Ray Tests](https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObi1GckFYNFdTYlYwNzdBVjktWUJ5T0RNWTRjVF9vNWNrY21RMlpyWENZbE5JT1dCRVVFUDRLQ2RoVlVHMGNoa3hScDJsRUJQTDV4cXZTQzg1amJRTnBMRHVHa2dKVWdsRVZkaF9BRWdITEtoczI3TWVaU2cwTzNjekZzbGZNaDVZRU9MbWlZVUc5aE83RUVoVmFFS3o?oc=5)
-
----
-
-### [MENINGOCOCCAL INFECTION: EXPERTS WARN OF RISK OF SPREAD, RECOMMEND PROACTIVE PREVENTION MEASURES](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjFKX0tzeVk0MmRySmZMVFRZMnJ3aTBQS3JkNnJMQTJaa1QwdDVndzNCbEp3U3pWNFZmN1JlcU93bVlnNTJ4TkJjVXlXRUJvVlZmU0F0UWdkcjNBYVJ2RG0zVmp4ZTFMRGZuQS0wUnVXN2FXUTg1bld4YmRIdUN0VWdfM01WbEFnUEFmRld2Q21oT3pYS0tVbHFaM2t6Q1JQSWdCUmdB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">meningococcal infection</span>
-
-<span class="news-basis">Link: “meningococcal infection” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjFKX0tzeVk0MmRySmZMVFRZMnJ3aTBQS3JkNnJMQTJaa1QwdDVndzNCbEp3U3pWNFZmN1JlcU93bVlnNTJ4TkJjVXlXRUJvVlZmU0F0UWdkcjNBYVJ2RG0zVmp4ZTFMRGZuQS0wUnVXN2FXUTg1bld4YmRIdUN0VWdfM01WbEFnUEFmRld2Q21oT3pYS0tVbHFaM2t6Q1JQSWdCUmdB?oc=5)
-
----
-
-### [K-Wellness Nutrition: Brain-Like Fish Milt Packs Protein and Omega-3s, but High Purines Require Gout Caution](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
-
----
-
-### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
 
 ---
 

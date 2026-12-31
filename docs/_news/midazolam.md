@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>46 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
+
+### [The 'Extended Reality' tech platform created on Tyneside that helps tackle mental health issues like anxiety - Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5)
+
+---
+
+### [Youth Anxiety Linked to a Small Difference in Brain-Age Estimates](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEZSbHVuZ2czYkNqYjkyYUZEUl9YbDUwUHhaemNCWlpqaUoyV0tVQXZVTnJsaWF4ZWFUWGVhRVhRbC1YbUJFNXpaNmhPTTFsRUE4YU5DTzFNTS1SV0oyOVU3WEFORWZjQ1FtWlNHWUFhb1ZmNEM1cVBlMDNtNXVfLTNSUlpOSGxhQXVaX2YxbXF4cGox?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEZSbHVuZ2czYkNqYjkyYUZEUl9YbDUwUHhaemNCWlpqaUoyV0tVQXZVTnJsaWF4ZWFUWGVhRVhRbC1YbUJFNXpaNmhPTTFsRUE4YU5DTzFNTS1SV0oyOVU3WEFORWZjQ1FtWlNHWUFhb1ZmNEM1cVBlMDNtNXVfLTNSUlpOSGxhQXVaX2YxbXF4cGox?oc=5)
+
+---
 
 ### [Cardinal warns of security ‘anxiety’ threatening peace in Hong Kong - The Tablet](https://news.google.com/rss/articles/CBMioAFBVV95cUxPemdNVmlSRzV5QmVlZWx3M0JJdUNlMktxLTVBVkk2N1BVRjlKYUt3aVlZeFlJeTBMWjlZV0RCcmg5ZkVsczNvaUNxc1NJck81UDNlNzlPQjMzSVJ5cnd4WmNLbTlLZ3pYa09lNll1blUxblBUQjVtNGpKelhEUkJhU0pVWFNaem5vODh2OXJTaU8tU0Ezb3Bvdmt1cVZ0Mnpy?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 22 articles, 3 related drugs."
+description: "Health news about ovarian cancer. 24 articles, 3 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Johnson & Johnson to pay $5.5B to settle baby powder ovarian cancer lawsuits](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2NaMDNTVUtZZ2FrTkZ3WkpJbVBwZ2dYdWR4V3FncEExZmVYbG42elV4TWljSXpNOVZMa1hwdzN2eDZ2cmtZQnQ4ZlZZWGtTOU0xalN0YlR6eHdOZkFwbk1ObC1sd29YVWt5cUJRSzR2WmxXanhsRWE0cjU3TGNKa2k4b1VKVnktMzBtWkJBOU00c0RHbjJ0bnNldjY4elVRSm96ek5odlpJU29GUmJ6dGYydmhkYUxwZGZTWjRVOWZfZVQxaG9ZZGZyY3NhVjlTd0xpWFFIdEhBUF90TXB1NXVZV2cxZlB1RUE?oc=5)
+
+2026-12-30
+
+Source: [KVUE](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2NaMDNTVUtZZ2FrTkZ3WkpJbVBwZ2dYdWR4V3FncEExZmVYbG42elV4TWljSXpNOVZMa1hwdzN2eDZ2cmtZQnQ4ZlZZWGtTOU0xalN0YlR6eHdOZkFwbk1ObC1sd29YVWt5cUJRSzR2WmxXanhsRWE0cjU3TGNKa2k4b1VKVnktMzBtWkJBOU00c0RHbjJ0bnNldjY4elVRSm96ek5odlpJU29GUmJ6dGYydmhkYUxwZGZTWjRVOWZfZVQxaG9ZZGZyY3NhVjlTd0xpWFFIdEhBUF90TXB1NXVZV2cxZlB1RUE?oc=5)
+
+---
+
+### [J&J to carry out $5.5 billion settlement of baby powder ovarian cancer claims](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
+
+2026-12-30
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
+
+---
 
 ### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
 

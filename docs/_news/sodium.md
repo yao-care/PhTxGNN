@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (16)
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 
@@ -201,26 +201,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
-
----
-
-### [EMA Accepts Zoliflodacin Gonorrhea Drug Application](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUhLYzdjUVNqbDFRVlI2c25rbWlRVkROZ3BNRlo1Rm0zVVRJc1NDTUJ5ekpjVVdTb1cwcm4tckNTRlpMaHJicVJZaDdUaVdnb051TFFsZVM3TkRWSVRFenR2enRFUi1wU1BUd0tuNE5CTGtNT0xkeVp3V0YyTkE4dlpZbTBRQzUxdU5n?oc=5)
-
-2026-12-01 <span class="news-indication-tag">gonorrhea</span>
-
-<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUhLYzdjUVNqbDFRVlI2c25rbWlRVkROZ3BNRlo1Rm0zVVRJc1NDTUJ5ekpjVVdTb1cwcm4tckNTRlpMaHJicVJZaDdUaVdnb051TFFsZVM3TkRWSVRFenR2enRFUi1wU1BUd0tuNE5CTGtNT0xkeVp3V0YyTkE4dlpZbTBRQzUxdU5n?oc=5)
-
----
-
-### [EMA accepts zoliflodacin application for gonorrhea treatment](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
-
-2026-11-30 <span class="news-indication-tag">gonorrhea</span>
-
-<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
 
 ---
 

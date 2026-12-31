@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bacitracin. 10 predicted indications."
 permalink: /news/bacitracin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Bacitracin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Bacitracin?">
-<strong>Bacitracin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Bacitracin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Bacitracin with the latest h
 <li>punctate epithelial keratoconjunctivitis</li>
 <li>exposure keratitis</li>
 <li>non-human animal disease</li>
-<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 otitis externa</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>infective urethral stricture</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bacitracin with the latest h
 <p><a href="{{ '/drugs/bacitracin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [From heartbreak to purpose: Raising awareness about Chagas disease in canines](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
 
@@ -111,16 +111,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhy
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
-
----
-
-### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 
 ---
 

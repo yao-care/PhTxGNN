@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemcitabine. 8 predicted indications."
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Gemcitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Gemcitabine?">
-<strong>Gemcitabine</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
+<strong>Gemcitabine</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Gemcitabine with the latest 
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Johnson & Johnson to pay $5.5B to settle baby powder ovarian cancer lawsuits](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2NaMDNTVUtZZ2FrTkZ3WkpJbVBwZ2dYdWR4V3FncEExZmVYbG42elV4TWljSXpNOVZMa1hwdzN2eDZ2cmtZQnQ4ZlZZWGtTOU0xalN0YlR6eHdOZkFwbk1ObC1sd29YVWt5cUJRSzR2WmxXanhsRWE0cjU3TGNKa2k4b1VKVnktMzBtWkJBOU00c0RHbjJ0bnNldjY4elVRSm96ek5odlpJU29GUmJ6dGYydmhkYUxwZGZTWjRVOWZfZVQxaG9ZZGZyY3NhVjlTd0xpWFFIdEhBUF90TXB1NXVZV2cxZlB1RUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [KVUE](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2NaMDNTVUtZZ2FrTkZ3WkpJbVBwZ2dYdWR4V3FncEExZmVYbG42elV4TWljSXpNOVZMa1hwdzN2eDZ2cmtZQnQ4ZlZZWGtTOU0xalN0YlR6eHdOZkFwbk1ObC1sd29YVWt5cUJRSzR2WmxXanhsRWE0cjU3TGNKa2k4b1VKVnktMzBtWkJBOU00c0RHbjJ0bnNldjY4elVRSm96ek5odlpJU29GUmJ6dGYydmhkYUxwZGZTWjRVOWZfZVQxaG9ZZGZyY3NhVjlTd0xpWFFIdEhBUF90TXB1NXVZV2cxZlB1RUE?oc=5)
+
+---
+
+### [J&J to carry out $5.5 billion settlement of baby powder ovarian cancer claims](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5)
+
+---
 
 ### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
 

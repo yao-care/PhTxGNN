@@ -3,9 +3,9 @@ layout: default
 title: "gonorrhoea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 6 articles, 6 related drugs."
+description: "Health news about gonorrhoea (gonococcal urethritis). 4 articles, 6 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # gonorrhoea (gonococcal urethritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
+<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “gonorrhoea” and list
 </ul>
 </div>
 
-## Related News (6)
+## Related News (4)
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 
@@ -72,22 +72,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM
 2026-12-01
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dc2ZaRjMwaENnSG5ra0FYUHNxaEw1VWczbXlTYjZEZ1U2Z01Zb0ZweXVKcThCVU1ZSU9DQUozRE8zdXI3MUQxNEZmcm95TWZLSEhSazVYbmJaS1NvdGdYQlhxRzhiZV9ZNUNnMTdCTXItR3ZZTGhQZw?oc=5)
-
----
-
-### [EMA Accepts Zoliflodacin Gonorrhea Drug Application](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUhLYzdjUVNqbDFRVlI2c25rbWlRVkROZ3BNRlo1Rm0zVVRJc1NDTUJ5ekpjVVdTb1cwcm4tckNTRlpMaHJicVJZaDdUaVdnb051TFFsZVM3TkRWSVRFenR2enRFUi1wU1BUd0tuNE5CTGtNT0xkeVp3V0YyTkE4dlpZbTBRQzUxdU5n?oc=5)
-
-2026-12-01
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNckJWTUhLYzdjUVNqbDFRVlI2c25rbWlRVkROZ3BNRlo1Rm0zVVRJc1NDTUJ5ekpjVVdTb1cwcm4tckNTRlpMaHJicVJZaDdUaVdnb051TFFsZVM3TkRWSVRFenR2enRFUi1wU1BUd0tuNE5CTGtNT0xkeVp3V0YyTkE4dlpZbTBRQzUxdU5n?oc=5)
-
----
-
-### [EMA accepts zoliflodacin application for gonorrhea treatment](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
-
-2026-11-30
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
 
 ---
 

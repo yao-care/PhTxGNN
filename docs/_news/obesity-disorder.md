@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 35 articles, 1 related drugs."
+description: "Health news about obesity (obesity disorder). 40 articles, 1 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (35)
+## Related News (40)
+
+### [Psychology says family weight teasing in teen girls is linked to emotional eating and higher obesity odds 15 years later](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnpFYVVoVUJvc0c2SXZPdHdzU1hRR3RaYk5yV2FidW9xQkFOdFowcUQ5X0NFU05ORGtydW1NSHNGVFdyc1RZbzl6TFhZTWZUdENpTzVvSEk5NzJWSGxudGQ4QVlEUlBsSDRYbHlIenI1SnpqX0RWdlNpTjhxd2luTTBXbnFyY0YydEVWM3JtT0lJTzdQdXFEaW95cGNSMk1CMHBJZ3M1dTNvYTFMSXJLeFJxb1VyYWpBVTNTMUw3cm43dF9XSnNNSVpTUEJHYkZDUFN1eUJzT3lGb09sUFE?oc=5)
+
+2026-12-30
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnpFYVVoVUJvc0c2SXZPdHdzU1hRR3RaYk5yV2FidW9xQkFOdFowcUQ5X0NFU05ORGtydW1NSHNGVFdyc1RZbzl6TFhZTWZUdENpTzVvSEk5NzJWSGxudGQ4QVlEUlBsSDRYbHlIenI1SnpqX0RWdlNpTjhxd2luTTBXbnFyY0YydEVWM3JtT0lJTzdQdXFEaW95cGNSMk1CMHBJZ3M1dTNvYTFMSXJLeFJxb1VyYWpBVTNTMUw3cm43dF9XSnNNSVpTUEJHYkZDUFN1eUJzT3lGb09sUFE?oc=5)
+
+---
+
+### [Teen obesity crisis raises red flag](https://news.google.com/rss/articles/CBMidkFVX3lxTE84amsxam9oY1EzT0hqQkJEQmxMLVNfeG5SU1N3ZWhnYzJqbWFmZXZwVHhMd3NwSXhmaTk0TlUwR2NnWWVuMGl5TFk3dkUxUzQ3VnBjbG93bFh5bFBhUWtobWIwckg3MmxETlJBNkgwMGx6WHBuNmc?oc=5)
+
+2026-12-30
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMidkFVX3lxTE84amsxam9oY1EzT0hqQkJEQmxMLVNfeG5SU1N3ZWhnYzJqbWFmZXZwVHhMd3NwSXhmaTk0TlUwR2NnWWVuMGl5TFk3dkUxUzQ3VnBjbG93bFh5bFBhUWtobWIwckg3MmxETlJBNkgwMGx6WHBuNmc?oc=5)
+
+---
+
+### [Could a Rice Byproduct Fight Obesity-Related Cell Damage? - Dr. Axe](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmEtR0JsdHZKUUFvUHh3eXhxSmc3SFlHdDF4bzJyLXkzOTAycFhUVm0tbFJqVWgySGR3b1g1bE9sdldNLWNhTHhYNDhLTlJFTmJGLWgzTGRVYmVITlUzTXpOa2cwVjY4RjJBV3dEMWZaVzViQ01OWUljbE1GeWpya1plT0o4WVpsa2VHRDNIQVY4ekVZZlV1UHp4MUJrLUM0eGc?oc=5)
+
+2026-12-30
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmEtR0JsdHZKUUFvUHh3eXhxSmc3SFlHdDF4bzJyLXkzOTAycFhUVm0tbFJqVWgySGR3b1g1bE9sdldNLWNhTHhYNDhLTlJFTmJGLWgzTGRVYmVITlUzTXpOa2cwVjY4RjJBV3dEMWZaVzViQ01OWUljbE1GeWpya1plT0o4WVpsa2VHRDNIQVY4ekVZZlV1UHp4MUJrLUM0eGc?oc=5)
+
+---
+
+### [Amgen’s (AMGN) Obesity Drug MariTide Could Be a Game Changer. Hedge Funds Are Taking Notice - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2d6MFVDS0U2YVZfem1mVjVsenBuMk90WFBzUWdINEZCbzRibkZDV0dRSWlHZmZWUjRWOEsyZ2txdm1OV0QxTnVPamh3aUoyV0dRZEFhQW5nQ3dwcEoxbnJ1UW96VFhVM2w3b1VLRWRwUmpacmJjWDQ1dTY4T3pqV3J2bTJHUVdwSzFnamw1RDVQWmFhMzROOA?oc=5)
+
+2026-12-30
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2d6MFVDS0U2YVZfem1mVjVsenBuMk90WFBzUWdINEZCbzRibkZDV0dRSWlHZmZWUjRWOEsyZ2txdm1OV0QxTnVPamh3aUoyV0dRZEFhQW5nQ3dwcEoxbnJ1UW96VFhVM2w3b1VLRWRwUmpacmJjWDQ1dTY4T3pqV3J2bTJHUVdwSzFnamw1RDVQWmFhMzROOA?oc=5)
+
+---
+
+### [Why did Zealand hit pause on its obesity drug?](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+2026-12-30
+
+Source: [Longevity.Technology](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+---
 
 ### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
 
