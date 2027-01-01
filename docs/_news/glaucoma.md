@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 47 articles, 3 related drugs."
+description: "Health news about glaucoma. 49 articles, 3 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
+<strong>glaucoma</strong> currently has <strong>49 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (47)
+## Related News (49)
+
+### [Glaukos Should Beat Glaucoma Tech Countersuit, Judge Recommends - Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+2026-12-31
+
+Source: [Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+---
+
+### [Severe Tooth Loss Associated with Increased Glaucoma Risk and Retinal Thinning, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDlZZFdRYUhEUml4N1NOSVBtMzkzNFJfZXp5UkpBT2c4YzJ4Z0xwZHI4ZTBFTm9KMmJqVWdmYlBQU25qU2tsbGZZckctMGlsbzg2aGFyTERYRlZCd0ZPUG9faERLVjhCbmdENXNwRTl3NnYybUgwTjFSV1NPZ0NDQ0s3d0FNMkVaaXRfZEVHRGw1YmswUXFnMlVPRkU4cV8weXlJRGg2NFBXNHlVYXdaemZhVTdRTVB1Uk5NOENORnNrVVlLWkZNUFEyVk95RWd6aHBEM0dTWdIB3AFBVV95cUxOek9QUWE4SEc3eW1rdlZLelJVVWVSNkNBRVlXZ3hMaWNwMVMwbENpZ19iT005b2RBTmN5cDFBVC1NaUVGcGdZdUlZVlFjTmJGcFpScEZPSzhCaXZWeTBaU0hfSG1wYUpyRTZMZ25ldjltVVBET09PQ2hUM1VObV9GXzVsUTlhYkJHY1l4eW0zOHBBNTlIVXVmLVVadDBsMWxlT1RVLWJnVGFLcnBSU2VuN25uUmJ6Z0hBSjVfNm1PVXdmNktTU3VqdURqbHlMUTRVc1c5VVlnTGtqWWNz?oc=5)
+
+2026-12-31
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDlZZFdRYUhEUml4N1NOSVBtMzkzNFJfZXp5UkpBT2c4YzJ4Z0xwZHI4ZTBFTm9KMmJqVWdmYlBQU25qU2tsbGZZckctMGlsbzg2aGFyTERYRlZCd0ZPUG9faERLVjhCbmdENXNwRTl3NnYybUgwTjFSV1NPZ0NDQ0s3d0FNMkVaaXRfZEVHRGw1YmswUXFnMlVPRkU4cV8weXlJRGg2NFBXNHlVYXdaemZhVTdRTVB1Uk5NOENORnNrVVlLWkZNUFEyVk95RWd6aHBEM0dTWdIB3AFBVV95cUxOek9QUWE4SEc3eW1rdlZLelJVVWVSNkNBRVlXZ3hMaWNwMVMwbENpZ19iT005b2RBTmN5cDFBVC1NaUVGcGdZdUlZVlFjTmJGcFpScEZPSzhCaXZWeTBaU0hfSG1wYUpyRTZMZ25ldjltVVBET09PQ2hUM1VObV9GXzVsUTlhYkJHY1l4eW0zOHBBNTlIVXVmLVVadDBsMWxlT1RVLWJnVGFLcnBSU2VuN25uUmJ6Z0hBSjVfNm1PVXdmNktTU3VqdURqbHlMUTRVc1c5VVlnTGtqWWNz?oc=5)
+
+---
+
+### [Prevent Blindness Marks National Glaucoma Month With New Educational Resources](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXZfQi1kUTIxZEtIczFhSUJrYmVuTTZFYXc4SnFTM2ZubE9EUEVzOEx6bEc4dkp6bEF1aXFHbnVPTG9VX0hzcXdza3lub3JndnF4LWwxX3BHd3FyOTJQVFJ6cFJjRTExdjhVM0JmeFpDVE9xYmpUZDFZZEEtQ1hhc0dxNUNUQWF2cXJNYUN0UXlkYWdwZ3A4N1IzZlZmaDAwYW1iMkYzNUtlc1RLQVBYX1B5WUFYMDRKTDYyTWJ5aG9hdw?oc=5)
+
+2026-12-31
+
+Source: [VisionMonday.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXZfQi1kUTIxZEtIczFhSUJrYmVuTTZFYXc4SnFTM2ZubE9EUEVzOEx6bEc4dkp6bEF1aXFHbnVPTG9VX0hzcXdza3lub3JndnF4LWwxX3BHd3FyOTJQVFJ6cFJjRTExdjhVM0JmeFpDVE9xYmpUZDFZZEEtQ1hhc0dxNUNUQWF2cXJNYUN0UXlkYWdwZ3A4N1IzZlZmaDAwYW1iMkYzNUtlc1RLQVBYX1B5WUFYMDRKTDYyTWJ5aG9hdw?oc=5)
+
+---
 
 ### [2026 in review: Innovations in glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUtNTF9yQU5jRHQtUFh0d284ZGJKa3gyV09EdzhCdlJQU1JCQUd0aXBPMEw5UFJyVWZGTVJSQWt3aG13UVA2Q1NOdll0OFdjWWVYVC16SUlLWEd4d0xNYU1VWEw4QldGNzdkZ3ItYWVQZFplbzZCbkhZNWIzdFVMalltM1c?oc=5)
 
@@ -406,14 +430,6 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ
 2026-12-02
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRazJSZ1VBTEFZRXZqZW0tVG9ac0Q2N0p6NFg2aHEzeUhibldRRFVkaVViamlPTlVHZXZLWXJyazBjalMzX09zV0VTVlJWQ0lSRS1Jb01wTldFQzhkdmxyUmVGMUFIbVowcGo5ekhIejd5V3pmQnB5VENhanNOcXM?oc=5)
-
----
-
-### [Ten-Year Retrospective Study Finds Sustained Glaucoma Pressure Control After Hydrus Microstent](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
 
 ---
 

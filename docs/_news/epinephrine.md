@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Epinephrine News
@@ -36,6 +36,36 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Glaukos Should Beat Glaucoma Tech Countersuit, Judge Recommends - Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+2026-12-31 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
+
+---
+
+### [Severe Tooth Loss Associated with Increased Glaucoma Risk and Retinal Thinning, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDlZZFdRYUhEUml4N1NOSVBtMzkzNFJfZXp5UkpBT2c4YzJ4Z0xwZHI4ZTBFTm9KMmJqVWdmYlBQU25qU2tsbGZZckctMGlsbzg2aGFyTERYRlZCd0ZPUG9faERLVjhCbmdENXNwRTl3NnYybUgwTjFSV1NPZ0NDQ0s3d0FNMkVaaXRfZEVHRGw1YmswUXFnMlVPRkU4cV8weXlJRGg2NFBXNHlVYXdaemZhVTdRTVB1Uk5NOENORnNrVVlLWkZNUFEyVk95RWd6aHBEM0dTWdIB3AFBVV95cUxOek9QUWE4SEc3eW1rdlZLelJVVWVSNkNBRVlXZ3hMaWNwMVMwbENpZ19iT005b2RBTmN5cDFBVC1NaUVGcGdZdUlZVlFjTmJGcFpScEZPSzhCaXZWeTBaU0hfSG1wYUpyRTZMZ25ldjltVVBET09PQ2hUM1VObV9GXzVsUTlhYkJHY1l4eW0zOHBBNTlIVXVmLVVadDBsMWxlT1RVLWJnVGFLcnBSU2VuN25uUmJ6Z0hBSjVfNm1PVXdmNktTU3VqdURqbHlMUTRVc1c5VVlnTGtqWWNz?oc=5)
+
+2026-12-31 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDlZZFdRYUhEUml4N1NOSVBtMzkzNFJfZXp5UkpBT2c4YzJ4Z0xwZHI4ZTBFTm9KMmJqVWdmYlBQU25qU2tsbGZZckctMGlsbzg2aGFyTERYRlZCd0ZPUG9faERLVjhCbmdENXNwRTl3NnYybUgwTjFSV1NPZ0NDQ0s3d0FNMkVaaXRfZEVHRGw1YmswUXFnMlVPRkU4cV8weXlJRGg2NFBXNHlVYXdaemZhVTdRTVB1Uk5NOENORnNrVVlLWkZNUFEyVk95RWd6aHBEM0dTWdIB3AFBVV95cUxOek9QUWE4SEc3eW1rdlZLelJVVWVSNkNBRVlXZ3hMaWNwMVMwbENpZ19iT005b2RBTmN5cDFBVC1NaUVGcGdZdUlZVlFjTmJGcFpScEZPSzhCaXZWeTBaU0hfSG1wYUpyRTZMZ25ldjltVVBET09PQ2hUM1VObV9GXzVsUTlhYkJHY1l4eW0zOHBBNTlIVXVmLVVadDBsMWxlT1RVLWJnVGFLcnBSU2VuN25uUmJ6Z0hBSjVfNm1PVXdmNktTU3VqdURqbHlMUTRVc1c5VVlnTGtqWWNz?oc=5)
+
+---
+
+### [Prevent Blindness Marks National Glaucoma Month With New Educational Resources](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXZfQi1kUTIxZEtIczFhSUJrYmVuTTZFYXc4SnFTM2ZubE9EUEVzOEx6bEc4dkp6bEF1aXFHbnVPTG9VX0hzcXdza3lub3JndnF4LWwxX3BHd3FyOTJQVFJ6cFJjRTExdjhVM0JmeFpDVE9xYmpUZDFZZEEtQ1hhc0dxNUNUQWF2cXJNYUN0UXlkYWdwZ3A4N1IzZlZmaDAwYW1iMkYzNUtlc1RLQVBYX1B5WUFYMDRKTDYyTWJ5aG9hdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [VisionMonday.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXZfQi1kUTIxZEtIczFhSUJrYmVuTTZFYXc4SnFTM2ZubE9EUEVzOEx6bEc4dkp6bEF1aXFHbnVPTG9VX0hzcXdza3lub3JndnF4LWwxX3BHd3FyOTJQVFJ6cFJjRTExdjhVM0JmeFpDVE9xYmpUZDFZZEEtQ1hhc0dxNUNUQWF2cXJNYUN0UXlkYWdwZ3A4N1IzZlZmaDAwYW1iMkYzNUtlc1RLQVBYX1B5WUFYMDRKTDYyTWJ5aG9hdw?oc=5)
+
+---
 
 ### [2026 in review: Innovations in glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUtNTF9yQU5jRHQtUFh0d284ZGJKa3gyV09EdzhCdlJQU1JCQUd0aXBPMEw5UFJyVWZGTVJSQWt3aG13UVA2Q1NOdll0OFdjWWVYVC16SUlLWEd4d0xNYU1VWEw4QldGNzdkZ3ItYWVQZFplbzZCbkhZNWIzdFVMalltM1c?oc=5)
 
@@ -516,36 +546,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZ
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
-
----
-
-### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
-
----
-
-### [SLT Significantly Lowers Diurnal IOP and Peak Spikes in Glaucoma, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVUNJZU14M24xaXplQUZZbXZDbzdMYVh5VndwR1NNYzR0bkEwM2pGek5SQkg2eV9jTDNLSkNDMVd1TWJFOHFaUE9JRU1GOTQ1dHRXa2MwQlhnMU5pNDZvMVV2T3hZOG5xUzdIbDVsMHFZVHdqSHEtMWdfNzJjV3NNdS1GRjZPNVZTOVNabzhiZmxRLWtHLTlIZExRdEFkV2N3V1FJNmRLMlBFMnpJUXE0c2s2RWNJQWE3UEtmOTlMWDNvSHNkQVN1ZUxuT1JQZ9IB0wFBVV95cUxNa0QxVjdXQldkY1VXN3JvbFVoU3BQUVEzMW9ybWZxLTBVWWQ5YTE0ckF5a2YtRER2dHVEY3YxeW85STZuNm5XWjFBQnAxRUVEZ2VzeFBpNDVFR0ROWGQwRlF0QkNLQkxXUHk2YmpzaV9CRzdEV2J3WWpuM2lMcUVTakVsclBGbGJQbEsxVVdoSWFwSVFFTXpsSzVZakNOWHRYa2hhOVZzZlQ1OTQ1UnpnZEd1TlJsQlAwSllJUXp2RlNqalhYM2E3YWxva21aUEM4cFNJ?oc=5)
-
----
-
-### [COPD and Anxiety: How to Cope - Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → predicted indication “obstructive lung disease” (L5)</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
 
 ---
 

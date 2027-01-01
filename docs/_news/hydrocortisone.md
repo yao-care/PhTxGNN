@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydrocortisone. 9 predicted indications."
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Hydrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Hydrocortisone?">
-<strong>Hydrocortisone</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Hydrocortisone</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Hydrocortisone with the late
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
 
@@ -230,16 +230,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [Retrospective study finds no morbidity reduction from hydrocortisone after distal pancreatectomy](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjdRTGhrUk9Ua0pFSF92MzJkOG15NTdsU0JnUkdSc0laNkxFSktVdnVUa1lfTGR1RXQ1SWtRY2ZUU09mMHE0SndpRG4yV2RINWFWNDFudlF4MnVBWHA5ODZLYW55TS11cy1Xa3RaOG5lRTZ3bzY5UVhvYm81aUlMT3l1RC1ONzhDbUM1STc1bGc0MElfNTV2b3BSUkVpbG1OZmVRZjEtOWx1Smw4N05VYVhqcm9EMlZBMlI5V2pn?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Hydrocortisone</span>
-
-<span class="news-basis">Link: “hydrocortisone” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjdRTGhrUk9Ua0pFSF92MzJkOG15NTdsU0JnUkdSc0laNkxFSktVdnVUa1lfTGR1RXQ1SWtRY2ZUU09mMHE0SndpRG4yV2RINWFWNDFudlF4MnVBWHA5ODZLYW55TS11cy1Xa3RaOG5lRTZ3bzY5UVhvYm81aUlMT3l1RC1ONzhDbUM1STc1bGc0MElfNTV2b3BSUkVpbG1OZmVRZjEtOWx1Smw4N05VYVhqcm9EMlZBMlI5V2pn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Sofosbuvir News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
+
+---
+
+### [Comparing the Efficacy of Toothbrushing With and Without Interproximal Cleaning Aids Among Dental Students With Gingivitis: A Split-Mouth Clinical Trial](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gingivitis</span> <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDF
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
-
----
-
-### [CATIE | Canadian study examines drivers of aging-related health issues in older people with HIV - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
 
 ---
 

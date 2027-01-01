@@ -115,16 +115,16 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 36
-    },
-    {
-      "url": "/news/immune-mediated-necrotizing-myopathy/",
-      "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 16
+      "count": 38
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
+      "count": 18
+    },
+    {
+      "url": "/news/immune-mediated-necrotizing-myopathy/",
+      "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 16
     },
     {
@@ -137,12 +137,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Amikacin News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/typhoid-fever/",
-      "title": "typhoid (typhoid fever) News",
-      "count": 12
+      "title": "enteric fever (typhoid fever) News",
+      "count": 13
     },
     {
       "url": "/news/salmonellosis/",
@@ -181,7 +181,7 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -191,7 +191,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/trichotillomania/",
@@ -242,7 +242,7 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -250,14 +250,14 @@
       "count": 6
     },
     {
-      "url": "/news/chronic-rhinosinusitis/",
-      "title": "chronic sinusitis (chronic rhinosinusitis) News",
+      "url": "/news/gingivitis/",
+      "title": "gingivitis News",
       "count": 4
     },
     {
-      "url": "/news/gingivitis/",
-      "title": "gingivitis News",
-      "count": 3
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "chronic sinusitis (chronic rhinosinusitis) News",
+      "count": 4
     },
     {
       "url": "/news/bacterial-arthritis/",
@@ -636,14 +636,14 @@
       "count": 19
     },
     {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 18
+    },
+    {
       "url": "/news/meningococcal-infection/",
       "title": "meningococcal disease (meningococcal infection) News",
       "count": 17
-    },
-    {
-      "url": "/news/gout/",
-      "title": "gout News",
-      "count": 16
     },
     {
       "url": "/news/tuberculosis/",
@@ -878,7 +878,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -932,12 +932,12 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 33
+      "count": 32
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -971,12 +971,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Colchicine News",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/plasmodium-falciparum-malaria/",
@@ -1097,7 +1097,7 @@
     },
     {
       "url": "/news/liver-disease/",
-      "title": "cirrhosis (liver disease) News",
+      "title": "hepatitis (liver disease) News",
       "count": 50
     },
     {
@@ -1285,7 +1285,7 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 45
+      "count": 43
     },
     {
       "url": "/news/alzheimer-disease/",
@@ -1300,7 +1300,7 @@
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
       "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
@@ -1439,14 +1439,14 @@
       "count": 50
     },
     {
+      "url": "/news/glaucoma/",
+      "title": "glaucoma News",
+      "count": 49
+    },
+    {
       "url": "/news/obstructive-lung-disease/",
       "title": "COPD (obstructive lung disease) News",
       "count": 48
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "glaucoma News",
-      "count": 47
     },
     {
       "url": "/news/bronchitis/",
@@ -1558,12 +1558,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 17
+      "count": 15
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     }
   ],
   "/drugs/ferrous/": [
@@ -1756,12 +1756,12 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 33
+      "count": 32
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -1778,7 +1778,7 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/alopecia-areata/",
@@ -1984,7 +1984,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2381,12 +2381,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",
@@ -2553,7 +2553,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2662,7 +2662,7 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2672,7 +2672,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2965,7 +2965,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     }
   ],
   "/drugs/pyrazinamide/": [
@@ -3022,7 +3022,7 @@
     },
     {
       "url": "/news/liver-disease/",
-      "title": "cirrhosis (liver disease) News",
+      "title": "hepatitis (liver disease) News",
       "count": 50
     },
     {
@@ -3186,7 +3186,7 @@
     },
     {
       "url": "/news/liver-disease/",
-      "title": "cirrhosis (liver disease) News",
+      "title": "hepatitis (liver disease) News",
       "count": 50
     },
     {
@@ -3204,12 +3204,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 47
+      "count": 49
     }
   ],
   "/drugs/rocuronium/": [
@@ -3369,12 +3369,12 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "fibromyalgia News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tendinitis/",
@@ -3629,7 +3629,7 @@
     },
     {
       "url": "/news/liver-disease/",
-      "title": "cirrhosis (liver disease) News",
+      "title": "hepatitis (liver disease) News",
       "count": 50
     },
     {
@@ -3747,7 +3747,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 16
+      "count": 14
     },
     {
       "url": "/news/trichotillomania/",
@@ -3827,7 +3827,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/vascular-disease/",
@@ -3883,12 +3883,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/typhoid-fever/",
-      "title": "typhoid (typhoid fever) News",
-      "count": 12
+      "title": "enteric fever (typhoid fever) News",
+      "count": 13
     },
     {
       "url": "/news/salmonellosis/",

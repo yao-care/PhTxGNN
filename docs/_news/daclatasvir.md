@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daclatasvir. 10 predicted indications."
 permalink: /news/daclatasvir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Daclatasvir News
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 
 ## Related News (50)
 
+### [CDC Updates Health Advisory to Stem Hepatitis A Virus Outbreaks - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdjhpYzN4VEdkZmo2MkRlSFgwMEZmRUtlQUdWSkNidVlHTFJZX3VfWUhwREFzckJhVGdURjdXOXdiYmRIWkVTak5fMnY1cTVycm1NU3ZmczVYQkZEWHlublJxOW5zdHJJVllwNlBNZmFZZEVHM0hjYWRxc3NWSlRVMg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdjhpYzN4VEdkZmo2MkRlSFgwMEZmRUtlQUdWSkNidVlHTFJZX3VfWUhwREFzckJhVGdURjdXOXdiYmRIWkVTak5fMnY1cTVycm1NU3ZmczVYQkZEWHlublJxOW5zdHJJVllwNlBNZmFZZEVHM0hjYWRxc3NWSlRVMg?oc=5)
+
+---
+
+### [Top Liver Disease News of 2026 - Hep Treatment News](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4WktyQ08wZjBBdlJ6WUdwcDZLWXBGb2MzT3JObXM1TFMyMFpZa0tSRFVQZjdoZW1wbW1oZ3ZPZWU3NzZLek94SzFWa3ZyZHVwMUNtb2JSRWZDazB3OFdFZFk5UVA5ZXluRGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">liver disease</span>
+
+<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
+
+Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4WktyQ08wZjBBdlJ6WUdwcDZLWXBGb2MzT3JObXM1TFMyMFpZa0tSRFVQZjdoZW1wbW1oZ3ZPZWU3NzZLek94SzFWa3ZyZHVwMUNtb2JSRWZDazB3OFdFZFk5UVA5ZXluRGc?oc=5)
+
+---
+
 ### [Knowledge Nugget | What is Monkey fever? The tick-borne infection raising concern in Karnataka - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
 
 2026-12-31 <span class="news-indication-tag">monkey fever</span>
@@ -51,6 +71,36 @@ This page combines the AI-predicted indications for Daclatasvir with the latest 
 <span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
+
+---
+
+### [Comparing the Efficacy of Toothbrushing With and Without Interproximal Cleaning Aids Among Dental Students With Gingivitis: A Split-Mouth Clinical Trial](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gingivitis</span> <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
+
+---
+
+### [Hepatitis B and C in India - GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURjYVkzcG02T0RGZE5vYVZ1blg5UXRkMS1FaFg5Z1R1Q3RqTERnV0lsXzZLTlFCMlgzdlVUaC1NSDNZaU5Va2NkQ2pXbE1rVE5ieldIVXFXMFZR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURjYVkzcG02T0RGZE5vYVZ1blg5UXRkMS1FaFg5Z1R1Q3RqTERnV0lsXzZLTlFCMlgzdlVUaC1NSDNZaU5Va2NkQ2pXbE1rVE5ieldIVXFXMFZR?oc=5)
+
+---
+
+### [Viral Hepatitis Infections Linked to Autoimmune Hepatitis - Hep Treatment News](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQTBqWWREM3RJRk9LMW9VTFF5bng4M1B3R0xydThCYkNuYmkzbFVfbWhGX3dvY3B5SVV3elF2dl9iWWtSWm94V0RmZTNxdWtHV29zN3hPMnhpSFlKWUtidDM2Skw4LXdxZXZrYkRpOW1OMDY5WDRBWGZRRGo5M1JoNmtPVktYUmxEcnRTUlhn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQTBqWWREM3RJRk9LMW9VTFF5bng4M1B3R0xydThCYkNuYmkzbFVfbWhGX3dvY3B5SVV3elF2dl9iWWtSWm94V0RmZTNxdWtHV29zN3hPMnhpSFlKWUtidDM2Skw4LXdxZXZrYkRpOW1OMDY5WDRBWGZRRGo5M1JoNmtPVktYUmxEcnRTUlhn?oc=5)
 
 ---
 
@@ -244,6 +294,16 @@ Source: [Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV
 
 ---
 
+### [A 22-Year-Old Woman Drank About 10 Cans of an Energy Drink a Day for 2 Weeks and Was Admitted With Acute Hepatitis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxOdFFNSy1rd3ZwcGxYbmoxXzJyTnliZWFRSUFaNnd6b2NSU3pjbVdUUGg3V2JUV0tLWVMzVGtROFZxSGFETlNUU2pGdklQUTV5T3dWUDk5QzV1YlREbWFpZXhJVWladmc2d29yVlR5c2huc3ZfVEh6T2x5V216Z0hKcjZWT1NKTldlelZtelZwWU1hVG1CZ18wYVJMOVVCcmlMeXVxRktSeEZFQzdCY2hqbVJBN3pPZGZDMlFCMng5MFpad05NUTNLZllrNTJuRFR6TTRhODRITUVybE5ZWk5pZzVEb3M1SkhTXzdEQmxwbGh1ek1FYXpxcXRFS1VCUWdkYndMVjJVZnkwMDFn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxOdFFNSy1rd3ZwcGxYbmoxXzJyTnliZWFRSUFaNnd6b2NSU3pjbVdUUGg3V2JUV0tLWVMzVGtROFZxSGFETlNUU2pGdklQUTV5T3dWUDk5QzV1YlREbWFpZXhJVWladmc2d29yVlR5c2huc3ZfVEh6T2x5V216Z0hKcjZWT1NKTldlelZtelZwWU1hVG1CZ18wYVJMOVVCcmlMeXVxRktSeEZFQzdCY2hqbVJBN3pPZGZDMlFCMng5MFpad05NUTNLZllrNTJuRFR6TTRhODRITUVybE5ZWk5pZzVEb3M1SkhTXzdEQmxwbGh1ek1FYXpxcXRFS1VCUWdkYndMVjJVZnkwMDFn?oc=5)
+
+---
+
 ### [Spontaneously Ruptured Hepatocellular Carcinoma in a Patient With Initially Unrecognized Cirrhosis: A Case Report on Diagnostic Difficulties and Liver Imaging Reporting and Data System (LI-RADS) Applicability](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOWFYd0VDLVFzRVNYNWg5Zzl0TTdCX1p3VE81ZTJ1b0J0UlRKSE5CSENRd1dLODBZd0JFNzFnX0ZJUWNTd0dsd1VMX3pKZUpUdnBIdkY3WjRJS0hDYTBLZEstSzlCa1UyUlNyUVJKMWxjaldMMTJTc2FScjdWcUpON0tKNkFNQ1lFZUctbDZaV2tSazFXVmI3Y2d0aF9JYUhSUUIySjM1OFNrRklqWWs3VVB3SkpTM2NBZlhmNGNycVpMMGxTbTdoNGFreWpVRm9oQTk4TW4xaTlIWUtleGt1dDU0RGYwcVNhZmtIczJfd2NJNE03OC1rdnFvR1JJWjJzMExPOElFNGVrMFhSS1hyWUNBM1EtVkc1TlY2NndUMlBMbnJRWElDUmRxcXRIbHZLaXhuTGgzVDYyQUc5OUxFdU9Sc1NJS19JUHNENzduU3FWek1QTEZvNmlqd2c?oc=5)
 
 2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">cirrhosis</span>
@@ -301,6 +361,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [WTHR](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOUndJaXZ3WWx4SHEtREotZW01YXV0ZlZ3Z1NRelVIN1FNZ0taNlU0V3JUUldXbVhvYV9NelVQVVZlYklhOS1XZE93bFN5ZkZBQlRNYmZ1Y3Z1ekdlcHZCYjctRDBabXhENll2d3kzX1YtMWw2UDJPaVU5T1ppRWp2aVd3ZmJZaGhYb2h1cTdoTDlLcENnc0ExalpBZGloMk5fMHJNSUhRTk96XzBVZVE3UkVhWmM3TTJvRHRXc19aT1JRMTZOWlZ2bXpBQi1pNHFFblNHaUF4VjgxWEpjUjFpVXpYUmY2U3lrS202RXJiajV3MmcxdXRIcnFOVXFaekxQZDBnSkdUWnZzeWdQY0xOZXdYckVjWmtsWWp4dFBSSkJWQ3lvcjRpNEVGQQ?oc=5)
+
+---
+
+### [National Viral Hepatitis Control Programme, Prevention, Testing and 2030 Goals - GK Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE41Uk1KM3c4VmhGZkpheVNjWXV2WW95NWc5WlB0dVdkUDBQT1R1cERFLVlSeFB2Tnd4YVlINmwtNktfd1RDcFBfMDhDTE5FaWhNVkJGSWNtcTkwVEM4X0tXSUFfZjBEV1c3YjdNRS1GRUxzeEhX?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE41Uk1KM3c4VmhGZkpheVNjWXV2WW95NWc5WlB0dVdkUDBQT1R1cERFLVlSeFB2Tnd4YVlINmwtNktfd1RDcFBfMDhDTE5FaWhNVkJGSWNtcTkwVEM4X0tXSUFfZjBEV1c3YjdNRS1GRUxzeEhX?oc=5)
 
 ---
 
@@ -394,6 +464,16 @@ Source: [Public TV English](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 
 ---
 
+### [Active Hepatitis E outbreaks in South Sudan - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
+
+---
+
 ### [Monkey Fever Cases Rise in Karnataka After Suspected Death; Check Symptoms, Treatment & Precautions - The Daily Jagran](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYzVmX0t1MEhrd2l4OVhPZmc2aUtQNDBJOE1IQmJkVkxZSWdhckd2M1VjX0JTTi1ZWTJ2TFNLdGVhdjZmWUdfNDdVMG9zMnRjRFI2X3ZIN0dTVVZHQnV5UW5DWkw5VTBzZm1xTi1rQm1YSGVKTlVfdkF5NDI1YXVPVDJkeWFkdnh6YTczNmtNb1VKT0xYM0V4NXZOUzAwMGdKMFRxekY0ZDA5TU02cklhS3VDMkpULWVMU2t0cEY5OUE4RGVmMF84S1VXeFpSVmM5WDhiUjE5NFdNck1fZmZ5ZnBpaGtEaTBkTHlwRWJR0gH0AUFVX3lxTE1HaGJiQkdZMkxKQ2lTVVNRcHVfQ1pVcE5fenZWT29mQVd4c1pYMmhHVjk2WWMwTXFWSE5HeURpVlhodlJtU1JfY1RPQmZKSjN0OEJHcWRIalZSWHhhZXdxUHdqRXhyR25EcWkzdGsyRDJhcUJMWXdfMVdQSzd3M250d3p6ajdZOU1JczE5MXVpZFFRakk0UHVDejlLZXNURS0zdF9JaGk2Zmd2cUE2OHc1MVBuMFkxOHZoemZfUEswTGVXMGRUcEpYU1hhTHhMd2Y5NzhXdWplQVJkUzZmOGIwblZKd0VUUHlCdU9fNGU4QkZKVmc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">monkey fever</span>
@@ -461,86 +541,6 @@ Source: [The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE
 <span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE9lYUVUV3drWUxMaHZIdmhaM1hraXZDYlViX0EtTURzcnNhdGZXN2o0a0w5eDFjTk8tc0tEQWdXZnJRaURJSklTMXVMdXJkdUVNSG02bFZvQkJmNzhlQXB5c1hsaVNDd290TzM1RUYzZ1QxRkJPalFv?oc=5)
-
----
-
-### [Monkey fever kills woman in Shivamogga, 26 cases reported: How it spreads, symptoms, treatment and all you - The Economic Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUGkteWJKVjY5ajFGcTgwNE1ickswRWc5NWVqelVoSmRXbFBhbDcwVzFuZTNpXzRxbEZxMkFGUFpnT3pDaVg1alRpWk16OUhhNVVxLXVYb3UxaDZtaDhGS042eG9nbV9LbGYwbEZUaVF3ZGZwU2FKY2hhc21hSVM1cDExNHNEazEtUVRKdlM4UlIzRmE0X3E0T1FLMVVSOHVUX3RaT0ZWZEEwWkJQVjBvVjRPSlltUnRsMUtyWkZkS3NrdnVTQl96c2VuZFNiNXEwaWE5OXZOaGdGZ1ZRVlhrQ3ZmbndEX2hLNGc5Q1ZzSDNpVTlOTzBKWGNmTlZHbFk1WEh2ZTBlTzZQdFZONjdRQ0V0UTPSAZoCQVVfeXFMTzNBY3FqYl9vSlVuXzF4WUNOTEF6SE1jc3Q5UjdoRlpiTU94UnlkdkhVSktOWVdJeTRQbUZWREN4Tjl4QnpkNGVaN3Y5aDZtTGNEd2dNLXdPNTBKdDB6NFVKaW1jd2NxbVJleldLeXFheFBnMXNveVQ5OUNXUndBaWYydEhiUFR3SVBUTnViYll0a0ZRejlpd1Y2OGVkRmZRTV9oREtScGd1MENpTWNmaE01TEV6enFGOTlYUm5pLTR2Sm5TQUc0Ykl6RURGeGxXR1V2RTBNdmZKZW1odGo2NFgzOVVGY0ppMW8xT0dZQ1JIdjZuMXZKOGM3WnZYbE81a2d3SGx3bWw4X0ZPbk5VTzdvSlVrMzg3d3dR?oc=5)
-
-2026-12-26 <span class="news-indication-tag">monkey fever</span>
-
-<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
-
-Source: [The Economic Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUGkteWJKVjY5ajFGcTgwNE1ickswRWc5NWVqelVoSmRXbFBhbDcwVzFuZTNpXzRxbEZxMkFGUFpnT3pDaVg1alRpWk16OUhhNVVxLXVYb3UxaDZtaDhGS042eG9nbV9LbGYwbEZUaVF3ZGZwU2FKY2hhc21hSVM1cDExNHNEazEtUVRKdlM4UlIzRmE0X3E0T1FLMVVSOHVUX3RaT0ZWZEEwWkJQVjBvVjRPSlltUnRsMUtyWkZkS3NrdnVTQl96c2VuZFNiNXEwaWE5OXZOaGdGZ1ZRVlhrQ3ZmbndEX2hLNGc5Q1ZzSDNpVTlOTzBKWGNmTlZHbFk1WEh2ZTBlTzZQdFZONjdRQ0V0UTPSAZoCQVVfeXFMTzNBY3FqYl9vSlVuXzF4WUNOTEF6SE1jc3Q5UjdoRlpiTU94UnlkdkhVSktOWVdJeTRQbUZWREN4Tjl4QnpkNGVaN3Y5aDZtTGNEd2dNLXdPNTBKdDB6NFVKaW1jd2NxbVJleldLeXFheFBnMXNveVQ5OUNXUndBaWYydEhiUFR3SVBUTnViYll0a0ZRejlpd1Y2OGVkRmZRTV9oREtScGd1MENpTWNmaE01TEV6enFGOTlYUm5pLTR2Sm5TQUc0Ykl6RURGeGxXR1V2RTBNdmZKZW1odGo2NFgzOVVGY0ppMW8xT0dZQ1JIdjZuMXZKOGM3WnZYbE81a2d3SGx3bWw4X0ZPbk5VTzdvSlVrMzg3d3dR?oc=5)
-
----
-
-### [First suspected monkey fever death reported in Karnataka, 26 cases detected in Shivamogga - Telangana Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkJwaVpIek1EbTEyTmJrbEo0aFMwM3ZqUFRiMnpGM05QeE9HTHpKVEdPLXVaM3YtY0dxLUo0RXdMNTkzcTRrMGM3THJERmIwX3dlRlJIZHVLejFqUUNOajZJTHdkTEdkb3FVa2ExYlM3VVBiUER6b2JyQ0JHYW5peEY1SkxGaFkzOXUwUnhHUXJWMjhLNlNJYVJNdmhIaVZ0U1lZbzhkZ3FUNVNsck5QTE90Tjl4QQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">monkey fever</span>
-
-<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
-
-Source: [Telangana Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkJwaVpIek1EbTEyTmJrbEo0aFMwM3ZqUFRiMnpGM05QeE9HTHpKVEdPLXVaM3YtY0dxLUo0RXdMNTkzcTRrMGM3THJERmIwX3dlRlJIZHVLejFqUUNOajZJTHdkTEdkb3FVa2ExYlM3VVBiUER6b2JyQ0JHYW5peEY1SkxGaFkzOXUwUnhHUXJWMjhLNlNJYVJNdmhIaVZ0U1lZbzhkZ3FUNVNsck5QTE90Tjl4QQ?oc=5)
-
----
-
-### [Liver Disease Stage at Diagnosis Tied to Later Complications](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlZpUXNxeHVsb3pOS0NmbjhibUZTZWFEb0wtdXZzUHRUTEVXaG1QWml1dkxwNmZXQTl6T2otSDMxeHBBMTBrcUpZcjQ2MldEYWlCQklDZG02YjdmUm80WnFlQ3JWYjNfSml0SDFZekRsbXVjUzdvVEhsRk1fSl91NU55SEZfMkl6NWJ0S2VQbEFJNkdZYTN0Mnp4RXNtclRVY0dEQU1tSjVWa2c0?oc=5)
-
-2026-12-25 <span class="news-indication-tag">liver disease</span>
-
-<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlZpUXNxeHVsb3pOS0NmbjhibUZTZWFEb0wtdXZzUHRUTEVXaG1QWml1dkxwNmZXQTl6T2otSDMxeHBBMTBrcUpZcjQ2MldEYWlCQklDZG02YjdmUm80WnFlQ3JWYjNfSml0SDFZekRsbXVjUzdvVEhsRk1fSl91NU55SEZfMkl6NWJ0S2VQbEFJNkdZYTN0Mnp4RXNtclRVY0dEQU1tSjVWa2c0?oc=5)
-
----
-
-### [Control hepatitis B before it's too late.](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSTV0U29WX25XVmxMQnNpbm83LVZveGdMZkpsN1M1ZnExeFNEXzdZM0ttbk5mYmMzOHVJTDFScGQ1SHNVVGRYQ2N4MDV3UURRSm52eWhTTnR1MWFINUs1WkRsWTR5NnozN2wxMURWa2k1RFU?oc=5)
-
-2026-12-24 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSTV0U29WX25XVmxMQnNpbm83LVZveGdMZkpsN1M1ZnExeFNEXzdZM0ttbk5mYmMzOHVJTDFScGQ1SHNVVGRYQ2N4MDV3UURRSm52eWhTTnR1MWFINUs1WkRsWTR5NnozN2wxMURWa2k1RFU?oc=5)
-
----
-
-### [Mukono Religious Leaders Urge Christians to Protect Themselves from HIV/AIDS during Chrismas festival - Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
-
----
-
-### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
-
----
-
-### [HBV Biomarkers May Refine Hepatitis B Treatment-Stop Decisions](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHlSVzdVQ1Jxa1ZocnptWnd1WmdzZFlfRl9WMVl0dFRkdDc5R05kZi1XQU1OYWVBZVZHUlBRbWoycWpvNEVFZ2pTZWpwbGZZSXBaZm91a1QyZHh0VkNEazd3VFIyTmlsdVBPdG9hT253V3BpV2RuX19sZXNic0VJSGNfS1BwRlFSSXN3d0ZNdU8?oc=5)
-
-2026-12-24 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHlSVzdVQ1Jxa1ZocnptWnd1WmdzZFlfRl9WMVl0dFRkdDc5R05kZi1XQU1OYWVBZVZHUlBRbWoycWpvNEVFZ2pTZWpwbGZZSXBaZm91a1QyZHh0VkNEazd3VFIyTmlsdVBPdG9hT253V3BpV2RuX19sZXNic0VJSGNfS1BwRlFSSXN3d0ZNdU8?oc=5)
-
----
-
-### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">liver disease</span> <span class="news-indication-tag">sclerosing cholangitis</span>
-
-<span class="news-basis">Link: “liver disease” → original (approved) indication</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
 ---
 

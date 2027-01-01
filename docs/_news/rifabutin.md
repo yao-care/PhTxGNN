@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Rifabutin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Comparing the Efficacy of Toothbrushing With and Without Interproximal Cleaning Aids Among Dental Students With Gingivitis: A Split-Mouth Clinical Trial](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gingivitis</span> <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
+
+---
 
 ### [Samsung’s Galaxy Buds Pro can finally double as hearing aids in the US - Digital Trends](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdld0QmZLRlFCUXR4bmhMZnc5QkFDdkc2ei1aNDhDWG1QQUZCRU9leU5HNTBfaTZRMU96T0k4amdXS2ViZF9FcWs1bXFycC1jNk50SHpmandNQzF0THZIbWVYampRNEtKYUdJZlVOTzdXT2VOTi1Kd2ZnWjlkQ1VDYkVnS293WjgtX01F?oc=5)
 
@@ -539,16 +549,6 @@ Source: [Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5
 <span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
 
 Source: [Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
-
----
-
-### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
-
-2026-12-09 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
 
 ---
 

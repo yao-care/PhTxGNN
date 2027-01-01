@@ -3,9 +3,9 @@ layout: default
 title: "fibromyalgia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fibromyalgia. 3 articles, 1 related drugs."
+description: "Health news about fibromyalgia. 4 articles, 1 related drugs."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 ---
 
 # fibromyalgia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about fibromyalgia?">
-<strong>fibromyalgia</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>fibromyalgia</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “fibromyalgia” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Woman with fibromyalgia flare-up at Barclay Manor, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3luMnVrVGJGRGZfdWNJX1JNWnBNZ1FJaEhtQjRXM25RbjJOTWRING03X0JpWDdHSkI3aG1EMmM4ZUZJRldEaFAzbXlZQ2NvYU1fSEp6ZGVfenVZYlMyYndubGxOT3RXYS1EU2RzTHdFeHc4czNTQnhiOFFpRkZFU0U5SmJUbjQ5OGtScUU1YjQxcXRoMFVRc3IxeW82RTJKTkVhVmtfRjlSVHJ1bHBVX1l5UGZYaWcwZmlBMFpTWG8?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3luMnVrVGJGRGZfdWNJX1JNWnBNZ1FJaEhtQjRXM25RbjJOTWRING03X0JpWDdHSkI3aG1EMmM4ZUZJRldEaFAzbXlZQ2NvYU1fSEp6ZGVfenVZYlMyYndubGxOT3RXYS1EU2RzTHdFeHc4czNTQnhiOFFpRkZFU0U5SmJUbjQ5OGtScUU1YjQxcXRoMFVRc3IxeW82RTJKTkVhVmtfRjlSVHJ1bHBVX1l5UGZYaWcwZmlBMFpTWG8?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa203S2xhTmdOb09tenhHM05WdXYtR1RRMWtBOVIyeVM4X3paWWZ2cjFiUXRkU2dkRU5MaWV4bU1kV2NyV3BhSmJCVFoyUlktOEdTNVJDcFdhZHFVbHU0Vno1V2EzamRTQkpadnoxalJrdHY1Q1Z4V0FQRWZaa3htZnlBUDk5VDVWRHhOSXRKdmtQZWRTN1I3bFFWdEJnd2FFWWN2T0F2RkM1X1FVeHVmb2l3cjR6aS1HV1ByQmI5aWZZVFBZTmc?oc=5)
+
+---
 
 ### [Tonix’s TONMYA Fibromyalgia Treatment Expands Medicare Coverage to 48 Million Lives - citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
 

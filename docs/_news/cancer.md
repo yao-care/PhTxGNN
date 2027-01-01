@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about tumor (cancer). 50 articles, 7 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # tumor (cancer) News
@@ -38,6 +38,14 @@ This page brings together the latest health news about “tumor” and lists the
 
 ## Related News (50)
 
+### [White Lines on Chest CT: Heart Failure, Cancer, Sarcoid, Fibrosis and More](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wSko1R3FfX1hQaHVMLUpMVDNhUEExbWd1Rl9aVEJwTWNrOFp5U2tYS2JYY05heFgyXzhqQ29yYWxoQQ?oc=5)
+
+2026-12-31
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wSko1R3FfX1hQaHVMLUpMVDNhUEExbWd1Rl9aVEJwTWNrOFp5U2tYS2JYY05heFgyXzhqQ29yYWxoQQ?oc=5)
+
+---
+
 ### ['Heartbreaking News': Baby Boy Undergoes New Year's Eve Surgery For Cancer; Fundraiser Organized](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjNnb2w4QkVXb0F2ZXJSTmJSM0ZHNUxldThSMHdFMWNQU1N0eHRTMlQ4MV9PeHF4NVNQRkhFbUpvOEdCT1QwZHhBTVVXVGRUYmtBWk9PY21lQ2JZUFk2OTVra0dnZ05SQjg5bHFyWnRqdFdpanV0T29HVklSTnd5eUhtNjFTQU9XeFdnQnlsS1lsbXRkXzFoNzc2LXM2b3lxbTRQanVhRlBDXzhTUEU5S21fQUNnRmVCb2fSAewBQVVfeXFMT3dOTVZ5WWk3WGZKV3RnQWtDbHM1LUVXODhKXzhZaVVWM0NsYjVBMUFrN01VQV9URVRUb001T2tBSXVHYTAyU21pZU13blZiN0dKbERid2pwMlJCR1h4OHFPaDR1eFJtSmNfLVZLWndMN2V1TW1oUGFLblRrTjg0cEZadUJtOGZDckd3aFROckRaLUlITHk4aHBqNnRnTl9Td3hFZ1ZYdGhUZE5TWXQ2STVUSUE0X18xNk9ZdG82V2ZmRHV5V3k4WGdRSjIwaEZQck54NkZkWmZkeG1IazR2ZElsaklOZWU3U1Q3ZS0?oc=5)
 
 2026-12-31
@@ -51,6 +59,14 @@ Source: [Patch](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjNnb2w4QkV
 2026-12-31
 
 Source: [Cyprus Mail](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR19HQTdBUTFUTkJVVk5GX3htWjJCQ2tOUlVMVmhrM1QyUHJ0SlBoclN5OXZmOUVMb1YyZnpYdVJLZVpHaDczREp5R1VBOEpMRzNpaHFEM3NtQlVRTFFZdnU4bjhSMEJGaW1aVTJyX3JFLUxIMHFaaXU4SGF3bDY4aWFIT0RkRVNN?oc=5)
+
+---
+
+### [NIH Study: PREVENT Heart Risk Tool May Underestimate Risk in Breast Cancer Survivors](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWJ6cHNYdzhRRHpKaUxiRjdiTWM0alkwOUowZ2ZHOTg4WkFxVXJ4X0VYeDlKREgzNGZqRGN2WXdLSUUwQTV6TXZIeElSemNoZVF0eXVlRkJMNFlCQTZfTUVpMjJxMlQ4NVU5RjBQMENvTUZUUnVGYWcwTlVYSXk4enBHUDBLN1BOQlU0bUNkSXBvS2lURW9zN1p2ZS1MdHlUU3V0Z1k2OGxtdjVYUThUSzBn?oc=5)
+
+2026-12-31
+
+Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWJ6cHNYdzhRRHpKaUxiRjdiTWM0alkwOUowZ2ZHOTg4WkFxVXJ4X0VYeDlKREgzNGZqRGN2WXdLSUUwQTV6TXZIeElSemNoZVF0eXVlRkJMNFlCQTZfTUVpMjJxMlQ4NVU5RjBQMENvTUZUUnVGYWcwTlVYSXk4enBHUDBLN1BOQlU0bUNkSXBvS2lURW9zN1p2ZS1MdHlUU3V0Z1k2OGxtdjVYUThUSzBn?oc=5)
 
 ---
 
@@ -419,22 +435,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMi7AFBVV95cUxN
 2026-12-29
 
 Source: [GreaterGood](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
-
----
-
-### [Correcting Vitamin D Deficiency Could Cut Cancer Deaths By 13%](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
-
-2026-12-29
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
-
----
-
-### [2026 in Review: Breast Cancer's Biggest Approvals, Trials, and Voices](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
-
-2026-12-29
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
 
 ---
 
