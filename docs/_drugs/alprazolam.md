@@ -8,7 +8,7 @@ indication_count: 2
 monitor_inn: "Alprazolam"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
 last_modified_at: 2026-11-20
-description: "Alprazolam: predicted new indication 失眠 (insomnia (disease)) (evidence level L3). In the Philippines: 1 PNF entry"
+description: "Alprazolam: predicted new indication insomnia (disease) (evidence level L3). In the Philippines: 1 PNF entry"
 ---
 
 # Alprazolam
@@ -33,8 +33,14 @@ Evidence Level: **L3** | Predicted Indications: **2**
 
 </div>
 
-## Alprazolam: 失眠 (insomnia (disease))
+## Alprazolam: insomnia (disease)
 {: .text-alpha }
+
+<!-- review:begin ph-lang-20270101-alprazolam-2 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## Alprazolam: 失眠 (insomnia (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 PhTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/PhTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end ph-lang-20270101-alprazolam-2 -->
 
 ## One-Sentence Summary
 
@@ -45,12 +51,18 @@ Alprazolam is a benzodiazepine that enhances GABA-A receptor signaling. The TxGN
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | 失眠 (insomnia (disease)) |
+| Predicted New Indication | insomnia (disease) |
 | TxGNN Prediction Score | 0.9981 |
 | Evidence Level | L3 |
 | Philippines Market Status | Listed in the Philippine National Formulary (PNF entries: 1) – FDA Philippines registration status is not included in this data |
 | Number of PNF Entries | 1 |
 | Recommended Decision | Hold |
+
+<!-- review:begin ph-lang-20270101-alprazolam-3 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "Predicted New Indication / 失眠 (insomnia (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 PhTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/PhTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end ph-lang-20270101-alprazolam-3 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -114,11 +126,14 @@ The TxGNN score is very high, but the only study touching on alprazolam for inso
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Philippine National Formulary (PNF) data. Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
+| 2027-01-01 | 失眠 (insomnia (disease)) (evidence level L3). In the Philippines: 1 PNF entry" | Corrected | [本站語言設定 PhTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/PhTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | ## Alprazolam: 失眠 (insomnia (disease)) | Corrected | [本站語言設定 PhTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/PhTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | Predicted New Indication / 失眠 (insomnia (disease)) | Corrected | [本站語言設定 PhTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/PhTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
