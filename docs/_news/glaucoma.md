@@ -81,6 +81,14 @@ Source: [Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMif0FVX
 
 ---
 
+### [When Sight Fades: The Silent Threats Of Glaucoma, Cataracts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5)
+
+2026-12-30
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5)
+
+---
+
 ### [National Eye Institute releases guide to help glaucoma patients navigate doctor visits - KTBS 3](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbUNUZzFSaFhJVzVLT0RkdndxejV5RWZaa1Z6NE10TVVnY0tJNmNUOGMxMl92aW1RMzFjTW9lWEhhQl9ZSFhFUE1BU3hOamdQdWZQNE11d2NJbmNIZ1JzRlRtWG5aUWhVRTlSTDZEREpRV1RGaE1DUFlyYWltZ1VRaDdLbzh2OG1CN3JPNnR3cnRaVVh1c3MwYlFOeE1nQW1fNkhYZnE3UUpKQ3l5MjJrQ00tcmg3RHBlaHZhdjFEaks4dG1xSUJ0MzVybXVXN3Y4ZENuLVhiWm9CS1d0SE1UdGtLYUpTdVJKcE1MQ1A4Q0gzb2NwTi1wSGVkTnlPNjBhTy1ITnA4WmdSQmZEd1l3dXZnM0NuQkti?oc=5)
 
 2026-12-29
@@ -422,14 +430,6 @@ Source: [Rolling Out](https://news.google.com/rss/articles/CBMiekFVX3lxTE1VR3dkM
 2026-12-03
 
 Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
----
-
-### [Myopia and Glaucoma Share Genetic Links](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRazJSZ1VBTEFZRXZqZW0tVG9ac0Q2N0p6NFg2aHEzeUhibldRRFVkaVViamlPTlVHZXZLWXJyazBjalMzX09zV0VTVlJWQ0lSRS1Jb01wTldFQzhkdmxyUmVGMUFIbVowcGo5ekhIejd5V3pmQnB5VENhanNOcXM?oc=5)
-
-2026-12-02
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRazJSZ1VBTEFZRXZqZW0tVG9ac0Q2N0p6NFg2aHEzeUhibldRRFVkaVViamlPTlVHZXZLWXJyazBjalMzX09zV0VTVlJWQ0lSRS1Jb01wTldFQzhkdmxyUmVGMUFIbVowcGo5ekhIejd5V3pmQnB5VENhanNOcXM?oc=5)
 
 ---
 

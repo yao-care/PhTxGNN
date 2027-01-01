@@ -54,6 +54,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1
 
 ---
 
+### [Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+2026-12-30 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+---
+
 ### [Samsung’s Galaxy Buds Pro can finally double as hearing aids in the US - Digital Trends](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdld0QmZLRlFCUXR4bmhMZnc5QkFDdkc2ei1aNDhDWG1QQUZCRU9leU5HNTBfaTZRMU96T0k4amdXS2ViZF9FcWs1bXFycC1jNk50SHpmandNQzF0THZIbWVYampRNEtKYUdJZlVOTzdXT2VOTi1Kd2ZnWjlkQ1VDYkVnS293WjgtX01F?oc=5)
 
 2026-12-30 <span class="news-indication-tag">AIDS</span>
@@ -539,16 +549,6 @@ Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZX
 <span class="news-basis">Link: “AIDS” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
-
----
-
-### [Addiction Consults Linked to Better Outcomes in Drug Use Endocarditis - Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
-
-Source: [Contagion Live](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWtXTzlHX2dtX1RrR0ktVEVEeEM5NUFFUVVaSmM0Y2duV09RQ2t2ckcwY0ZxWW1qc1NwLVhkb2JZTmdmT1plcUtlQ2VIWlo1NjM2YlU5d0tab2NYS19HOVQtdU8yS0VwSTZsZ05WcjB0X2pQTlNrc0VKcmYwX0VXSEZXaUZoU0FBVmZmTXQxTmpHdXBwSVhKR18yMUpOYXlLQ1ZwQ1Nhcw?oc=5)
 
 ---
 

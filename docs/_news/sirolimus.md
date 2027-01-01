@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sirolimus. 6 predicted indications."
 permalink: /news/sirolimus/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Sirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Sirolimus?">
-<strong>Sirolimus</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
+<strong>Sirolimus</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Sirolimus with the latest he
 <p><a href="{{ '/drugs/sirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxPU0wyU09sd1hRUXZhc0s3TDY2X0dGd0UxbzlrZmI4MU1JTVVnVHNxc0RURWJpMERFVnh5Yll6bEZaakt2OGVIektwYlVZV0I2LW91Q2JmQjV5NkV5WGEza3NsTTM2Um5pMEQtcUNyXzY0TkYwbnJ3NVlNTGtZZ1JWZS0xaEl0bWhHUHNISWwyTVM0aFBHWVJQR3dacnZzZTFPbTV5UXBQc21uZEl5MlVZTGhZUUxfaTlWWTRaQW9fSWlObHBHSXZVenM2aWhhckc3OWc1NllCUUltTkh5NDhCa25YX0xNamVRYlhqdXhmVnFVQTNZMnJvVTdJazZ1cTFUWWc?oc=5)
 
@@ -77,16 +77,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnFadkx0dmJZUk1lc1Q3dW1ybHIxMGtkQ1BkLXBQbDFnUDlIWnlibUJjVXhSUFpvS0h3ZWRhelJvOW1HU0NUQWNOclA4X2dCNjJQbTg1c0tOUzhUV2JyWU9kVmdKSTVucHNVQ21Hcy1BVURRT1M2QzhHS2E2a3VvaU1KOTdyaXdXRzRqa1haRnVTM0tRRHZSTTc2VUdMUzhsNFRMMDN3TF8xTGFqUFE?oc=5)
-
----
-
-### [Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Sirolimus</span> <span class="news-indication-tag">hemangioendothelioma</span>
-
-<span class="news-basis">Link: “sirolimus” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
 
 ---
 

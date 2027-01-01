@@ -3,9 +3,9 @@ layout: default
 title: "drug abuse (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about drug abuse (substance abuse/dependence). 36 articles, 1 related drugs."
+description: "Health news about drug abuse (substance abuse/dependence). 40 articles, 1 related drugs."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # drug abuse (substance abuse/dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about drug abuse (substance abuse/dependence)?">
-<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “drug abuse” and list
 </ul>
 </div>
 
-## Related News (36)
+## Related News (40)
+
+### [Drug abuse and galamsey threaten Ghana’s future – AG pastor, Rev. Akolbugri](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEVTWjVRSVNhOTFiZS1vR0RLdS0yWUg3VGQ4eGppQ01jM09QWDY3QkZyZHlRRzQ1WGxBdjZvUVFwX1F1RHJOOWduRGFhVDB4VjBEQ3NTaWpPOFIwc0dqOExmZ041SVQtckhRUE5FaHlCU01vMlBULUpBTEY5dUZGb2tTMEtpdkJBRERRZ3BHMzQ1STBkRUd3NFFFSHNvSGpI?oc=5)
+
+2027-01-01
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEVTWjVRSVNhOTFiZS1vR0RLdS0yWUg3VGQ4eGppQ01jM09QWDY3QkZyZHlRRzQ1WGxBdjZvUVFwX1F1RHJOOWduRGFhVDB4VjBEQ3NTaWpPOFIwc0dqOExmZ041SVQtckhRUE5FaHlCU01vMlBULUpBTEY5dUZGb2tTMEtpdkJBRERRZ3BHMzQ1STBkRUd3NFFFSHNvSGpI?oc=5)
+
+---
+
+### [Celtic TYSA FC win 9th Mackenna Football Tournament organised to fight drug abuse among youth - Education News](https://news.google.com/rss/articles/CBMixAFBVV95cUxObG1zLTEya1JSa19qNmthRndxTGJmX3YxZkhTUFJ4aFFld19wTjBGRW5DTnVuOThEVGplekMzdDdlNkNHRTBvU0NKVWRjTDEwZ0lqeTduODVNN1JEd19mUUVQeXc0MWRhTktheTVOaE0yZG9FdTZQZlBfelNJWlFIdVlGNXpadTM5SWNRRWYzT0xIQXd5SERMMC1jeGZlNDFEb241LWZDYldmWFRhNVZzRjVzTU8tU2t0R21hcGJWX2cyWXI0?oc=5)
+
+2027-01-01
+
+Source: [Education News](https://news.google.com/rss/articles/CBMixAFBVV95cUxObG1zLTEya1JSa19qNmthRndxTGJmX3YxZkhTUFJ4aFFld19wTjBGRW5DTnVuOThEVGplekMzdDdlNkNHRTBvU0NKVWRjTDEwZ0lqeTduODVNN1JEd19mUUVQeXc0MWRhTktheTVOaE0yZG9FdTZQZlBfelNJWlFIdVlGNXpadTM5SWNRRWYzT0xIQXd5SERMMC1jeGZlNDFEb241LWZDYldmWFRhNVZzRjVzTU8tU2t0R21hcGJWX2cyWXI0?oc=5)
+
+---
+
+### [Bitcoin mining, drug abuse among 135 cases unearthed - Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkRId0syN1M5T2tBbFl6SWFvOUpDcHRGa1FOZFNwVWUtUUU0ZUpCOWZrTWtzN1ZaalBha0tiUm9VWVJkZ19ZajdrVHVNNGRRTEU1WjFrdTZJZFNnY181VWZiRWR5NjZNSmZKbXNOQzBwVGZ1Q1BDNDdzWmg5aTd2WEJDZmwxS2JVbGc?oc=5)
+
+2027-01-01
+
+Source: [Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkRId0syN1M5T2tBbFl6SWFvOUpDcHRGa1FOZFNwVWUtUUU0ZUpCOWZrTWtzN1ZaalBha0tiUm9VWVJkZ19ZajdrVHVNNGRRTEU1WjFrdTZJZFNnY181VWZiRWR5NjZNSmZKbXNOQzBwVGZ1Q1BDNDdzWmg5aTd2WEJDZmwxS2JVbGc?oc=5)
+
+---
+
+### [Will Work to Rid Society of Drug Abuse, Says Vijender Gupta; Calls for Collective Resolve to Protect Youth - Hindusthan Samachar English](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUdnVmFTZDZNZDM0VC1WeXdlLXB6dlRySk1zekFoTkt6TG55Mmx0LTlBaUhQTEctVUg2cW5zMkYwM3FNaFdmdE9XZGhxVmV0ZTZmZDRrSW5qd0M5Z2ZocTNiX2U5eVZrUE55NGhvdkxpbl9tR0tlWVN6THdwTF85RmVDOGdCTTA1Zjhr?oc=5)
+
+2027-01-01
+
+Source: [Hindusthan Samachar English](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUdnVmFTZDZNZDM0VC1WeXdlLXB6dlRySk1zekFoTkt6TG55Mmx0LTlBaUhQTEctVUg2cW5zMkYwM3FNaFdmdE9XZGhxVmV0ZTZmZDRrSW5qd0M5Z2ZocTNiX2U5eVZrUE55NGhvdkxpbl9tR0tlWVN6THdwTF85RmVDOGdCTTA1Zjhr?oc=5)
+
+---
 
 ### [Community campaigns lead in fight against drug abuse](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYVROOENqZkFVcmNrb1J0YkNCdWNjaUxIMmdmUG9Gd2Q1VUZwVGFpTlZoaXkwQm1BT0dGdGxYbm00WmE1dWtFVHpoaERHY0dhdVp2TmN6cV9yUjhZVWRaUXF1SzJReE9kUkZ0X3lpS3FOc3Q5a3NJd2o1Y1VEM0t4VkhJcVk4cG0zOXNxTg?oc=5)
 

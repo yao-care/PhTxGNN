@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 7 articles, 2 related drugs."
+description: "Health news about indigestion (dyspepsia). 8 articles, 2 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Clinical Outcomes Following Use of a Digestive Enzyme Formulation Containing Fungal Diastase, Papain, and Activated Charcoal in Patients With Functional Dyspepsia: Real-World Evidence From India](https://news.google.com/rss/articles/CBMizwJBVV95cUxNQUJicVU0Vkk2V3FGWVhtTTZZS1NueExhNGZEX2tlREp0OXNoUVBBeFFRQnVJSi1mYXhwZ0xuZHdxZzR6OWVSaHlGZi04LXRXMFFjS3E2bm5mZmUxZVgyaFN3OXRXQ0Z1TDh6X25qTlFXRnoyUUZpcVplRmowbDFnLTFyRFhsVmNCNjl6dGJTOFdleGJHa0NiSUgya1k2TGI1Z3lUYmhrTkx3dVN4UHllSU80Tzh2WHg5d2RnZWUzekI0ZDRTTlJhX05uLTZXbnloRHFhaWg4aDdMNmh5UmVFV0stVXdxTV91bE1CUlFPYUhqc0tRbC1kY0d0MHE4ckZ6N0RTYzdGT0dUNVA2ckhQTXVveWpmLVl0cVhCekdUdGc1b1BlSHZURmNCYVBSQjZzR1dyWlRweGFQV1JFdnduMW5kWUNqdG82OC0tU3FLSQ?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwJBVV95cUxNQUJicVU0Vkk2V3FGWVhtTTZZS1NueExhNGZEX2tlREp0OXNoUVBBeFFRQnVJSi1mYXhwZ0xuZHdxZzR6OWVSaHlGZi04LXRXMFFjS3E2bm5mZmUxZVgyaFN3OXRXQ0Z1TDh6X25qTlFXRnoyUUZpcVplRmowbDFnLTFyRFhsVmNCNjl6dGJTOFdleGJHa0NiSUgya1k2TGI1Z3lUYmhrTkx3dVN4UHllSU80Tzh2WHg5d2RnZWUzekI0ZDRTTlJhX05uLTZXbnloRHFhaWg4aDdMNmh5UmVFV0stVXdxTV91bE1CUlFPYUhqc0tRbC1kY0d0MHE4ckZ6N0RTYzdGT0dUNVA2ckhQTXVveWpmLVl0cVhCekdUdGc1b1BlSHZURmNCYVBSQjZzR1dyWlRweGFQV1JFdnduMW5kWUNqdG82OC0tU3FLSQ?oc=5)
+
+---
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 

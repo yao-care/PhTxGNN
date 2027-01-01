@@ -3,9 +3,9 @@ layout: default
 title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 35 articles, 1 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 34 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # kidney stones (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney stones” and l
 </ul>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Dilution Is the Solution for Kidney Stones - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmkya1QzLTViVEdZNUgyZUg2WTFLNU9Ta2kwXzJkMnJPV0QyTmctMGQtWHoyWnAtbTFHQ29hVVI3XzFnY0xBUU81cGZzR3R2Vk9SQ3FjTEhEdG5XaWQ4UHlfTDlWYnBRWkFFdjFEelg3emM4NEpqR25GekFVbTFmc0ltM3BoSUY1?oc=5)
 
@@ -301,14 +301,6 @@ Source: [Medical Device Network](https://news.google.com/rss/articles/CBMiuwFBVV
 2026-12-07
 
 Source: [Urology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQRWJwdlI5NGx5VEdiTUdsM3l2cEVTZ3YwOGZEdHhCcDZ6NjlWdjkzRk5tYjBjbEtOVnZjblctUHVaM3RzS0QxenVaMy11NXZYa05oZkVycGhLR0hENDcyMU15VVowbzAwWDNoY3RhYlhyZU5rZnhlSGVRdkRpV1BDVjVNSEpFc2R4TzRlbW9ONFRBYXRsSGhMYmw3SjB4bmQ2bjRzRVo?oc=5)
-
----
-
-### [A Large Polymicrobial Retroperitoneal Abscess With Psoas Involvement Masquerading as Nephrolithiasis in a 44-Year-Old Woman: A Case Report](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVUJoQmEtNnh2SGcwRlF2bkVaNGQweEowc3kzOVFXOU5sRW5Wb042bTM2dkoyVjBERG1SSTNydEY1bzljNXFrb2d2MXlGbHN0VS14ZXBvWFZxUGZBbGlLNWY5aVZaaUZEdXpzOXhUaWlyeFAzb0E1QnlaS1htTXNoYTNudDZRcEpydksyYUMxTXpnS0ZQeWFIQ0twbHJJRFJvT2RIVVNvWDAzWUo3V0xFdXlVQzNhLTZCWFJILU5NZmt1U01RdnpuTjBJTW01SzlYWGU5QnZ4SVlDd1NjYjJiSUdvYTJLa21pMi13a0w4djB4Y0NYcTZOdjZKQ2o5X2llZ0pBUDZaaw?oc=5)
-
-2026-12-02
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVUJoQmEtNnh2SGcwRlF2bkVaNGQweEowc3kzOVFXOU5sRW5Wb042bTM2dkoyVjBERG1SSTNydEY1bzljNXFrb2d2MXlGbHN0VS14ZXBvWFZxUGZBbGlLNWY5aVZaaUZEdXpzOXhUaWlyeFAzb0E1QnlaS1htTXNoYTNudDZRcEpydksyYUMxTXpnS0ZQeWFIQ0twbHJJRFJvT2RIVVNvWDAzWUo3V0xFdXlVQzNhLTZCWFJILU5NZmt1U01RdnpuTjBJTW01SzlYWGU5QnZ4SVlDd1NjYjJiSUdvYTJLa21pMi13a0w4djB4Y0NYcTZOdjZKQ2o5X2llZ0pBUDZaaw?oc=5)
 
 ---
 

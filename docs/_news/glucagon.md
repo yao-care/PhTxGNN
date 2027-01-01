@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glucagon. 1 predicted indications."
 permalink: /news/glucagon/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Glucagon News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Glucagon?">
-<strong>Glucagon</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Glucagon</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Glucagon with the latest hea
 <p><a href="{{ '/drugs/glucagon/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Cardio-Renal-Metabolic Protection With Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists: Bridging Endocrinology, Nephrology, and Internal Medicine in Type 2 Diabetes](https://news.google.com/rss/articles/CBMipwJBVV95cUxQY0lGSGR4UF83Zk1Ca093c05HNDJ1NEEwRmJVX3Jmam5xOGUzS1NIQzFvLVdnSDRyYS1TOWZVdHBMVWpsVDdySFFXd1VhN3pWc1ZFRlN3cGZQUVoyWmQ3akVkNEFXLWw2MWk5cXA4eURNTUstWjA4MEptUFdZYTlUMHhPMjF1aTNOdUNtd3g5V3dQcmgtOGs2eG1SY2U1anJQZ25qeXF4bHYxU25KN3RtUndqRkRaUWFaWGlqMWRST1ZrdGF2VU5QdHZhTnc0dlJkRmI4WDVPOE1CSTRXa21kV0RRTExETnJSWVdTWFNjb0RLSlBITXo4ZFAzWXp6UDJ1U3hnaXAxOEV4NzFNUVg4Z2YzUlZ6SWIyZW9MTlFhUDRaUG5qQjRr?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Glucagon</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “glucagon” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxQY0lGSGR4UF83Zk1Ca093c05HNDJ1NEEwRmJVX3Jmam5xOGUzS1NIQzFvLVdnSDRyYS1TOWZVdHBMVWpsVDdySFFXd1VhN3pWc1ZFRlN3cGZQUVoyWmQ3akVkNEFXLWw2MWk5cXA4eURNTUstWjA4MEptUFdZYTlUMHhPMjF1aTNOdUNtd3g5V3dQcmgtOGs2eG1SY2U1anJQZ25qeXF4bHYxU25KN3RtUndqRkRaUWFaWGlqMWRST1ZrdGF2VU5QdHZhTnc0dlJkRmI4WDVPOE1CSTRXa21kV0RRTExETnJSWVdTWFNjb0RLSlBITXo4ZFAzWXp6UDJ1U3hnaXAxOEV4NzFNUVg4Z2YzUlZ6SWIyZW9MTlFhUDRaUG5qQjRr?oc=5)
+
+---
 
 ### [Antibiotics Taken During Childhood Linked to Irritable Bowel Syndrome in Adulthood: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHhjYzZDMzktQ0ViWGY3bEJib1ZLTFB1bXd2TEpkZ0dEUVpIdkJZTjhQLWlnR2JxODNLWTNmSkhIOVJGa3p2b2xoUVBMUGVudTF5anhlNW56a05CdzZFZHdKUWdBUGlrQkNvRE4wNHVpR3lCbXRWR0JXdWZIZUxpN0VUcXpUZ0U2NTF3OG53R0xFV3M2dGlPXzF4WEhsRDF0dFZLVDRWQjdSc0RjUldzUm40SHRGb3ExS1dPcHA0M05jZGszN0NGanFmMFhDa0RKdGFaLW1pWEt4dTBhTkp3dlFFWlhuUUnSAewBQVVfeXFMTUFXdnl4ZmRXTS1heElyWUgyOGJIbFZtNGw5VzZLUVhONHZkM2ZaWkhFeXBOYTFMcm90QkxUTVFrWlZPNWdJRTNwTUY0TUVOYlRPN1dRYmtsVEdkVDQ1RTh4cGMzREt1dEMwVnQ3UnYyWTBoNkRrQmZpWDBjSEdILVNsd2lfZHhaRmxlTVVVVzludFA0ck10MTY2TVVSTnhJaEF2dG03WFNyM2Z1VEJlN3VXTjd1NWxJMnh2dEd3NU00TDFBVUtUZWlUMFM0U3N1R0NodnBYSlVtTEJ0d0FsX01KSm1jem9zUkRkMno?oc=5)
 

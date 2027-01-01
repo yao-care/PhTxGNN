@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftazidime. 9 predicted indications."
 permalink: /news/ceftazidime/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ceftazidime News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftazidime?">
-<strong>Ceftazidime</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Ceftazidime</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,24 @@ This page combines the AI-predicted indications for Ceftazidime with the latest 
 <li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
 <li>Ureaplasma urethritis</li>
 <li>blood group incompatibility</li>
-<li>infectious otitis media</li>
+<li class="indication-matched">infectious otitis media<span class="indication-tag">📰 middle ear infection</span></li>
 <li>Peptostreptococcus infectious disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ceftazidime/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">middle ear infection</span>
+
+<span class="news-basis">Link: “middle ear infection” → predicted indication “infectious otitis media” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+---
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 

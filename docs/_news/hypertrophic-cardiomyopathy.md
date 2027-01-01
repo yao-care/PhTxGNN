@@ -3,9 +3,9 @@ layout: default
 title: "hypertrophic cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypertrophic cardiomyopathy. 5 articles, 1 related drugs."
+description: "Health news about hypertrophic cardiomyopathy. 4 articles, 1 related drugs."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # hypertrophic cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about hypertrophic cardiomyopathy?">
-<strong>hypertrophic cardiomyopathy</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>hypertrophic cardiomyopathy</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “hypertrophic cardiomyo
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
 
@@ -61,14 +61,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOT
 2026-12-06
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGI1OWVvYjViVkxMOE9QTEg5Q2NYT25IMWd3Tng4MGR5ZnJoVTdoNFN6dTRkTmZaand2dHhyTUF4ZVVNTW9ncHBuSWRCU1JjX1B4OEYtWjFmVEs2cGs1cVQ2MDZVOE5iOXloTjQ0bmxGTTFBSG9wOS1kX2tic1JWM0FkNWEzM0g0X256NU5TSG5ZWHltZ0JRRTFYWVBoY3E1a1JHeUZ6Z2JINTlOVXRIZ2o3X3lSSVdJR1E?oc=5)
-
----
-
-### [Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
 
 ---
 

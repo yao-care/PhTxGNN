@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (50)
+
+### [Oculis Reports PREDICT-1 Dry Eye Trial Missed Primary and Key Secondary Endpoints](https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1ZwMnY4anY1TFdzejlsUnpFVms1NzNpajJGRWg2VWVYdkJqRFZpeHBhSC1KTXlhM19zNGFsZ2xUWjluQkVvSVJPejc3cjBVTFlQZ3ZUc1FOU3V6M1NSakx0M1RPN1hPSTI0U0xrRjZMVnRMcm1DNDg3RlRkUUMzSUF6VnRVQk1YMUJLeUNBYW1OMVhsYVFsX0pBQmU3RENjWWVBWHZFN053OUlFWHliUERkOGU2dlpXWkc0MUdpb1pOUENuZEdOUEpmWHN4dw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1ZwMnY4anY1TFdzejlsUnpFVms1NzNpajJGRWg2VWVYdkJqRFZpeHBhSC1KTXlhM19zNGFsZ2xUWjluQkVvSVJPejc3cjBVTFlQZ3ZUc1FOU3V6M1NSakx0M1RPN1hPSTI0U0xrRjZMVnRMcm1DNDg3RlRkUUMzSUF6VnRVQk1YMUJLeUNBYW1OMVhsYVFsX0pBQmU3RENjWWVBWHZFN053OUlFWHliUERkOGU2dlpXWkc0MUdpb1pOUENuZEdOUEpmWHN4dw?oc=5)
+
+---
+
+### [Oculis Shifts Resources After Dry Eye Drug Misses Trial Goals](https://news.google.com/rss/articles/CBMiWEFVX3lxTE10NlpHTklPTTZPa1p0dy1XMWxnOEEzZTdVMmhJeUVvYThlMWFLZXNMbGlleWgzUVpGNkhaZFY0eXVFSHZoZjhsSEphY2NaS2JsVGE4Ukk5dDU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [TOKENPOST](https://news.google.com/rss/articles/CBMiWEFVX3lxTE10NlpHTklPTTZPa1p0dy1XMWxnOEEzZTdVMmhJeUVvYThlMWFLZXNMbGlleWgzUVpGNkhaZFY0eXVFSHZoZjhsSEphY2NaS2JsVGE4Ukk5dDU?oc=5)
+
+---
+
+### [Oculis Holding AG (OCS) Stock: Plunges 14.96% After Failed Dry Eye Trial](https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1llVkdwM2N6RGlIUzFUZlEyXy0ybFltY0wyczMzWnpvNUlqQ2owRHQxT3pHd20xZG1jN2pKQ0x5aWk2VU5wVmNjMTdRQnNnUTFIUGJKeGU5OGUzUHZITHYxZWF3b0dFUTJIWlVwOXBEQTRUYnRNV2J5UGh4ZTZLbTJlcmo3REdzX0twWE5FazBLTmp0REJV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Blockonomi](https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1llVkdwM2N6RGlIUzFUZlEyXy0ybFltY0wyczMzWnpvNUlqQ2owRHQxT3pHd20xZG1jN2pKQ0x5aWk2VU5wVmNjMTdRQnNnUTFIUGJKeGU5OGUzUHZITHYxZWF3b0dFUTJIWlVwOXBEQTRUYnRNV2J5UGh4ZTZLbTJlcmo3REdzX0twWE5FazBLTmp0REJV?oc=5)
+
+---
+
+### [OCS Dry Eye Trial Misses Primary Endpoint in PREDICT-1](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBuQ28xMEhuc0djZms5UEtjTnR4ajFKdTc2dUdMV3ZpNTFUOWlUbFlYRXZrcEI0V25FX1VyYnhnTUtKcWRsTVdPSC1tYVB1VnJRRlEzR0o1LUxqcVdoZXFPcWJHdTI1NkdTRVk3QjBVbi1Xc1lmYmZYXzFJamNBNjNibEUtSFBhZWdwaFhfcHFfNW51blRZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBuQ28xMEhuc0djZms5UEtjTnR4ajFKdTc2dUdMV3ZpNTFUOWlUbFlYRXZrcEI0V25FX1VyYnhnTUtKcWRsTVdPSC1tYVB1VnJRRlEzR0o1LUxqcVdoZXFPcWJHdTI1NkdTRVk3QjBVbi1Xc1lmYmZYXzFJamNBNjNibEUtSFBhZWdwaFhfcHFfNW51blRZ?oc=5)
+
+---
+
+### [Oculis dry eye drug trial fails to meet primary endpoint](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGFoY21qdllnRWhSUF8xZ0xEblRHOUFHYVFTNjV6bnhGemZQeTBrcVF6VHg4elI0YWhULWY2MFI1bkFHSnFrQmRpRzZvYTMteFVSNU1WcjFOb0lQVnpaajFQSGw5R0RYYXpneDY5SGNBQXpfVGFjZ21JWUY2eG0zRV9Yd3FOdDlOSkxUdlpGUXBSazd6RGxQaVU4anpBOXREdW1nSTlmY1RxVXpVS0VDenY3anVpZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGFoY21qdllnRWhSUF8xZ0xEblRHOUFHYVFTNjV6bnhGemZQeTBrcVF6VHg4elI0YWhULWY2MFI1bkFHSnFrQmRpRzZvYTMteFVSNU1WcjFOb0lQVnpaajFQSGw5R0RYYXpneDY5SGNBQXpfVGFjZ21JWUY2eG0zRV9Yd3FOdDlOSkxUdlpGUXBSazd6RGxQaVU4anpBOXREdW1nSTlmY1RxVXpVS0VDenY3anVpZw?oc=5) · [Investing.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUpsSmlJMlhzWXJ6dWpxOV9MRklKUFM2ZGY2cklkdjhmbmI1d0lCNENkV3pXTFVud3JSMUpEaFdkT0FWOUlDaC1FbGZMSFFlM0EtVnl3VF9Zc0xzczlyODhnam1sbngxMzA0ek1PdHg0cldydG9CZ1VxUzNTcWJ3dkd0WWhxejhRcXhhc3FQcUlHdlNZbGFCeDlwLU4tVDVxQXZZYVBkR0oyellu?oc=5)
+
+---
+
+### [Oculis Announces Topline Results From Predict-1 Trial Of Licaminlimab In Dry Eye Disease](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTI4LWR5ZFNZQldzcXVWZ21TN05nbnlQZFdWYUp3SGV2ZDBQblpBYVlvS0Z1RnR3OTJuMnBEd3RFQWw5QkQ3blNkb2NMT1dfeENBcEZsV0hZWHBBUm9KRUs0REJkWGt4QkFYYWlaOThoQ0pmU0hlMHRrZkU1Z1RoeWQtU2ZFYUVmVEZ0RWlzclhIb2NjREZ0bHhpS0kyWFlaU1N1SGQwOTVFNWJJMEt3WVFJOWs1MlpLSFFheWE3ajRUdW9qTVVJTVdhREFXcmh3RGpDYXlDSUw1NHBSYXVla0ZJeWZjcTlickJEUE1vZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTI4LWR5ZFNZQldzcXVWZ21TN05nbnlQZFdWYUp3SGV2ZDBQblpBYVlvS0Z1RnR3OTJuMnBEd3RFQWw5QkQ3blNkb2NMT1dfeENBcEZsV0hZWHBBUm9KRUs0REJkWGt4QkFYYWlaOThoQ0pmU0hlMHRrZkU1Z1RoeWQtU2ZFYUVmVEZ0RWlzclhIb2NjREZ0bHhpS0kyWFlaU1N1SGQwOTVFNWJJMEt3WVFJOWs1MlpLSFFheWE3ajRUdW9qTVVJTVdhREFXcmh3RGpDYXlDSUw1NHBSYXVla0ZJeWZjcTlickJEUE1vZw?oc=5) · [GlobeNewswire](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdWZFQldEVWl6b3VMZFRzZDB0N0lQNFJWcjdnMDZzb204VW9qZ2ttZ2o4ZmdTSlFmWVdQQWFOMFJBLUZGeThUMS16ODgzOVg2akZocVVXR0xnZ0RLSk1FbUFLYnRTRVlxa0F2MW90YVR2NEhJUElrUkwtQUVvQ1gzUmR3SjFlcDEtTmVrTm9lMHhPQUw2WlpOdk4zZVBfSW0teEU2SXFodmNxRDR5aGlaWmFBZFptd24tS1FBNTdPY1RxbGE1REhuN2EtUHBZS0hTREhyenNRMlB3MjI3Y0cyeklEN0V3bmJXQWYzRUFodHZoUQ?oc=5)
+
+---
+
+### [Ocumension reports that acoltremon eye drops met the primary endpoint in a Phase III dry eye trial in China - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdmZGo0WVl4OGxHMExQSW51TTRlREpUSEttZVZhMmhEbnVQczN0eHd4dGZnYUtSd0d4SjdkRkFJTF81OWpJdlJtdERyMlJyU0ltbmU0QVhGVmJhVmFiLVByYnphanJqNXpNbDRYeUpCSEpKamhFOEhPOHRPa2JneXlPUXg5VEdETmg3amNUaGYwMnRsSC04ZldQZVRaTWRPRFBrN3B6RHhVUzdwb2tzamFsaG9neWFhT2tfdFZ4V3ZjR2lmWm15UmFER1B4RlNCSUNmN0lSOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdmZGo0WVl4OGxHMExQSW51TTRlREpUSEttZVZhMmhEbnVQczN0eHd4dGZnYUtSd0d4SjdkRkFJTF81OWpJdlJtdERyMlJyU0ltbmU0QVhGVmJhVmFiLVByYnphanJqNXpNbDRYeUpCSEpKamhFOEhPOHRPa2JneXlPUXg5VEdETmg3amNUaGYwMnRsSC04ZldQZVRaTWRPRFBrN3B6RHhVUzdwb2tzamFsaG9neWFhT2tfdFZ4V3ZjR2lmWm15UmFER1B4RlNCSUNmN0lSOA?oc=5)
+
+---
+
+### [Not a Dry Eye in the House: Sjögren's syndrome - Bluffton Icon](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkJiNS16QnY3NHRtMFBXWWdQMko5b0FoZ2RfM3VoVU9paXRsUXVyaVJRUXdPb0l5V1JtTVJLNnBZa3FIX0ZWdEdQZjhwc3BpRHZqMlFXWGdFLWc4Y3JlNW1hNDRCelFCNUx2R2JFMGE4LXhOQ1VNdUtONWM1RzFHQzB3R1JOQUk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Bluffton Icon](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkJiNS16QnY3NHRtMFBXWWdQMko5b0FoZ2RfM3VoVU9paXRsUXVyaVJRUXdPb0l5V1JtTVJLNnBZa3FIX0ZWdEdQZjhwc3BpRHZqMlFXWGdFLWc4Y3JlNW1hNDRCelFCNUx2R2JFMGE4LXhOQ1VNdUtONWM1RzFHQzB3R1JOQUk?oc=5)
+
+---
 
 ### [Sore throat, may kaugnayan ba sa lagay ng puso?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
 

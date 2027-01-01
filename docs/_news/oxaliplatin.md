@@ -238,6 +238,16 @@ Source: [Yahoo News New Zealand](https://news.google.com/rss/articles/CBMif0FVX3
 
 ---
 
+### [Mayo Clinic team removes rare tumor involving Utah grandmother’s spine - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMitwFBVV95cUxPckUyUTRPLWdSN3RPTlctVV8wNkJMdXZURVlXVy1DOXV4aUNxSEJKVHp1MTlLQ1lVRk9PTkhzM0xQRU5oZFB3ak14eTQtUXloZkt6NDVEbEhqWHRMMnhhLVNrRUZsRnoydkp0UFRUQlAxZHBRc2NVSjhZN0Q0TVFXV3BUSGVjZ1QzeHFxSXZ4T0NoUjdPb2pHdkpENEdZZlduZl9PX0NVLUFCT0RWZkZDV19mSEJWNWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMitwFBVV95cUxPckUyUTRPLWdSN3RPTlctVV8wNkJMdXZURVlXVy1DOXV4aUNxSEJKVHp1MTlLQ1lVRk9PTkhzM0xQRU5oZFB3ak14eTQtUXloZkt6NDVEbEhqWHRMMnhhLVNrRUZsRnoydkp0UFRUQlAxZHBRc2NVSjhZN0Q0TVFXV3BUSGVjZ1QzeHFxSXZ4T0NoUjdPb2pHdkpENEdZZlduZl9PX0NVLUFCT0RWZkZDV19mSEJWNWc?oc=5)
+
+---
+
 ### [UHPLC–MS/MS Maps Blood Chemistry in Lung Cancer - LCGC International](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHBrTlJHOFFOYkdZOUtyLTRtekVMemxna1gyZTl5VDBmUjBwM3VqcHVMd0tISGFzSXB6M195M25la2RpczZiTHVwR3V1MUtHNWh2dTNvc3VEb0VhYktjUkxRYkVYdXJKdU5RNERubTl2QUxGVHNORlA5ajIyeGZmWFQzajJyNVJUSTBxckxYejh4Q0U?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
@@ -525,16 +535,6 @@ Source: [Taipei Times](https://news.google.com/rss/articles/CBMieEFVX3lxTE1kLVBT
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY3RXMGpTYllRQ1RMVF9jTm9ESXRmQjNUWkV5VzA0S2p5ajJCREtkRGc1WW9kNTFxQThLaE00Q2wybXdhcDJoX2JIbzdMYnV3WGkzR1RrZ09lVXEwYXBYR3k0S2JfMk15SHpSVDB0dVFDSkt6SkF0TWk4NzRuZk56dHpxdVI3Rmc5eXBmSlA2bXlrLWI3R0pUcWphOGVCaXhQUUxieEkxc00wTkRnMDkwMWxMNHVJQ2w2a3pyZmFzbVBxMzIxR0VGcm4zNmVMZlVNaVR6cS1TWU5ZSjdBV3RrSW1VR3B2cG9iQzRXT9IB8gFBVV95cUxQMjFNT1BMSVhwTEhSTDRpcU10SXZaUW1qVUFYQW9XR0ZpTnJrTVpDSExXSkV1RTFLcmU0dF84cXlFSWZqeTNvc3lfRlFLcW85MmJ0dXpoUVNvWXhFZktZUUNWektWaFlUbXRObXprTXh2WXIya3NxWV9kM1k2STRsS3VCOWtWVjZtb2taSkhCVWhBbGV6dW5meXRsRm1xUmlkLVo1eTUya0lhQXZDS0xxSWtIMzdzaURJTUR3VWlhQ3lUaDYzWGZtOFYyZmtlcThfLTNicExzaHdsRlRhZ05qdVg3dzlRdVNkd2V3N3Z6VzRadw?oc=5)
-
----
-
-### [Researchers Discover a Potential New Way to Fight Treatment-Resistant Breast Cancer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVROQ2QxZHZ0cDMxQkFmR3pCNzB1YXNQZ2FYRDNiTV81Q2FDUlBvYXhnTVFSRTV1UUViTkJoZmFGNDU2c1R6TTlnSDlNTjQtYUphMlRFZkkyb1ZGZzR5MDVsT2R3OUVMZUw1MDVYYW9haGRGeldqMDBRRmphNUNHX2pvZnFLeGt0M05kUkZnbjVrTnpwcWxvSHVfRnY4QXk0NkFFenkzdVNVOWdHT1N6WFBsQUtNRGNSZ0FFOE5tVE91UQ?oc=5)
 
 ---
 

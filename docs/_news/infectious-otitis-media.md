@@ -3,9 +3,9 @@ layout: default
 title: "ear infection (infectious otitis media) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ear infection (infectious otitis media). 6 articles, 7 related drugs."
+description: "Health news about ear infection (infectious otitis media). 9 articles, 7 related drugs."
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # ear infection (infectious otitis media) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about ear infection (infectious otitis media)?">
-<strong>ear infection (infectious otitis media)</strong> currently has <strong>6 news articles</strong> and 7 related drugs.
+<strong>ear infection (infectious otitis media)</strong> currently has <strong>9 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,31 @@ This page brings together the latest health news about “ear infection” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Little girl, 2, dies suddenly just hours after suffering ear infection - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXBmb3hSVkx2dmNnYnR2U0o3c19QYnZYNDRkY2ROZjZCU2Rqb3FMdWV6c0JhZGdjcjlUdGlGSVBRSTlmYVNnZV9zT29TMlNKY01MNTF5VjN0OU9wY1dqNDJ5VzZrQk5WN2Q0blhwcldfd1NCblVYMHFEaG9CcnZlTVREdXpkVFAtamxHdHdEcWtoVnhwcUpJMUtkT002cmttdTR0d0lSS0lMLUU?oc=5)
+
+2027-01-01
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXBmb3hSVkx2dmNnYnR2U0o3c19QYnZYNDRkY2ROZjZCU2Rqb3FMdWV6c0JhZGdjcjlUdGlGSVBRSTlmYVNnZV9zT29TMlNKY01MNTF5VjN0OU9wY1dqNDJ5VzZrQk5WN2Q0blhwcldfd1NCblVYMHFEaG9CcnZlTVREdXpkVFAtamxHdHdEcWtoVnhwcUpJMUtkT002cmttdTR0d0lSS0lMLUU?oc=5)
+
+---
+
+### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+2026-12-31
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+---
+
+### [Infant with fever, ear infection and vomiting, Westland MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUk1TUmZqSlZLMmFkNi1HOE84VHY5ZmpEV2tHV0g0elF6ZXdkb3dIMjNWQ3J6bFgzcld6THI2YnlOUE02d3lIdVRRWC1fbmpQdGxhVWtzTDJjS0l1a0luMUVtYWpreUViRFpaLWxuQ1RIdFJmT2hfd0p2ZlZjbW1tVHpnYjVWMjhVNXR2RjNzWnhxa2hxbTZwMk81ZERqdEJqY1Y4MlVBX2F2MjUyUWVGYU1JWlI?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUk1TUmZqSlZLMmFkNi1HOE84VHY5ZmpEV2tHV0g0elF6ZXdkb3dIMjNWQ3J6bFgzcld6THI2YnlOUE02d3lIdVRRWC1fbmpQdGxhVWtzTDJjS0l1a0luMUVtYWpreUViRFpaLWxuQ1RIdFJmT2hfd0p2ZlZjbW1tVHpnYjVWMjhVNXR2RjNzWnhxa2hxbTZwMk81ZERqdEJqY1Y4MlVBX2F2MjUyUWVGYU1JWlI?oc=5)
+
+---
 
 ### [Parents Thought Their Crying Baby Had an Ear Infection Until an X Ray Led to Charges Against a Tazewell County Illinois Daycare Worker - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5)
 

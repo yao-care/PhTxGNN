@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Thiopental News
@@ -41,6 +41,46 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 </div>
 
 ## Related News (50)
+
+### [Drug abuse and galamsey threaten Ghana’s future – AG pastor, Rev. Akolbugri](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEVTWjVRSVNhOTFiZS1vR0RLdS0yWUg3VGQ4eGppQ01jM09QWDY3QkZyZHlRRzQ1WGxBdjZvUVFwX1F1RHJOOWduRGFhVDB4VjBEQ3NTaWpPOFIwc0dqOExmZ041SVQtckhRUE5FaHlCU01vMlBULUpBTEY5dUZGb2tTMEtpdkJBRERRZ3BHMzQ1STBkRUd3NFFFSHNvSGpI?oc=5)
+
+2027-01-01 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEVTWjVRSVNhOTFiZS1vR0RLdS0yWUg3VGQ4eGppQ01jM09QWDY3QkZyZHlRRzQ1WGxBdjZvUVFwX1F1RHJOOWduRGFhVDB4VjBEQ3NTaWpPOFIwc0dqOExmZ041SVQtckhRUE5FaHlCU01vMlBULUpBTEY5dUZGb2tTMEtpdkJBRERRZ3BHMzQ1STBkRUd3NFFFSHNvSGpI?oc=5)
+
+---
+
+### [Celtic TYSA FC win 9th Mackenna Football Tournament organised to fight drug abuse among youth - Education News](https://news.google.com/rss/articles/CBMixAFBVV95cUxObG1zLTEya1JSa19qNmthRndxTGJmX3YxZkhTUFJ4aFFld19wTjBGRW5DTnVuOThEVGplekMzdDdlNkNHRTBvU0NKVWRjTDEwZ0lqeTduODVNN1JEd19mUUVQeXc0MWRhTktheTVOaE0yZG9FdTZQZlBfelNJWlFIdVlGNXpadTM5SWNRRWYzT0xIQXd5SERMMC1jeGZlNDFEb241LWZDYldmWFRhNVZzRjVzTU8tU2t0R21hcGJWX2cyWXI0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Education News](https://news.google.com/rss/articles/CBMixAFBVV95cUxObG1zLTEya1JSa19qNmthRndxTGJmX3YxZkhTUFJ4aFFld19wTjBGRW5DTnVuOThEVGplekMzdDdlNkNHRTBvU0NKVWRjTDEwZ0lqeTduODVNN1JEd19mUUVQeXc0MWRhTktheTVOaE0yZG9FdTZQZlBfelNJWlFIdVlGNXpadTM5SWNRRWYzT0xIQXd5SERMMC1jeGZlNDFEb241LWZDYldmWFRhNVZzRjVzTU8tU2t0R21hcGJWX2cyWXI0?oc=5)
+
+---
+
+### [Bitcoin mining, drug abuse among 135 cases unearthed - Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkRId0syN1M5T2tBbFl6SWFvOUpDcHRGa1FOZFNwVWUtUUU0ZUpCOWZrTWtzN1ZaalBha0tiUm9VWVJkZ19ZajdrVHVNNGRRTEU1WjFrdTZJZFNnY181VWZiRWR5NjZNSmZKbXNOQzBwVGZ1Q1BDNDdzWmg5aTd2WEJDZmwxS2JVbGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkRId0syN1M5T2tBbFl6SWFvOUpDcHRGa1FOZFNwVWUtUUU0ZUpCOWZrTWtzN1ZaalBha0tiUm9VWVJkZ19ZajdrVHVNNGRRTEU1WjFrdTZJZFNnY181VWZiRWR5NjZNSmZKbXNOQzBwVGZ1Q1BDNDdzWmg5aTd2WEJDZmwxS2JVbGc?oc=5)
+
+---
+
+### [Will Work to Rid Society of Drug Abuse, Says Vijender Gupta; Calls for Collective Resolve to Protect Youth - Hindusthan Samachar English](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUdnVmFTZDZNZDM0VC1WeXdlLXB6dlRySk1zekFoTkt6TG55Mmx0LTlBaUhQTEctVUg2cW5zMkYwM3FNaFdmdE9XZGhxVmV0ZTZmZDRrSW5qd0M5Z2ZocTNiX2U5eVZrUE55NGhvdkxpbl9tR0tlWVN6THdwTF85RmVDOGdCTTA1Zjhr?oc=5)
+
+2027-01-01 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Hindusthan Samachar English](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUdnVmFTZDZNZDM0VC1WeXdlLXB6dlRySk1zekFoTkt6TG55Mmx0LTlBaUhQTEctVUg2cW5zMkYwM3FNaFdmdE9XZGhxVmV0ZTZmZDRrSW5qd0M5Z2ZocTNiX2U5eVZrUE55NGhvdkxpbl9tR0tlWVN6THdwTF85RmVDOGdCTTA1Zjhr?oc=5)
+
+---
 
 ### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
 
@@ -499,46 +539,6 @@ Source: [Irish Independent](https://news.google.com/rss/articles/CBMi7wFBVV95cUx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5)
-
----
-
-### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Tourettes</span>
-
-<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
-
----
-
-### [From Cortical Spreading Depression to CGRP: Reconnecting Aristides Leao’s Discovery with Modern Migraine Therapeutics (P8-20.12) - Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTE8yRXQ2aXpqWjJ0elFxTl9MbnZGOC1pZzJ0bERPUnJrWHZHeHllYU5mdGZoRUNiRVZ3UVlhMjd3aFA5NTlHOUJSQVFtaEtkU0VCdndOYlM2U1pJeXByTzRXTUJ5T1dCRkwwbHhkenpvWQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMib0FVX3lxTE8yRXQ2aXpqWjJ0elFxTl9MbnZGOC1pZzJ0bERPUnJrWHZHeHllYU5mdGZoRUNiRVZ3UVlhMjd3aFA5NTlHOUJSQVFtaEtkU0VCdndOYlM2U1pJeXByTzRXTUJ5T1dCRkwwbHhkenpvWQ?oc=5)
-
----
-
-### [Elderly woman transported for severe migraine headache, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmtpMlNIaFVJQXNkUkxhcW9xWkg4eDZVazkzdzdBQ2prUm5wcXR4VGFralp5d184R3lCaUR3Mjg5ZjRzNS12aU5YRklSZnd3QTFXSFdXWEFLb3Y3M19YVHI1eTdMMVdzRFZ3WTc3TVdXdzV1MC1pUUxUenM5cUh1cFR6N3FIQlliaDJvUWlMY1hPbmdMT1dobzdyREs2ZU9pQVVoZlVaam9vMENCTWJ3M21ZaW53eWZEZzhQT0pZeTBIc2V4eHhnZVBtMA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmtpMlNIaFVJQXNkUkxhcW9xWkg4eDZVazkzdzdBQ2prUm5wcXR4VGFralp5d184R3lCaUR3Mjg5ZjRzNS12aU5YRklSZnd3QTFXSFdXWEFLb3Y3M19YVHI1eTdMMVdzRFZ3WTc3TVdXdzV1MC1pUUxUenM5cUh1cFR6N3FIQlliaDJvUWlMY1hPbmdMT1dobzdyREs2ZU9pQVVoZlVaam9vMENCTWJ3M21ZaW53eWZEZzhQT0pZeTBIc2V4eHhnZVBtMA?oc=5)
-
----
-
-### [Migraine Drugs Market Report Analyzes Market Trends, Segment Details, and Corporate Strategies - EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpwU1FuXzFYNlRTTG1RX2h2Z3JnZl93SUU2R2Y4NWJURjg1Q3hVS2c0ZTM5c2p6WnNxQjFmLWpaVlJFeXpudURHejV3NTFxVHZSLXRwM1h4UmwwcGZsTUFGcmM4R083ZjBIX1BIa0VKSmszSUR4bEdVdUZkNTdmNEp5NXIxdnVCVVlULUZGRDYtQjkxNjhsbW1mS1hibDRPWHNHRzZmdEVHTzBzVk1kMV8zVHRTY1YtRy0zcWxpaTVBUlRPdUJVdTZ0MFZrd0k?oc=5)
-
-2026-12-15 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpwU1FuXzFYNlRTTG1RX2h2Z3JnZl93SUU2R2Y4NWJURjg1Q3hVS2c0ZTM5c2p6WnNxQjFmLWpaVlJFeXpudURHejV3NTFxVHZSLXRwM1h4UmwwcGZsTUFGcmM4R083ZjBIX1BIa0VKSmszSUR4bEdVdUZkNTdmNEp5NXIxdnVCVVlULUZGRDYtQjkxNjhsbW1mS1hibDRPWHNHRzZmdEVHTzBzVk1kMV8zVHRTY1YtRy0zcWxpaTVBUlRPdUJVdTZ0MFZrd0k?oc=5)
 
 ---
 

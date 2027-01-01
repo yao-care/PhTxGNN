@@ -3,9 +3,9 @@ layout: default
 title: "nicotine addiction (nicotine dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nicotine addiction (nicotine dependence). 9 articles, 1 related drugs."
+description: "Health news about nicotine addiction (nicotine dependence). 8 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # nicotine addiction (nicotine dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about nicotine addiction (nicotine dependence)?">
-<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “nicotine addiction” 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
 
@@ -93,14 +93,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMx
 2026-12-05
 
 Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTkFIWW42cmZYUFg4bVJ1YUdnbFJhRm0ySFFjVkEyU1k4MGttRS1ueDB4WHFQMlBMaHctbGhiVENSRU9sUVROV0ZKaGNnZWNIUGpvM2tLbDFpbXZiYW5RcHB6SmU3WDhQWmwySlpZNHNuaVV0SEhRdVZKSzRCZnBuQWhiUkh2cW5DVllER1lmZkZxNmRNTnFXOVA3ak5UMl9OVzZvaGduSGR4QUg0ZE5CS2haZmROUV9YN1ZXSm1rSHk5aFpLclpZUHlXdFlhQUNBOHlvODVoclp5eFB5RGJvNmZ0WDlma0lj?oc=5) · [The Columbus Dispatch](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLVU2MUlPNUotZEJBWGNRTUtWdTFwaE4zNWlpeG5McEpuWWNkRFBzOHd5QzQ1TEx6ckEyWl8yTGl2YzVLXzYtTnlxWEtGc1p3dGlieU91bm5MZm9EQ1VkYm5wdWhmMlQ5RXFpSHRiTE9fSTJPVkEtZ25nQVlFWTdqdG5qLVR1Ymtza0hZV2gwNUFhUGRPYWk0aUhqUXBKeFRRQlk2bWR6TUxIdGlHczRuZWNiNGF0TVBxMU9KYXRDQXJwaWVzZXRtOHdadmtQRDJCdGZ1YkExZWdFeVNH?oc=5)
-
----
-
-### [Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
-
-2026-12-02
-
-Source: [Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
 
 ---
 

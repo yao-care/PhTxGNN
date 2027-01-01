@@ -1,7 +1,1119 @@
 {
-  "generated": "2027-01-01T07:44:21.108218+00:00",
-  "count": 2242,
+  "generated": "2027-01-01T20:37:06.214679+00:00",
+  "count": 2259,
   "news": [
+    {
+      "id": "562dbfac9f84",
+      "title": "Drug abuse and galamsey threaten Ghana’s future – AG pastor, Rev. Akolbugri",
+      "published": "2027-01-01T20:11:27+00:00",
+      "sources": [
+        {
+          "name": "MyJoyOnline",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEVTWjVRSVNhOTFiZS1vR0RLdS0yWUg3VGQ4eGppQ01jM09QWDY3QkZyZHlRRzQ1WGxBdjZvUVFwX1F1RHJOOWduRGFhVDB4VjBEQ3NTaWpPOFIwc0dqOExmZ041SVQtckhRUE5FaHlCU01vMlBULUpBTEY5dUZGb2tTMEtpdkJBRERRZ3BHMzQ1STBkRUd3NFFFSHNvSGpI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68a555364083",
+      "title": "Celtic TYSA FC win 9th Mackenna Football Tournament organised to fight drug abuse among youth - Education News",
+      "published": "2027-01-01T17:24:50+00:00",
+      "sources": [
+        {
+          "name": "Education News",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObG1zLTEya1JSa19qNmthRndxTGJmX3YxZkhTUFJ4aFFld19wTjBGRW5DTnVuOThEVGplekMzdDdlNkNHRTBvU0NKVWRjTDEwZ0lqeTduODVNN1JEd19mUUVQeXc0MWRhTktheTVOaE0yZG9FdTZQZlBfelNJWlFIdVlGNXpadTM5SWNRRWYzT0xIQXd5SERMMC1jeGZlNDFEb241LWZDYldmWFRhNVZzRjVzTU8tU2t0R21hcGJWX2cyWXI0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f158c334639a",
+      "title": "Little girl, 2, dies suddenly just hours after suffering ear infection - New York Post",
+      "published": "2027-01-01T14:43:00+00:00",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXBmb3hSVkx2dmNnYnR2U0o3c19QYnZYNDRkY2ROZjZCU2Rqb3FMdWV6c0JhZGdjcjlUdGlGSVBRSTlmYVNnZV9zT29TMlNKY01MNTF5VjN0OU9wY1dqNDJ5VzZrQk5WN2Q0blhwcldfd1NCblVYMHFEaG9CcnZlTVREdXpkVFAtamxHdHdEcWtoVnhwcUpJMUtkT002cmttdTR0d0lSS0lMLUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "53fb06be150d",
+      "title": "More Evidence Linking GLP-1s With Reduced Risk of Vision-Robbing Eye Diseases - NewsBreak: Local News & Alerts",
+      "published": "2027-01-01T13:36:29+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZUdWSUJuclpHNXFlcEJjT0xZOFlTeFVJV25oNWhlYnoyU3Vsay1tdmExMFpoM2ZIRjBlQ1dqYk5rRkZhTDlLcTBZaU5nUEJ6NnpZR2kwOUFFZHUtSHdOa0VEbmhIbEhXTjdzT3dvT1BUbWJNRDkzLXU4cUF5TFNSVy1IMTRHTlNBc0hNZGRzNW51YjZtQWVsRnE4T29kQTVwcVBaY3UtUzdacTI5TnkxOUwwc09Zb19KQWNHZWdjb0M4elJsc0VaVDJWMGJJZi1ZNkRzYkpFOFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye diseases",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b47e934b81c",
+      "title": "Bitcoin mining, drug abuse among 135 cases unearthed - Borneo Bulletin",
+      "published": "2027-01-01T13:16:53+00:00",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkRId0syN1M5T2tBbFl6SWFvOUpDcHRGa1FOZFNwVWUtUUU0ZUpCOWZrTWtzN1ZaalBha0tiUm9VWVJkZ19ZajdrVHVNNGRRTEU1WjFrdTZJZFNnY181VWZiRWR5NjZNSmZKbXNOQzBwVGZ1Q1BDNDdzWmg5aTd2WEJDZmwxS2JVbGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c296bc20eb21",
+      "title": "Will Work to Rid Society of Drug Abuse, Says Vijender Gupta; Calls for Collective Resolve to Protect Youth - Hindusthan Samachar English",
+      "published": "2027-01-01T12:31:01+00:00",
+      "sources": [
+        {
+          "name": "Hindusthan Samachar English",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUdnVmFTZDZNZDM0VC1WeXdlLXB6dlRySk1zekFoTkt6TG55Mmx0LTlBaUhQTEctVUg2cW5zMkYwM3FNaFdmdE9XZGhxVmV0ZTZmZDRrSW5qd0M5Z2ZocTNiX2U5eVZrUE55NGhvdkxpbl9tR0tlWVN6THdwTF85RmVDOGdCTTA1Zjhr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drug abuse",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05ba7aae87b5",
+      "title": "Clinical Outcomes Following Use of a Digestive Enzyme Formulation Containing Fungal Diastase, Papain, and Activated Charcoal in Patients With Functional Dyspepsia: Real-World Evidence From India",
+      "published": "2027-01-01T11:29:47+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNQUJicVU0Vkk2V3FGWVhtTTZZS1NueExhNGZEX2tlREp0OXNoUVBBeFFRQnVJSi1mYXhwZ0xuZHdxZzR6OWVSaHlGZi04LXRXMFFjS3E2bm5mZmUxZVgyaFN3OXRXQ0Z1TDh6X25qTlFXRnoyUUZpcVplRmowbDFnLTFyRFhsVmNCNjl6dGJTOFdleGJHa0NiSUgya1k2TGI1Z3lUYmhrTkx3dVN4UHllSU80Tzh2WHg5d2RnZWUzekI0ZDRTTlJhX05uLTZXbnloRHFhaWg4aDdMNmh5UmVFV0stVXdxTV91bE1CUlFPYUhqc0tRbC1kY0d0MHE4ckZ6N0RTYzdGT0dUNVA2ckhQTXVveWpmLVl0cVhCekdUdGc1b1BlSHZURmNCYVBSQjZzR1dyWlRweGFQV1JFdnduMW5kWUNqdG82OC0tU3FLSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dyspepsia",
+          "related_drugs": [
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b55547fadd6",
+      "title": "Cardio-Renal-Metabolic Protection With Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists: Bridging Endocrinology, Nephrology, and Internal Medicine in Type 2 Diabetes",
+      "published": "2027-01-01T10:13:42+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQY0lGSGR4UF83Zk1Ca093c05HNDJ1NEEwRmJVX3Jmam5xOGUzS1NIQzFvLVdnSDRyYS1TOWZVdHBMVWpsVDdySFFXd1VhN3pWc1ZFRlN3cGZQUVoyWmQ3akVkNEFXLWw2MWk5cXA4eURNTUstWjA4MEptUFdZYTlUMHhPMjF1aTNOdUNtd3g5V3dQcmgtOGs2eG1SY2U1anJQZ25qeXF4bHYxU25KN3RtUndqRkRaUWFaWGlqMWRST1ZrdGF2VU5QdHZhTnc0dlJkRmI4WDVPOE1CSTRXa21kV0RRTExETnJSWVdTWFNjb0RLSlBITXo4ZFAzWXp6UDJ1U3hnaXAxOEV4NzFNUVg4Z2YzUlZ6SWIyZW9MTlFhUDRaUG5qQjRr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "glucagon",
+          "name": "Glucagon",
+          "slug": "glucagon",
+          "url": "/drugs/glucagon/"
+        },
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e15679ec3e8f",
+      "title": "ELP1 Gene Variants in Familial Dysautonomia - Neurology® Journals",
+      "published": "2027-01-01T02:47:16+00:00",
+      "sources": [
+        {
+          "name": "Neurology® Journals",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ecl9tbm5PcVFVdEYxUEpvOHdHczd1SkNvdWx5Q3ZwYkxYMm14UEJtSWQ3MzV1UEwwa3lVWTJwcUVqd1d1eW9NXy1EQng1bEVEc2V5dEh0c3JqNkxPWXo1V1phdTRfbThvSmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autonomic nervous system disease",
+          "keyword": "dysautonomia",
+          "related_drugs": [
+            {
+              "slug": "pancuronium",
+              "name": "Pancuronium",
+              "url": "/drugs/pancuronium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2b594a7c2dd",
+      "title": "Oculis ends year with a second eye disease failure - FirstWord Pharma",
+      "published": "2026-12-31T23:52:29+00:00",
+      "sources": [
+        {
+          "name": "FirstWord Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PdU9peDVQLTNGY0ZwWnhacDFWeEE0U1VBX0R2U1ZwOXNMRjctbWhyejZYcnJJQ1RhTU1NNmtUVTl6R3JXQmFvemlMVXhMRlZuOV93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ed44f4cd7e9",
+      "title": "Healthier habits linked to lower risk of three eye diseases, with one surprising exception",
+      "published": "2026-12-31T23:33:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1REdlRGVkVqWDhKdHlEQjhqSzhMcWJmSHk3bGV3Z1U3SkJONXBWTmR5bVJwM0dqSnVIdUMzcUpwUlhsX0R4Mnd2Zm4wYjBIOENYUl95MWpXMmpLUk4yeDNNUHlPTnZNT0k1R0FTSDQ5bi05b3pfSmo2QndJaHZIN3pCN0tWcjBaVFFla0JzYlBhY1VGRkxCTi11R2tQRlJIc0lYV2EwdXAwRkZhSVdhUEFIcy1kR2c0dEtyX0tUMzhIQ1Rsd0l1VFI0c2UwN21wZGlN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye diseases",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcb64e588df0",
+      "title": "Oculis dry eye drug trial fails to meet primary endpoint",
+      "published": "2026-12-31T21:34:56+00:00",
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGFoY21qdllnRWhSUF8xZ0xEblRHOUFHYVFTNjV6bnhGemZQeTBrcVF6VHg4elI0YWhULWY2MFI1bkFHSnFrQmRpRzZvYTMteFVSNU1WcjFOb0lQVnpaajFQSGw5R0RYYXpneDY5SGNBQXpfVGFjZ21JWUY2eG0zRV9Yd3FOdDlOSkxUdlpGUXBSazd6RGxQaVU4anpBOXREdW1nSTlmY1RxVXpVS0VDenY3anVpZw?oc=5"
+        },
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObUpsSmlJMlhzWXJ6dWpxOV9MRklKUFM2ZGY2cklkdjhmbmI1d0lCNENkV3pXTFVud3JSMUpEaFdkT0FWOUlDaC1FbGZMSFFlM0EtVnl3VF9Zc0xzczlyODhnam1sbngxMzA0ek1PdHg0cldydG9CZ1VxUzNTcWJ3dkd0WWhxejhRcXhhc3FQcUlHdlNZbGFCeDlwLU4tVDVxQXZZYVBkR0oyellu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efbc63c0d6fa",
+      "title": "Oculis Reports PREDICT-1 Dry Eye Trial Missed Primary and Key Secondary Endpoints",
+      "published": "2026-12-31T22:48:11+00:00",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1ZwMnY4anY1TFdzejlsUnpFVms1NzNpajJGRWg2VWVYdkJqRFZpeHBhSC1KTXlhM19zNGFsZ2xUWjluQkVvSVJPejc3cjBVTFlQZ3ZUc1FOU3V6M1NSakx0M1RPN1hPSTI0U0xrRjZMVnRMcm1DNDg3RlRkUUMzSUF6VnRVQk1YMUJLeUNBYW1OMVhsYVFsX0pBQmU3RENjWWVBWHZFN053OUlFWHliUERkOGU2dlpXWkc0MUdpb1pOUENuZEdOUEpmWHN4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4283bcfe6a4",
+      "title": "Oculis Announces Topline Results From Predict-1 Trial Of Licaminlimab In Dry Eye Disease",
+      "published": "2026-12-31T21:05:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTI4LWR5ZFNZQldzcXVWZ21TN05nbnlQZFdWYUp3SGV2ZDBQblpBYVlvS0Z1RnR3OTJuMnBEd3RFQWw5QkQ3blNkb2NMT1dfeENBcEZsV0hZWHBBUm9KRUs0REJkWGt4QkFYYWlaOThoQ0pmU0hlMHRrZkU1Z1RoeWQtU2ZFYUVmVEZ0RWlzclhIb2NjREZ0bHhpS0kyWFlaU1N1SGQwOTVFNWJJMEt3WVFJOWs1MlpLSFFheWE3ajRUdW9qTVVJTVdhREFXcmh3RGpDYXlDSUw1NHBSYXVla0ZJeWZjcTlickJEUE1vZw?oc=5"
+        },
+        {
+          "name": "GlobeNewswire",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdWZFQldEVWl6b3VMZFRzZDB0N0lQNFJWcjdnMDZzb204VW9qZ2ttZ2o4ZmdTSlFmWVdQQWFOMFJBLUZGeThUMS16ODgzOVg2akZocVVXR0xnZ0RLSk1FbUFLYnRTRVlxa0F2MW90YVR2NEhJUElrUkwtQUVvQ1gzUmR3SjFlcDEtTmVrTm9lMHhPQUw2WlpOdk4zZVBfSW0teEU2SXFodmNxRDR5aGlaWmFBZFptd24tS1FBNTdPY1RxbGE1REhuN2EtUHBZS0hTREhyenNRMlB3MjI3Y0cyeklEN0V3bmJXQWYzRUFodHZoUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1ad1a4fe25d",
+      "title": "Oculis Shifts Resources After Dry Eye Drug Misses Trial Goals",
+      "published": "2026-12-31T22:16:25+00:00",
+      "sources": [
+        {
+          "name": "TOKENPOST",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10NlpHTklPTTZPa1p0dy1XMWxnOEEzZTdVMmhJeUVvYThlMWFLZXNMbGlleWgzUVpGNkhaZFY0eXVFSHZoZjhsSEphY2NaS2JsVGE4Ukk5dDU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e19e83427f31",
+      "title": "Oculis Holding AG (OCS) Stock: Plunges 14.96% After Failed Dry Eye Trial",
+      "published": "2026-12-31T22:12:01+00:00",
+      "sources": [
+        {
+          "name": "Blockonomi",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1llVkdwM2N6RGlIUzFUZlEyXy0ybFltY0wyczMzWnpvNUlqQ2owRHQxT3pHd20xZG1jN2pKQ0x5aWk2VU5wVmNjMTdRQnNnUTFIUGJKeGU5OGUzUHZITHYxZWF3b0dFUTJIWlVwOXBEQTRUYnRNV2J5UGh4ZTZLbTJlcmo3REdzX0twWE5FazBLTmp0REJV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4b1b0bc3c0f",
+      "title": "OCS Dry Eye Trial Misses Primary Endpoint in PREDICT-1",
+      "published": "2026-12-31T21:37:18+00:00",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBuQ28xMEhuc0djZms5UEtjTnR4ajFKdTc2dUdMV3ZpNTFUOWlUbFlYRXZrcEI0V25FX1VyYnhnTUtKcWRsTVdPSC1tYVB1VnJRRlEzR0o1LUxqcVdoZXFPcWJHdTI1NkdTRVk3QjBVbi1Xc1lmYmZYXzFJamNBNjNibEUtSFBhZWdwaFhfcHFfNW51blRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08c787c4162a",
+      "title": "Oculis falls after eye disease treatment fails to meet trial goal",
+      "published": "2026-12-31T21:19:10+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0JVZG10dkFUbEFkVjQyNXBidEhkeUQxaHlmMG9EcEhXNFl6dEtqc2huQ1dQdTB1QmhCMVhEWUloQmt5c2p3Q2JkMnl0TEpxWU5qNmZqZldKTnpqejNSOHJCb3ZpeTNEd2EtRUdaSmdpR1NTUGZFMDAzY2hTYkZxdzEzZm1BWVdKV1BBbWdVbTF0RnRTQXFMRVluM3BDOUZKZ3FDRUVTOFNQZmxpcTRtMnRuVDQtOVAzamhoNkpMZDhhMEwtZzM1aGJUM01Edjhi?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f96333b68ada",
+      "title": "Johnson & Johnson completes $2.2 billion acquisition of Ollin Biosciences to bolster eye disease pipeline - Indian Pharma Post",
+      "published": "2026-12-31T15:26:26+00:00",
+      "sources": [
+        {
+          "name": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVWtPSDE5OUdQeTlJMU5YN0Q1VVVVSVJaRUd6ZXRaeW1PQkducHBnTFFFdXZMYWtHd3BrZmk4am1CaERxY2hEQ1NWclJaczVKb1R6NUVnTDE5RFJtcHpZam9VMmQwRWthakphX0xYNkd3SnpPaVE2aTlBRHAwbTJDWmVNaWJQMENYTTI3VS00LWZoTVd6U0RYWFotVE81bkQ4dFl1ZEFVYU1HdUlMTjlVdUJjeUt6cXV3VTFtX09mY1NKdmlKUDQ3MHpyTkQxT3FkQjZOeEc5VlNnRTTSAeIBQVVfeXFMUE8tQk5naExfZzRwcVdRTUMyZHQ3RXFnOXl0c0xoczJEdTlNV0x2UlNXZnJNLVZKQ1AtZ1UtRlhjZXdFRm1DblhTVGxPREFBVy1iaTE5a1daWXJJR3h4dW9jalFDejNHZVdYcEdDbHAzUjJacldvQk9CaUg0NTJpdGZuUVlKajg4QVlmY0RidTBJdC1KOURHdm00bzJ5YzQxcUJkSmgxeDRzalFFVFpGMzdjM1Q2YUNtcjhSN3Z0WWs5R0d5RUFZV2hjQWFZQkZrUzIwMFNsTFhfV0JXSHg4NlRTZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec443a72bcbd",
+      "title": "Ocumension reports that acoltremon eye drops met the primary endpoint in a Phase III dry eye trial in China - 2 Minute Medicine",
+      "published": "2026-12-31T13:27:06+00:00",
+      "sources": [
+        {
+          "name": "2 Minute Medicine",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdmZGo0WVl4OGxHMExQSW51TTRlREpUSEttZVZhMmhEbnVQczN0eHd4dGZnYUtSd0d4SjdkRkFJTF81OWpJdlJtdERyMlJyU0ltbmU0QVhGVmJhVmFiLVByYnphanJqNXpNbDRYeUpCSEpKamhFOEhPOHRPa2JneXlPUXg5VEdETmg3amNUaGYwMnRsSC04ZldQZVRaTWRPRFBrN3B6RHhVUzdwb2tzamFsaG9neWFhT2tfdFZ4V3ZjR2lmWm15UmFER1B4RlNCSUNmN0lSOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf8843f1fa3d",
+      "title": "Happenings in rare eye diseases: a review of 2026 - Ophthalmology Times",
+      "published": "2026-12-31T11:07:56+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOEpJS0NnQlpHa24yLXRwTFFfYTNPNlE1aVlPa0p2dmMyaldlN0paVkNWMWF3bmtBNkI2MXF4dDFZdV9mbTNIV2ROTWpxRWtGWEVLODR1OHl3OUdvUEtwYlk4NkVROHY2N0ZCbFZBWWs0WXByUk1DOGRDeHJhUVUyNUcteWxka0d2cmdhZkdlVDhLdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye diseases",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0e12eb3f1ad",
+      "title": "Diabetes Vs High Blood Pressure: Which Is a Bigger Threat To Your Kidneys? Nephrologist Explains",
+      "published": "2026-12-31T07:34:50+00:00",
+      "sources": [
+        {
+          "name": "Onlymyhealth",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "high blood",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a3f048683ecc",
+      "title": "A rare gene change in Pomeranians could help scientists study an inherited human eye disease",
+      "published": "2026-12-31T06:07:23+00:00",
+      "sources": [
+        {
+          "name": "Earth.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "870531d1be7c",
+      "title": "InDepth | India's Malaria Gains And The Challenge Of The Last Mile - Outlook India",
+      "published": "2026-12-31T05:45:07+00:00",
+      "sources": [
+        {
+          "name": "Outlook India",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHhVZ1pWWTZianl2QzE5UWlPWDdpa0QzLTlxOWVKOTB4NUEtQVZnVDFvNTRycWU3S2FWOGk4bXZmR255eDRqRENWT3BFY1ZKbWt2R3QySHR5Vll3VllRTlJzb2JIektSa1dYVldGZkJTdlVRYkk5T1RMMnFxS3BEX1lmUGFKMkRKbjFMbmwxQjdibFhOS3RTbHdjc3dXQk1jWFFz0gGwAUFVX3lxTE9UYzY5ci13cGlCUTNxcVhlTU1vSE83cXZIWkkzaDhXR3pEb2FQVGFFY29PMXVJRGVaM1gyNG4tcV9Wd0FpU3dGNm1KdkJHODRLTlVjOFNvZWRWcXZUa1Zfa3g1UDdVTXNaY1A1Z3ZpMkVwNXhmckpWSUlYRzd6TVlFTnVmLXJoVTRSWUxBOXA2R1k4c1ByWDh4ZFFmRVM3emVyQVlnTEE3U1pyS0V3VU10?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d8bed8e649e",
+      "title": "Facial paralysis due to complications from middle ear infection.",
+      "published": "2026-12-31T05:14:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "middle ear infection",
+          "related_drugs": [
+            {
+              "slug": "cefazolin",
+              "name": "Cefazolin",
+              "url": "/drugs/cefazolin/"
+            },
+            {
+              "slug": "cefoxitin",
+              "name": "Cefoxitin",
+              "url": "/drugs/cefoxitin/"
+            },
+            {
+              "slug": "ceftazidime",
+              "name": "Ceftazidime",
+              "url": "/drugs/ceftazidime/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c8f319bdcaf",
+      "title": "Infant with fever, ear infection and vomiting, Westland MI - NewsBreak: Local News & Alerts",
+      "published": "2026-12-31T04:37:31+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUk1TUmZqSlZLMmFkNi1HOE84VHY5ZmpEV2tHV0g0elF6ZXdkb3dIMjNWQ3J6bFgzcld6THI2YnlOUE02d3lIdVRRWC1fbmpQdGxhVWtzTDJjS0l1a0luMUVtYWpreUViRFpaLWxuQ1RIdFJmT2hfd0p2ZlZjbW1tVHpnYjVWMjhVNXR2RjNzWnhxa2hxbTZwMk81ZERqdEJqY1Y4MlVBX2F2MjUyUWVGYU1JWlI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "44a41d96859e",
+      "title": "Edgar Martinez signed with the Mariners for just $4,000 despite an eye condition that left him basically one-eyed; in 2019, his 10th year of eligibility, he made the Hall of Fame - Athlon Sports",
+      "published": "2026-12-31T04:28:00+00:00",
+      "sources": [
+        {
+          "name": "Athlon Sports",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRl8xZ215Q2QxMjlYU1NLZUN0QzZacWRaU1BOVnJqaVdpUFJBXzUtanQwTF85THdVdTF4bTV6ZnN2dmxLMmstRGhKZ0ZSdEZ4TjR3SV9oa0lqaHRlMzYwTzhyenljYlRQWWFsd1ZiYmFqcGlvb0ZLaHlHb1ZDcUo4clNpa0lySW1fenQ5aW92MllPaUY5NVBMWDBCVlF3WUZ5R213TE52cnBvRmE3cHF4bWQwdHRGSUFuUWJ5c3VxZ0JVLWJod1N2ODMxZG1JV0tDZFFfWlV3QTJoWklYbDRPczk0T0ZJSUlLNnc4UkhqQmluRWNhRUFRV180ZnUwaTdXVTE4YUY0cVRBdUZVQjlTcHNLNENjUU55Q0Rac3JCWmxfbFhfUVhLX2NwYTkxSmJNZ2ZWS1ZQSDNtMTIwWFl5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c520b082ae6",
+      "title": "Olathe child dies after apparent severe reaction to common cold virus",
+      "published": "2026-12-31T03:56:40+00:00",
+      "sources": [
+        {
+          "name": "FOX4KC.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fce7f56bcbc",
+      "title": "Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder",
+      "published": "2026-12-30T18:38:06+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "926ffc40a910",
+      "title": "Black Women Can Be More Prone to Certain Eye Conditions, but You Can Protect Your Vision - Action News Jax",
+      "published": "2026-12-30T15:25:16+00:00",
+      "sources": [
+        {
+          "name": "Action News Jax",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHdrMnpDNmlVNXFOM2pPcVZtU0ozVzNLeFBIMEg1V2djdTR2ZVVHSGxQRk80eFl2akhaWVVnZ1FvajVfOTd2RTZNLUYyMHo2U1VGNDg5TS1tLXlBenlMLUl1NmxDY1N3RElRVldjdm9QLXpIcGw4dVZyZXN2aWJYZHk5UWdpRlJwSkxqbGF1QlFGQdIBpgFBVV95cUxQRmJreHk3aTQ5Q2dSemt0R05ucHMzUXk0b2J0YWhPbGIyWjJFNjI1cGVMUEQyM3BvaENRUS1BQm5QWHVMcE9nWF92R1R5eEphMlVoOXQ4Z3JLSVRFUGhaV19LeVNYSjFoM3g5dVRRWFhZWF9DOXg3Q1p0R0NzY2NKSS04dGl0cnU0LTYtbnVqT1o1SE5xUFRVQmVBX2tXa3ZYR1QwTEZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e09856d01f59",
+      "title": "Mayo Clinic team removes rare tumor involving Utah grandmother’s spine - Mayo Clinic News Network",
+      "published": "2026-12-30T14:31:34+00:00",
+      "sources": [
+        {
+          "name": "Mayo Clinic News Network",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPckUyUTRPLWdSN3RPTlctVV8wNkJMdXZURVlXVy1DOXV4aUNxSEJKVHp1MTlLQ1lVRk9PTkhzM0xQRU5oZFB3ak14eTQtUXloZkt6NDVEbEhqWHRMMnhhLVNrRUZsRnoydkp0UFRUQlAxZHBRc2NVSjhZN0Q0TVFXV3BUSGVjZ1QzeHFxSXZ4T0NoUjdPb2pHdkpENEdZZlduZl9PX0NVLUFCT0RWZkZDV19mSEJWNWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6967f725d60",
+      "title": "Not a Dry Eye in the House: Sjögren's syndrome - Bluffton Icon",
+      "published": "2026-12-30T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Bluffton Icon",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkJiNS16QnY3NHRtMFBXWWdQMko5b0FoZ2RfM3VoVU9paXRsUXVyaVJRUXdPb0l5V1JtTVJLNnBZa3FIX0ZWdEdQZjhwc3BpRHZqMlFXWGdFLWc4Y3JlNW1hNDRCelFCNUx2R2JFMGE4LXhOQ1VNdUtONWM1RzFHQzB3R1JOQUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc8af9d969d0",
+      "title": "Bushra Bibi’s Eyesight: Medical Report Reveals Right Eye Condition and Surgery Details - MM News",
+      "published": "2026-12-30T11:09:36+00:00",
+      "sources": [
+        {
+          "name": "MM News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTBiLXhwUXBuQzVTWlpaTXRncHZkcVZDeTdnMlByUnJvX2hiOGxpS0xYUDhNTEYtNERhcmxmZUF5cDRhaFNWSjlVcU8tN2xmQzRtRUtDMGVMenJaaTI5aEVLcWZXRlBaTmFTMTJwZ3lVeVQyZXM1YjdBdFR4a1VrQ2RNR3Npa1JPV2dJQW9rSVVwX2xjYWtCdndXRGR2dzY1blRzckhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b71758d6083",
+      "title": "When Sight Fades: The Silent Threats Of Glaucoma, Cataracts - LEADERSHIP Newspapers",
+      "published": "2026-12-30T06:10:48+00:00",
+      "sources": [
+        {
+          "name": "LEADERSHIP Newspapers",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEs3V0t1WnB3UHN5WWl3WnI5S243aTFXQjJKOV8zSDV6WDVGQlpQZ3NlV181NkNaRm5iWG1DTGR3Sy15cnhVclN1R1FMV3N4R0JsWGQxY19DMmNCWG1WT3lOSll5Tmp2OS1zUFZkWUxnZU5xZWNtcmk0OGNuU2o4SXFwaUZFbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b0bffc0c310",
+      "title": "A 52-Year-Old Woman With Diabetes Ate Rhubarb Every Day for 4 Weeks, and a Biopsy Found Oxalate Crystals in Her Failing Kidneys - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T15:41:48+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPb0RGUFo5N1FuTjZzZjBubEhZQXgxYjF3YUdYVGEtSXUwdnMtOV9FX3JoR0xGbXpzX3J4eUhrSjdUMzVOUHVIY0RkakxHdHBZcGdHWDh6anFDU2EzcHFUQnpuR21NY2diZlkzcVBFSEJNcFRoRWY5cmI1NjFpV1NFdWJuOFp4WF9PMHV1NjFjMExzbHJOSmNBOHF6X3hDYTVVcDRUdU9BWjZTamhkY056OXZjYTJ2bElXZGdTSTk0QTFVNHhXY3dzQnA0OFlZTTdhazVLS3RRay0wYnJUWEFtUVdVNWNzRlpXRWhCa1NHLWNMR2JLMmZzZHNtajlJNVhWTU1rWlZPSms1NWJseHUwMmdVc2RtMUwtb2lvdg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c91454643f22",
+      "title": "Returning from Angola, a young man is in critical condition with nearly 100,000 malaria parasites per square millimeter.",
+      "published": "2026-12-29T15:04:54+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkwzRHlTbU11LWpzbkZWN0JveWZpM2pkN1l5RDNfUU4wY3M2cGJoUjV1cHhYd1E3UmMxejA2MXAtdG45cU9SRHFYbFVIbEd2Y2NMS0oxdTQ1YTlSQlc2VzBZWFQxemVXMm9XVVNubGZHbG5jT1ZIYVdPUE8ta095dUIySkJweGMyNU9nZFFGN3phOC1DV0EzRG03WFFCRUdmemlKc01fQ0g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "910a9039c105",
+      "title": "Malaria Vaccine Implementation Programme, African Pilots and Child Mortality - GK Today",
+      "published": "2026-12-28T18:24:16+00:00",
+      "sources": [
+        {
+          "name": "GK Today",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EY3BPWVYxTHlPTWZhVVNYM2lmTXp3d3FJT3ZQYldBUnJOajF3ZFZWLTVUNmtrOU1VaUppY2Z3UHlZT0hjd2U5TVpvZGlpa1hzNFhLSGhRTjlLc3RJWTB2ZXU2MVRmV0RCNEFWNkRWdWlxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b0c0e586e3c",
+      "title": "Malaria is gaining ground again as new vaccines expand",
+      "published": "2026-12-28T01:43:34+00:00",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFo3SVpkWlg5Qk80bkwxUU1RbUpRU1hBangzZ0pKUWVmdV96dHZodC15bEdUWk12ZWVGcGU5eWk4cGhRZm85OGxPZ3h2T2ZQRmNrZS1sRkM5R3RqWklsQnJSR3hlaGRoU1ByY2tfOUFsb0ZpSUFLbE5ZazM2VENONHVYR0pRMm1Sa3JOZXZ4SHQzQnJ0Ync?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "235243408eb8",
+      "title": "Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman",
+      "published": "2026-12-27T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "indigestion",
+          "related_drugs": [
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ee4464e02bd",
+      "title": "California Confirms Rare Childhood Cancer Cluster in Ladera Ranch",
+      "published": "2026-12-26T10:45:54+00:00",
+      "sources": [
+        {
+          "name": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHNTdRT2xoZ2pYNjZ5TDVnMEFvOWZBZHk1WmRCQU9IZEFMemJMWmhVaEU0bUZoWFlTZFRkQ2NaNjU4NzZ5eTlOdEJGd0hHdHNlQ0xxZVRWNUdhMHJsR0l6OQ?oc=5"
+        },
+        {
+          "name": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lYmV2U2Vwal9tRkw1S0dXN1dSNGlwUWFsY1g2bEhVSFFCSkJHRHdBUW1CQ0NjV2o3ZVhoSzEzNmFfbjlVa2NYbFlwRllQZnExaGtsaHp5SmNJN05ZczAwR0NCLVRLWXZBVEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a56218cbad1",
+      "title": "Can Malaria Cause Erectile Dysfunction? - View aJzwPt3CF",
+      "published": "2026-12-26T10:15:19+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1VfUnZQRDVzYnpBMmZscjF5WlJ4WjhsSkxsUmRMYy0wN2QzY0Q2dUVYdXZQWTRkSVZLVFBDbGd5eWZGbHM0OW1sMG1GT0Z1Z2pSNnFlMTRvSjk4bEVUQVBmT1RVQl9zMDd3amU3Rmo0QlJEdkNVa2JwX19HWEI0THJpa1VKdHZEMXlhaVZaZEtZNV9ycmFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "08e0e3e54cce",
       "title": "GP issues 'verdict' on using caffeine shampoo to prevent hair loss - Wales Online",
@@ -15751,31 +16863,6 @@
       ]
     },
     {
-      "id": "9b0c0e586e3c",
-      "title": "Malaria is gaining ground again as new vaccines expand",
-      "published": "2026-12-28T01:43:34+00:00",
-      "sources": [
-        {
-          "name": "www.razonysaber.com",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFo3SVpkWlg5Qk80bkwxUU1RbUpRU1hBangzZ0pKUWVmdV96dHZodC15bEdUWk12ZWVGcGU5eWk4cGhRZm85OGxPZ3h2T2ZQRmNrZS1sRkM5R3RqWklsQnJSR3hlaGRoU1ByY2tfOUFsb0ZpSUFLbE5ZazM2VENONHVYR0pRMm1Sa3JOZXZ4SHQzQnJ0Ync?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "835b25da97c3",
       "title": "Ayo Maff – Malaria Ft. Zinoleesky (Lyrics)",
       "published": "2026-12-28T01:11:58+00:00",
@@ -19621,31 +20708,6 @@
               "slug": "rifaximin",
               "name": "Rifaximin",
               "url": "/drugs/rifaximin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "235243408eb8",
-      "title": "Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman",
-      "published": "2026-12-27T09:30:00+00:00",
-      "sources": [
-        {
-          "name": "The Statesman",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dyspepsia",
-          "keyword": "indigestion",
-          "related_drugs": [
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -83854,61 +84916,6 @@
       ]
     },
     {
-      "id": "98d0c28f970e",
-      "title": "Tobacco Relative Produces Cancer Drug",
-      "published": "2026-12-02T10:53:39+00:00",
-      "sources": [
-        {
-          "name": "Denkstrom",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJVjZFbVRXcGsxV19VMGlTd3JndldUaDNtQWxkMTUwcjRRZUFYcGs4b2JRREsxR3dTazdGTzY2LTdNMk00eURJZlo2andVTXIwc0JmdEFmcWR2Z0hqQUJMQlMwWHo2dWd6OEQ0UHFleXNoOFd5bnoybWdvMzY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5754e74a4ada",
       "title": "No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress",
       "published": "2026-12-07T16:48:56+00:00",
@@ -84954,106 +85961,6 @@
               "slug": "dactinomycin",
               "name": "Dactinomycin",
               "url": "/drugs/dactinomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "88ea39be83b1",
-      "title": "From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes",
-      "published": "2026-12-02T17:12:36+00:00",
-      "sources": [
-        {
-          "name": "PhillyVoice",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tinea corporis",
-          "keyword": "ringworm",
-          "related_drugs": [
-            {
-              "slug": "lidocaine",
-              "name": "Lidocaine",
-              "url": "/drugs/lidocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ea990d975b40",
-      "title": "People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent",
-      "published": "2026-12-02T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Crescent-News",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tags",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4c04a982ceb7",
-      "title": "Houston Pediatrician Takes on Winter Flare-Ups with Facial Fortress Beard Dandruff Shampoo - PR Newswire",
-      "published": "2026-12-02T13:47:00+00:00",
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObktlVUZHZE9hRXppc29FRHBpZVhEc21DVHhSd24tNVdBalNUc1dQWkdaeXI2OXpfOVFfQmtSZlo3VERfNURCLW10RFVIcnNOV0pGaDhyRkFmX1NOS3N4NkFkNDV2ZnlyX0ZxaG9UQ2M5a1VkZXdHaFNFZmg4ME0xbm1DRlFYUlpTQU52elZMVW1NM21aOXpUU2pHWk9zcktpLVVHUUI1ZUxoUDJ4TEUzRlVlMldlTzZQWWY5U2hKTGFmeUtWbl9WTmV6T3hXcjYxTmlYVHMtSTVUNk0tWmQ4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "dandruff",
-          "related_drugs": [
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "40e295fffecc",
-      "title": "ASK THE DOCTORS: Seborrheic Dermatitis Is a Mild Form of Eczema - Jackson Progress",
-      "published": "2026-12-02T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Jackson Progress-Argus",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "seborrheic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
             }
           ]
         }
@@ -89777,86 +90684,6 @@
       ]
     },
     {
-      "id": "1c165c235ccc",
-      "title": "A Large Polymicrobial Retroperitoneal Abscess With Psoas Involvement Masquerading as Nephrolithiasis in a 44-Year-Old Woman: A Case Report",
-      "published": "2026-12-02T15:55:34+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVUJoQmEtNnh2SGcwRlF2bkVaNGQweEowc3kzOVFXOU5sRW5Wb042bTM2dkoyVjBERG1SSTNydEY1bzljNXFrb2d2MXlGbHN0VS14ZXBvWFZxUGZBbGlLNWY5aVZaaUZEdXpzOXhUaWlyeFAzb0E1QnlaS1htTXNoYTNudDZRcEpydksyYUMxTXpnS0ZQeWFIQ0twbHJJRFJvT2RIVVNvWDAzWUo3V0xFdXlVQzNhLTZCWFJILU5NZmt1U01RdnpuTjBJTW01SzlYWGU5QnZ4SVlDd1NjYjJiSUdvYTJLa21pMi13a0w4djB4Y0NYcTZOdjZKQ2o5X2llZ0pBUDZaaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "nephrolithiasis",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2ffd3745ffea",
-      "title": "New Multidimensional COPD Criteria May Identify Patients at Increased Mortality Risk: JAMA - Medical Dialogues",
-      "published": "2026-12-02T15:00:45+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0VuNUVCcjB0TG5kbGFlYlRnUElmaWtleUxxTk5JQ3VnR21lZVpyODV3d2R3SzZtNDRST1BKMlRXa3BhMndya09kU0tBY3J5NjZvczZ3SENmR3RLZ1Q4LVpRbHprMmZTMEpPM2RjQXREV3B5WHdKS0tHUVBxNFNZQWgta3UzZ0RtN2F2UXRtQmZ6UzY5d1ctd0taTFkwY21WdVpqUVJzY2o4NWtkNU5ZLUwyZzJyb01BMVVSMWhpV0Y2bVpVWGJWZVg1S05FcHh2ZjltYVJua3HSAd4BQVVfeXFMT09KdXBZMmM4a1NjNVozeUdSZDNnX282bE01eEx2RXhmZ0dLTkdPaWRzREtodnFWeHFodXdZa2Zkd05kdV9mZEdCZmxJNE5Eam9wV3c4YWZkR3ppTVZYMEFlRFA2SlMzUEJOOVBmeUl4Y3JXYWdsS1VIVVQzNzgwSmVPN2g4WnRWclhBd3pQbmluelBEOGtuWXRPY0x3WDBPREJaOW9YaEpFSTF4VWY2VDZFVU01XzZ3NVJEUkFjdGxoZmdyN2ZmR241WHctb0pnaXAtTWZnaEl3R3hLY3d3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "COPD",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ab8c30c40618",
-      "title": "Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette",
-      "published": "2026-12-02T12:46:39+00:00",
-      "sources": [
-        {
-          "name": "Bantu Gazette",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "nicotine addiction",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c1c38cf36dca",
       "title": "KATSEYE's Megan Says She Has Bronchitis, Group Backs Out of Jingle Ball",
       "published": "2026-12-05T23:29:36+00:00",
@@ -91644,147 +92471,6 @@
               "url": "/drugs/lactulose/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2290a4ab227e",
-      "title": "FDA approves Hibsago for chronic hepatitis B - Briefs Finance",
-      "published": "2026-12-02T16:10:00+00:00",
-      "sources": [
-        {
-          "name": "Briefs Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JJRUhhTV9mamlaWUtNU0N6TTlIWUFPWkpsS1lUaFNVcjdhMmZEUlZGMkpHZ28wa2JYVkJaSHl4enpUTWdsdzV5b0FaUlZ1SmI5MGFMR3d3c2pTcUM3ZDJmS3NHZURqbmhGcEE5Ni01WENjOWtpbS1Lb3g2T2M4YnRIQ2ZId3RHVlFYWjRXLTk?oc=5"
-        },
-        {
-          "name": "Briefs Finance",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXZIRVFleERlMUJteGtQcDNpbGZzZjFZT19BVThacGRpeDVTMnVRYnlnQ0RPY3NfaHIyTFA1czE3eGpWNU5LdTVyQnctTHBzOUhLMWxlUUlpQ2xtNFpvLTdGUWk0UXZQTXdkOHVwQ0JFWVhaVy1EbEpsR011REtDUzhmZF9oRXRERUd6eUItVm1pZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver disease",
-          "keyword": "hepatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "chronic hepatitis b virus infection",
-          "keyword": "chronic hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "ribavirin",
-              "name": "Ribavirin",
-              "url": "/drugs/ribavirin/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4c061a26642f",
-      "title": "Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure",
-      "published": "2026-12-02T13:30:00+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "liver disease",
-          "keyword": "hepatitis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "242e6d6c9f4b",
-      "title": "Nebivolol Lowers Placental Vascular Resistance Unlike Bisoprolol in Ex Vivo Study",
-      "published": "2026-12-02T11:29:27+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWl0RnVPc1hXUVRCX21xZ1FRNTQ3VUFxajlacElpUng0WHByVTlXdnhjWmNiSDBlZkdzWUtONkplZjg2M2VsM0h3NnZmaXVHemdUUDJlMVFhX25sQjJXLUhaYUNKajFlVVpuNmpGc1ludEJ0aEp2NVppMFJPbmdjT1A5MW0tOU1tb1ZaMHdnVzBFdEdUQ2FvdEpWcENPUFpDdEFONjBaTG02UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "bisoprolol",
-          "name": "Bisoprolol",
-          "slug": "bisoprolol",
-          "url": "/drugs/bisoprolol/"
-        }
-      ]
-    },
-    {
-      "id": "9208f787d510",
-      "title": "Bedtime Atropine Test Helped Three Patients Avoid Pacemakers in Case Series",
-      "published": "2026-12-02T11:09:52+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzk0RUZ4ZnkxNmc2RVlkWnk3TWRYUnJEWXE2RDJHaXBvbVg5MFBLTV9ockZ1TE1DOXd2VHBiQllyNXFPdkFFbHlyNnlCX2NveWJieF9wVHI4QURCVy03NnpsZ3NzY1hEUXlqV1BZRE1yekwtd0pQTDdqM1VRNE5NNi02WnFvemJoMVJWMGNCZjlNVi1pd1NKVk9pM2R1RjROSGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "atropine",
-          "name": "Atropine",
-          "slug": "atropine",
-          "url": "/drugs/atropine/"
         }
       ]
     },
@@ -94139,56 +94825,6 @@
       ]
     },
     {
-      "id": "73459e6e28da",
-      "title": "Malignant Pleural Mesothelioma Market Outlook 2036: Growth",
-      "published": "2026-12-02T13:15:22+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malignant pleural mesothelioma",
-          "keyword": "malignant pleural mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "287733317fdd",
-      "title": "malarya - Egypt Independent",
-      "published": "2026-12-02T10:15:24+00:00",
-      "sources": [
-        {
-          "name": "Egypt Independent",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2RydkMwRG9nUEIwRmliVUtqWmp4T25HOF9ZVFVHUmotVzRUMUtVaXNIdDd2OHVhaHBCSW05dEVnWFBXdzNESTFMQTF4cHRjb3FoY3NiZ19YNTZtbXFzWlhad2xUNFB5RjBnanVqMUxaVkxEY1NKOFN3M3VBeHVvSzRGLWMwR0lWemh4YzdFYU1YNkhtZXBCZllfQllkdnM5Vjkw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malarya",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3516258166a9",
       "title": "How is Celine Dion's health now? Back on stage, she calls her stiff person syndrome a progressive condition",
       "published": "2026-12-04T14:36:24+00:00",
@@ -95113,91 +95749,6 @@
       ]
     },
     {
-      "id": "75450a391785",
-      "title": "Drew Lock On Injured Reserve With Elbow Tendinitis",
-      "published": "2026-12-02T12:27:39+00:00",
-      "sources": [
-        {
-          "name": "RealGM",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlUyUjJqNng4cVE5a1lCZ3FpejZ6WFpLaTFlY2lUT1E3cmwtM3pVTUo1TDJDT2xpcFByS0JtNHd5NkhuRmZ2YUYwX3FYaG14NkEyQzFsNlVOU1dEXzhHNGpFMDZ0dnJaaDEwZnIxbEFNaUVHeUN4anRFUzhNcGlOX05YMU5VcmZLRWlZeXAxS2stN1VqZ3Qw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "tendinitis",
-          "related_drugs": [
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d61390a1127a",
-      "title": "There Was One Thing Cancer Wouldn’t Keep Him From Doing - The New York Times",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONW1fcHRMeGlZUXVpTlJ1eTBSNGZPRW5neXVqWVNtSmNqMTRiaHB5YXlxRUJTMUkza1V1T1BtUWFaNUhqXzJKQk9KTkdrTmZGMmZKM04zSTNmLXc5OEVpS0ZqSlIxWkFSLTB2OFJDbTZVYjlvTFE0dFBPQWoyZ19DWVNpelA3SGlSLVlSZThmMU94N2gyWVZvOUJn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e49f5ca3cd17",
       "title": "Production pause may limit US supplies of acute HAE treatment - Angioedema News",
       "published": "2026-12-03T18:50:06+00:00",
@@ -96064,209 +96615,6 @@
               "slug": "sofosbuvir",
               "name": "Sofosbuvir",
               "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "159c2780f177",
-      "title": "Myopia and Glaucoma Share Genetic Links",
-      "published": "2026-12-02T19:28:01+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRazJSZ1VBTEFZRXZqZW0tVG9ac0Q2N0p6NFg2aHEzeUhibldRRFVkaVViamlPTlVHZXZLWXJyazBjalMzX09zV0VTVlJWQ0lSRS1Jb01wTldFQzhkdmxyUmVGMUFIbVowcGo5ekhIejd5V3pmQnB5VENhanNOcXM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "38af8c73050f",
-      "title": "Darbinurad-Allopurinol Shows Promise for Gout in Mid-Stage Study - MedPage Today",
-      "published": "2026-12-02T16:03:11+00:00",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrLTgyMHFzc0s5MGx0aE5NamZKaE5NSVlXNktwejJUY2JCdmFDbFR4bEl0ZElCc3c5QU5BVHB6RXkzMTVER1hWZ0hFWXlwZWxUek5qb2hKbXJqS0s3NjBGRDl4UVplN2xCbGxTOTZFbUNEVnQ1?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "allopurinol",
-          "name": "Allopurinol",
-          "slug": "allopurinol",
-          "url": "/drugs/allopurinol/"
-        },
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "gout",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "20b12ef21ee9",
-      "title": "Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma",
-      "published": "2026-12-02T16:03:01+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "sirolimus",
-          "name": "Sirolimus",
-          "slug": "sirolimus",
-          "url": "/drugs/sirolimus/"
-        },
-        {
-          "type": "indication",
-          "name": "hemangioendothelioma",
-          "keyword": "hemangioendothelioma",
-          "related_drugs": [
-            {
-              "slug": "isoxsuprine",
-              "name": "Isoxsuprine",
-              "url": "/drugs/isoxsuprine/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e82d7f9d0c68",
-      "title": "Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort",
-      "published": "2026-12-02T14:51:46+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertrophic cardiomyopathy",
-          "keyword": "hypertrophic cardiomyopathy",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "cardiomyopathy",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c02129596e3",
-      "title": "Malaria prevention drug can clear common sexually transmitted infections in 28 days - The London School of Hygiene & Tropical Medicine",
-      "published": "2026-12-02T10:40:39+00:00",
-      "sources": [
-        {
-          "name": "The London School of Hygiene & Tropical Medicine",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0tjMFVnZ2dOeGVRTmg2ZmVtLWhWSFk0dV9nc2hYbVR2X2dwWWxiLVAtMkdDSGZHNTJta2lGNVV0VE9FelJCVjBIUXlCckRMdlA0Z2tUbk1jQWtEdk9jZUhEZU95S3ZQNVE1TFVvaXRIV2ZHSjliWjRiT1Jpb0owRlZZYkdxb011UEllY3JOa2JfalVRWkJ4V0UwQUcwVG5rRnlYOWNiNHJBNXQ1NmpJTXc2MW5ZdjlKYUNleg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2e8cecfa01fe",
-      "title": "Hereditary Angioedema Therapeutics Market to Reach USD 16.2",
-      "published": "2026-12-02T10:29:55+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2tSSnJCcjFUSzItY2h5WHpsSk51ZW0tMHl1M2VKVHRjQy0wRGdtcjhJVkpkNzhvaTEtcHpNdHZBYlRxZlFDekcydGxhUXdwdlJlRXRiRjBPUHlpWGt6YS1PWU1HVlJzRG4tY0I4Wm80cHhGQ2JvTUNfNjBqQklLaUYyWDhjLTZ4UW9xYTNqUURHQWdwLXItM0R4OA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
             }
           ]
         }

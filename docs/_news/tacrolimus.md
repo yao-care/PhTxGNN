@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (38)
 
 ### [Psychotic Mania Associated With Tacrolimus Use Following Orthotopic Liver Transplantation Despite a Subtherapeutic Whole-Blood Trough Concentration: A Case Report and Narrative Literature Review](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOSGxoaGl6LUhuZUx4UHNkbUFLMWEtU3FtVXB1YVh2cmN2T09ZSXVpeWZ6Vkh4MnFKdDJ3SFV4azJLelhNQl9jUlhBOHdXaFkzZUlJVnE4a3M5UmsxdWZZUXY5NGlPSlQySWpvS0lhTnJCYlpvSzQyeGRISmJ3ZVdJVXRBM28ybzBiakFERzEwejExNk9JblhsOEUzYW4wVVdTVXlfaE5kU0ZEY1FpcmhGbnZqWTRIM0R5TFBtbDg5RzIxZk1UQVc0aE9oSFIwNGdmYVhWWmg2dGotTGUyVVdWS25MbVJ4TE8wOWZwUjN0UHpHNTc0VVBmdzZ0TkhTMG5zTjB0YUlJeGV6dkMwME54US1aa04xY0tfVXVtX3JZb2JuaEl1TzVWSlNBZ0hMaS0xZHpoTXBKb3R6ZlpiWUVRczVBXzNsYlZwSkR3YVMySmlXSmpuS3pEV1o3VHZtRkhFOUJMSWJUVXo2UUk?oc=5)
 
@@ -413,26 +413,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUx
 <span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVZmMU9yNWN0UTJuNE42WV8za1ZWdW1OMTJkODhYbUgwN0ZBLXlaN2I2NU5WU1VpaFRDcXh0YWZCMXJCaWxXOG95eVg1bWtqdkZGbm5yaEtrN2F0OXJKYWtyWDVmbzFLa0xkUWhBMGN0bkVzQnBOdVY4ZXZ1WHhBS25pcHlwbXViT3VMc1luTHhDOGZlNXpzdXdLYm9oUQ?oc=5)
-
----
-
-### [Houston Pediatrician Takes on Winter Flare-Ups with Facial Fortress Beard Dandruff Shampoo - PR Newswire](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObktlVUZHZE9hRXppc29FRHBpZVhEc21DVHhSd24tNVdBalNUc1dQWkdaeXI2OXpfOVFfQmtSZlo3VERfNURCLW10RFVIcnNOV0pGaDhyRkFmX1NOS3N4NkFkNDV2ZnlyX0ZxaG9UQ2M5a1VkZXdHaFNFZmg4ME0xbm1DRlFYUlpTQU52elZMVW1NM21aOXpUU2pHWk9zcktpLVVHUUI1ZUxoUDJ4TEUzRlVlMldlTzZQWWY5U2hKTGFmeUtWbl9WTmV6T3hXcjYxTmlYVHMtSTVUNk0tWmQ4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dandruff</span>
-
-<span class="news-basis">Link: “dandruff” → predicted indication “seborrheic dermatitis” (L2)</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObktlVUZHZE9hRXppc29FRHBpZVhEc21DVHhSd24tNVdBalNUc1dQWkdaeXI2OXpfOVFfQmtSZlo3VERfNURCLW10RFVIcnNOV0pGaDhyRkFmX1NOS3N4NkFkNDV2ZnlyX0ZxaG9UQ2M5a1VkZXdHaFNFZmg4ME0xbm1DRlFYUlpTQU52elZMVW1NM21aOXpUU2pHWk9zcktpLVVHUUI1ZUxoUDJ4TEUzRlVlMldlTzZQWWY5U2hKTGFmeUtWbl9WTmV6T3hXcjYxTmlYVHMtSTVUNk0tWmQ4?oc=5)
-
----
-
-### [ASK THE DOCTORS: Seborrheic Dermatitis Is a Mild Form of Eczema - Jackson Progress](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2)</span>
-
-Source: [Jackson Progress-Argus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
 
 ---
 

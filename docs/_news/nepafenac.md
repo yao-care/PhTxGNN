@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,117 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (42)
+
+### [More Evidence Linking GLP-1s With Reduced Risk of Vision-Robbing Eye Diseases - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZUdWSUJuclpHNXFlcEJjT0xZOFlTeFVJV25oNWhlYnoyU3Vsay1tdmExMFpoM2ZIRjBlQ1dqYk5rRkZhTDlLcTBZaU5nUEJ6NnpZR2kwOUFFZHUtSHdOa0VEbmhIbEhXTjdzT3dvT1BUbWJNRDkzLXU4cUF5TFNSVy1IMTRHTlNBc0hNZGRzNW51YjZtQWVsRnE4T29kQTVwcVBaY3UtUzdacTI5TnkxOUwwc09Zb19KQWNHZWdjb0M4elJsc0VaVDJWMGJJZi1ZNkRzYkpFOFU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L1)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZUdWSUJuclpHNXFlcEJjT0xZOFlTeFVJV25oNWhlYnoyU3Vsay1tdmExMFpoM2ZIRjBlQ1dqYk5rRkZhTDlLcTBZaU5nUEJ6NnpZR2kwOUFFZHUtSHdOa0VEbmhIbEhXTjdzT3dvT1BUbWJNRDkzLXU4cUF5TFNSVy1IMTRHTlNBc0hNZGRzNW51YjZtQWVsRnE4T29kQTVwcVBaY3UtUzdacTI5TnkxOUwwc09Zb19KQWNHZWdjb0M4elJsc0VaVDJWMGJJZi1ZNkRzYkpFOFU?oc=5)
+
+---
+
+### [Oculis ends year with a second eye disease failure - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PdU9peDVQLTNGY0ZwWnhacDFWeEE0U1VBX0R2U1ZwOXNMRjctbWhyejZYcnJJQ1RhTU1NNmtUVTl6R3JXQmFvemlMVXhMRlZuOV93?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PdU9peDVQLTNGY0ZwWnhacDFWeEE0U1VBX0R2U1ZwOXNMRjctbWhyejZYcnJJQ1RhTU1NNmtUVTl6R3JXQmFvemlMVXhMRlZuOV93?oc=5)
+
+---
+
+### [Healthier habits linked to lower risk of three eye diseases, with one surprising exception](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1REdlRGVkVqWDhKdHlEQjhqSzhMcWJmSHk3bGV3Z1U3SkJONXBWTmR5bVJwM0dqSnVIdUMzcUpwUlhsX0R4Mnd2Zm4wYjBIOENYUl95MWpXMmpLUk4yeDNNUHlPTnZNT0k1R0FTSDQ5bi05b3pfSmo2QndJaHZIN3pCN0tWcjBaVFFla0JzYlBhY1VGRkxCTi11R2tQRlJIc0lYV2EwdXAwRkZhSVdhUEFIcy1kR2c0dEtyX0tUMzhIQ1Rsd0l1VFI0c2UwN21wZGlN?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L1)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1REdlRGVkVqWDhKdHlEQjhqSzhMcWJmSHk3bGV3Z1U3SkJONXBWTmR5bVJwM0dqSnVIdUMzcUpwUlhsX0R4Mnd2Zm4wYjBIOENYUl95MWpXMmpLUk4yeDNNUHlPTnZNT0k1R0FTSDQ5bi05b3pfSmo2QndJaHZIN3pCN0tWcjBaVFFla0JzYlBhY1VGRkxCTi11R2tQRlJIc0lYV2EwdXAwRkZhSVdhUEFIcy1kR2c0dEtyX0tUMzhIQ1Rsd0l1VFI0c2UwN21wZGlN?oc=5)
+
+---
+
+### [Oculis falls after eye disease treatment fails to meet trial goal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0JVZG10dkFUbEFkVjQyNXBidEhkeUQxaHlmMG9EcEhXNFl6dEtqc2huQ1dQdTB1QmhCMVhEWUloQmt5c2p3Q2JkMnl0TEpxWU5qNmZqZldKTnpqejNSOHJCb3ZpeTNEd2EtRUdaSmdpR1NTUGZFMDAzY2hTYkZxdzEzZm1BWVdKV1BBbWdVbTF0RnRTQXFMRVluM3BDOUZKZ3FDRUVTOFNQZmxpcTRtMnRuVDQtOVAzamhoNkpMZDhhMEwtZzM1aGJUM01Edjhi?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0JVZG10dkFUbEFkVjQyNXBidEhkeUQxaHlmMG9EcEhXNFl6dEtqc2huQ1dQdTB1QmhCMVhEWUloQmt5c2p3Q2JkMnl0TEpxWU5qNmZqZldKTnpqejNSOHJCb3ZpeTNEd2EtRUdaSmdpR1NTUGZFMDAzY2hTYkZxdzEzZm1BWVdKV1BBbWdVbTF0RnRTQXFMRVluM3BDOUZKZ3FDRUVTOFNQZmxpcTRtMnRuVDQtOVAzamhoNkpMZDhhMEwtZzM1aGJUM01Edjhi?oc=5)
+
+---
+
+### [Oculis Announces Topline Results From Predict-1 Trial Of Licaminlimab In Dry Eye Disease](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTI4LWR5ZFNZQldzcXVWZ21TN05nbnlQZFdWYUp3SGV2ZDBQblpBYVlvS0Z1RnR3OTJuMnBEd3RFQWw5QkQ3blNkb2NMT1dfeENBcEZsV0hZWHBBUm9KRUs0REJkWGt4QkFYYWlaOThoQ0pmU0hlMHRrZkU1Z1RoeWQtU2ZFYUVmVEZ0RWlzclhIb2NjREZ0bHhpS0kyWFlaU1N1SGQwOTVFNWJJMEt3WVFJOWs1MlpLSFFheWE3ajRUdW9qTVVJTVdhREFXcmh3RGpDYXlDSUw1NHBSYXVla0ZJeWZjcTlickJEUE1vZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTI4LWR5ZFNZQldzcXVWZ21TN05nbnlQZFdWYUp3SGV2ZDBQblpBYVlvS0Z1RnR3OTJuMnBEd3RFQWw5QkQ3blNkb2NMT1dfeENBcEZsV0hZWHBBUm9KRUs0REJkWGt4QkFYYWlaOThoQ0pmU0hlMHRrZkU1Z1RoeWQtU2ZFYUVmVEZ0RWlzclhIb2NjREZ0bHhpS0kyWFlaU1N1SGQwOTVFNWJJMEt3WVFJOWs1MlpLSFFheWE3ajRUdW9qTVVJTVdhREFXcmh3RGpDYXlDSUw1NHBSYXVla0ZJeWZjcTlickJEUE1vZw?oc=5) · [GlobeNewswire](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdWZFQldEVWl6b3VMZFRzZDB0N0lQNFJWcjdnMDZzb204VW9qZ2ttZ2o4ZmdTSlFmWVdQQWFOMFJBLUZGeThUMS16ODgzOVg2akZocVVXR0xnZ0RLSk1FbUFLYnRTRVlxa0F2MW90YVR2NEhJUElrUkwtQUVvQ1gzUmR3SjFlcDEtTmVrTm9lMHhPQUw2WlpOdk4zZVBfSW0teEU2SXFodmNxRDR5aGlaWmFBZFptd24tS1FBNTdPY1RxbGE1REhuN2EtUHBZS0hTREhyenNRMlB3MjI3Y0cyeklEN0V3bmJXQWYzRUFodHZoUQ?oc=5)
+
+---
+
+### [Johnson & Johnson completes $2.2 billion acquisition of Ollin Biosciences to bolster eye disease pipeline - Indian Pharma Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVWtPSDE5OUdQeTlJMU5YN0Q1VVVVSVJaRUd6ZXRaeW1PQkducHBnTFFFdXZMYWtHd3BrZmk4am1CaERxY2hEQ1NWclJaczVKb1R6NUVnTDE5RFJtcHpZam9VMmQwRWthakphX0xYNkd3SnpPaVE2aTlBRHAwbTJDWmVNaWJQMENYTTI3VS00LWZoTVd6U0RYWFotVE81bkQ4dFl1ZEFVYU1HdUlMTjlVdUJjeUt6cXV3VTFtX09mY1NKdmlKUDQ3MHpyTkQxT3FkQjZOeEc5VlNnRTTSAeIBQVVfeXFMUE8tQk5naExfZzRwcVdRTUMyZHQ3RXFnOXl0c0xoczJEdTlNV0x2UlNXZnJNLVZKQ1AtZ1UtRlhjZXdFRm1DblhTVGxPREFBVy1iaTE5a1daWXJJR3h4dW9jalFDejNHZVdYcEdDbHAzUjJacldvQk9CaUg0NTJpdGZuUVlKajg4QVlmY0RidTBJdC1KOURHdm00bzJ5YzQxcUJkSmgxeDRzalFFVFpGMzdjM1Q2YUNtcjhSN3Z0WWs5R0d5RUFZV2hjQWFZQkZrUzIwMFNsTFhfV0JXSHg4NlRTZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVWtPSDE5OUdQeTlJMU5YN0Q1VVVVSVJaRUd6ZXRaeW1PQkducHBnTFFFdXZMYWtHd3BrZmk4am1CaERxY2hEQ1NWclJaczVKb1R6NUVnTDE5RFJtcHpZam9VMmQwRWthakphX0xYNkd3SnpPaVE2aTlBRHAwbTJDWmVNaWJQMENYTTI3VS00LWZoTVd6U0RYWFotVE81bkQ4dFl1ZEFVYU1HdUlMTjlVdUJjeUt6cXV3VTFtX09mY1NKdmlKUDQ3MHpyTkQxT3FkQjZOeEc5VlNnRTTSAeIBQVVfeXFMUE8tQk5naExfZzRwcVdRTUMyZHQ3RXFnOXl0c0xoczJEdTlNV0x2UlNXZnJNLVZKQ1AtZ1UtRlhjZXdFRm1DblhTVGxPREFBVy1iaTE5a1daWXJJR3h4dW9jalFDejNHZVdYcEdDbHAzUjJacldvQk9CaUg0NTJpdGZuUVlKajg4QVlmY0RidTBJdC1KOURHdm00bzJ5YzQxcUJkSmgxeDRzalFFVFpGMzdjM1Q2YUNtcjhSN3Z0WWs5R0d5RUFZV2hjQWFZQkZrUzIwMFNsTFhfV0JXSHg4NlRTZw?oc=5)
+
+---
+
+### [Happenings in rare eye diseases: a review of 2026 - Ophthalmology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxOOEpJS0NnQlpHa24yLXRwTFFfYTNPNlE1aVlPa0p2dmMyaldlN0paVkNWMWF3bmtBNkI2MXF4dDFZdV9mbTNIV2ROTWpxRWtGWEVLODR1OHl3OUdvUEtwYlk4NkVROHY2N0ZCbFZBWWs0WXByUk1DOGRDeHJhUVUyNUcteWxka0d2cmdhZkdlVDhLdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L1)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxOOEpJS0NnQlpHa24yLXRwTFFfYTNPNlE1aVlPa0p2dmMyaldlN0paVkNWMWF3bmtBNkI2MXF4dDFZdV9mbTNIV2ROTWpxRWtGWEVLODR1OHl3OUdvUEtwYlk4NkVROHY2N0ZCbFZBWWs0WXByUk1DOGRDeHJhUVUyNUcteWxka0d2cmdhZkdlVDhLdw?oc=5)
+
+---
+
+### [A rare gene change in Pomeranians could help scientists study an inherited human eye disease](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5)
+
+---
+
+### [Edgar Martinez signed with the Mariners for just $4,000 despite an eye condition that left him basically one-eyed; in 2019, his 10th year of eligibility, he made the Hall of Fame - Athlon Sports](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRl8xZ215Q2QxMjlYU1NLZUN0QzZacWRaU1BOVnJqaVdpUFJBXzUtanQwTF85THdVdTF4bTV6ZnN2dmxLMmstRGhKZ0ZSdEZ4TjR3SV9oa0lqaHRlMzYwTzhyenljYlRQWWFsd1ZiYmFqcGlvb0ZLaHlHb1ZDcUo4clNpa0lySW1fenQ5aW92MllPaUY5NVBMWDBCVlF3WUZ5R213TE52cnBvRmE3cHF4bWQwdHRGSUFuUWJ5c3VxZ0JVLWJod1N2ODMxZG1JV0tDZFFfWlV3QTJoWklYbDRPczk0T0ZJSUlLNnc4UkhqQmluRWNhRUFRV180ZnUwaTdXVTE4YUY0cVRBdUZVQjlTcHNLNENjUU55Q0Rac3JCWmxfbFhfUVhLX2NwYTkxSmJNZ2ZWS1ZQSDNtMTIwWFl5QQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Athlon Sports](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRl8xZ215Q2QxMjlYU1NLZUN0QzZacWRaU1BOVnJqaVdpUFJBXzUtanQwTF85THdVdTF4bTV6ZnN2dmxLMmstRGhKZ0ZSdEZ4TjR3SV9oa0lqaHRlMzYwTzhyenljYlRQWWFsd1ZiYmFqcGlvb0ZLaHlHb1ZDcUo4clNpa0lySW1fenQ5aW92MllPaUY5NVBMWDBCVlF3WUZ5R213TE52cnBvRmE3cHF4bWQwdHRGSUFuUWJ5c3VxZ0JVLWJod1N2ODMxZG1JV0tDZFFfWlV3QTJoWklYbDRPczk0T0ZJSUlLNnc4UkhqQmluRWNhRUFRV180ZnUwaTdXVTE4YUY0cVRBdUZVQjlTcHNLNENjUU55Q0Rac3JCWmxfbFhfUVhLX2NwYTkxSmJNZ2ZWS1ZQSDNtMTIwWFl5QQ?oc=5)
+
+---
+
+### [Black Women Can Be More Prone to Certain Eye Conditions, but You Can Protect Your Vision - Action News Jax](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHdrMnpDNmlVNXFOM2pPcVZtU0ozVzNLeFBIMEg1V2djdTR2ZVVHSGxQRk80eFl2akhaWVVnZ1FvajVfOTd2RTZNLUYyMHo2U1VGNDg5TS1tLXlBenlMLUl1NmxDY1N3RElRVldjdm9QLXpIcGw4dVZyZXN2aWJYZHk5UWdpRlJwSkxqbGF1QlFGQdIBpgFBVV95cUxQRmJreHk3aTQ5Q2dSemt0R05ucHMzUXk0b2J0YWhPbGIyWjJFNjI1cGVMUEQyM3BvaENRUS1BQm5QWHVMcE9nWF92R1R5eEphMlVoOXQ4Z3JLSVRFUGhaV19LeVNYSjFoM3g5dVRRWFhZWF9DOXg3Q1p0R0NzY2NKSS04dGl0cnU0LTYtbnVqT1o1SE5xUFRVQmVBX2tXa3ZYR1QwTEZR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
+
+Source: [Action News Jax](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHdrMnpDNmlVNXFOM2pPcVZtU0ozVzNLeFBIMEg1V2djdTR2ZVVHSGxQRk80eFl2akhaWVVnZ1FvajVfOTd2RTZNLUYyMHo2U1VGNDg5TS1tLXlBenlMLUl1NmxDY1N3RElRVldjdm9QLXpIcGw4dVZyZXN2aWJYZHk5UWdpRlJwSkxqbGF1QlFGQdIBpgFBVV95cUxQRmJreHk3aTQ5Q2dSemt0R05ucHMzUXk0b2J0YWhPbGIyWjJFNjI1cGVMUEQyM3BvaENRUS1BQm5QWHVMcE9nWF92R1R5eEphMlVoOXQ4Z3JLSVRFUGhaV19LeVNYSjFoM3g5dVRRWFhZWF9DOXg3Q1p0R0NzY2NKSS04dGl0cnU0LTYtbnVqT1o1SE5xUFRVQmVBX2tXa3ZYR1QwTEZR?oc=5)
+
+---
+
+### [Bushra Bibi’s Eyesight: Medical Report Reveals Right Eye Condition and Surgery Details - MM News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTBiLXhwUXBuQzVTWlpaTXRncHZkcVZDeTdnMlByUnJvX2hiOGxpS0xYUDhNTEYtNERhcmxmZUF5cDRhaFNWSjlVcU8tN2xmQzRtRUtDMGVMenJaaTI5aEVLcWZXRlBaTmFTMTJwZ3lVeVQyZXM1YjdBdFR4a1VrQ2RNR3Npa1JPV2dJQW9rSVVwX2xjYWtCdndXRGR2dzY1blRzckhR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [MM News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTBiLXhwUXBuQzVTWlpaTXRncHZkcVZDeTdnMlByUnJvX2hiOGxpS0xYUDhNTEYtNERhcmxmZUF5cDRhaFNWSjlVcU8tN2xmQzRtRUtDMGVMenJaaTI5aEVLcWZXRlBaTmFTMTJwZ3lVeVQyZXM1YjdBdFR4a1VrQ2RNR3Npa1JPV2dJQW9rSVVwX2xjYWtCdndXRGR2dzY1blRzckhR?oc=5)
+
+---
 
 ### [Doctor explains symptom that could be common eye condition - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlCRHpYbjlFbVNjX0stVExVVFFna2taeXp6N1lfOG9NRkJTb3RVWkZZNEctSDdOZEJtY3ZfOFVyR2V2YVQtdVp6emp3ajYzb2ZYNDdmTWxIOUk1cHNWRXNfeFFKRGtENmZ2ck5JcEQzdnU0WUhBSVVHbm9Jd1V5OEdPY3k5LTNEUDJYeGw1d1UyT1Yx?oc=5)
 

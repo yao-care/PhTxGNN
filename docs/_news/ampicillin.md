@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [Little girl, 2, dies suddenly just hours after suffering ear infection - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXBmb3hSVkx2dmNnYnR2U0o3c19QYnZYNDRkY2ROZjZCU2Rqb3FMdWV6c0JhZGdjcjlUdGlGSVBRSTlmYVNnZV9zT29TMlNKY01MNTF5VjN0OU9wY1dqNDJ5VzZrQk5WN2Q0blhwcldfd1NCblVYMHFEaG9CcnZlTVREdXpkVFAtamxHdHdEcWtoVnhwcUpJMUtkT002cmttdTR0d0lSS0lMLUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXBmb3hSVkx2dmNnYnR2U0o3c19QYnZYNDRkY2ROZjZCU2Rqb3FMdWV6c0JhZGdjcjlUdGlGSVBRSTlmYVNnZV9zT29TMlNKY01MNTF5VjN0OU9wY1dqNDJ5VzZrQk5WN2Q0blhwcldfd1NCblVYMHFEaG9CcnZlTVREdXpkVFAtamxHdHdEcWtoVnhwcUpJMUtkT002cmttdTR0d0lSS0lMLUU?oc=5)
+
+---
 
 ### [Comparing the Efficacy of Toothbrushing With and Without Interproximal Cleaning Aids Among Dental Students With Gingivitis: A Split-Mouth Clinical Trial](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
 
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
+
+---
+
+### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">middle ear infection</span>
+
+<span class="news-basis">Link: “middle ear infection” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+---
+
+### [Infant with fever, ear infection and vomiting, Westland MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUk1TUmZqSlZLMmFkNi1HOE84VHY5ZmpEV2tHV0g0elF6ZXdkb3dIMjNWQ3J6bFgzcld6THI2YnlOUE02d3lIdVRRWC1fbmpQdGxhVWtzTDJjS0l1a0luMUVtYWpreUViRFpaLWxuQ1RIdFJmT2hfd0p2ZlZjbW1tVHpnYjVWMjhVNXR2RjNzWnhxa2hxbTZwMk81ZERqdEJqY1Y4MlVBX2F2MjUyUWVGYU1JWlI?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUk1TUmZqSlZLMmFkNi1HOE84VHY5ZmpEV2tHV0g0elF6ZXdkb3dIMjNWQ3J6bFgzcld6THI2YnlOUE02d3lIdVRRWC1fbmpQdGxhVWtzTDJjS0l1a0luMUVtYWpreUViRFpaLWxuQ1RIdFJmT2hfd0p2ZlZjbW1tVHpnYjVWMjhVNXR2RjNzWnhxa2hxbTZwMk81ZERqdEJqY1Y4MlVBX2F2MjUyUWVGYU1JWlI?oc=5)
 
 ---
 

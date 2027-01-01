@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about malaria. 50 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # malaria News
@@ -31,6 +31,30 @@ This page brings together the latest health news about “malaria” and lists t
 </div>
 
 ## Related News (50)
+
+### [InDepth | India's Malaria Gains And The Challenge Of The Last Mile - Outlook India](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHhVZ1pWWTZianl2QzE5UWlPWDdpa0QzLTlxOWVKOTB4NUEtQVZnVDFvNTRycWU3S2FWOGk4bXZmR255eDRqRENWT3BFY1ZKbWt2R3QySHR5Vll3VllRTlJzb2JIektSa1dYVldGZkJTdlVRYkk5T1RMMnFxS3BEX1lmUGFKMkRKbjFMbmwxQjdibFhOS3RTbHdjc3dXQk1jWFFz0gGwAUFVX3lxTE9UYzY5ci13cGlCUTNxcVhlTU1vSE83cXZIWkkzaDhXR3pEb2FQVGFFY29PMXVJRGVaM1gyNG4tcV9Wd0FpU3dGNm1KdkJHODRLTlVjOFNvZWRWcXZUa1Zfa3g1UDdVTXNaY1A1Z3ZpMkVwNXhmckpWSUlYRzd6TVlFTnVmLXJoVTRSWUxBOXA2R1k4c1ByWDh4ZFFmRVM3emVyQVlnTEE3U1pyS0V3VU10?oc=5)
+
+2026-12-31
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHhVZ1pWWTZianl2QzE5UWlPWDdpa0QzLTlxOWVKOTB4NUEtQVZnVDFvNTRycWU3S2FWOGk4bXZmR255eDRqRENWT3BFY1ZKbWt2R3QySHR5Vll3VllRTlJzb2JIektSa1dYVldGZkJTdlVRYkk5T1RMMnFxS3BEX1lmUGFKMkRKbjFMbmwxQjdibFhOS3RTbHdjc3dXQk1jWFFz0gGwAUFVX3lxTE9UYzY5ci13cGlCUTNxcVhlTU1vSE83cXZIWkkzaDhXR3pEb2FQVGFFY29PMXVJRGVaM1gyNG4tcV9Wd0FpU3dGNm1KdkJHODRLTlVjOFNvZWRWcXZUa1Zfa3g1UDdVTXNaY1A1Z3ZpMkVwNXhmckpWSUlYRzd6TVlFTnVmLXJoVTRSWUxBOXA2R1k4c1ByWDh4ZFFmRVM3emVyQVlnTEE3U1pyS0V3VU10?oc=5)
+
+---
+
+### [Returning from Angola, a young man is in critical condition with nearly 100,000 malaria parasites per square millimeter.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkwzRHlTbU11LWpzbkZWN0JveWZpM2pkN1l5RDNfUU4wY3M2cGJoUjV1cHhYd1E3UmMxejA2MXAtdG45cU9SRHFYbFVIbEd2Y2NMS0oxdTQ1YTlSQlc2VzBZWFQxemVXMm9XVVNubGZHbG5jT1ZIYVdPUE8ta095dUIySkJweGMyNU9nZFFGN3phOC1DV0EzRG03WFFCRUdmemlKc01fQ0g?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkwzRHlTbU11LWpzbkZWN0JveWZpM2pkN1l5RDNfUU4wY3M2cGJoUjV1cHhYd1E3UmMxejA2MXAtdG45cU9SRHFYbFVIbEd2Y2NMS0oxdTQ1YTlSQlc2VzBZWFQxemVXMm9XVVNubGZHbG5jT1ZIYVdPUE8ta095dUIySkJweGMyNU9nZFFGN3phOC1DV0EzRG03WFFCRUdmemlKc01fQ0g?oc=5)
+
+---
+
+### [Malaria Vaccine Implementation Programme, African Pilots and Child Mortality - GK Today](https://news.google.com/rss/articles/CBMickFVX3lxTE5EY3BPWVYxTHlPTWZhVVNYM2lmTXp3d3FJT3ZQYldBUnJOajF3ZFZWLTVUNmtrOU1VaUppY2Z3UHlZT0hjd2U5TVpvZGlpa1hzNFhLSGhRTjlLc3RJWTB2ZXU2MVRmV0RCNEFWNkRWdWlxdw?oc=5)
+
+2026-12-28
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMickFVX3lxTE5EY3BPWVYxTHlPTWZhVVNYM2lmTXp3d3FJT3ZQYldBUnJOajF3ZFZWLTVUNmtrOU1VaUppY2Z3UHlZT0hjd2U5TVpvZGlpa1hzNFhLSGhRTjlLc3RJWTB2ZXU2MVRmV0RCNEFWNkRWdWlxdw?oc=5)
+
+---
 
 ### [Against Malaria Foundation Remote Job | Apply by Jan 17 - The Voice of Africa](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHRzTHpxbEVaNnkxY3FIMVdKeEotZlZacV9nSkVuU25JblZhTkdwLWs4dFhNZzNXV2ZpVUVsLXo0VFNfQmh2czA1amRIeTJxT1JZWnlyaXJ2WXhScGdfTEFqd3ozY3F4MVhON1JDT1ljaEVoREcxMlJCWFctd0wwLTJ3WWd5VFlaWlRzWFc0enNuWXZ4TVlpdE9nSWFCVzkwRWVVc082bFZVV3dqM0I1Sw?oc=5)
 
@@ -93,6 +117,14 @@ Source: [thenational.co.za](https://news.google.com/rss/articles/CBMinwFBVV95cUx
 2026-12-27
 
 Source: [NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXBOZWI0b3hOaW9qb1BfNEdVaTdqLWVhSE9FWElzdUJSRVdnSnRVZDFYNHc4T2xvSl9fSWNHRnQzR3dyb183dHZNcXdUdjNQVjl4M3dOLXEzZ3I5amh2U0o1UllTVWJELVd1b3drLWhYT2Y2aDhhY1JWLTAzQjFCNG42UQ?oc=5)
+
+---
+
+### [Can Malaria Cause Erectile Dysfunction? - View aJzwPt3CF](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1VfUnZQRDVzYnpBMmZscjF5WlJ4WjhsSkxsUmRMYy0wN2QzY0Q2dUVYdXZQWTRkSVZLVFBDbGd5eWZGbHM0OW1sMG1GT0Z1Z2pSNnFlMTRvSjk4bEVUQVBmT1RVQl9zMDd3amU3Rmo0QlJEdkNVa2JwX19HWEI0THJpa1VKdHZEMXlhaVZaZEtZNV9ycmFB?oc=5)
+
+2026-12-26
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1VfUnZQRDVzYnpBMmZscjF5WlJ4WjhsSkxsUmRMYy0wN2QzY0Q2dUVYdXZQWTRkSVZLVFBDbGd5eWZGbHM0OW1sMG1GT0Z1Z2pSNnFlMTRvSjk4bEVUQVBmT1RVQl9zMDd3amU3Rmo0QlJEdkNVa2JwX19HWEI0THJpa1VKdHZEMXlhaVZaZEtZNV9ycmFB?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Voxtrendy](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OFNfRGw
 2026-12-04
 
 Source: [Cambodianess](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVE9BeDE0QnZYcFExMEtnX2pEQWloSlNlVTYwREkwWmpPNV83UkdLLXR0ZmJnWVRnZkxOS3BIRjJvZElyM2NuMDdKS01QLUpINi1VZTY5U1kwWU05aHNrMWlCdFdFakhXdGlJRC10Wk56ZFZFbnZUS0lrSVptVFNDb0tmVEh3SzRMYUdhR3dVQTIyR3lQYzQxZF9R?oc=5)
-
----
-
-### [When It Could Be Malaria, a VHF, or Both: Testing and Decisions on the Front Line - National Emerging Special Pathogens Training & Education Center](https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWJkMDNVUlVZY0RsaWZsN0hWTUVrcm5PYzFGUDgyVGhmaUlGNEJSYXVKa1VmNVFhMFBvclRNMWpGaFpiRFROLUtnZ0x1bXhpbEIxOW05ekl0MkxiQzRIUFFWTDBILUFWdEltb0YzeExCeDEtQUctZXJjc0JybHJWbmd6V1p6YUpTSHpXZXEycWRwZTRTcW1PQ1FqX210clQyLU5qcGEtVDNDZHA5?oc=5)
-
-2026-12-04
-
-Source: [National Emerging Special Pathogens Training & Education Center](https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWJkMDNVUlVZY0RsaWZsN0hWTUVrcm5PYzFGUDgyVGhmaUlGNEJSYXVKa1VmNVFhMFBvclRNMWpGaFpiRFROLUtnZ0x1bXhpbEIxOW05ekl0MkxiQzRIUFFWTDBILUFWdEltb0YzeExCeDEtQUctZXJjc0JybHJWbmd6V1p6YUpTSHpXZXEycWRwZTRTcW1PQ1FqX210clQyLU5qcGEtVDNDZHA5?oc=5)
-
----
-
-### [Report Exposes Gaps in HIV, TB, Malaria Services at PHCs - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazFCSldnM25sQUJwLTNRdWw4RUQ5OWtibllfeHpMZ1cwenhsaXNqdDg1TXlNOTFYd1ZBd1dwNVNSV0ZYYUNJejBIRFlpa1VxRUx4dkpfWmdqYXFCZ3ZWRkxYUG54blVWcklQSlJWMGdaSm4yTENoSVFUYXZFdENOS29xOGExcVJxWXR6WEtJRlhxQ21aa2c?oc=5)
-
-2026-12-04
-
-Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazFCSldnM25sQUJwLTNRdWw4RUQ5OWtibllfeHpMZ1cwenhsaXNqdDg1TXlNOTFYd1ZBd1dwNVNSV0ZYYUNJejBIRFlpa1VxRUx4dkpfWmdqYXFCZ3ZWRkxYUG54blVWcklQSlJWMGdaSm4yTENoSVFUYXZFdENOS29xOGExcVJxWXR6WEtJRlhxQ21aa2c?oc=5)
-
----
-
-### [WHO external quality assurance scheme for malaria nucleic acid amplification testing, version 2.0, February 2023 - World Health Organization (WHO)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUFOdWM1RFE5LUM4LVMwRm9xckxwRVQzMDJLdjlISVBsQmFOWG5sUEs2a1dOWVZMSjFVTVU3cUtjSmpxdFl5SWR3UGZ1U0lycjB2QnJSaEhtNVdsTzBRN0hacmpTU2oySG9URlRERDVLRWNEQlo3QnZ2LVZ0MktHMlUxNnR1M0lDWWpGc1hnWlJ1UzA5bGdVcDltUWQxWmE5bVhXaWlab0xBQQ?oc=5)
-
-2026-12-04
-
-Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUFOdWM1RFE5LUM4LVMwRm9xckxwRVQzMDJLdjlISVBsQmFOWG5sUEs2a1dOWVZMSjFVTVU3cUtjSmpxdFl5SWR3UGZ1U0lycjB2QnJSaEhtNVdsTzBRN0hacmpTU2oySG9URlRERDVLRWNEQlo3QnZ2LVZ0MktHMlUxNnR1M0lDWWpGc1hnWlJ1UzA5bGdVcDltUWQxWmE5bVhXaWlab0xBQQ?oc=5)
-
----
-
-### [ICMR reviews malaria control measures in East Singhbhum - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSX2dleV9qOFJ3VXNjcnBVWlgxWU1YTmplTFRraVlVaUZpamVWYjdJR1hESTVyQjEtdExsVlpMRjdFalp3Y3hXSFdyWHltSjlmYmY4?oc=5)
-
-2026-12-04
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSX2dleV9qOFJ3VXNjcnBVWlgxWU1YTmplTFRraVlVaUZpamVWYjdJR1hESTVyQjEtdExsVlpMRjdFalp3Y3hXSFdyWHltSjlmYmY4?oc=5)
 
 ---
 
