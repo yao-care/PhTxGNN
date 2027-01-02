@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propofol. 5 predicted indications."
 permalink: /news/propofol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Propofol News
@@ -99,6 +99,26 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5
 
 ---
 
+### [New Jersey Bill Would Let Drivers With Autism, Tourette's Flag Officers With Blue Envelope](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5)
+
+---
+
+### [NJ bill aims to help drivers with autism, Tourettes during traffic stops - New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L4)</span>
+
+Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+---
+
 ### [Briar Boleyn is a bestselling author, thanks in part to migraines and a Kindle - The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
 
 2026-12-30 <span class="news-indication-tag">migraines</span>
@@ -106,6 +126,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
 
 Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
+
+---
+
+### [Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
 
 ---
 
@@ -520,36 +550,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2RxOXZJ
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUNISHU5UW1XT1AzZHFJa2xER2ttQXlUWlVDQzJhM2hPWWVESDVqNHhMWWtKUjlVQnlpc2NuZ3FaMHIzS2dlbkFuOFNneTNmc0w2X3BzanNEUVMzVFROOFZETjFxSVJ6N204Q0VIM0dwY2I2LTV5ZmhrMTk5MUE1Vnh3aHlXRWpXejJyRkotMmhzSEU?oc=5)
-
----
-
-### [Woman says eating raw roadkill transformed her health after chronic migraines - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NMTmhMZjdlQ1JXV0NwMkRpbTV0VzlaWHg0emNqTGhvd3ZRc0NmeEFCV1VsX0lwUGRBY19hc1NqTWYwaThvNGM4QUtaNUNCdFdR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3anZha2NMTmhMZjdlQ1JXV0NwMkRpbTV0VzlaWHg0emNqTGhvd3ZRc0NmeEFCV1VsX0lwUGRBY19hc1NqTWYwaThvNGM4QUtaNUNCdFdR?oc=5)
-
----
-
-### [App-Based Biofeedback Reduces Migraine Days, Norwegian Trial Finds - News and Statistics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
----
-
-### [Smartphone-based training could help prevent migraines, study finds](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWZYbVROVEFBcnZnMTVTOVA3aVBROWRlbHBPNExkdnA3MW1SNEVBSndwWDdKVEo4aTBxSnBORUQweF9nYWVGLWdXb0J6QWhmTW1YSWY5VWdvVkJYV1dDVkZFSVJQWkhSMkphMTJnTjVvUFFkb1c1VF80ZjctVEhyTlBPREs3dFkyRHNjMTM1VHQtVWdwdkVRejh3OVRPSkFkTDhSWmE4cTZWaEJfTFNCY2Rn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWZYbVROVEFBcnZnMTVTOVA3aVBROWRlbHBPNExkdnA3MW1SNEVBSndwWDdKVEo4aTBxSnBORUQweF9nYWVGLWdXb0J6QWhmTW1YSWY5VWdvVkJYV1dDVkZFSVJQWkhSMkphMTJnTjVvUFFkb1c1VF80ZjctVEhyTlBPREs3dFkyRHNjMTM1VHQtVWdwdkVRejh3OVRPSkFkTDhSWmE4cTZWaEJfTFNCY2Rn?oc=5)
 
 ---
 

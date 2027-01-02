@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 10 articles, 6 related drugs."
+description: "Health news about sore throat (pharyngitis). 9 articles, 6 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “sore throat” and lis
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Sore throat, may kaugnayan ba sa lagay ng puso?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
 
@@ -113,14 +113,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhD
 2026-12-11
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5)
-
----
-
-### [Rheumatic heart disease: how a sore throat can damage the heart - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
-
-2026-12-03
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
 
 ---
 

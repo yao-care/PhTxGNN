@@ -3,9 +3,9 @@ layout: default
 title: "eye diseases (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye diseases (eye disease). 41 articles, 1 related drugs."
+description: "Health news about eye diseases (eye disease). 40 articles, 1 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # eye diseases (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about eye diseases (eye disease)?">
-<strong>eye diseases (eye disease)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>eye diseases (eye disease)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “eye diseases” and li
 </ul>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [More Evidence Linking GLP-1s With Reduced Risk of Vision-Robbing Eye Diseases - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZUdWSUJuclpHNXFlcEJjT0xZOFlTeFVJV25oNWhlYnoyU3Vsay1tdmExMFpoM2ZIRjBlQ1dqYk5rRkZhTDlLcTBZaU5nUEJ6NnpZR2kwOUFFZHUtSHdOa0VEbmhIbEhXTjdzT3dvT1BUbWJNRDkzLXU4cUF5TFNSVy1IMTRHTlNBc0hNZGRzNW51YjZtQWVsRnE4T29kQTVwcVBaY3UtUzdacTI5TnkxOUwwc09Zb19KQWNHZWdjb0M4elJsc0VaVDJWMGJJZi1ZNkRzYkpFOFU?oc=5)
 
@@ -349,14 +349,6 @@ Source: [Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN
 2026-12-06
 
 Source: [Leeds Live](https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0JmSkktcGlubjM5VWJMLXFIQWNEY080SXJpbldtdzZZSDhBZVRJM0J1T1pDUmxRNVd5OXp3WkE5YlhfR1hmOTNLVHVWZnRpZEN3cTFjNDZkMVBXZDFDOWN2VnBzS0hTVmFjZmk2bTJpNzZxRGg4clo4VjZBWS1Id2ZqcEXSAYoBQVVfeXFMUFNFMlRPUlFTNzVONWwzU1ZadnFZZlR4WEZheV8tMVZaTnZJYWtwNW0xeWxBMU5sdXg1bFRpSC1IOVBfbjRZT1IwcWhYOEhJa3JRRkxGN2VhQlFETnlYUGJPR0c1R1poMnZvV2c3cV9sZXBPMVpGYUdFZHNDakN5U25nTG5yVmVUREt3?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 
 ---
 

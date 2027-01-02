@@ -3,7 +3,7 @@ layout: default
 title: "COPD (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (obstructive lung disease). 46 articles, 2 related drugs."
+description: "Health news about COPD (obstructive lung disease). 45 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (obstructive lung disease)?">
-<strong>COPD (obstructive lung disease)</strong> currently has <strong>46 news articles</strong> and 2 related drugs.
+<strong>COPD (obstructive lung disease)</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [GOLD 2027 Pocket Guide Released: Key Clinical Updates in COPD Diagnosis, Biologics, Multimorbidity, and... - Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5)
 
@@ -398,14 +398,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0W
 2026-12-04
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdkRRNDBVZXkyT0J6S1VpRVZaUUs0RlhDRFQtR0l3Ui11bC0wNkZOZElTWjNXb0JYLTlZR3ktekZUMEpoMUFjdi01TTdPc3JKdUd2aTR6ekhZTjIyRTEwRlRQU0h0amlGNFV2WjQ1dXlSUUpnZlBaUXlFOEtzZXZTLWUtT3E4RmVqRDlleFRKcmVXUDdneTBzZXpNQXFJdTc5YzJfS3U1dFMwcFZaMFliQy1iX2VQVk5WSWR3eHVFMEhtSW1mZi1HbWhCdEc4RnFtXzFOaHB1MlRyU2RabVhyWF9SaUxWa0hEaUxTOTczYmx6ZGllSjRmTW95aUhDdU9QX0phZmxuYWMyNmgxU0JHbl9FTndKLXFKQ1JkRXJCNDN4NHNqdGRFMFdjejBlbFFlVThwU2FMNENyUXdkS25aSGt2cUd4U3dvaXVOaGZEeHkzQmlYLWo5R0JCZ01CZm8?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 
 ---
 

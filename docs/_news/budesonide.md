@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <li>polyp of vocal cord</li>
 <li>polyp of middle ear</li>
 <li>epulis</li>
-<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
+<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tag</span></li>
 <li>uterine polyp</li>
 <li>polyp of frontal sinus</li>
 <li>polyp of external auditory canal</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Scientists Find Link Between Atopic Dermatitis and Severe Autoimmune Hair Loss - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR2hZN3JmcTVGeDZxU2h2RzhoeXh3UXdlWFpLYVh5MWY5cll4OW5pTThEX3dMSFlRejd1X1VJT3UxSWJmcEhoX2hiU1JsNks3QWtCWXZEVW5xU2VtcVdyYW1fU1kyOUVQbTdzb1lNVXBUUFdkOTJVUWcxOXNfNzR3YkZBNnA2dzFub3dGRC16aTNIVUFuSXUtRU1nNXRSU1lXQWRNWTh1b20zRnRnSks4SjQwZGUwV0tVTk4zV2RnRERVSjZXSmJqMVV6dEVVbkNlZFgw0gHYAUFVX3lxTE50RU5iZkFSZ0ZrQnJTOFROQ3E3XzF6MXRMeDdGME9qajlXZHRScXJxT1N0M1dXS1JQVzJrMzZ6bGdMV0JWSllWWEp3aVR3b1JRelFyaUJZSXk3bTJzcThaUlYtb2dBWDZVUmpxZWwwTTVSNjU1QVhCcGhOaEdUR3hNNGtsNEZjcmxBbkJxd2k4bkRVOFNqMkk0NnNFV2JkNk5aUzJOZU9QNGxTVHlUU296SUZJVnJWNzQwWlVIX2xFVGhoc3RPc3JUUU15Z2dwVVpoLUVTMnhJOQ?oc=5)
 
@@ -443,16 +443,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmZ2VGRiVjB
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRjBIX3VEV3I3djFfdEEwRWhsVWpOUlBvRGJtTDVDSnRyREVLNm9TN0NwSURCeE4wUDhmQXZFb1ZkTDZxQXA1MEdDZVd1NGZfblctOUEtaWxuTnZwY29XZnV3OHFBejdsMzNJR1g4QmxfVTFLdlJwdm5Ya3FuS21Hd09ZbXU4OUJBU3l1WXNDOXdvOE9zM1N0WEFvRFNrMXg3T09NUVI0MUlyLWJIYTZITDZfV045a2lzYVJMNUZsZlo2ODE2S0V6aE9tWmE3c2hVblY0?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 ---
 

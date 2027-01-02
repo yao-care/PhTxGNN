@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Vancomycin News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>diffuse scleroderma</li>
 <li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella poisoning</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellosis</span></li>
 <li>congenital analbuminemia</li>
 <li>hyperamylasemia</li>
 <li>polyclonal hyperviscosity syndrome</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 </div>
 
 ## Related News (18)
+
+### [Typhoid outbreak claims lives of chief, former MCE in Oti Region](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlIWnA2Z21NS05LWktZZF82cHdxRkhQSy15NmJ3OTdTc2R1VUd6YkVpdHRMbmU3cmxaTkVPZ2NNU3Z5TFdmSnItaGdhMXRHcE9lNk9Lclc5V3dTYTNVRkp1QjdaWkRQbUdwczVwRGtUbG5GZmtrTUU1a25kSXVCa1gzLXZiVVN5YW5CWGFrWDNoZUVTc0dyUlZPQWtjcUlLOUl0RGQtQVFveldUclFiT0s3QWt0NXBUZWpQQzlRamRzVFZXQ0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlIWnA2Z21NS05LWktZZF82cHdxRkhQSy15NmJ3OTdTc2R1VUd6YkVpdHRMbmU3cmxaTkVPZ2NNU3Z5TFdmSnItaGdhMXRHcE9lNk9Lclc5V3dTYTNVRkp1QjdaWkRQbUdwczVwRGtUbG5GZmtrTUU1a25kSXVCa1gzLXZiVVN5YW5CWGFrWDNoZUVTc0dyUlZPQWtjcUlLOUl0RGQtQVFveldUclFiT0s3QWt0NXBUZWpQQzlRamRzVFZXQ0E?oc=5)
+
+---
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 
@@ -211,16 +221,6 @@ Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHZBcklaT
 <span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
-
----
-
-### [FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">salmonella poisoning</span>
-
-<span class="news-basis">Link: “salmonella poisoning” → predicted indication “salmonellosis” (L5)</span>
-
-Source: [WPEC](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
 
 ---
 

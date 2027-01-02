@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [Person suffering anaphylaxis with breathing difficulty, San Francisco CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmNKTjdIS0NKU0s1TENqTFlwNGdTdnUzZkpUSDV3UnZabUotZ2xqLV9nUmF5VlNXd3BCR2x2THNNMHhKVTFoUmVCb2FSbFpKclpybXdHTE5KMG5yTFFoTEhjYjdGMFR1bXMyUUpOWE11REJ0SkxWOVVVY1IySGxCNWpXcFRIRUNNRzJwcE1vWExDcVpHaVloY1dGUWttVzhEd1ZSbF9teTJKdXRweVk2VHF5SVB6eWxlalRqenYxRE94bng3X3U0QlJNc2U?oc=5)
 
@@ -490,16 +490,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Indiatimes](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
-
----
-
-### [Rheumatic heart disease: how a sore throat can damage the heart - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sore throat</span>
-
-<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0hOSDNNQ0E1MWRraWtvNjkxTGhlMnlCNHdXZ3BuMlpZbGVkeUkyZ1VwSXVZa09NdUJwMVFxX0swLWpJWFBJMG5yTU91UHdQbEg2S1lKOFAtUnhpOTNBQ0ZtOHFqUGc4aXpnVjhPcGlrVkUzMFlGTE9YbzB5ZEQxeHllWnVSUmQzRFlaQk1rTG96dW1NQ2gtRlpTU2M?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about angioedema. 11 articles, 1 related drugs."
+description: "Health news about angioedema. 10 articles, 1 related drugs."
 permalink: /news/angioedema/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>angioedema</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [New US patient survey finds lasting benefits with use of approved HAE drug - Angioedema News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpTc2JwamM4clEtZzNIYTg1eFl1ZU5sTGhPYVFfWmQwTlFKaGljZUhNMEJvdS16QWFuZndXQVo5MmJGR3ZLWGw1eko3UWszMGNaM3UyTkxFTEEtd0NKNloxNktFdzhVQVgwQWwyQXVxU0ZlbTF0TEVxN3pmNjgteUFmZ3Q0OVJaS1ludnlhZGdfVEFHNzkyVEU0N01pSXRpNGVTR2V3?oc=5)
 
@@ -109,14 +109,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5
 2026-12-03
 
 Source: [Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3FscW5JVVdlVEhta3BqT0R0Mmc4QmVSNG5pYUJyVl9wQmZMbk5KRldZWWFfVTNjdlBsSzE0eEJXaDVyMlMzLVlPQkFlanpUTWJ2RlZ4WW1pVWdvSHF4NU1IRVdMakRLdmhESm9fRkhjak85MVZWR3ZjUGphLUdfSnRCbDhXWWJURDhFUUVPTk0?oc=5)
-
----
-
-### [Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
-
-2026-12-03
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
 
 ---
 

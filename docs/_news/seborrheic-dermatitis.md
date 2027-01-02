@@ -3,9 +3,9 @@ layout: default
 title: "dandruff (seborrheic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dandruff (seborrheic dermatitis). 17 articles, 1 related drugs."
+description: "Health news about dandruff (seborrheic dermatitis). 16 articles, 1 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # dandruff (seborrheic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about dandruff (seborrheic dermatitis)?">
-<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>dandruff (seborrheic dermatitis)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “dandruff” and lists 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Why does dandruff increase in winter?: Home remedies to avoid and scalp hygiene tips to control flakes and ... - Bhaskar English](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlZ4V1NWUHdUSXZlcjJ5SHloOTZvZVF0ZTRvRDMwUElFUXVVd3lDY1VJWjBPS0tCNDA2X1o3aDhpcDVLNl9XRVdMMFZZM05BYk9nUHR1ODJGZGI3NkhFVm92ei1PQzZKY2ZCcDZ2bVB0Y0RiNDVQQWxoX0Y3WkFUMVM5U1oybEpaOXdzdmFBcmVYYkJsZ3NqMHJhZHo2V3Q0aEJvQW9mcXEzdnFHaXhkZXNfNko3azdaZkRYREhWY1bSAcYBQVVfeXFMTWgtSkxTcFR6TGUwNnRYUEFLcjN0NjNBLTJIM2w5WWdDcENSQ2xkU3FyZF9aSzFTZ3JIazVwTlU0VWlGTkRuNnN4VlljaTlfYTF5Q2ZfNHZoTlFmQTRBWnFicFBFWnpZSGItS2d1NU9KTHdHSEN4LVh3WGpVRzdsUDU2VlB2Smpza3R4al9qdERfNkY3aU5qQWdEZjllSk00R1lEYTd4NjN3bVVpb2FnWGtqSDNpNWl6RTZxZGQzVFdCUzhsenBn?oc=5)
 
@@ -157,14 +157,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 2026-12-04
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjJ6LUF6NTl0QTN4dTNBYjFrNXdPUnltejZXNEhfVmh3UHcxOVpiT0tDWXFRb1cyLXMzSW1lcDBtTkZCNUNReU9PS05oRTk0am5ONFZpbzdKUU0xRkdwdjN2OWRLVmxrZ19KNFEtbGFkckI4bjhmb1FUNGtOTXE4WEJuVEJ3WFJkOEhITldjTVd1TUN4M1BYUnZ1dmZLSEU?oc=5)
-
----
-
-### [Ask the doctors: Seborrheic dermatitis is a mild form of eczema - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVZmMU9yNWN0UTJuNE42WV8za1ZWdW1OMTJkODhYbUgwN0ZBLXlaN2I2NU5WU1VpaFRDcXh0YWZCMXJCaWxXOG95eVg1bWtqdkZGbm5yaEtrN2F0OXJKYWtyWDVmbzFLa0xkUWhBMGN0bkVzQnBOdVY4ZXZ1WHhBS25pcHlwbXViT3VMc1luTHhDOGZlNXpzdXdLYm9oUQ?oc=5)
-
-2026-12-03
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVZmMU9yNWN0UTJuNE42WV8za1ZWdW1OMTJkODhYbUgwN0ZBLXlaN2I2NU5WU1VpaFRDcXh0YWZCMXJCaWxXOG95eVg1bWtqdkZGbm5yaEtrN2F0OXJKYWtyWDVmbzFLa0xkUWhBMGN0bkVzQnBOdVY4ZXZ1WHhBS25pcHlwbXViT3VMc1luTHhDOGZlNXpzdXdLYm9oUQ?oc=5)
 
 ---
 

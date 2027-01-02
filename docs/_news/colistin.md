@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
@@ -251,16 +251,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVV9sMkZU
 <span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjlXN3Rpb1VjSUVEb3FFNkQzek1jT1Z0R3NQWWxrVkNtRjFrRlRVTWhDbnFtN0k3cDIzSDc1Z2U5MFVoWUppRGo5Y2tjNExCVHBfeHp4TTR1cWxHS3NONWxITGtZRkZQQklaT2RGT3dCdV90WXBVZEw4NFRVSDhkTTFrcl9EazFPenFnMi0yeTRkUWJCZnFKZHR6ZHpfLUUzRVNoSXp3bUFsZnUtdVpZOV9sa29QeThMYVpTbw?oc=5)
-
----
-
-### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chronic rhinosinusitis</span>
-
-<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 
 ---
 

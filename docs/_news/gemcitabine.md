@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Gemcitabine?">
-<strong>Gemcitabine</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
+<strong>Gemcitabine</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Gemcitabine with the latest 
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Johnson & Johnson to pay $5.5B to settle baby powder ovarian cancer lawsuits](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR2NaMDNTVUtZZ2FrTkZ3WkpJbVBwZ2dYdWR4V3FncEExZmVYbG42elV4TWljSXpNOVZMa1hwdzN2eDZ2cmtZQnQ4ZlZZWGtTOU0xalN0YlR6eHdOZkFwbk1ObC1sd29YVWt5cUJRSzR2WmxXanhsRWE0cjU3TGNKa2k4b1VKVnktMzBtWkJBOU00c0RHbjJ0bnNldjY4elVRSm96ek5odlpJU29GUmJ6dGYydmhkYUxwZGZTWjRVOWZfZVQxaG9ZZGZyY3NhVjlTd0xpWFFIdEhBUF90TXB1NXVZV2cxZlB1RUE?oc=5)
 
@@ -269,16 +269,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUUw
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGNoZUlzblRyTkx5SUxKZ0gxS3dYOXlkaXVEM3U4N2dYZmpzd2c1cmVyS3p6c3JRMFFteEtsSTRBYU1SM2dOQjhOdHhPc0dYanpIOGJ5YjFreDhYaU5sOWxoWWZESGJWdHQ4OUxmZmRtV0NfOUxuaXAwUkpLWklnUlJuckk1VFN3eHMybzV2ZFB2ckZFSnVkZXRJZk0zb28yWkRPOGRyb3oxUnlnd2x6MDlvd0hEZW1Cbmc0MXRDNlJEOXc?oc=5)
-
----
-
-### [HSP70 targeting as a strategy in CARM1-expressing ovarian cancer - BioWorld News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTE0U3M1Tmd5UDJIRTRVLTU2SWlKQmg0Rk91MkFycEpDckx5VjdGSndoNF9vWmI0NDFiUnJHZktNMlJNLXdYUFNRbG1RYUZDVGtMd2xwcGpzVlBQQ2VEblhOS3lhbnF4d082SDZVVkhUdFNtOV80anVyZ2U4QnhYeVM1a2NsbDZXZGIxaExlLUVlTmpPV20xUUc5eG1SZ1oxTjlnTG9zNEo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTE0U3M1Tmd5UDJIRTRVLTU2SWlKQmg0Rk91MkFycEpDckx5VjdGSndoNF9vWmI0NDFiUnJHZktNMlJNLXdYUFNRbG1RYUZDVGtMd2xwcGpzVlBQQ2VEblhOS3lhbnF4d082SDZVVkhUdFNtOV80anVyZ2U4QnhYeVM1a2NsbDZXZGIxaExlLUVlTmpPV20xUUc5eG1SZ1oxTjlnTG9zNEo?oc=5)
 
 ---
 

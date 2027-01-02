@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li class="indication-matched">common wart<span class="indication-tag">📰 wart</span></li>
+<li class="indication-matched">common wart<span class="indication-tag">📰 warts</span></li>
 <li>post-infectious neuralgia</li>
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [College football has its warts, but the playoff gets one thing right - New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
 
@@ -191,16 +191,6 @@ Source: [DutchNews.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJo
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [EcoPortal.net](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 ---
 

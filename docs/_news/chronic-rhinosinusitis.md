@@ -3,9 +3,9 @@ layout: default
 title: "chronic sinusitis (chronic rhinosinusitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic sinusitis (chronic rhinosinusitis). 4 articles, 3 related drugs."
+description: "Health news about chronic sinusitis (chronic rhinosinusitis). 3 articles, 3 related drugs."
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # chronic sinusitis (chronic rhinosinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about chronic sinusitis (chronic rhinosinusitis)?">
-<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>chronic sinusitis (chronic rhinosinusitis)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “chronic sinusitis” a
 </ul>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
 
@@ -55,14 +55,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FO
 2026-12-07
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
-
----
-
-### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
-
-2026-12-03
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "vitamin D deficiency (obsolete vitamin d deficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 4 articles, 1 related drugs."
+description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 5 articles, 1 related drugs."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # vitamin D deficiency (obsolete vitamin d deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin D deficiency (obsolete vitamin d deficiency)?">
-<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œvitamin D deficiencyâ€
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Winter months bringing vitamin D deficiency's: Aspirus Health recommends supplements](https://news.google.com/rss/articles/CBMi7wFBVV95cUxORWFIUkQxaTZ4dkFseW5rY2FCZU9hdjRTOGs1VVBaTk1qZ0R2SnBNYVhZMDdtVnIwX2FUUmpnd04xODVRVEVrR2xhT3R6STBvNllhX0hrQ1JiVEl0a3JsQ0gxVHoweXdxY1dBcGhvSWsxRVN6TlNUeU5Tb0V1TUxwRDRjUm1nSENHcGI1RG05T1BvT1d5blpVREpFWGpqVUltTHJ3THhDN2tMUzVobFJETnNhNUNqc3MzN2pqaE9QS29hdk9yRjIzYTlXeU1jZzNZUExtY0UzaWl3T0xHNFVQM0tMTTVOaTYzS01ybWl1QQ?oc=5)
+
+2026-12-30
+
+Source: [WAOW](https://news.google.com/rss/articles/CBMi7wFBVV95cUxORWFIUkQxaTZ4dkFseW5rY2FCZU9hdjRTOGs1VVBaTk1qZ0R2SnBNYVhZMDdtVnIwX2FUUmpnd04xODVRVEVrR2xhT3R6STBvNllhX0hrQ1JiVEl0a3JsQ0gxVHoweXdxY1dBcGhvSWsxRVN6TlNUeU5Tb0V1TUxwRDRjUm1nSENHcGI1RG05T1BvT1d5blpVREpFWGpqVUltTHJ3THhDN2tMUzVobFJETnNhNUNqc3MzN2pqaE9QS29hdk9yRjIzYTlXeU1jZzNZUExtY0UzaWl3T0xHNFVQM0tMTTVOaTYzS01ybWl1QQ?oc=5)
+
+---
 
 ### [Correcting vitamin D deficiency could reduce cancer deaths by 13%, study finds - Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5)
 

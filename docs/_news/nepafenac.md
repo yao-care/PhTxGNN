@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L1</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">eye disease<span class="indication-tag">📰 eye diseases</span></li>
+<li class="indication-matched">eye disease<span class="indication-tag">📰 eye conditions</span></li>
 <li>optic papillitis</li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>seborrheic keratosis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [More Evidence Linking GLP-1s With Reduced Risk of Vision-Robbing Eye Diseases - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZUdWSUJuclpHNXFlcEJjT0xZOFlTeFVJV25oNWhlYnoyU3Vsay1tdmExMFpoM2ZIRjBlQ1dqYk5rRkZhTDlLcTBZaU5nUEJ6NnpZR2kwOUFFZHUtSHdOa0VEbmhIbEhXTjdzT3dvT1BUbWJNRDkzLXU4cUF5TFNSVy1IMTRHTlNBc0hNZGRzNW51YjZtQWVsRnE4T29kQTVwcVBaY3UtUzdacTI5TnkxOUwwc09Zb19KQWNHZWdjb0M4elJsc0VaVDJWMGJJZi1ZNkRzYkpFOFU?oc=5)
 
@@ -451,16 +451,6 @@ Source: [Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN
 <span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L1)</span>
 
 Source: [Leeds Live](https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0JmSkktcGlubjM5VWJMLXFIQWNEY080SXJpbldtdzZZSDhBZVRJM0J1T1pDUmxRNVd5OXp3WkE5YlhfR1hmOTNLVHVWZnRpZEN3cTFjNDZkMVBXZDFDOWN2VnBzS0hTVmFjZmk2bTJpNzZxRGg4clo4VjZBWS1Id2ZqcEXSAYoBQVVfeXFMUFNFMlRPUlFTNzVONWwzU1ZadnFZZlR4WEZheV8tMVZaTnZJYWtwNW0xeWxBMU5sdXg1bFRpSC1IOVBfbjRZT1IwcWhYOEhJa3JRRkxGN2VhQlFETnlYUGJPR0c1R1poMnZvV2c3cV9sZXBPMVpGYUdFZHNDakN5U25nTG5yVmVUREt3?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">eye diseases</span> <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L1)</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 
 ---
 

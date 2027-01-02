@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Itraconazole. 1 predicted indications."
 permalink: /news/itraconazole/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Itraconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Itraconazole?">
-<strong>Itraconazole</strong> currently has <strong>18 news articles</strong>, with 1 predicted indications.
+<strong>Itraconazole</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Itraconazole with the latest
 <p><a href="{{ '/drugs/itraconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [A Spring In His Step: Tackling Thrush By Addressing Contracted Heels - Paulick Report](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmp4WkU0c3NXUXBuVFZjX1pHWTFmcVdpbEp0LTdwZXg0VURjSmlmTVVVLXVORGdobEZZY0FTWk5ocjc2U3oxV3Z2TERnMGxQQlhqMVgtbU1jWGkydjRsTDU3ZTR0RENWZEh0TTZOSUhWZGRNLU1NRHRwUm16aTNWaC1TUmZMbWNqcElhckczRDJqalY1YnRZWFhJZE1MNndSb0dXOGRVVlZvTkU5bldkd1N3OA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [Paulick Report](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmp4WkU0c3NXUXBuVFZjX1pHWTFmcVdpbEp0LTdwZXg0VURjSmlmTVVVLXVORGdobEZZY0FTWk5ocjc2U3oxV3Z2TERnMGxQQlhqMVgtbU1jWGkydjRsTDU3ZTR0RENWZEh0TTZOSUhWZGRNLU1NRHRwUm16aTNWaC1TUmZMbWNqcElhckczRDJqalY1YnRZWFhJZE1MNndSb0dXOGRVVlZvTkU5bldkd1N3OA?oc=5)
+
+---
+
+### [Elderly woman with broken hip and pain at Water Thrush Rd, Clover SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSElGSTlST0QzMXVwTDBZVGg0bTlXVGdhZXA5YlZhcWQwNHJMUk1zLWhZczhJcVVRbjFDcTNyMXVKaEpBZkVzbHNlU3pnbnRDOFQtTU5hdjI5czZnVWxZaUFycXM5Ynltcmx1UFZZb2F6Ykt3Nmd5dERJTzdzeWlEQWNnNU8xUTRoSXppVXQ4c1FvTnM3R0JWQkNQN3EzWkNTVms5ZEtYVzY3WlEtV1pSemFGOU12SG1FMnU2dmR5eVRRd1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSElGSTlST0QzMXVwTDBZVGg0bTlXVGdhZXA5YlZhcWQwNHJMUk1zLWhZczhJcVVRbjFDcTNyMXVKaEpBZkVzbHNlU3pnbnRDOFQtTU5hdjI5czZnVWxZaUFycXM5Ynltcmx1UFZZb2F6Ykt3Nmd5dERJTzdzeWlEQWNnNU8xUTRoSXppVXQ4c1FvTnM3R0JWQkNQN3EzWkNTVms5ZEtYVzY3WlEtV1pSemFGOU12SG1FMnU2dmR5eVRRd1E?oc=5)
+
+---
+
+### [Ugly Sisters Navicular and Thrush and a horse called Turmeric – it’s vet panto time again (oh yes it is!) - Horse & Hound](https://news.google.com/rss/articles/CBMickFVX3lxTE1DVTQtY0RtcFV0TWxoWm5Nd0FJOTZick1oSDNfaS1HOWZpdnpBUEJrRC1zeUxZNnBGaTJDSWM1enZIZGZibk16am5JUzF0SUx6VW5Kb1NOZWZQX0FkcDlGaUNDbm1MYUdXZzVZZ1BOazVWdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [Horse & Hound](https://news.google.com/rss/articles/CBMickFVX3lxTE1DVTQtY0RtcFV0TWxoWm5Nd0FJOTZick1oSDNfaS1HOWZpdnpBUEJrRC1zeUxZNnBGaTJDSWM1enZIZGZibk16am5JUzF0SUx6VW5Kb1NOZWZQX0FkcDlGaUNDbm1MYUdXZzVZZ1BOazVWdw?oc=5)
+
+---
 
 ### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 16 articles, 1 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 15 articles, 1 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Oculis Reports PREDICT-1 Dry Eye Trial Missed Primary and Key Secondary Endpoints](https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1ZwMnY4anY1TFdzejlsUnpFVms1NzNpajJGRWg2VWVYdkJqRFZpeHBhSC1KTXlhM19zNGFsZ2xUWjluQkVvSVJPejc3cjBVTFlQZ3ZUc1FOU3V6M1NSakx0M1RPN1hPSTI0U0xrRjZMVnRMcm1DNDg3RlRkUUMzSUF6VnRVQk1YMUJLeUNBYW1OMVhsYVFsX0pBQmU3RENjWWVBWHZFN053OUlFWHliUERkOGU2dlpXWkc0MUdpb1pOUENuZEdOUEpmWHN4dw?oc=5)
 
@@ -149,14 +149,6 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZ
 2026-12-08
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjhiaXlhbDFUUktrcnJJR216S0gwVmxwanNXWnpQMl9DcVp5SE9fQld3U3Jjam5MM3V0bXdXTGRKNDM4WGx6elFPd2ppNWlhMVVSLVdGVGtsSHhpSlNCWTdjMnVZa3laTlY3WlZPQW1mX3o5THdyNnZERDN4VzBlaGVtdkt3Z2NCX0QyRlBITDdZYkkzSjdqRW9YZFA4aDJ0NVlqTU5BNEpVdUpCTC16Tm9RTW5pMlZHM2phRWpMSGtKZDlEdm8tNjM4YTdaZDNZcmRHMnNSWTZjTk9qel9uN191ZktZZHMzTEttWUxKN2NHLWc0Q3c?oc=5)
-
----
-
-### [Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
-2026-12-03
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
 
 ---
 

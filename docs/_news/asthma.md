@@ -3,7 +3,7 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 16 articles, 1 related drugs."
+description: "Health news about asthma. 15 articles, 1 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Is The Asthma Drug Xolair Safe? - Top Class Actions](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbF9aeXZWbHczMWpmMzdaTjVJc1diNTFUMGJwNkhERy1tQ0NyZVhiVXE0bTRBS2ttQWxPbTJNNUdiTWZYeWtNaFJEU0RYMEpib3VmZzhKVE1KV2lFdmVLV3k3SFRwY0ZhNUhuOFp5R0hRT2Y2MzJuUDVfMTFLNU9MQ3RjN0QwRjRTZE91Q0d3?oc=5)
 
@@ -157,14 +157,6 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yY2lF
 2026-12-04
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZ1lONUxCcjNmOHE5UVFacVpyOWhVRDY0NG1VS0pwU1hfMVBscW1rX0pfb3M2SjNqQzI0MXBuc1VEc0VlRW1BWnk3bTZYUnJ3allQM3gwNWNnSWtoUHIwUHN1R2JiWWVIdEE?oc=5)
-
----
-
-### [A genetic test to assess asthma risk will become available in Belarus - Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
-
-2026-12-03
-
-Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
 
 ---
 

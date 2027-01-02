@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 49 articles, 3 related drugs."
+description: "Health news about glaucoma. 47 articles, 3 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>49 news articles</strong> and 3 related drugs.
+<strong>glaucoma</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (49)
+## Related News (47)
 
 ### [Glaukos Should Beat Glaucoma Tech Countersuit, Judge Recommends - Bloomberg Law News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG51SW1FRzcydXZFd1ZGVDhsdldpc3FZdGFVMDlIZnRubllxSlFmXzZXcHU0VEdZSnYtRXhIc2s5Ty1Pdk9JTExiQ3pucmNUeE5yNWhuaU52NlhoT3F1UjcyNHlINFJVNXJGUUdHVmRONHFKSXBJdWZOTzRWTXNtOUQycGlLR2tRZjgteV9xM0ZSSjNmTnhIb0ZjVEhDTDVv?oc=5)
 
@@ -414,22 +414,6 @@ Source: [Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ
 2026-12-04
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BBX2hlVERLMks1VE5hVml1WmxTQmg5QVJkRmJZdkx2UWxBUk9pS3pjN0xJZnFIRHl3UW9IQTR6dlJyQUdsSkpnTnNlQkFMT0FDelBBZ0JCZmJQRm55MTFHd0xrRndtdmZwLWt3dlF1b2dfT3JESVM0QlNJTGVpN2c5OS02NzE4aDEzeUNEeU8ycjlxX0dKVzFXSG9mY1JVM2hvZFd4cGV3OFVFa1BYUURn?oc=5)
-
----
-
-### [Taquiela Wright turns a glaucoma diagnosis into living art - Rolling Out](https://news.google.com/rss/articles/CBMiekFVX3lxTE1VR3dkMzZoOTBhMWFib1pkakpoMUVhcmczYXpFV1lXc193RWNCVzI3MWVmZUpET3BXbGpqNzhROXFOQy12Sy1GUlhRd0hrZnVkZGdtOUM1VjBGWFpGdXlNZTNMY1Z1aW1LRXlxekZNalpDdUN1WW1IX0J3?oc=5)
-
-2026-12-03
-
-Source: [Rolling Out](https://news.google.com/rss/articles/CBMiekFVX3lxTE1VR3dkMzZoOTBhMWFib1pkakpoMUVhcmczYXpFV1lXc193RWNCVzI3MWVmZUpET3BXbGpqNzhROXFOQy12Sy1GUlhRd0hrZnVkZGdtOUM1VjBGWFpGdXlNZTNMY1Z1aW1LRXlxekZNalpDdUN1WW1IX0J3?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 
 ---
 

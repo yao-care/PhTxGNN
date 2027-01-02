@@ -3,9 +3,9 @@ layout: default
 title: "drug abuse (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about drug abuse (substance abuse/dependence). 40 articles, 1 related drugs."
+description: "Health news about drug abuse (substance abuse/dependence). 39 articles, 1 related drugs."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # drug abuse (substance abuse/dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about drug abuse (substance abuse/dependence)?">
-<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>39 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “drug abuse” and list
 </ul>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Drug abuse and galamsey threaten Ghana’s future – AG pastor, Rev. Akolbugri](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEVTWjVRSVNhOTFiZS1vR0RLdS0yWUg3VGQ4eGppQ01jM09QWDY3QkZyZHlRRzQ1WGxBdjZvUVFwX1F1RHJOOWduRGFhVDB4VjBEQ3NTaWpPOFIwc0dqOExmZ041SVQtckhRUE5FaHlCU01vMlBULUpBTEY5dUZGb2tTMEtpdkJBRERRZ3BHMzQ1STBkRUd3NFFFSHNvSGpI?oc=5)
 
@@ -341,14 +341,6 @@ Source: [The Nation Newspaper](https://news.google.com/rss/articles/CBMifEFVX3lx
 2026-12-04
 
 Source: [Independent Newspaper Nigeria](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWtyR2JXZzhsQS1tNTUwUTR6Ul9oTFRnYlFXUHlfNzhvZktZaW9yZFk1VTVJZHVpaEhIZlJ1Y3JpaHZwRjllRXYxanNhYWNOenJnTENXS0J0d3czR0liRnNGS19MWnZTT1ppX3BJdlA5cmtWZDNmSjU2QWdZc2JMalFnaGpEZWpGalVieVNhRUhyVHZjWXkySzlmYXpJMG9ZN3BVV0JtekJDLUwtSnplSnh4YkNiWDVpVVdKd1lpWnBnNTdsX180ZnZtMjdPc00?oc=5)
-
----
-
-### [Former Celtics Player Talks at MHS about Substance Abuse Prevention - Newport This Week](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFg2SUppQXViVHV4aWtxXzNhUU8zVEdORHhITXFXM0QwRVphRkI5cXNMYjZCbTR1bElXOGJ5T09sRFBrME9leEQwTWhQWDREeVJVNlNPc0lGNlg3Z2E5Sk52YUlQdHpYNktkWmRwUzVsTXhwM1dnbGtsZXJzT2R0Q1hBRUkzNE1tYkVyVU5sc3JTVnI5WkFGQ2h0QWtNYzNQYjBuWnM4clNQbE95Ymc?oc=5)
-
-2026-12-03
-
-Source: [Newport This Week](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFg2SUppQXViVHV4aWtxXzNhUU8zVEdORHhITXFXM0QwRVphRkI5cXNMYjZCbTR1bElXOGJ5T09sRFBrME9leEQwTWhQWDREeVJVNlNPc0lGNlg3Z2E5Sk52YUlQdHpYNktkWmRwUzVsTXhwM1dnbGtsZXJzT2R0Q1hBRUkzNE1tYkVyVU5sc3JTVnI5WkFGQ2h0QWtNYzNQYjBuWnM4clNQbE95Ymc?oc=5)
 
 ---
 

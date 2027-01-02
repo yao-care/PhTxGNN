@@ -3,9 +3,9 @@ layout: default
 title: "toxoplasmosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about toxoplasmosis. 5 articles, 1 related drugs."
+description: "Health news about toxoplasmosis. 7 articles, 1 related drugs."
 permalink: /news/toxoplasmosis/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-02
 ---
 
 # toxoplasmosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about toxoplasmosis?">
-<strong>toxoplasmosis</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>toxoplasmosis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “toxoplasmosis” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Toxoplasmosis identified as the leading killer of lemurs in zoos - Ветеринария и жизнь](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGNWNlVESm11aEs2ZHVIS3NMdVQ1dy1IdlpSNk9CMVcxTFFKbGp6aGxwQVE2X3R2VkpVc0toV2xWTXZfYWk5NTVRcDJuaTdIT1dtSVFzRnA0VHVnSVI1NkFvUWRER3A2aF9NMG9mUy1yRHhPSXB3RUVtT3JmV1dMUXZQRF9NRTBkTXVtVHBsTVFBWjNObXh6N1lBY0lQZWs?oc=5)
+
+2026-12-30
+
+Source: [Ветеринария и жизнь](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGNWNlVESm11aEs2ZHVIS3NMdVQ1dy1IdlpSNk9CMVcxTFFKbGp6aGxwQVE2X3R2VkpVc0toV2xWTXZfYWk5NTVRcDJuaTdIT1dtSVFzRnA0VHVnSVI1NkFvUWRER3A2aF9NMG9mUy1yRHhPSXB3RUVtT3JmV1dMUXZQRF9NRTBkTXVtVHBsTVFBWjNObXh6N1lBY0lQZWs?oc=5)
+
+---
+
+### [Two Toxoplasmosis Cases Show Unusual Deposits Along Retinal Vessels](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEVaM1c0d051R0FUdENFczBUWEFzYXZtZFhLZTVORXEwanh0dXZWUzY0dkRySWpYeVBzTjU0UVJsSV8xakowV29fcGMtX1pZT2REWjlMRXZsTmdtWnAwTF82eTEwTzgxS1BXWE13MzNvMUZSWmg4eFFzb2JzX1JYM1g4OTNZbTQ2bHEyLVRnM0kwbjl2MHFF?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEVaM1c0d051R0FUdENFczBUWEFzYXZtZFhLZTVORXEwanh0dXZWUzY0dkRySWpYeVBzTjU0UVJsSV8xakowV29fcGMtX1pZT2REWjlMRXZsTmdtWnAwTF82eTEwTzgxS1BXWE13MzNvMUZSWmg4eFFzb2JzX1JYM1g4OTNZbTQ2bHEyLVRnM0kwbjl2MHFF?oc=5)
+
+---
 
 ### [9 of 11 Men Who Ate Undercooked Venison at a Wisconsin Cabin Weekend Came Down With Toxoplasmosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUXMwU0VfdUt3Q2dmdmtlVGZTVkx5ZDRkQkdTQm9pZWxjYzlZd1gyNlBndU9yUU1nRnZ3R0p5X0pLMnZhT2hIUGRMTjd2SUpMQkc4aDBYdC1LX1o1RDdnTHBFVTh0WV80TVRtTGpYaWg0QmZyT0lHOWNCWXRmZURNd0lHUm5UUl84VmZDeE5QOVlmNlFKNnJVaGxCcFFvVV9OVFhtZTJJaFVZYV9VTGpBcHdSM1hqNXliWmRCQkhhRUM2M0kyRldLRU8tcTBVYm5mRGRkWVdicEdPOWhpQU9vaW9iSEFtVWRRaGJfZkdtS19sRmJYTkE?oc=5)
 
