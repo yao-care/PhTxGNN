@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (46)
 
 ### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
 
@@ -501,16 +501,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxOem
 <span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
-
----
-
-### [JD Sports takes Mary Fowler, Gout Gout and a trans-Tasman all-star cast off duty in new Christmas campaign via Andpeople - Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
 
 ---
 

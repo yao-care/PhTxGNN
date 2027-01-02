@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>49 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Is The Asthma Drug Xolair Safe? - Top Class Actions](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbF9aeXZWbHczMWpmMzdaTjVJc1diNTFUMGJwNkhERy1tQ0NyZVhiVXE0bTRBS2ttQWxPbTJNNUdiTWZYeWtNaFJEU0RYMEpib3VmZzhKVE1KV2lFdmVLV3k3SFRwY0ZhNUhuOFp5R0hRT2Y2MzJuUDVfMTFLNU9MQ3RjN0QwRjRTZE91Q0d3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbF9aeXZWbHczMWpmMzdaTjVJc1diNTFUMGJwNkhERy1tQ0NyZVhiVXE0bTRBS2ttQWxPbTJNNUdiTWZYeWtNaFJEU0RYMEpib3VmZzhKVE1KV2lFdmVLV3k3SFRwY0ZhNUhuOFp5R0hRT2Y2MzJuUDVfMTFLNU9MQ3RjN0QwRjRTZE91Q0d3?oc=5)
+
+---
 
 ### [Sore throat, may kaugnayan ba sa lagay ng puso?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3hSYWtTQmNDT0hjQmlRMEo4OWh1QjV0WVF5RHNJemE4N09zelpnbXVGMmRvSUNtUjFRNGVQM0FRekFPa1BXb0tzUktkTmVyRkFqWFlwN3lySG9MNVF4THdmSy1JNTRvUUpqalRjaDZBUmJHUC1GSmFteS11SlBWUXRrTXRQQnJ5OG1B?oc=5)
 

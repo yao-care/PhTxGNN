@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glucagon. 1 predicted indications."
 permalink: /news/glucagon/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Glucagon News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Glucagon?">
-<strong>Glucagon</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Glucagon</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Glucagon with the latest hea
 <p><a href="{{ '/drugs/glucagon/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Anxiety Linked to Increased Irritable Bowel Syndrome Symptoms](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+---
 
 ### [Cardio-Renal-Metabolic Protection With Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists: Bridging Endocrinology, Nephrology, and Internal Medicine in Type 2 Diabetes](https://news.google.com/rss/articles/CBMipwJBVV95cUxQY0lGSGR4UF83Zk1Ca093c05HNDJ1NEEwRmJVX3Jmam5xOGUzS1NIQzFvLVdnSDRyYS1TOWZVdHBMVWpsVDdySFFXd1VhN3pWc1ZFRlN3cGZQUVoyWmQ3akVkNEFXLWw2MWk5cXA4eURNTUstWjA4MEptUFdZYTlUMHhPMjF1aTNOdUNtd3g5V3dQcmgtOGs2eG1SY2U1anJQZ25qeXF4bHYxU25KN3RtUndqRkRaUWFaWGlqMWRST1ZrdGF2VU5QdHZhTnc0dlJkRmI4WDVPOE1CSTRXa21kV0RRTExETnJSWVdTWFNjb0RLSlBITXo4ZFAzWXp6UDJ1U3hnaXAxOEV4NzFNUVg4Z2YzUlZ6SWIyZW9MTlFhUDRaUG5qQjRr?oc=5)
 

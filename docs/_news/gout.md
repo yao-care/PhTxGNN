@@ -3,9 +3,9 @@ layout: default
 title: "gout News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gout. 17 articles, 5 related drugs."
+description: "Health news about gout. 16 articles, 5 related drugs."
 permalink: /news/gout/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # gout News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about gout?">
-<strong>gout</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
+<strong>gout</strong> currently has <strong>16 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “gout” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
 
@@ -168,14 +168,6 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS
 2026-12-16
 
 Source: [HoldtheFrontPage](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDhqVTYxZDFQdUEwaFplc3NtX0xXWVpXQnBPY3Y5SWtyNHBsODlJakdTdVFOSDBkb3pEcE5IcDZneEtNekRkTUhTM0hoUFZLZG53VXM4b1hsZzVaLUliUFlHS3RVS2dTYUk5OEIwc3I4WTVUbkFudXVqdlZ6SFROLWpZYWFGdw?oc=5)
-
----
-
-### [JD Sports takes Mary Fowler, Gout Gout and a trans-Tasman all-star cast off duty in new Christmas campaign via Andpeople - Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
-2026-12-03
-
-Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
 
 ---
 

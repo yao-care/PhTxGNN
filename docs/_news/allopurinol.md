@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
 
@@ -401,16 +401,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBocE9
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMV9PM1hsaDVIWklJRmI0eWp0Z0VTbVlpak9ORVlDUDZ4Q05tRURrQkRkNXlfN1BTUVgxMk5BYWFOaWtuUE5UY1UwZkJXaWVOYjVkRkdKVlRLU0RSNzBRZVFheVhMQnFONFRVb05qZkUyUF90TWtFR18tektBWUpaRjNGQVFFaWw5VlAxN2dkejZBeVVXaFY4b3pzZ0VPaEctQzBReHhaZWR2TXZpWTBxekd0eWYxSF9Pa1VsMGplMC1veXVCdDZmWV8wVUpEN2J6clh6SmRrWVlqX0E?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMmYwT19QUHc5cFBpSjlHcFVEckJwUWs2dzdPVnJXbVpDSEt5QmdIZ0YtOFJGWFRtMWRrcThYU2FvQmpwR255YTVzUG45RFNWTFZmbjBiaENOenJJY0VCTk9ySVp5T3lrdy04N24tQ1FSWUtEcEE5U0hGbVlJMmZJZE5qOFB0OHVWSDFIeTJ5OTlocE1NR0NwZDN1Z0tMQy1QMkM5LXk2aDZSekRyVEtvaVpMTm9WZlc0ZnRYQXU5R1RsandxRVZUTHJseTRZUVdYaGtodHZLeHZ3Qmc?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObEZRelJPTWh2NzZYbjZfT3NHekxaRUFoRS1vcFpmZEw3RDZuNHUtVFZ1UmM4RW0wMW1CN1l3UGNXRjFDcWo4c2dBVDFGcVg5eUxsZkY5VGRZWDFSSVdCZkdUQjBlZDZOZnVtMW5WQzdVYXlHSS05Smt5QXVnT2NWQzhsQm9BQXE1VDc0MWhjN1V6MHFob1VoMXF2ekxtS0ptSjNZZTNJaTNDTXotYS15M0JxcUtXZTgtUFVsS2dDVDB4YzVta2dWX2dfNERzM1BzeVpzQmtpcXNDTVE?oc=5)
-
----
-
-### [JD Sports takes Mary Fowler, Gout Gout and a trans-Tasman all-star cast off duty in new Christmas campaign via Andpeople - Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → original (approved) indication</span>
-
-Source: [Campaign Brief](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTJCbG03V1hkZ2RiVWVETk1uQXRMOU1ZQmdzR2dWVklHTmxSbHJKZUEyZTF4MXR4UndJNnNsUnFGQS1UeVd6WllvUUc3SlB3eWVpVlZYbkxPLUJ5VlNVcjZCLTEwdXA2MWJyRVIzLU9mczQ3S3dQa0o0bXpUTVFqS3BxbWdmaVFfUzFpQk5UN01qY2xGTGgydlRrTVJQUnROUDYtMGpndDNJNzRVSXpEaWlDektaWGkwbExGQndoNTA3UG0zQ0VkQk11R3BQRm9ITUFvdDlBcEM5a2JNN3l3?oc=5)
 
 ---
 

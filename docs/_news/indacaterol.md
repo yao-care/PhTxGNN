@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (45)
+
+### [Person suffering anaphylaxis with breathing difficulty, San Francisco CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmNKTjdIS0NKU0s1TENqTFlwNGdTdnUzZkpUSDV3UnZabUotZ2xqLV9nUmF5VlNXd3BCR2x2THNNMHhKVTFoUmVCb2FSbFpKclpybXdHTE5KMG5yTFFoTEhjYjdGMFR1bXMyUUpOWE11REJ0SkxWOVVVY1IySGxCNWpXcFRIRUNNRzJwcE1vWExDcVpHaVloY1dGUWttVzhEd1ZSbF9teTJKdXRweVk2VHF5SVB6eWxlalRqenYxRE94bng3X3U0QlJNc2U?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmNKTjdIS0NKU0s1TENqTFlwNGdTdnUzZkpUSDV3UnZabUotZ2xqLV9nUmF5VlNXd3BCR2x2THNNMHhKVTFoUmVCb2FSbFpKclpybXdHTE5KMG5yTFFoTEhjYjdGMFR1bXMyUUpOWE11REJ0SkxWOVVVY1IySGxCNWpXcFRIRUNNRzJwcE1vWExDcVpHaVloY1dGUWttVzhEd1ZSbF9teTJKdXRweVk2VHF5SVB6eWxlalRqenYxRE94bng3X3U0QlJNc2U?oc=5)
+
+---
+
+### [Person experiencing anaphylactic shock in Toledo, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkhFbnNHVE83aWhrbUZSeHRKblU5TkFtZXdPX25OOGduTU45RVk2ZjV3blpaTFZVTjExVDRkZi1kLTlCUG9rZHMzdnhLZTdzTGV3bzVmRlJzU3ZJZXRXZG1KWGlkTHhCUXlPTlVCdVhfQi1xYXJ4NmJkb2VGYmpvQWg0R3JkZEZjSzZVc3lLWDlFazZUazlIVnZNeEVXdWdzT29OUEYwci1CaU1ONGQ4dXRnNTUyOEE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkhFbnNHVE83aWhrbUZSeHRKblU5TkFtZXdPX25OOGduTU45RVk2ZjV3blpaTFZVTjExVDRkZi1kLTlCUG9rZHMzdnhLZTdzTGV3bzVmRlJzU3ZJZXRXZG1KWGlkTHhCUXlPTlVCdVhfQi1xYXJ4NmJkb2VGYmpvQWg0R3JkZEZjSzZVc3lLWDlFazZUazlIVnZNeEVXdWdzT29OUEYwci1CaU1ONGQ4dXRnNTUyOEE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWprX1pXa2lONlI2RkVTZm5Xc3Y3b0hpV2V0ZEJQNFBGdTRlVFNubHNUcEJidmh2cWdRdlM3dzQtdjd6WGJUQ1FjNzlIcDJaQXkzb2lqa1Q2NVJCVDNMNWxORlVkWEZiWS13TGFlcGlRZEFvVmZhRUEtZnJqTlB6RjFUYlNTT3lpcHFBdXdHeXlMU2xFcjdVMU9CbjdYUWtkd3VLc2x5a1lsVVlnMVJlSjVwRS1DYnc?oc=5)
+
+---
+
+### [Person in anaphylactic shock at Willowcrest Apartments, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd3Y0cHJyb0JpYXlaYURIUmpRUDEtbllTcDlwbnh1eTJfSF95UG9icm1HUEZtT3V1OGdnbXBkTG94N1Q5U3hXSTk4UHI1RDViRlhyQ3hTalhZWmpVOWlwREwycWswSktEUUNrc3pfLTZiSTRUSDl2WUhYRnRWZmE2a2JMZTlTeFV4bXdQUXhCT1FDak1iMnoxbkU3eWZjcGY0YjMzOHpyb2I2dExzS24waktxZlg0RVhiYjhJWDI2RDJGMFNNa2c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd3Y0cHJyb0JpYXlaYURIUmpRUDEtbllTcDlwbnh1eTJfSF95UG9icm1HUEZtT3V1OGdnbXBkTG94N1Q5U3hXSTk4UHI1RDViRlhyQ3hTalhZWmpVOWlwREwycWswSktEUUNrc3pfLTZiSTRUSDl2WUhYRnRWZmE2a2JMZTlTeFV4bXdQUXhCT1FDak1iMnoxbkU3eWZjcGY0YjMzOHpyb2I2dExzS24waktxZlg0RVhiYjhJWDI2RDJGMFNNa2c?oc=5)
+
+---
+
+### [Child suffering anaphylaxis near Marlowe Place, Oak Park MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHZoNk02a28xVlJSdW9mV2xsNWVuYnFzdS1SYlhHbFV1bFhqZmRJWWFJY1JhTDd4VWZhOHp4WnRiNmVraEtZWDRUUm1ZSG5tZXZMcUZ0dUR0aW1CNnFzajBBZklDbDBDY3R1Snh2bGJaaTJLWll4aW5JUmhSNWM2WFM0ZFZvb2ZUNVdEdnE0U1BVejdsYzlKZVFwWENIeXBPZ2VLb2JtYkk5bWkyaVNtQi01bnJES0xfSkE4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHZoNk02a28xVlJSdW9mV2xsNWVuYnFzdS1SYlhHbFV1bFhqZmRJWWFJY1JhTDd4VWZhOHp4WnRiNmVraEtZWDRUUm1ZSG5tZXZMcUZ0dUR0aW1CNnFzajBBZklDbDBDY3R1Snh2bGJaaTJLWll4aW5JUmhSNWM2WFM0ZFZvb2ZUNVdEdnE0U1BVejdsYzlKZVFwWENIeXBPZ2VLb2JtYkk5bWkyaVNtQi01bnJES0xfSkE4?oc=5)
+
+---
+
+### [27-year-old female with possible anaphylaxis at Boston Rd, Framingham MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+---
 
 ### [Person with severe allergic reaction at Brandywine St SE, Washington DC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
 
@@ -51,6 +101,26 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
+
+---
+
+### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+---
+
+### [Person has anaphylactic reaction at Cherry Street Mission, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0Y2Zy1ETEVNM2NuZFZQb1lnM0dDblQ3NWlIS3JPZlgzQ1pWSzZuazhQVnhvLUlnb2JuOS1ZZzhlY29EVUc4NUh1TEZISVc3cmJUeFphRWNZNmVFazkzUkI3aTNiWTlHRE1RSVZ4bm5JNnVYLXdsY0t5NWNEU1cyT3oxSllPa0hUeURBU0dSWTYzVURweHBaQlo1dTFFZVVEQ0N4UlhkWllSY29kaG1USUNhR2NSWlUwQTlTMlRRRGZxWElWWEowc3d3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0Y2Zy1ETEVNM2NuZFZQb1lnM0dDblQ3NWlIS3JPZlgzQ1pWSzZuazhQVnhvLUlnb2JuOS1ZZzhlY29EVUc4NUh1TEZISVc3cmJUeFphRWNZNmVFazkzUkI3aTNiWTlHRE1RSVZ4bm5JNnVYLXdsY0t5NWNEU1cyT3oxSllPa0hUeURBU0dSWTYzVURweHBaQlo1dTFFZVVEQ0N4UlhkWllSY29kaG1USUNhR2NSWlUwQTlTMlRRRGZxWElWWEowc3d3?oc=5)
 
 ---
 

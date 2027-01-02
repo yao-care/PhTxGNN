@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Lactulose News
@@ -49,6 +49,26 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmkya1QzLTViVEdZNUgyZUg2WTFLNU9Ta2kwXzJkMnJPV0QyTmctMGQtWHoyWnAtbTFHQ29hVVI3XzFnY0xBUU81cGZzR3R2Vk9SQ3FjTEhEdG5XaWQ4UHlfTDlWYnBRWkFFdjFEelg3emM4NEpqR25GekFVbTFmc0ltM3BoSUY1?oc=5)
+
+---
+
+### [Fat distribution linked to immunotherapy for bile duct cancer — News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+---
+
+### [Body fat distribution may help predict immunotherapy outcomes in patients with advanced bile duct cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Tb0tSRkd3R2QtV0FUX1Q5b2ZmZUVUNFdUdUZPU01pdDlMMTRrdml2eXVmZ1JuOFVoNTBTeTZ0MUV3UHRucTFYNDl2cjdWbDhzMkVkNTB0WGc3OHRS?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Tb0tSRkd3R2QtV0FUX1Q5b2ZmZUVUNFdUdUZPU01pdDlMMTRrdml2eXVmZ1JuOFVoNTBTeTZ0MUV3UHRucTFYNDl2cjdWbDhzMkVkNTB0WGc3OHRS?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY
 <span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [AusDoc](https://news.google.com/rss/articles/CBMixAFBVV95cUxORVl1ekVheTk1S3RET2dUVEJZWnR3eE5YcE1LY1RObF9mN1dvT2hlalFtZkVOcUE4UXNHeTNCaVUzVGc0N0NOclU3bjdXUUZhaGNBdXNjNHJ5VGUwSnlkODdZNDVoaUtTZlRVdUtlY0RvNnlhdmhydHVWemdyVmx3aFZBYXplR09oRGhKYmZTd25wWTFRMTNrR2RVMXFReFdHUWVLRk1SY2U0c0N5U1lZNXJyWWk0U3dUd3lpaEdGRHFCRjho?oc=5)
-
----
-
-### [Man with kidney stones transported to hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPcWwyVUIyejMtTFlueVhfR3hPR3lkVEJyLUJMTElSdENTT3RiUU9GRWx6WUhndGRKQTdFcTFZVS1PdmF4UmpZUWd4UU9TQllZZkJEZGpNNnlyeGs3MkU3MG9ISXJKekhvS1pmWGc4MDQwZkU2aTlybzBlallnSmJhd2NFbTJ5cFk0cGVBY0NRZEQxUVdQSWhSNFZCa0dSVHpuZEFLOXhDREJrUmRna0h4U0s2M3BsNENzZWNnWVZUYXBnLV84aVE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">kidney stones</span>
-
-<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPcWwyVUIyejMtTFlueVhfR3hPR3lkVEJyLUJMTElSdENTT3RiUU9GRWx6WUhndGRKQTdFcTFZVS1PdmF4UmpZUWd4UU9TQllZZkJEZGpNNnlyeGs3MkU3MG9ISXJKekhvS1pmWGc4MDQwZkU2aTlybzBlallnSmJhd2NFbTJ5cFk0cGVBY0NRZEQxUVdQSWhSNFZCa0dSVHpuZEFLOXhDREJrUmRna0h4U0s2M3BsNENzZWNnWVZUYXBnLV84aVE?oc=5)
-
----
-
-### [SonoMotion closes $76 million funding round for its kidney stone platform - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0NBMllQd1RXbVd4WThvQzJFWFROaHVtZ1FNbFBFb1lTWmx4S1MxNFV1VmpUYTUzaWRod2Zwd1JpREExU0dqY0RkU1otTVhEVzBKcnJpdHAtVVJuaXNfM2NiMGo1ZW1mM2Y0RFBkWXVnTlRmcDkxM1puX1UxYU4za0RkcEZ1UXJReUpvRmFkQXdvZXZaTWV3a3JZVVR3VEVrZEpLc2wxbXlaQVZTZF9WTDg1anpjcXhm?oc=5)
-
-2026-12-11 <span class="news-indication-tag">kidney stone</span>
-
-<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0NBMllQd1RXbVd4WThvQzJFWFROaHVtZ1FNbFBFb1lTWmx4S1MxNFV1VmpUYTUzaWRod2Zwd1JpREExU0dqY0RkU1otTVhEVzBKcnJpdHAtVVJuaXNfM2NiMGo1ZW1mM2Y0RFBkWXVnTlRmcDkxM1puX1UxYU4za0RkcEZ1UXJReUpvRmFkQXdvZXZaTWV3a3JZVVR3VEVrZEpLc2wxbXlaQVZTZF9WTDg1anpjcXhm?oc=5) · [MassDevice](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk5OMEh3UFZKeUNXbkVuelVHcjUwbHpiakZPbG1aRVVtNmJxV0xNQ0VoemdROHB4cjZEWDMyNEV6NkdVSWhUU1hiTFVkRm5GczVlWW9laVVvNWJLTGdJWHFTcWE5Y2d2cEg2cWNLTmdzR0hRUlplb2RPV2VZWmxUY3Vic2xZclF6TVYwckFqekEyX0lqWmdqU3NzUllUemZtQ0E?oc=5)
 
 ---
 

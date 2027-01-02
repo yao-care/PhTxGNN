@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 15 articles, 1 related drugs."
+description: "Health news about asthma. 16 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Is The Asthma Drug Xolair Safe? - Top Class Actions](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbF9aeXZWbHczMWpmMzdaTjVJc1diNTFUMGJwNkhERy1tQ0NyZVhiVXE0bTRBS2ttQWxPbTJNNUdiTWZYeWtNaFJEU0RYMEpib3VmZzhKVE1KV2lFdmVLV3k3SFRwY0ZhNUhuOFp5R0hRT2Y2MzJuUDVfMTFLNU9MQ3RjN0QwRjRTZE91Q0d3?oc=5)
+
+2026-12-31
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbF9aeXZWbHczMWpmMzdaTjVJc1diNTFUMGJwNkhERy1tQ0NyZVhiVXE0bTRBS2ttQWxPbTJNNUdiTWZYeWtNaFJEU0RYMEpib3VmZzhKVE1KV2lFdmVLV3k3SFRwY0ZhNUhuOFp5R0hRT2Y2MzJuUDVfMTFLNU9MQ3RjN0QwRjRTZE91Q0d3?oc=5)
+
+---
 
 ### [Obesity-Related Asthma: Excess Weight Linked to Attack Risk Beyond Biomarkers - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaEhsN0dkMjdQdkN5aXhZeUN3amFmem9STUxOYVVXTWtpODBJUkpjU1FIQ1lnbjJYcHlOR1pvTkVRYk5fTnJEU0VNRnRYcVhZNkdQQkg0M2t3S2Q3cEpRbXp5cw?oc=5)
 

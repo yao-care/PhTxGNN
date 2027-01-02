@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (hiv infectious disease). 37 articles, 19 related drugs."
+description: "Health news about AIDS (hiv infectious disease). 36 articles, 19 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # AIDS (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (hiv infectious disease)?">
-<strong>AIDS (hiv infectious disease)</strong> currently has <strong>37 news articles</strong> and 19 related drugs.
+<strong>AIDS (hiv infectious disease)</strong> currently has <strong>36 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -54,7 +54,7 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Comparing the Efficacy of Toothbrushing With and Without Interproximal Cleaning Aids Among Dental Students With Gingivitis: A Split-Mouth Clinical Trial](https://news.google.com/rss/articles/CBMimgJBVV95cUxOdlkwcHVjM1RRaXJlbHh1cmd3SndLd0c1ZVpJM1hfY01EaGFNQ3kxU1pkLVJlSHV5U3JlOUY4Z1FNV3FIZUJod09neHpGMmlXbGZLakJKZEhsRHFlTVdoc0liVnZYbU9yUUJNNENpaEE4V0t4TVc4TWdDVnp6T3Y5bVVHZzZrNGY3dklZWXBJa0ltQmZNTWNvQko5dGt4VmF6RDNHd0l1ejBtTTV3UFBzVlVDbVNJYVdiWHN2MEJmRkhwOUE1ZjVwNHRQdEFSMjZKaGF5V3hEY3R5U1BaV0ZDdUtySnZRMFRyTHR5Y19KZXBIZ0dMSnUzRVlhXzZxU0lKN0NnSmZNYzJIOW1IaEhWNVBsSXBacE1va1E?oc=5)
 
@@ -341,14 +341,6 @@ Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxO
 2026-12-05
 
 Source: [Windy City Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9SU3JhdUxSUWtWX0lwbXN2MElST1FxZm1mV191cjVSbHVheUI0OXdQVUxDS1FDUWR5RmFzMjBRX285WkF1aTJGcWRqVlB6WHRJdUxhYWNTZXI4MFc2R1dQb3BRbkpKVEEtYWhxemczS3ZpXzA1bm9fVk9LYjQ4dWowVVpsYUxiMDZneUpQZUtuWkt4bVVPX01kd0FPakNwUXZDd2VjYUhhS2NKbE5V?oc=5)
-
----
-
-### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
-
-2026-12-02
-
-Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
 
 ---
 

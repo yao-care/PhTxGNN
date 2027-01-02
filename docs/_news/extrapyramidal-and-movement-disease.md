@@ -3,9 +3,9 @@ layout: default
 title: "movement disorders (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorders (extrapyramidal and movement disease). 8 articles, 1 related drugs."
+description: "Health news about movement disorders (extrapyramidal and movement disease). 7 articles, 1 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # movement disorders (extrapyramidal and movement disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about movement disorders (extrapyramidal and movement disease)?">
-<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>movement disorders (extrapyramidal and movement disease)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “movement disorders” 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [NeurologyLive® Year in Review 2026: Top Interviews in Movement Disorders](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDQ3RFM1VEZaN1RRS2ZQYm4xTnZaUEMtOU5ZRFp0WklLRzJBYXROWUZQbmhZY3hSMlYyaFdFRTE0LWRXV2g3bE42eXhaMHdFRVdPZzlJX1VsYWg5YW5UM0RyMlk2U0xPX01TSTlqVEVMTkJOa1UyNU42dXhKNVBwU3ZWRUNVMkdsX01YajIyMkx1cDBRb042aWFySEYwRnlq?oc=5)
 
@@ -85,14 +85,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252a
 2026-12-16
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDU3ZVZ4bHdkeFJoVjUweGtDSVJlaE13RmNCZzVOcFRjNjBKYXYwTWV0M3hKRVRfQ2hTR0ZBZWdnNENKWG1ESUgybHFfUGhoQ192bXpRQmRZMWNUQzZpQWd0dnRyX1k1NG9WYTYxc2dPRW5BV1l1MTBvN1FEN3p4b2NpcEN1LTVNV01rWFNtM2FhUnVxbkMycXBpUEZxVmdaU1AybEZnREpUdklqOTdlUnJhSkVLeHFKTnN3?oc=5)
-
----
-
-### [GeneMOV Masterclass 2027 – International Masterclass in Genetics of Movement Disorders - UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
-
-2026-12-03
-
-Source: [UCL | University College London](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTF9DS1BXTy10NzhKakk5MUJCdWEwM2VvM0VyMDV3dlJGckNoekVBZXEtN2hOc01OcDU1OTNXMlVqRTZLYkNWbGlwcWxLa01leWhzcmlCd29yclcwZDRMNVpLNnVtN0djdWxrRGQ1Qm9TdmdpZlpMX2NCVUI2OWtNdmNBNEVZTnk5NWZFbDVjWHdkdFUweWtnTmdGZjRwNWdIb19qVkZkOUF3N05BYWVRUXdKM1NOb0VLdXFxcG9raFJ5NkFKU1Y2QTFtUQ?oc=5)
 
 ---
 

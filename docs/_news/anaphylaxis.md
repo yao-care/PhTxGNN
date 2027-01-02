@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "severe allergic reaction (anaphylaxis) News"
+title: "anaphylactic shock (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe allergic reaction (anaphylaxis). 30 articles, 3 related drugs."
+description: "Health news about anaphylactic shock (anaphylaxis). 36 articles, 3 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
-# severe allergic reaction (anaphylaxis) News
+# anaphylactic shock (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
-<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>30 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>36 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “severe allergic reaction” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anaphylactic shock” and lists the drugs in the PhTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,61 @@ This page brings together the latest health news about “severe allergic reacti
 </ul>
 </div>
 
-## Related News (30)
+## Related News (36)
+
+### [Person suffering anaphylaxis with breathing difficulty, San Francisco CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmNKTjdIS0NKU0s1TENqTFlwNGdTdnUzZkpUSDV3UnZabUotZ2xqLV9nUmF5VlNXd3BCR2x2THNNMHhKVTFoUmVCb2FSbFpKclpybXdHTE5KMG5yTFFoTEhjYjdGMFR1bXMyUUpOWE11REJ0SkxWOVVVY1IySGxCNWpXcFRIRUNNRzJwcE1vWExDcVpHaVloY1dGUWttVzhEd1ZSbF9teTJKdXRweVk2VHF5SVB6eWxlalRqenYxRE94bng3X3U0QlJNc2U?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmNKTjdIS0NKU0s1TENqTFlwNGdTdnUzZkpUSDV3UnZabUotZ2xqLV9nUmF5VlNXd3BCR2x2THNNMHhKVTFoUmVCb2FSbFpKclpybXdHTE5KMG5yTFFoTEhjYjdGMFR1bXMyUUpOWE11REJ0SkxWOVVVY1IySGxCNWpXcFRIRUNNRzJwcE1vWExDcVpHaVloY1dGUWttVzhEd1ZSbF9teTJKdXRweVk2VHF5SVB6eWxlalRqenYxRE94bng3X3U0QlJNc2U?oc=5)
+
+---
+
+### [Person experiencing anaphylactic shock in Toledo, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkhFbnNHVE83aWhrbUZSeHRKblU5TkFtZXdPX25OOGduTU45RVk2ZjV3blpaTFZVTjExVDRkZi1kLTlCUG9rZHMzdnhLZTdzTGV3bzVmRlJzU3ZJZXRXZG1KWGlkTHhCUXlPTlVCdVhfQi1xYXJ4NmJkb2VGYmpvQWg0R3JkZEZjSzZVc3lLWDlFazZUazlIVnZNeEVXdWdzT29OUEYwci1CaU1ONGQ4dXRnNTUyOEE?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkhFbnNHVE83aWhrbUZSeHRKblU5TkFtZXdPX25OOGduTU45RVk2ZjV3blpaTFZVTjExVDRkZi1kLTlCUG9rZHMzdnhLZTdzTGV3bzVmRlJzU3ZJZXRXZG1KWGlkTHhCUXlPTlVCdVhfQi1xYXJ4NmJkb2VGYmpvQWg0R3JkZEZjSzZVc3lLWDlFazZUazlIVnZNeEVXdWdzT29OUEYwci1CaU1ONGQ4dXRnNTUyOEE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWprX1pXa2lONlI2RkVTZm5Xc3Y3b0hpV2V0ZEJQNFBGdTRlVFNubHNUcEJidmh2cWdRdlM3dzQtdjd6WGJUQ1FjNzlIcDJaQXkzb2lqa1Q2NVJCVDNMNWxORlVkWEZiWS13TGFlcGlRZEFvVmZhRUEtZnJqTlB6RjFUYlNTT3lpcHFBdXdHeXlMU2xFcjdVMU9CbjdYUWtkd3VLc2x5a1lsVVlnMVJlSjVwRS1DYnc?oc=5)
+
+---
+
+### [Person in anaphylactic shock at Willowcrest Apartments, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd3Y0cHJyb0JpYXlaYURIUmpRUDEtbllTcDlwbnh1eTJfSF95UG9icm1HUEZtT3V1OGdnbXBkTG94N1Q5U3hXSTk4UHI1RDViRlhyQ3hTalhZWmpVOWlwREwycWswSktEUUNrc3pfLTZiSTRUSDl2WUhYRnRWZmE2a2JMZTlTeFV4bXdQUXhCT1FDak1iMnoxbkU3eWZjcGY0YjMzOHpyb2I2dExzS24waktxZlg0RVhiYjhJWDI2RDJGMFNNa2c?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd3Y0cHJyb0JpYXlaYURIUmpRUDEtbllTcDlwbnh1eTJfSF95UG9icm1HUEZtT3V1OGdnbXBkTG94N1Q5U3hXSTk4UHI1RDViRlhyQ3hTalhZWmpVOWlwREwycWswSktEUUNrc3pfLTZiSTRUSDl2WUhYRnRWZmE2a2JMZTlTeFV4bXdQUXhCT1FDak1iMnoxbkU3eWZjcGY0YjMzOHpyb2I2dExzS24waktxZlg0RVhiYjhJWDI2RDJGMFNNa2c?oc=5)
+
+---
+
+### [Child suffering anaphylaxis near Marlowe Place, Oak Park MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHZoNk02a28xVlJSdW9mV2xsNWVuYnFzdS1SYlhHbFV1bFhqZmRJWWFJY1JhTDd4VWZhOHp4WnRiNmVraEtZWDRUUm1ZSG5tZXZMcUZ0dUR0aW1CNnFzajBBZklDbDBDY3R1Snh2bGJaaTJLWll4aW5JUmhSNWM2WFM0ZFZvb2ZUNVdEdnE0U1BVejdsYzlKZVFwWENIeXBPZ2VLb2JtYkk5bWkyaVNtQi01bnJES0xfSkE4?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHZoNk02a28xVlJSdW9mV2xsNWVuYnFzdS1SYlhHbFV1bFhqZmRJWWFJY1JhTDd4VWZhOHp4WnRiNmVraEtZWDRUUm1ZSG5tZXZMcUZ0dUR0aW1CNnFzajBBZklDbDBDY3R1Snh2bGJaaTJLWll4aW5JUmhSNWM2WFM0ZFZvb2ZUNVdEdnE0U1BVejdsYzlKZVFwWENIeXBPZ2VLb2JtYkk5bWkyaVNtQi01bnJES0xfSkE4?oc=5)
+
+---
+
+### [27-year-old female with possible anaphylaxis at Boston Rd, Framingham MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+---
 
 ### [Person with severe allergic reaction at Brandywine St SE, Washington DC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
 
 2026-12-30
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFBBeloxM3lhVTdzUXdoODFBMC15TFItUzBDSlFPdEQ0TXg5VE1GQ3JyWHlJZzN0emV6ckhFNDUzbkR2WXoyT0JsbnJxbDlOcC1qa2lUakM2SlFNeEdYOFZrSGNydGptMkVOOGh2YXVHTnZfcjFuUzZYblAtNTk3WUhodWx4Y0p5dHJqdlJ3TENuV1N0NWNjNEVIcTlTMlprWk9BOUtpdmVVR2tUbzljc1dhaFg3M0tZTHJlZXA2NXZpM1VOc0Nr?oc=5)
+
+---
+
+### [Person has anaphylactic reaction at Cherry Street Mission, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0Y2Zy1ETEVNM2NuZFZQb1lnM0dDblQ3NWlIS3JPZlgzQ1pWSzZuazhQVnhvLUlnb2JuOS1ZZzhlY29EVUc4NUh1TEZISVc3cmJUeFphRWNZNmVFazkzUkI3aTNiWTlHRE1RSVZ4bm5JNnVYLXdsY0t5NWNEU1cyT3oxSllPa0hUeURBU0dSWTYzVURweHBaQlo1dTFFZVVEQ0N4UlhkWllSY29kaG1USUNhR2NSWlUwQTlTMlRRRGZxWElWWEowc3d3?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0Y2Zy1ETEVNM2NuZFZQb1lnM0dDblQ3NWlIS3JPZlgzQ1pWSzZuazhQVnhvLUlnb2JuOS1ZZzhlY29EVUc4NUh1TEZISVc3cmJUeFphRWNZNmVFazkzUkI3aTNiWTlHRE1RSVZ4bm5JNnVYLXdsY0t5NWNEU1cyT3oxSllPa0hUeURBU0dSWTYzVURweHBaQlo1dTFFZVVEQ0N4UlhkWllSY29kaG1USUNhR2NSWlUwQTlTMlRRRGZxWElWWEowc3d3?oc=5)
 
 ---
 

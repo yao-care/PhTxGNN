@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 46 articles, 1 related drugs."
+description: "Health news about anxiety (anxiety disorder). 50 articles, 1 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Frequent Sleep Starts Linked to Poorer Sleep Quality, Higher Anxiety - Sleep Review](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc29CRnQ4Znk5Vjl5U1dGVG90RHQtT0QxRENVTG9UYWxVclJnazhqU3FlNncxM2xyRDRsNkdEZnpyemhKVnJzT0duRGtBOWE3b19idk9JRktwTHBpUlh3aUg5SWNYaVR5NG9GbjB1c3pubmhWWVdBN0ZWSTNYZHNYeURWbklfZzlvNWhiOUdMOWNTTFRMa1ZsQnV6bFhfZWRqRzlYR0t2UDhldUdHdWd3dHMxbUNJVUgy?oc=5)
+
+2027-01-01
+
+Source: [Sleep Review](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc29CRnQ4Znk5Vjl5U1dGVG90RHQtT0QxRENVTG9UYWxVclJnazhqU3FlNncxM2xyRDRsNkdEZnpyemhKVnJzT0duRGtBOWE3b19idk9JRktwTHBpUlh3aUg5SWNYaVR5NG9GbjB1c3pubmhWWVdBN0ZWSTNYZHNYeURWbklfZzlvNWhiOUdMOWNTTFRMa1ZsQnV6bFhfZWRqRzlYR0t2UDhldUdHdWd3dHMxbUNJVUgy?oc=5)
+
+---
+
+### [Medicinal Plant Review Maps Anxiety Evidence, Finds Clinical Gaps](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+2027-01-01
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+---
+
+### [“We do not know what we will get” – Anxiety grows in France](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTG9fUXl2ZmRINWx1anFGTUJXSzQ4SDIxQjBGcjdaVGRMSmlrU0p2SkRyTDVYM0JHY3p5WHp4ZzVMV0o5bTNfTkJYOG5lbGZvRV9iWi0wR1NoNW5WNFJneW9vcWY5X2wtWUN0d2ticWhyN1ZJUWxOTGt0U050d3Jad2tWbTdFa3h6YjYyZzVwUQ?oc=5)
+
+2027-01-01
+
+Source: [TodayPress.tv](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTG9fUXl2ZmRINWx1anFGTUJXSzQ4SDIxQjBGcjdaVGRMSmlrU0p2SkRyTDVYM0JHY3p5WHp4ZzVMV0o5bTNfTkJYOG5lbGZvRV9iWi0wR1NoNW5WNFJneW9vcWY5X2wtWUN0d2ticWhyN1ZJUWxOTGt0U050d3Jad2tWbTdFa3h6YjYyZzVwUQ?oc=5)
+
+---
+
+### [Anxiety Linked to Increased Irritable Bowel Syndrome Symptoms](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+2027-01-01
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+---
+
+### [Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary - NBC News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5)
+
+2027-01-01
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5)
+
+---
+
+### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+2027-01-01
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+---
+
+### [Zack Polanski’s performance anxiety - New Statesman](https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1RkQldaTk1HYUg0UXh0SVNlN1BBb2swUFRsaEI5Y1lOTWxoQmdtQkNNTFV2YzU5RUI0TnVGR3QyU0VfTThBU2VaV2xKZlljYUdSLXU4MXBXWHJIN2lEN2d6S0NXOVNnQll3d2VSR3l0QjFLN05MU2NyaUtacnV4YWRCRWJ1Z1RsbWJvX09nWQ?oc=5)
+
+2027-01-01
+
+Source: [New Statesman](https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1RkQldaTk1HYUg0UXh0SVNlN1BBb2swUFRsaEI5Y1lOTWxoQmdtQkNNTFV2YzU5RUI0TnVGR3QyU0VfTThBU2VaV2xKZlljYUdSLXU4MXBXWHJIN2lEN2d6S0NXOVNnQll3d2VSR3l0QjFLN05MU2NyaUtacnV4YWRCRWJ1Z1RsbWJvX09nWQ?oc=5)
+
+---
+
+### [Survey reveals nation’s economic anxiety - Manila Standard](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmZIejZYRU1OU0ptMGFqb0Zra1VySk4ySVZMaWtLcFBlUFp1NUJGcThxeW5feVppVlBHQVhCWl85TVVNbGNscHB5dTRpZmgxSkNwdW5aMmdyem9TOXhwWXRmUkRyU3JPQW51R1BTUEptbGdyRV9VaUtGM1BiX3N0a3R3?oc=5)
+
+2027-01-01
+
+Source: [Manila Standard](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmZIejZYRU1OU0ptMGFqb0Zra1VySk4ySVZMaWtLcFBlUFp1NUJGcThxeW5feVppVlBHQVhCWl85TVVNbGNscHB5dTRpZmgxSkNwdW5aMmdyem9TOXhwWXRmUkRyU3JPQW51R1BTUEptbGdyRV9VaUtGM1BiX3N0a3R3?oc=5)
+
+---
+
+### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+2027-01-01
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+---
 
 ### [Doctors said my dizzy spells and exhaustion were anxiety - it was MS - Daily Mail](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUs1SDZsUTlPc3JmMFBoNHFVM19LZV9tRzl3RkR1N1ZZS3ltZzRhdDhfWTR1elg1M0Vmck5yOGdRVnUxYUJFVlBWQURzbU5UWU51b2EtbjZHWGp0V2U0MllXYUpackNTSG5tYmNpUWRSMWVIRDItLXVYc0MxR0xoQmR2a3lhOGpOb0NIYUNqMW4zV3FPTUxYLXVSSjRNOURwanVYblZLOWhEempY?oc=5)
 
@@ -357,46 +429,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXVuQ2lYN3A1
 2026-12-12
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EQ2N1M3E1eVJIS2RnS2pNUVNqQy1wLWdnMndCc0ZEYndxNE9iRU1tVW00VGVCTVBSb013S1R5Q2d3UW9SNEhBeUhxX0ZTS2pQUzVCdnJ4SHlLNU1ZMlp4NXRCYkNCQQ?oc=5)
-
----
-
-### [Gotye sues Doechii for $10 million over ‘Somebody That I Used to Know’ sample in ‘Anxiety’](https://news.google.com/rss/articles/CBMinwFBVV95cUxObUpXUVFwYnpmckMzWjVHR0FWcFhUSG5RdTdlR1F6LUVQMTZsVEZmS3A1T1cwSmFkY3N0Z3ROa3JJbVowdkdqakZnVEVCMFBxRUM0akhnUnFQNEsxbDFlQ0ttTkpQVWtrWGtmT2I2WVctcGxlalR2a1llUFRGYkF5ejRnNk5WU3pzSEQ5NWc1TjN5QVlYcG9ZOHd3RTBqUW8?oc=5)
-
-2026-12-12
-
-Source: [HOLA](https://news.google.com/rss/articles/CBMinwFBVV95cUxObUpXUVFwYnpmckMzWjVHR0FWcFhUSG5RdTdlR1F6LUVQMTZsVEZmS3A1T1cwSmFkY3N0Z3ROa3JJbVowdkdqakZnVEVCMFBxRUM0akhnUnFQNEsxbDFlQ0ttTkpQVWtrWGtmT2I2WVctcGxlalR2a1llUFRGYkF5ejRnNk5WU3pzSEQ5NWc1TjN5QVlYcG9ZOHd3RTBqUW8?oc=5) · [People.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWt2Z2xuQVJhemx0Q3dTUWlPVWdQYnBiTGdEX0FENWg4ZUd6UnZGaDQ4NzJLMVUxVWhzUG5fT1Z3QmxSVGVTNWRHMXJpZC04LTViWG1tS0ZMYnYxVjJtci1KdFEzSFZpVEJkWkViRW1lNkg1Tk9SS0pwbkFPNkNEMXpFNVlWZlhWWXJNUkhWb3gyX3lta0xTbTFqYmhHTDNweWp3dkM0VFltZzNxanFER0VpTVdPQlZJNUZieg?oc=5)
-
----
-
-### [Doechii's Sampling Of Gotye Song For 'Anxiety' Sparks IP Suit](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENHQXFTYzRoUV9WMUxLU0hMOEtPRGh3QVpCSUVnUUNNeDVNM3dCSmRyN2FLSGhWLVFOX1JpMVhMdkxkUzlRVTVzbjVHcnc5Q2VvbjBjaW5tVW0wazAyOFR6Q1ZTZWRwVkJDR1hVSGtaUWxrOUxsZUxXcjlLVlRFb0NTYl9KOFJuc3hrRkNRQkl6QVNxd3Bjd0FWdFMyeDJD0gFWQVVfeXFMTXA2Yms4clE3aHAzbjkwS1hWdzlHcmNETl95SGxsVW91ZFJxWUZrZVhmNXVZMlN0NjNhZUYxZkVTMFREanliOGd3UTZjRDVYUEYwblRwRkE?oc=5)
-
-2026-12-12
-
-Source: [Law360](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENHQXFTYzRoUV9WMUxLU0hMOEtPRGh3QVpCSUVnUUNNeDVNM3dCSmRyN2FLSGhWLVFOX1JpMVhMdkxkUzlRVTVzbjVHcnc5Q2VvbjBjaW5tVW0wazAyOFR6Q1ZTZWRwVkJDR1hVSGtaUWxrOUxsZUxXcjlLVlRFb0NTYl9KOFJuc3hrRkNRQkl6QVNxd3Bjd0FWdFMyeDJD0gFWQVVfeXFMTXA2Yms4clE3aHAzbjkwS1hWdzlHcmNETl95SGxsVW91ZFJxWUZrZVhmNXVZMlN0NjNhZUYxZkVTMFREanliOGd3UTZjRDVYUEYwblRwRkE?oc=5)
-
----
-
-### [One veteran’s solution for pain and anxiety will go up in smoke with the new hemp ban - NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFdaakZGSWY5bFZJbVJFeG5YT2d6S1JTdEFRVlBUcXowWmlSSWpEdHFxNFFYV0d3X203Qnk1VjB4dDFpSF90MUV1b2ZabWNnSHdKaEdwU01faEN5YWxzTjdQWm5HRDJPWHM4clVobFhwX1k4aVBDcmZEQWNzZm1qRllNeWUxc0RNZm5WTFhrUUE?oc=5)
-
-2026-12-11
-
-Source: [NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFdaakZGSWY5bFZJbVJFeG5YT2d6S1JTdEFRVlBUcXowWmlSSWpEdHFxNFFYV0d3X203Qnk1VjB4dDFpSF90MUV1b2ZabWNnSHdKaEdwU01faEN5YWxzTjdQWm5HRDJPWHM4clVobFhwX1k4aVBDcmZEQWNzZm1qRllNeWUxc0RNZm5WTFhrUUE?oc=5)
-
----
-
-### [Scott Parker felt 'anxiety' in stadium as West Ham's Championship woes deepened](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
-
-2026-12-08
-
-Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
-
----
-
-### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
-2026-12-04
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
 ---
 

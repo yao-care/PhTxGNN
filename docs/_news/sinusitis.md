@@ -3,9 +3,9 @@ layout: default
 title: "sinus infection (sinusitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinus infection (sinusitis). 14 articles, 1 related drugs."
+description: "Health news about sinus infection (sinusitis). 13 articles, 1 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # sinus infection (sinusitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about sinus infection (sinusitis)?">
-<strong>sinus infection (sinusitis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>sinus infection (sinusitis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “sinus infection” and
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
@@ -133,14 +133,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVV9sMkZU
 2026-12-05
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjlXN3Rpb1VjSUVEb3FFNkQzek1jT1Z0R3NQWWxrVkNtRjFrRlRVTWhDbnFtN0k3cDIzSDc1Z2U5MFVoWUppRGo5Y2tjNExCVHBfeHp4TTR1cWxHS3NONWxITGtZRkZQQklaT2RGT3dCdV90WXBVZEw4NFRVSDhkTTFrcl9EazFPenFnMi0yeTRkUWJCZnFKZHR6ZHpfLUUzRVNoSXp3bUFsZnUtdVpZOV9sa29QeThMYVpTbw?oc=5)
-
----
-
-### [How to reduce nasal congestion and headache when having acute sinusitis](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkNBZlF1R1Y2cmNhQ3lzQnpIUFh4TGlxdDl3Q1NmRHhhM2xmQ0cyYXd2RVBQeFY4SDlCeEk5Y0Y1ZjBqdzdVVFNfUmNLOHo4UFlOVXhZOHM5QUxGS3FkRXpDNUpVVks0QVlDYmR1Q2VQQVNMOG5fdWNWN2ZHYl8xWXNyVE5lWjY1R0s3TjRWUEZKR1h6bVh2ZjUzWmlacms?oc=5)
-
-2026-12-03
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkNBZlF1R1Y2cmNhQ3lzQnpIUFh4TGlxdDl3Q1NmRHhhM2xmQ0cyYXd2RVBQeFY4SDlCeEk5Y0Y1ZjBqdzdVVFNfUmNLOHo4UFlOVXhZOHM5QUxGS3FkRXpDNUpVVks0QVlDYmR1Q2VQQVNMOG5fdWNWN2ZHYl8xWXNyVE5lWjY1R0s3TjRWUEZKR1h6bVh2ZjUzWmlacms?oc=5)
 
 ---
 

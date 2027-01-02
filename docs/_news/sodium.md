@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Sodium-Glucose Cotransporter 2 Inhibitors and Ocular Outcomes: A Narrative Review](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeXgwclNCWGcyejJ2WDRJU1g0dGVodDlEd01WejVLVmJ3aENzRVVmSEpaQV9sdXJsU2RRX052dGduRUJhRlRXOVlOdDZKRWJTV3lGQktzRlZ6SlV4NEw0UnN3M0IwMjVDTEZFUlJvOVpZb3RzTnlydEc5TDZlOGtjWWdxdDZ6THpET3VIRVFsR05qdWhqbkNZWjZSV2FIT1paLWdDcUlIbGZUSy1lZFdMSUFCUlpWVEM4WkFOUjNiRnNpZmJjU2xkUmZYcWt2dU15d0JwMA?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Sodium</span>
+
+<span class="news-basis">Link: “sodium” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeXgwclNCWGcyejJ2WDRJU1g0dGVodDlEd01WejVLVmJ3aENzRVVmSEpaQV9sdXJsU2RRX052dGduRUJhRlRXOVlOdDZKRWJTV3lGQktzRlZ6SlV4NEw0UnN3M0IwMjVDTEZFUlJvOVpZb3RzTnlydEc5TDZlOGtjWWdxdDZ6THpET3VIRVFsR05qdWhqbkNZWjZSV2FIT1paLWdDcUlIbGZUSy1lZFdMSUFCUlpWVEM4WkFOUjNiRnNpZmJjU2xkUmZYcWt2dU15d0JwMA?oc=5)
+
+---
 
 ### [Clinical Outcomes Following Use of a Digestive Enzyme Formulation Containing Fungal Diastase, Papain, and Activated Charcoal in Patients With Functional Dyspepsia: Real-World Evidence From India](https://news.google.com/rss/articles/CBMizwJBVV95cUxNQUJicVU0Vkk2V3FGWVhtTTZZS1NueExhNGZEX2tlREp0OXNoUVBBeFFRQnVJSi1mYXhwZ0xuZHdxZzR6OWVSaHlGZi04LXRXMFFjS3E2bm5mZmUxZVgyaFN3OXRXQ0Z1TDh6X25qTlFXRnoyUUZpcVplRmowbDFnLTFyRFhsVmNCNjl6dGJTOFdleGJHa0NiSUgya1k2TGI1Z3lUYmhrTkx3dVN4UHllSU80Tzh2WHg5d2RnZWUzekI0ZDRTTlJhX05uLTZXbnloRHFhaWg4aDdMNmh5UmVFV0stVXdxTV91bE1CUlFPYUhqc0tRbC1kY0d0MHE4ckZ6N0RTYzdGT0dUNVA2ckhQTXVveWpmLVl0cVhCekdUdGc1b1BlSHZURmNCYVBSQjZzR1dyWlRweGFQV1JFdnduMW5kWUNqdG82OC0tU3FLSQ?oc=5)
 

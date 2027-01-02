@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 32 articles, 2 related drugs."
+description: "Health news about bipolar (bipolar disorder). 36 articles, 2 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,49 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (32)
+## Related News (36)
+
+### [Welfare check requested for woman with bipolar disorder, Las Cruces NM - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0locnB6QlhZQl9TQS1FeFZnQVhzMkhXU1UwSExIN0dPRy1JYVFuN3RrVUtydE9tQnVVRkZidWdNdzdIem1laGJ3M3NBRmpBRUdZTHBfM3VHcDdvY3RpSE1HRDRlUk53ZHNBQk56QWM3THpwR1lnTTJWZFgwQ1NCaTQ2V2VOdC1sbEw5NVJaR28xdEdzcDhQQmN4VDNWZkZnclpqd0FadjZqeVhFWTBTM29SdllSN1p5VlZwcllRWUtvNjA3bHdpRS1ZUC1DZw?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0locnB6QlhZQl9TQS1FeFZnQVhzMkhXU1UwSExIN0dPRy1JYVFuN3RrVUtydE9tQnVVRkZidWdNdzdIem1laGJ3M3NBRmpBRUdZTHBfM3VHcDdvY3RpSE1HRDRlUk53ZHNBQk56QWM3THpwR1lnTTJWZFgwQ1NCaTQ2V2VOdC1sbEw5NVJaR28xdEdzcDhQQmN4VDNWZkZnclpqd0FadjZqeVhFWTBTM29SdllSN1p5VlZwcllRWUtvNjA3bHdpRS1ZUC1DZw?oc=5)
+
+---
+
+### [Welfare check for person with bipolar disorder on meds, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1lZSHg5b2UySWhualV3NjJfbzgzMnJrT0JsRDg0bUl4WV9rZVBCNjRQSzhkc1JOZGJZWGxuTVd4MXhWbXBVSDlXbmd5cW5kQXNiZTY0WW55RnNMaGZ2LXByNlJMRU9uNWpFLXJQTWlMU1RfZ0xmci1RZkNXMllLODNhSXVvRWRqeUVESVVDbHBTSnhqTVA5SjBZeXNhblBHalI4bzNPU0NYNDFYYVM3cFdwTUFUcTFVTHlTVWlWMU0?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1lZSHg5b2UySWhualV3NjJfbzgzMnJrT0JsRDg0bUl4WV9rZVBCNjRQSzhkc1JOZGJZWGxuTVd4MXhWbXBVSDlXbmd5cW5kQXNiZTY0WW55RnNMaGZ2LXByNlJMRU9uNWpFLXJQTWlMU1RfZ0xmci1RZkNXMllLODNhSXVvRWRqeUVESVVDbHBTSnhqTVA5SjBZeXNhblBHalI4bzNPU0NYNDFYYVM3cFdwTUFUcTFVTHlTVWlWMU0?oc=5)
+
+---
+
+### [Person with bipolar disorder at bridge edge near Illinois and Marin, San Francisco CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcnlYRkpxbktMa1RqV2w1clZXVlYwNFhrbVEtdW1HMHB2T0pGZlU2OWlKN0NhX2pnU2pOd2ZsT2pjMFJiSzVIZWI0U3BxVVpZbi05TVZlTkVLcmQ2M2VZRGZCblgySjBQUmJ3b1hhS21sb1h4LWhrVlpPb2NsTVRaQ1hWOUo0RDRyTDVkSUtUdWRQS3lxeGY3Wkk3WGFCV29wYmdVNnVWUGFUREF5UThVUk1yRFlidXY0ZUxSV3lhNnRkVGZMOFRpZVpHaGEwMG13enJkRVhGVV9sYnRra3c?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcnlYRkpxbktMa1RqV2w1clZXVlYwNFhrbVEtdW1HMHB2T0pGZlU2OWlKN0NhX2pnU2pOd2ZsT2pjMFJiSzVIZWI0U3BxVVpZbi05TVZlTkVLcmQ2M2VZRGZCblgySjBQUmJ3b1hhS21sb1h4LWhrVlpPb2NsTVRaQ1hWOUo0RDRyTDVkSUtUdWRQS3lxeGY3Wkk3WGFCV29wYmdVNnVWUGFUREF5UThVUk1yRFlidXY0ZUxSV3lhNnRkVGZMOFRpZVpHaGEwMG13enJkRVhGVV9sYnRra3c?oc=5)
+
+---
+
+### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
+
+“Bipolar is no longer a curse for me—it’s a gift.” 
+
+Can the food on your plate actually help heal your mind? 
+
+Howie Severino speaks with artist and chef Jetro Vin Rafael, founder of Quezon City's iconic restaurant, Van Gogh is Bipolar. 
+
+Jetro opens up about his struggle with clinical depression, his decision to move away from conventional medication, and his exploration of what he calls “mood-healing nutrition.” 
+
+He recounts how his relationship with food, together with his journey alongside his late partner, Robert Alejandro, helped transform personal crisis into a sanctuary of healing for others.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+2026-12-31
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+---
 
 ### [Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
 
